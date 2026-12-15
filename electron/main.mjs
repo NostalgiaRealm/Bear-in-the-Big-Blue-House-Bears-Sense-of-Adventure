@@ -6,11 +6,15 @@ import { assertGameRuntime, createGameProtocolHandler } from './game-protocol.mj
 import { APP_NAME, GAME_SCHEME, GAME_ORIGIN, RENDERER_PREFERENCES, gamePaths,
   isGameNavigation } from './runtime.mjs';
 
-// Wine/DXVK repeatedly crashes Chromium's GPU process during startup.
-// Select software rendering before Chromium starts, just as in Imagine That.
 const wine = process.platform === 'win32' &&
   process.env.WINELOADER && process.env.WINECONFIGDIR;
-if (wine) app.commandLine.appendSwitch('disable-gpu');
+if (wine) {
+  // Even with GPU acceleration off, Chromium's 3D fallback probes DXGI.
+  // DXVK 2.7.1 divides by zero on a 0 Hz display and can lose the cover
+  // when another window takes focus. The game uses Canvas 2D throughout.
+  app.commandLine.appendSwitch('disable-gpu');
+  app.commandLine.appendSwitch('disable-software-rasterizer');
+}
 
 // The game worker and local guest files share this version-independent origin.
 protocol.registerSchemesAsPrivileged([{ scheme: GAME_SCHEME, privileges: {
