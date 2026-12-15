@@ -57,6 +57,24 @@
     SetErrorLevel 1
     Quit
   bear_done:
+  ; Some users installed the original 1.0.0 build with Wine's PowerShell
+  ; stub disabled. Setup calls that build's uninstaller during an upgrade.
+  ; Refresh only that exact file, in the registered game directory, so the
+  ; normal uninstall-and-replace step uses the corrected check as well.
+  !ifndef BUILD_UNINSTALLER
+    System::Call 'kernel32::GetModuleHandleW(w "ntdll.dll") p.r0'
+    System::Call 'kernel32::GetProcAddress(p r0, m "wine_get_version") p.r1'
+    StrCmp $1 0 bear_restore
+    ReadRegStr $0 SHELL_CONTEXT "${INSTALL_REGISTRY_KEY}" "InstallLocation"
+    StrCmp $0 "$INSTDIR" 0 bear_restore
+    IfFileExists "$INSTDIR\${UNINSTALL_FILENAME}" 0 bear_restore
+    ${StdUtils.HashFile} $0 "SHA2-256" "$INSTDIR\${UNINSTALL_FILENAME}"
+    StrCmp $0 "d4ec1869326b72c467e54964477168e48d37c7a2222287969ebc8ea6b303ca4a" 0 bear_restore
+    DetailPrint "Updating the original 1.0.0 uninstaller for Wine."
+    File "/oname=$INSTDIR\${UNINSTALL_FILENAME}" "${UNINSTALLER_OUT_FILE}"
+    bear_restore:
+    ClearErrors
+  !endif
     Pop $8
     Pop $7
     Pop $6
