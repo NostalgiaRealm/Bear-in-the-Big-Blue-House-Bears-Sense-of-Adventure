@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+  <meta name="theme-color" content="#0d1930">
+  <title>Bear’s Sense of Adventure</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./source/web/style.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="screen" width="640" height="480" tabindex="0" aria-label="Bear’s Sense of Adventure"></canvas>
+  <section id="start" aria-label="Bear’s Sense of Adventure">
+    <button id="play" aria-label="Play" title="Play"></button>
+    <button id="help" aria-label="Help" title="How to play"></button>
+    <output id="status" hidden></output>
+  </section>
+  <nav id="controls" aria-label="Player controls">
+    <button id="volume" title="Sound" aria-label="Mute" aria-pressed="false">
+      <svg viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3Z"/><path class="on" d="M16 8q3 4 0 8 M19 5q6 7 0 14"/><path class="off" d="m16 9 6 6m-6 0 6-6"/></svg>
+    </button>
+    <button id="keyboard" title="Enter your name" aria-label="Keyboard" hidden>
+      <svg viewBox="0 0 24 24"><rect x="1" y="5" width="22" height="14" rx="2"/><path d="M5 9h.1M9 9h.1M13 9h.1M17 9h.1M5 12h.1M9 12h.1M13 12h.1M17 12h.1M8 15h8"/></svg>
+    </button>
+    <button id="toolbar" title="Show bottom toolbar" aria-label="Show bottom toolbar" hidden>
+      <svg viewBox="0 0 24 24"><path d="m7 11 5-5 5 5M3 15h18v5H3zM9 15v5m6-5v5"/></svg>
+    </button>
+    <button id="tips" title="How to play" aria-label="How to play" hidden>
+      <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9 9a3 3 0 1 1 4 3c-1 .4-1 1-1 2M12 17h.1"/></svg>
+    </button>
+    <button id="fullscreen" title="Fullscreen" aria-label="Fullscreen" aria-pressed="false">
+      <svg viewBox="0 0 24 24"><path class="on" d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/><path class="off" d="M10 4v6H4m16 0h-6V4M4 14h6v6m4 0v-6h6"/></svg>
+    </button>
+  </nav>
+  <input id="entry" autocomplete="off" autocorrect="off" autocapitalize="words" spellcheck="false" aria-label="Guest name" enterkeyhint="done" tabindex="-1">
+  <output id="hint" hidden></output>
+</main>
+<dialog id="guide">
+  <h1>How to play</h1>
+  <p>Type your name in the blue box, pick a birthday with the arrows and select the Bear sign. To delete a guest, select the name and press Ctrl + Delete.</p>
+  <p>Move to the bottom of a room for the basket, map and Luna. On touchscreens, tap the toolbar button or slide to the bottom and lift. Tap again to choose.</p>
+  <p>In Tutter’s maze, tap to see the direction. Tap there again to walk. The crossed circle marks a wall. Use the blue arrow to go back.</p>
+  <p>Press E, press Square (Xbox X) or tap the game to skip a movie or line of speech. Progress stays in this browser.</p>
+  <form method="dialog"><button>Back</button></form>
+</dialog>
+<dialog id="modal"><h1></h1><p></p><footer></footer></dialog>
+<dialog id="preview">
+  <canvas id="paper"></canvas>
+  <form method="dialog"><button>Back</button><button type="button" id="print">Print</button></form>
+</dialog>
+<script type="module" src="./game/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,1 @@
+{"name":"bear-sense","private":true,"type":"module","scripts":{"build":"bash tools/build.sh","start":"node tools/serve.mjs","check":"node tools/check.mjs"},"devDependencies":{"esbuild":"0.25.12","playwright":"1.58.2"}}
