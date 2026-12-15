@@ -29,6 +29,7 @@
     "icon": "desktop/icons/windows.ico"
   },
   "nsis": {
+    "include": "tools/native/check-running.nsh",
     "oneClick": false,
     "perMachine": false,
     "allowToChangeInstallationDirectory": true,

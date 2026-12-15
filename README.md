@@ -15,6 +15,10 @@ Choose one package from either release page above.
 | macOS | Choose `mac-arm64.zip` for Apple silicon or `mac-x64.zip` for Intel. Extract the application and move it to Applications. |
 | Offline browser | Extract `Bears-Sense-of-Adventure-1.0.0-browser.zip`. In that folder, run `python3 serve.py` or `py -3 serve.py` on Windows with Python 3.9 or later. Open the address it prints and leave the server running while you play. |
 
+**Windows installer revision 2** fixes a false “already running” warning under Wine. If you saw that warning, download the installer again. Setup checks the executable in the selected folder and lets you retry after closing a running game. The portable ZIP is unchanged.
+
+Both Windows editions passed sign-in, Tutter’s Cheese Maze and a saved-guest restart under Wine 11.23 Staging. Native Windows gameplay remains unverified.
+
 The Windows downloads are unsigned. The Mac apps carry ad hoc signatures without Apple notarization. Both systems may show a warning.
 
 ## How to play

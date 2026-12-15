@@ -63,6 +63,7 @@
 /tools/native/*
 !/tools/native/*.mjs
 !/tools/native/*.py
+!/tools/native/check-running.nsh
 !/tools/native/*.json
 !/tools/native/AppRun
 !/tools/native/entitlements.mac.plist
