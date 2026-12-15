@@ -2,13 +2,19 @@
 
 Read the [build instructions](README.md#build-from-your-own-cd) first. Use this project alone. Bear’s Imagine That! uses a different engine and has its own release. Keep all original disc files unchanged. Put temporary work in `work/` and run tests in disposable profiles.
 
+## Published decompilation
+
+The [recovery guide](original-game-decompiled/README.markdown) indexes the reviewed text listings under `original-game-decompiled/`. Keep the published directories separate from the generated build inputs beside them. Leave the local research tree in place. The CD preparation step preserves the published files and refuses to replace existing build or research inputs.
+
+Run `node tools/package-decompilation.mjs` with Git, tar and gzip to package the committed listings in `work/release/`. It writes a compressed archive, SHA-256 checksum and per-file manifest. The source commit can differ from the original application tag.
+
 ## Build inputs and private research
 
 A fresh source checkout needs `python3 tools/prepare-source.py` once. It verifies the 15 selected retail files, creates the installed layout from matching disc files, and supplies only the build indexes needed under `original-game-decompiled/`. The full local research tree can also build directly. If it is present, preserve it and consult `docs/research-local.md`, `docs/request.txt` and `original-game-decompiled/LLM_GUIDE.md` before further research. Those local documents describe the extended evidence and measurement procedures. Keep gameplay checks focused on Tutter’s Cheese Maze and targeted fixtures.
 
 The tracked [compact indexes](tools/source-inputs/) include native names and address ranges, decoder branch targets and call returns, archive locations and audio identifiers. [Input verification](tools/verify-inputs.py) checks either the full audit inputs or the compact indexes against their corresponding hashes. For the compact build, the final metadata records the digest of the original complete audit from the verified [manifest](tools/source-inputs/manifest.json). Translation still reads every instruction from the original executable and DLL.
 
-Keep media, decompiled listings, native program bytes, save files, launcher art, generated JavaScript, game builds, profiles and test evidence out of the Git index. Review `git diff --cached --stat` before committing. Retain the allowlist in `.gitignore`.
+Keep media, native program binaries, save files, launcher art, generated JavaScript, game builds, profiles and test evidence out of the Git index. Review `git diff --cached --stat` before committing. Retain the allowlist in `.gitignore`.
 
 ## Where to work
 

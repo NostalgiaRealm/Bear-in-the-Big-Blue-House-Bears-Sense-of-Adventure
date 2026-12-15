@@ -1,0 +1,3919 @@
+{
+  "block": 96,
+  "version": 1,
+  "classes": [
+    [
+      "BasicObject",
+      0
+    ],
+    [
+      "ObjectNameEntry",
+      0
+    ],
+    [
+      "ScreenTransitEntry",
+      0
+    ],
+    [
+      "TransitHelper",
+      0
+    ],
+    [
+      "BasicScreen",
+      0
+    ],
+    [
+      "TransitDoor",
+      1
+    ],
+    [
+      "TransitSOB",
+      0
+    ],
+    [
+      "RsrcLabelEntry",
+      0
+    ],
+    [
+      "SpriteResourceEntry",
+      1
+    ],
+    [
+      "UberSprite",
+      3
+    ],
+    [
+      "SerialObject",
+      0
+    ],
+    [
+      "KeyedObject",
+      0
+    ],
+    [
+      "mString",
+      0
+    ],
+    [
+      "GOB",
+      0
+    ],
+    [
+      "SOB",
+      0
+    ],
+    [
+      "CSOB",
+      0
+    ],
+    [
+      "TiledSOB",
+      0
+    ],
+    [
+      "Button",
+      0
+    ],
+    [
+      "Draggable",
+      0
+    ],
+    [
+      "TimerEntry",
+      0
+    ],
+    [
+      "Timer",
+      0
+    ],
+    [
+      "Shield",
+      0
+    ],
+    [
+      "Fader",
+      0
+    ],
+    [
+      "mPoint",
+      0
+    ],
+    [
+      "mRect",
+      0
+    ],
+    [
+      "frameRect",
+      0
+    ],
+    [
+      "Handler",
+      0
+    ],
+    [
+      "Entry",
+      0
+    ],
+    [
+      "DDatabase",
+      0
+    ],
+    [
+      "DResourceSound",
+      0
+    ],
+    [
+      "mStream",
+      0
+    ],
+    [
+      "SARStream",
+      0
+    ],
+    [
+      "DResourceData",
+      0
+    ],
+    [
+      "DResource",
+      0
+    ],
+    [
+      "Event",
+      0
+    ],
+    [
+      "CollideEvent",
+      0
+    ],
+    [
+      "NetworkEvent",
+      0
+    ],
+    [
+      "InterruptEvent",
+      0
+    ],
+    [
+      "PointEvent",
+      0
+    ],
+    [
+      "ClickEvent",
+      0
+    ],
+    [
+      "CurseEvent",
+      0
+    ],
+    [
+      "KeyEvent",
+      0
+    ],
+    [
+      "RectEvent",
+      0
+    ],
+    [
+      "PaintEvent",
+      0
+    ],
+    [
+      "ScrollEvent",
+      0
+    ],
+    [
+      "UserEvent",
+      0
+    ],
+    [
+      "UserClick",
+      0
+    ],
+    [
+      "UserCurse",
+      0
+    ],
+    [
+      "UserStop",
+      0
+    ],
+    [
+      "UserSelect",
+      0
+    ],
+    [
+      "UserTimer",
+      0
+    ],
+    [
+      "UserFrameTag",
+      0
+    ],
+    [
+      "UserCursorChange",
+      0
+    ],
+    [
+      "Vertex",
+      0
+    ],
+    [
+      "DesignPolygon",
+      1
+    ],
+    [
+      "TextBox",
+      0
+    ],
+    [
+      "TextEntryBox",
+      0
+    ],
+    [
+      "SimpleDialog",
+      0
+    ],
+    [
+      "MultiDialog",
+      0
+    ],
+    [
+      "PopupMenu",
+      0
+    ],
+    [
+      "ListBox",
+      0
+    ],
+    [
+      "Curve",
+      0
+    ],
+    [
+      "DResourcePolygon",
+      0
+    ],
+    [
+      "DResourceSpriteMovie",
+      0
+    ],
+    [
+      "DResourceDirAnimation",
+      0
+    ],
+    [
+      "DResourceBitmap",
+      0
+    ],
+    [
+      "DResourceMovie",
+      0
+    ],
+    [
+      "Path",
+      0
+    ],
+    [
+      "CollisionType",
+      0
+    ],
+    [
+      "CollisionManager",
+      0
+    ],
+    [
+      "DResourceRedirect",
+      0
+    ],
+    [
+      "DResourceText",
+      0
+    ],
+    [
+      "DResourceAnimation",
+      0
+    ],
+    [
+      "DResourceNumber",
+      0
+    ],
+    [
+      "TransImage",
+      0
+    ]
+  ],
+  "root": {
+    "at": 1389,
+    "kind": "BasicScreen",
+    "version": 0,
+    "id": 2,
+    "base": [
+      0,
+      0,
+      0
+    ],
+    "rect": [
+      0,
+      0,
+      640,
+      480
+    ],
+    "children": [
+      {
+        "at": 1418,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 3,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          640,
+          480
+        ],
+        "children": [],
+        "resource": 4000939,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "Background",
+        "initial": "",
+        "entries": [
+          {
+            "at": 1487,
+            "image": 4000949,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Sight",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "004ca5dc",
+                ""
+              ]
+            ],
+            "assets": {
+              "image": "hd:192:Art\\YK\\nonlang\\YZBMIP01.pcx"
+            }
+          },
+          {
+            "at": 1530,
+            "image": 4000954,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Smell",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "004ca5d8",
+                ""
+              ]
+            ],
+            "assets": {
+              "image": "hd:190:Art\\YK\\nonlang\\YZBMIQ01.pcx"
+            }
+          },
+          {
+            "at": 1573,
+            "image": 4000944,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Sound",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "004ca5e0",
+                ""
+              ]
+            ],
+            "assets": {
+              "image": "hd:191:Art\\YK\\nonlang\\YZBMIO01.pcx"
+            }
+          },
+          {
+            "at": 1616,
+            "image": 4000934,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Taste",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "004ca5d0",
+                ""
+              ]
+            ],
+            "assets": {
+              "image": "hd:194:Art\\YK\\nonlang\\YZBMIM01.pcx"
+            }
+          },
+          {
+            "at": 1659,
+            "image": 4000939,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Touch",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "004ca5d4",
+                ""
+              ]
+            ],
+            "assets": {
+              "image": "hd:193:Art\\YK\\nonlang\\YZBMIN01.pcx"
+            }
+          }
+        ],
+        "options": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 1713,
+        "nativeRefs": [
+          [
+            "0041062c",
+            "004104b0"
+          ],
+          [
+            "00416c88",
+            "00416c30"
+          ],
+          [
+            "00419927",
+            "00419900"
+          ],
+          [
+            "00421c32",
+            "00421b90"
+          ],
+          [
+            "0042b21e",
+            "0042b0f0"
+          ],
+          [
+            "00437ed1",
+            "00437e60"
+          ],
+          [
+            "0045fe95",
+            "0045fe10"
+          ]
+        ],
+        "asset": "hd:193:Art\\YK\\nonlang\\YZBMIN01.pcx"
+      },
+      {
+        "at": 1713,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 4,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          640,
+          480
+        ],
+        "children": [],
+        "resource": 7000311,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "BackArrow",
+        "initial": "Flicker",
+        "entries": [
+          {
+            "at": 1788,
+            "image": 7000311,
+            "sound": 0,
+            "overImage": 7000097,
+            "overSound": 0,
+            "flags": [
+              0,
+              1,
+              0,
+              0
+            ],
+            "label": "Flicker",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "0045ffee",
+                "0045ffe0"
+              ]
+            ],
+            "assets": {
+              "image": "hd:217:Art\\ZZ\\nonlang\\ZOUUXX01.pcx",
+              "overImage": "hd:199:Art\\ZZ\\nonlang\\ZORGXX01.pcx"
+            }
+          }
+        ],
+        "options": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 1844,
+        "nativeRefs": [
+          [
+            "0042abb0",
+            "0042aba0"
+          ],
+          [
+            "0042acbc",
+            "0042aca0"
+          ],
+          [
+            "0042e480",
+            "0042e2e0"
+          ],
+          [
+            "004392a6",
+            "00439200"
+          ],
+          [
+            "0045fe34",
+            "0045fe10"
+          ]
+        ],
+        "asset": "hd:217:Art\\ZZ\\nonlang\\ZOUUXX01.pcx"
+      },
+      {
+        "at": 1844,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 5,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          640,
+          480
+        ],
+        "children": [],
+        "resource": 4000979,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "PageUp",
+        "initial": "",
+        "entries": [
+          {
+            "at": 1909,
+            "image": 4000966,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "disabled",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "0046053f",
+                "004604f0"
+              ],
+              [
+                "00460581",
+                "004604f0"
+              ]
+            ],
+            "assets": {
+              "image": "cd:1163:Art\\YK\\nonlang\\YZUDIR01.pcx"
+            }
+          },
+          {
+            "at": 1955,
+            "image": 4000979,
+            "sound": 0,
+            "overImage": 7000097,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "enabled",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "00460552",
+                "004604f0"
+              ],
+              [
+                "00460594",
+                "004604f0"
+              ]
+            ],
+            "assets": {
+              "image": "cd:1168:Art\\YK\\nonlang\\YZUUIR01.pcx",
+              "overImage": "hd:199:Art\\ZZ\\nonlang\\ZORGXX01.pcx"
+            }
+          }
+        ],
+        "options": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 2011,
+        "nativeRefs": [
+          [
+            "0045fe4b",
+            "0045fe10"
+          ]
+        ],
+        "asset": "cd:1168:Art\\YK\\nonlang\\YZUUIR01.pcx"
+      },
+      {
+        "at": 2011,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 6,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          640,
+          480
+        ],
+        "children": [],
+        "resource": 4000981,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "PageDown",
+        "initial": "",
+        "entries": [
+          {
+            "at": 2078,
+            "image": 4000967,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "disabled",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "0046053f",
+                "004604f0"
+              ],
+              [
+                "00460581",
+                "004604f0"
+              ]
+            ],
+            "assets": {
+              "image": "cd:1164:Art\\YK\\nonlang\\YZUDIS01.pcx"
+            }
+          },
+          {
+            "at": 2124,
+            "image": 4000981,
+            "sound": 0,
+            "overImage": 7000097,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "enabled",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "00460552",
+                "004604f0"
+              ],
+              [
+                "00460594",
+                "004604f0"
+              ]
+            ],
+            "assets": {
+              "image": "cd:1166:Art\\YK\\nonlang\\YZUUIS01.pcx",
+              "overImage": "hd:199:Art\\ZZ\\nonlang\\ZORGXX01.pcx"
+            }
+          }
+        ],
+        "options": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 2180,
+        "nativeRefs": [
+          [
+            "0045fe64",
+            "0045fe10"
+          ]
+        ],
+        "asset": "cd:1166:Art\\YK\\nonlang\\YZUUIS01.pcx"
+      },
+      {
+        "at": 2180,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 7,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "children": [],
+        "resource": 0,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "PrintButton",
+        "initial": "",
+        "entries": [
+          {
+            "at": 2246,
+            "image": 4000968,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Down",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "0040aabd",
+                "0040a7f0"
+              ],
+              [
+                "0040ab40",
+                "0040a7f0"
+              ],
+              [
+                "00460413",
+                "00460370"
+              ]
+            ],
+            "assets": {
+              "image": "cd:1165:Art\\YK\\nonlang\\YZUDPR01.pcx"
+            }
+          },
+          {
+            "at": 2288,
+            "image": 4000982,
+            "sound": 0,
+            "overImage": 7000097,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Up",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "0045ff5d",
+                "0045fe10"
+              ],
+              [
+                "004604a5",
+                "00460370"
+              ]
+            ],
+            "assets": {
+              "image": "cd:1167:Art\\YK\\nonlang\\YZUUPR01.pcx",
+              "overImage": "hd:199:Art\\ZZ\\nonlang\\ZORGXX01.pcx"
+            }
+          }
+        ],
+        "options": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 2339,
+        "nativeRefs": [
+          [
+            "00424b34",
+            "004249c0"
+          ],
+          [
+            "0045fe7c",
+            "0045fe10"
+          ]
+        ],
+        "asset": ""
+      },
+      {
+        "at": 2339,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 8,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          5,
+          264,
+          100,
+          100
+        ],
+        "children": [],
+        "resource": 6100,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "VOItem",
+        "initial": "",
+        "entries": [
+          {
+            "at": 2405,
+            "image": 0,
+            "sound": 3100513,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "ByeBye",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "004600ad",
+                "00460040"
+              ]
+            ],
+            "assets": {
+              "sound": "vo:574:YK\\YZDEBE01.wav"
+            }
+          },
+          {
+            "at": 2449,
+            "image": 0,
+            "sound": 3100515,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Printing",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [],
+            "assets": {
+              "sound": "vo:573:YK\\YZDQBE01.wav"
+            }
+          },
+          {
+            "at": 2495,
+            "image": 0,
+            "sound": 3100500,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Sight1",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "004ca624",
+                ""
+              ]
+            ],
+            "assets": {
+              "sound": "vo:585:YK\\YADEBE02.wav"
+            }
+          },
+          {
+            "at": 2539,
+            "image": 0,
+            "sound": 3100501,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Sight2",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "004ca628",
+                ""
+              ]
+            ],
+            "assets": {
+              "sound": "vo:588:YK\\YADEBE03.wav"
+            }
+          },
+          {
+            "at": 2583,
+            "image": 0,
+            "sound": 3100502,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Sight3",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "004ca62c",
+                ""
+              ]
+            ],
+            "assets": {
+              "sound": "vo:586:YK\\YADEBE04.wav"
+            }
+          },
+          {
+            "at": 2627,
+            "image": 0,
+            "sound": 3100503,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Sight4",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "004ca630",
+                ""
+              ]
+            ],
+            "assets": {
+              "sound": "vo:596:YK\\YADEBE05.wav"
+            }
+          },
+          {
+            "at": 2671,
+            "image": 0,
+            "sound": 3100504,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Sight5",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "004ca634",
+                ""
+              ]
+            ],
+            "assets": {
+              "sound": "vo:581:YK\\YADEBE06.wav"
+            }
+          },
+          {
+            "at": 2715,
+            "image": 0,
+            "sound": 3100499,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "SightIntro",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "004ca5c4",
+                ""
+              ]
+            ],
+            "assets": {
+              "sound": "vo:578:YK\\YADEBE01.wav"
+            }
+          },
+          {
+            "at": 2763,
+            "image": 0,
+            "sound": 3100507,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Smell1",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "004ca610",
+                ""
+              ]
+            ],
+            "assets": {
+              "sound": "vo:584:YK\\YBDEBE02.wav"
+            }
+          },
+          {
+            "at": 2807,
+            "image": 0,
+            "sound": 3100508,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Smell2",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "004ca614",
+                ""
+              ]
+            ],
+            "assets": {
+              "sound": "vo:598:YK\\YBDEBE03.wav"
+            }
+          },
+          {
+            "at": 2851,
+            "image": 0,
+            "sound": 3100510,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Smell3",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "004ca618",
+                ""
+              ]
+            ],
+            "assets": {
+              "sound": "vo:609:YK\\YBDEBE05.wav"
+            }
+          },
+          {
+            "at": 2895,
+            "image": 0,
+            "sound": 3100509,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Smell4",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "004ca61c",
+                ""
+              ]
+            ],
+            "assets": {
+              "sound": "vo:601:YK\\YBDEBE04.wav"
+            }
+          },
+          {
+            "at": 2939,
+            "image": 0,
+            "sound": 3100511,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Smell5",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "004ca620",
+                ""
+              ]
+            ],
+            "assets": {
+              "sound": "vo:607:YK\\YBDEBE06.wav"
+            }
+          },
+          {
+            "at": 2983,
+            "image": 0,
+            "sound": 3100506,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "SmellIntro",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "00417c2f",
+                "004179f0"
+              ],
+              [
+                "004ca5c0",
+                ""
+              ]
+            ],
+            "assets": {
+              "sound": "vo:583:YK\\YBDEBE01.wav"
+            }
+          },
+          {
+            "at": 3031,
+            "image": 0,
+            "sound": 3100493,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Sound1",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "004ca638",
+                ""
+              ]
+            ],
+            "assets": {
+              "sound": "vo:608:YK\\YCDEBE02.wav"
+            }
+          },
+          {
+            "at": 3075,
+            "image": 0,
+            "sound": 3100494,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Sound2",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "004ca63c",
+                ""
+              ]
+            ],
+            "assets": {
+              "sound": "vo:610:YK\\YCDEBE03.wav"
+            }
+          },
+          {
+            "at": 3119,
+            "image": 0,
+            "sound": 3100495,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Sound3",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "004ca640",
+                ""
+              ]
+            ],
+            "assets": {
+              "sound": "vo:603:YK\\YCDEBE04.wav"
+            }
+          },
+          {
+            "at": 3163,
+            "image": 0,
+            "sound": 3100496,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Sound4",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "004ca644",
+                ""
+              ]
+            ],
+            "assets": {
+              "sound": "vo:602:YK\\YCDEBE05.wav"
+            }
+          },
+          {
+            "at": 3207,
+            "image": 0,
+            "sound": 3100497,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Sound5",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "004ca648",
+                ""
+              ]
+            ],
+            "assets": {
+              "sound": "vo:600:YK\\YCDEBE06.wav"
+            }
+          },
+          {
+            "at": 3251,
+            "image": 0,
+            "sound": 3100492,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "SoundIntro",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "004ca5c8",
+                ""
+              ]
+            ],
+            "assets": {
+              "sound": "vo:605:YK\\YCDEBE01.wav"
+            }
+          },
+          {
+            "at": 3299,
+            "image": 0,
+            "sound": 3100479,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Taste1",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "004ca5e8",
+                ""
+              ]
+            ],
+            "assets": {
+              "sound": "vo:599:YK\\YDDEBE02.wav"
+            }
+          },
+          {
+            "at": 3343,
+            "image": 0,
+            "sound": 3100481,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Taste2",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "004ca5ec",
+                ""
+              ]
+            ],
+            "assets": {
+              "sound": "vo:594:YK\\YDDEBE04.wav"
+            }
+          },
+          {
+            "at": 3387,
+            "image": 0,
+            "sound": 3100482,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Taste3",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "004ca5f0",
+                ""
+              ]
+            ],
+            "assets": {
+              "sound": "vo:593:YK\\YDDEBE05.wav"
+            }
+          },
+          {
+            "at": 3431,
+            "image": 0,
+            "sound": 3100480,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Taste4",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "004ca5f4",
+                ""
+              ]
+            ],
+            "assets": {
+              "sound": "vo:595:YK\\YDDEBE03.wav"
+            }
+          },
+          {
+            "at": 3475,
+            "image": 0,
+            "sound": 3100483,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Taste5",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "004ca5f8",
+                ""
+              ]
+            ],
+            "assets": {
+              "sound": "vo:592:YK\\YDDEBE06.wav"
+            }
+          },
+          {
+            "at": 3519,
+            "image": 0,
+            "sound": 3100478,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "TasteIntro",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "004ca5b8",
+                ""
+              ]
+            ],
+            "assets": {
+              "sound": "vo:597:YK\\YDDEBE01.wav"
+            }
+          },
+          {
+            "at": 3567,
+            "image": 0,
+            "sound": 3100486,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Touch1",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "004ca5fc",
+                ""
+              ]
+            ],
+            "assets": {
+              "sound": "vo:590:YK\\YEDEBE02.wav"
+            }
+          },
+          {
+            "at": 3611,
+            "image": 0,
+            "sound": 3100487,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Touch2",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "004ca600",
+                ""
+              ]
+            ],
+            "assets": {
+              "sound": "vo:589:YK\\YEDEBE03.wav"
+            }
+          },
+          {
+            "at": 3655,
+            "image": 0,
+            "sound": 3100488,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Touch3",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "004ca604",
+                ""
+              ]
+            ],
+            "assets": {
+              "sound": "vo:580:YK\\YEDEBE04.wav"
+            }
+          },
+          {
+            "at": 3699,
+            "image": 0,
+            "sound": 3100489,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Touch4",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "004ca608",
+                ""
+              ]
+            ],
+            "assets": {
+              "sound": "vo:575:YK\\YEDEBE05.wav"
+            }
+          },
+          {
+            "at": 3743,
+            "image": 0,
+            "sound": 3100490,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Touch5",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "004ca60c",
+                ""
+              ]
+            ],
+            "assets": {
+              "sound": "vo:576:YK\\YEDEBE06.wav"
+            }
+          },
+          {
+            "at": 3787,
+            "image": 0,
+            "sound": 3100485,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "TouchIntro",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "004ca5bc",
+                ""
+              ]
+            ],
+            "assets": {
+              "sound": "vo:579:YK\\YEDEBE01.wav"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 3846,
+        "nativeRefs": [
+          [
+            "00406154",
+            "00405e60"
+          ],
+          [
+            "0045fedf",
+            "0045fe10"
+          ]
+        ],
+        "asset": "info:20:uberDefault.pcx"
+      },
+      {
+        "at": 3846,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 9,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          3,
+          640,
+          480
+        ],
+        "children": [],
+        "resource": 4001061,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "Pics",
+        "initial": "",
+        "entries": [
+          {
+            "at": 3910,
+            "image": 4001089,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Sight1",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "004ca624",
+                ""
+              ]
+            ],
+            "assets": {
+              "image": "cd:1181:Art\\YK\\nonlang\\YZIAJK01.pcx"
+            }
+          },
+          {
+            "at": 3954,
+            "image": 4001091,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Sight2",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "004ca628",
+                ""
+              ]
+            ],
+            "assets": {
+              "image": "cd:1182:Art\\YK\\nonlang\\YZIAJK03.pcx"
+            }
+          },
+          {
+            "at": 3998,
+            "image": 4001093,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Sight3",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "004ca62c",
+                ""
+              ]
+            ],
+            "assets": {
+              "image": "cd:1183:Art\\YK\\nonlang\\YZIAJK05.pcx"
+            }
+          },
+          {
+            "at": 4042,
+            "image": 4001095,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Sight4",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "004ca630",
+                ""
+              ]
+            ],
+            "assets": {
+              "image": "cd:1184:Art\\YK\\nonlang\\YZIAJK07.pcx"
+            }
+          },
+          {
+            "at": 4086,
+            "image": 4001097,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Sight5",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "004ca634",
+                ""
+              ]
+            ],
+            "assets": {
+              "image": "cd:1185:Art\\YK\\nonlang\\YZIAJK09.pcx"
+            }
+          },
+          {
+            "at": 4130,
+            "image": 4001079,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Smell1",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "004ca610",
+                ""
+              ]
+            ],
+            "assets": {
+              "image": "cd:1186:Art\\YK\\nonlang\\YZIAJI01.pcx"
+            }
+          },
+          {
+            "at": 4174,
+            "image": 4001081,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Smell2",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "004ca614",
+                ""
+              ]
+            ],
+            "assets": {
+              "image": "cd:1187:Art\\YK\\nonlang\\YZIAJI03.pcx"
+            }
+          },
+          {
+            "at": 4218,
+            "image": 4001083,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Smell3",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "004ca618",
+                ""
+              ]
+            ],
+            "assets": {
+              "image": "cd:1188:Art\\YK\\nonlang\\YZIAJI05.pcx"
+            }
+          },
+          {
+            "at": 4262,
+            "image": 4001085,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Smell4",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "004ca61c",
+                ""
+              ]
+            ],
+            "assets": {
+              "image": "cd:1189:Art\\YK\\nonlang\\YZIAJI07.pcx"
+            }
+          },
+          {
+            "at": 4306,
+            "image": 4001087,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Smell5",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "004ca620",
+                ""
+              ]
+            ],
+            "assets": {
+              "image": "cd:1190:Art\\YK\\nonlang\\YZIAJI09.pcx"
+            }
+          },
+          {
+            "at": 4350,
+            "image": 4001069,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Sound1",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "004ca638",
+                ""
+              ]
+            ],
+            "assets": {
+              "image": "cd:1192:Art\\YK\\nonlang\\YZIAJH01.pcx"
+            }
+          },
+          {
+            "at": 4394,
+            "image": 4001071,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Sound2",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "004ca63c",
+                ""
+              ]
+            ],
+            "assets": {
+              "image": "cd:1193:Art\\YK\\nonlang\\YZIAJH03.pcx"
+            }
+          },
+          {
+            "at": 4438,
+            "image": 4001073,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Sound3",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "004ca640",
+                ""
+              ]
+            ],
+            "assets": {
+              "image": "cd:1194:Art\\YK\\nonlang\\YZIAJH05.pcx"
+            }
+          },
+          {
+            "at": 4482,
+            "image": 4001075,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Sound4",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "004ca644",
+                ""
+              ]
+            ],
+            "assets": {
+              "image": "cd:1195:Art\\YK\\nonlang\\YZIAJH07.pcx"
+            }
+          },
+          {
+            "at": 4526,
+            "image": 4001077,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Sound5",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "004ca648",
+                ""
+              ]
+            ],
+            "assets": {
+              "image": "cd:1196:Art\\YK\\nonlang\\YZIAJH09.pcx"
+            }
+          },
+          {
+            "at": 4570,
+            "image": 4001049,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Taste1",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "004ca5e8",
+                ""
+              ]
+            ],
+            "assets": {
+              "image": "cd:1177:Art\\YK\\nonlang\\YZIAJF01.pcx"
+            }
+          },
+          {
+            "at": 4614,
+            "image": 4001051,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Taste2",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "004ca5ec",
+                ""
+              ]
+            ],
+            "assets": {
+              "image": "cd:1178:Art\\YK\\nonlang\\YZIAJF03.pcx"
+            }
+          },
+          {
+            "at": 4658,
+            "image": 4001053,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Taste3",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "004ca5f0",
+                ""
+              ]
+            ],
+            "assets": {
+              "image": "cd:1179:Art\\YK\\nonlang\\YZIAJF05.pcx"
+            }
+          },
+          {
+            "at": 4702,
+            "image": 4001055,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Taste4",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "004ca5f4",
+                ""
+              ]
+            ],
+            "assets": {
+              "image": "cd:1180:Art\\YK\\nonlang\\YZIAJF07.pcx"
+            }
+          },
+          {
+            "at": 4746,
+            "image": 4001057,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Taste5",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "004ca5f8",
+                ""
+              ]
+            ],
+            "assets": {
+              "image": "cd:1169:Art\\YK\\nonlang\\YZIAJF09.pcx"
+            }
+          },
+          {
+            "at": 4790,
+            "image": 4001059,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Touch1",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "004ca5fc",
+                ""
+              ]
+            ],
+            "assets": {
+              "image": "cd:1170:Art\\YK\\nonlang\\YZIAJG01.pcx"
+            }
+          },
+          {
+            "at": 4834,
+            "image": 4001061,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Touch2",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "004ca600",
+                ""
+              ]
+            ],
+            "assets": {
+              "image": "cd:1171:Art\\YK\\nonlang\\YZIAJG03.pcx"
+            }
+          },
+          {
+            "at": 4878,
+            "image": 4001063,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Touch3",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "004ca604",
+                ""
+              ]
+            ],
+            "assets": {
+              "image": "cd:1172:Art\\YK\\nonlang\\YZIAJG05.pcx"
+            }
+          },
+          {
+            "at": 4922,
+            "image": 4001065,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Touch4",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "004ca608",
+                ""
+              ]
+            ],
+            "assets": {
+              "image": "cd:1173:Art\\YK\\nonlang\\YZIAJG07.pcx"
+            }
+          },
+          {
+            "at": 4966,
+            "image": 4001067,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Touch5",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "004ca60c",
+                ""
+              ]
+            ],
+            "assets": {
+              "image": "cd:1191:Art\\YK\\nonlang\\YZIAJG09.pcx"
+            }
+          }
+        ],
+        "options": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 5021,
+        "nativeRefs": [
+          [
+            "0045feae",
+            "0045fe10"
+          ]
+        ],
+        "asset": "cd:1171:Art\\YK\\nonlang\\YZIAJG03.pcx"
+      },
+      {
+        "at": 5021,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 10,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          640,
+          480
+        ],
+        "children": [],
+        "resource": 7001102,
+        "fields": [
+          4,
+          0,
+          1,
+          0
+        ],
+        "name": "ReplayButton",
+        "initial": "",
+        "entries": [
+          {
+            "at": 5092,
+            "image": 7001102,
+            "sound": 3100505,
+            "overImage": 7000097,
+            "overSound": 0,
+            "flags": [
+              0,
+              1,
+              0,
+              0
+            ],
+            "label": "Sight",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "004ca5dc",
+                ""
+              ]
+            ],
+            "assets": {
+              "image": "cd:1139:Art\\YK\\eng\\YZUUIP01.pcx",
+              "sound": "vo:582:YK\\YADQBE01.wav",
+              "overImage": "hd:199:Art\\ZZ\\nonlang\\ZORGXX01.pcx"
+            }
+          },
+          {
+            "at": 5135,
+            "image": 7001103,
+            "sound": 3100512,
+            "overImage": 7000097,
+            "overSound": 0,
+            "flags": [
+              0,
+              1,
+              0,
+              0
+            ],
+            "label": "Smell",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "004ca5d8",
+                ""
+              ]
+            ],
+            "assets": {
+              "image": "cd:1140:Art\\YK\\eng\\YZUUIQ01.pcx",
+              "sound": "vo:606:YK\\YBDQBE01.wav",
+              "overImage": "hd:199:Art\\ZZ\\nonlang\\ZORGXX01.pcx"
+            }
+          },
+          {
+            "at": 5178,
+            "image": 7001101,
+            "sound": 3100498,
+            "overImage": 7000097,
+            "overSound": 0,
+            "flags": [
+              0,
+              1,
+              0,
+              0
+            ],
+            "label": "Sound",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "004ca5e0",
+                ""
+              ]
+            ],
+            "assets": {
+              "image": "cd:1138:Art\\YK\\eng\\YZUUIO01.pcx",
+              "sound": "vo:604:YK\\YCDQBE01.wav",
+              "overImage": "hd:199:Art\\ZZ\\nonlang\\ZORGXX01.pcx"
+            }
+          },
+          {
+            "at": 5221,
+            "image": 7001099,
+            "sound": 3100484,
+            "overImage": 7000097,
+            "overSound": 0,
+            "flags": [
+              0,
+              1,
+              0,
+              0
+            ],
+            "label": "Taste",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "004ca5d0",
+                ""
+              ]
+            ],
+            "assets": {
+              "image": "cd:1136:Art\\YK\\eng\\YZUUIM01.pcx",
+              "sound": "vo:591:YK\\YDDQBE01.wav",
+              "overImage": "hd:199:Art\\ZZ\\nonlang\\ZORGXX01.pcx"
+            }
+          },
+          {
+            "at": 5264,
+            "image": 7001100,
+            "sound": 3100491,
+            "overImage": 7000097,
+            "overSound": 0,
+            "flags": [
+              0,
+              1,
+              0,
+              0
+            ],
+            "label": "Touch",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "004ca5d4",
+                ""
+              ]
+            ],
+            "assets": {
+              "image": "cd:1137:Art\\YK\\eng\\YZUUIN01.pcx",
+              "sound": "vo:577:YK\\YEDQBE01.wav",
+              "overImage": "hd:199:Art\\ZZ\\nonlang\\ZORGXX01.pcx"
+            }
+          }
+        ],
+        "options": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 5318,
+        "nativeRefs": [
+          [
+            "0045ff10",
+            "0045fe10"
+          ]
+        ],
+        "asset": "cd:1139:Art\\YK\\eng\\YZUUIP01.pcx"
+      },
+      {
+        "at": 5318,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 11,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          640,
+          480
+        ],
+        "children": [],
+        "resource": 4001050,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "Text",
+        "initial": "",
+        "entries": [
+          {
+            "at": 5381,
+            "image": 4001090,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Sight1",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "004ca624",
+                ""
+              ]
+            ],
+            "assets": {
+              "image": "cd:1131:Art\\YK\\eng\\YZIAJK02.pcx"
+            }
+          },
+          {
+            "at": 5425,
+            "image": 4001092,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Sight2",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "004ca628",
+                ""
+              ]
+            ],
+            "assets": {
+              "image": "cd:1132:Art\\YK\\eng\\YZIAJK04.pcx"
+            }
+          },
+          {
+            "at": 5469,
+            "image": 4001094,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Sight3",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "004ca62c",
+                ""
+              ]
+            ],
+            "assets": {
+              "image": "cd:1133:Art\\YK\\eng\\YZIAJK06.pcx"
+            }
+          },
+          {
+            "at": 5513,
+            "image": 4001096,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Sight4",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "004ca630",
+                ""
+              ]
+            ],
+            "assets": {
+              "image": "cd:1134:Art\\YK\\eng\\YZIAJK08.pcx"
+            }
+          },
+          {
+            "at": 5557,
+            "image": 4001098,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Sight5",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "004ca634",
+                ""
+              ]
+            ],
+            "assets": {
+              "image": "cd:1135:Art\\YK\\eng\\YZIAJK10.pcx"
+            }
+          },
+          {
+            "at": 5601,
+            "image": 4001080,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Smell1",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "004ca610",
+                ""
+              ]
+            ],
+            "assets": {
+              "image": "cd:1126:Art\\YK\\eng\\YZIAJI02.pcx"
+            }
+          },
+          {
+            "at": 5645,
+            "image": 4001082,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Smell2",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "004ca614",
+                ""
+              ]
+            ],
+            "assets": {
+              "image": "cd:1127:Art\\YK\\eng\\YZIAJI04.pcx"
+            }
+          },
+          {
+            "at": 5689,
+            "image": 4001084,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Smell3",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "004ca618",
+                ""
+              ]
+            ],
+            "assets": {
+              "image": "cd:1128:Art\\YK\\eng\\YZIAJI06.pcx"
+            }
+          },
+          {
+            "at": 5733,
+            "image": 4001086,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Smell4",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "004ca61c",
+                ""
+              ]
+            ],
+            "assets": {
+              "image": "cd:1129:Art\\YK\\eng\\YZIAJI08.pcx"
+            }
+          },
+          {
+            "at": 5777,
+            "image": 4001088,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Smell5",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "004ca620",
+                ""
+              ]
+            ],
+            "assets": {
+              "image": "cd:1130:Art\\YK\\eng\\YZIAJI10.pcx"
+            }
+          },
+          {
+            "at": 5821,
+            "image": 4001070,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Sound1",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "004ca638",
+                ""
+              ]
+            ],
+            "assets": {
+              "image": "cd:1151:Art\\YK\\eng\\YZIAJH02.pcx"
+            }
+          },
+          {
+            "at": 5865,
+            "image": 4001072,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Sound2",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "004ca63c",
+                ""
+              ]
+            ],
+            "assets": {
+              "image": "cd:1152:Art\\YK\\eng\\YZIAJH04.pcx"
+            }
+          },
+          {
+            "at": 5909,
+            "image": 4001074,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Sound3",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "004ca640",
+                ""
+              ]
+            ],
+            "assets": {
+              "image": "cd:1124:Art\\YK\\eng\\YZIAJH06.pcx"
+            }
+          },
+          {
+            "at": 5953,
+            "image": 4001076,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Sound4",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "004ca644",
+                ""
+              ]
+            ],
+            "assets": {
+              "image": "cd:1125:Art\\YK\\eng\\YZIAJH08.pcx"
+            }
+          },
+          {
+            "at": 5997,
+            "image": 4001078,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Sound5",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "004ca648",
+                ""
+              ]
+            ],
+            "assets": {
+              "image": "cd:1141:Art\\YK\\eng\\YZIAJH10.pcx"
+            }
+          },
+          {
+            "at": 6041,
+            "image": 4001050,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Taste1",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "004ca5e8",
+                ""
+              ]
+            ],
+            "assets": {
+              "image": "cd:1153:Art\\YK\\eng\\YZIAJF02.pcx"
+            }
+          },
+          {
+            "at": 6085,
+            "image": 4001052,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Taste2",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "004ca5ec",
+                ""
+              ]
+            ],
+            "assets": {
+              "image": "cd:1142:Art\\YK\\eng\\YZIAJF04.pcx"
+            }
+          },
+          {
+            "at": 6129,
+            "image": 4001054,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Taste3",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "004ca5f0",
+                ""
+              ]
+            ],
+            "assets": {
+              "image": "cd:1143:Art\\YK\\eng\\YZIAJF06.pcx"
+            }
+          },
+          {
+            "at": 6173,
+            "image": 4001056,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Taste4",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "004ca5f4",
+                ""
+              ]
+            ],
+            "assets": {
+              "image": "cd:1144:Art\\YK\\eng\\YZIAJF08.pcx"
+            }
+          },
+          {
+            "at": 6217,
+            "image": 4001058,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Taste5",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "004ca5f8",
+                ""
+              ]
+            ],
+            "assets": {
+              "image": "cd:1145:Art\\YK\\eng\\YZIAJF10.pcx"
+            }
+          },
+          {
+            "at": 6261,
+            "image": 4001060,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Touch1",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "004ca5fc",
+                ""
+              ]
+            ],
+            "assets": {
+              "image": "cd:1146:Art\\YK\\eng\\YZIAJG02.pcx"
+            }
+          },
+          {
+            "at": 6305,
+            "image": 4001062,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Touch2",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "004ca600",
+                ""
+              ]
+            ],
+            "assets": {
+              "image": "cd:1147:Art\\YK\\eng\\YZIAJG04.pcx"
+            }
+          },
+          {
+            "at": 6349,
+            "image": 4001064,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Touch3",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "004ca604",
+                ""
+              ]
+            ],
+            "assets": {
+              "image": "cd:1148:Art\\YK\\eng\\YZIAJG06.pcx"
+            }
+          },
+          {
+            "at": 6393,
+            "image": 4001066,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Touch4",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "004ca608",
+                ""
+              ]
+            ],
+            "assets": {
+              "image": "cd:1149:Art\\YK\\eng\\YZIAJG08.pcx"
+            }
+          },
+          {
+            "at": 6437,
+            "image": 4001068,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Touch5",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "004ca60c",
+                ""
+              ]
+            ],
+            "assets": {
+              "image": "cd:1150:Art\\YK\\eng\\YZIAJG10.pcx"
+            }
+          }
+        ],
+        "options": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 6492,
+        "nativeRefs": [
+          [
+            "0045fec6",
+            "0045fe10"
+          ]
+        ],
+        "asset": "cd:1153:Art\\YK\\eng\\YZIAJF02.pcx"
+      },
+      {
+        "at": 6492,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 12,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          5,
+          161,
+          100,
+          100
+        ],
+        "children": [],
+        "resource": 6100,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "DEFAULT",
+        "initial": "",
+        "entries": [
+          {
+            "at": 6559,
+            "image": 0,
+            "sound": 1000144,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "MUSIC",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "00401cd2",
+                "00401c70"
+              ],
+              [
+                "00410899",
+                "00410830"
+              ],
+              [
+                "00411aff",
+                "00410a10"
+              ],
+              [
+                "00416dd2",
+                "00416d20"
+              ],
+              [
+                "0041996f",
+                "00419940"
+              ],
+              [
+                "004199a4",
+                "00419980"
+              ],
+              [
+                "0041b619",
+                "0041b0b0"
+              ],
+              [
+                "00421cb9",
+                "00421c50"
+              ],
+              [
+                "00422317",
+                "00421e20"
+              ],
+              [
+                "004253a7",
+                "00424ec0"
+              ],
+              [
+                "00425477",
+                "00424ec0"
+              ],
+              [
+                "0042b389",
+                "0042b320"
+              ],
+              [
+                "0042bf4e",
+                "0042b4f0"
+              ],
+              [
+                "00437f59",
+                "00437ef0"
+              ],
+              [
+                "0043812c",
+                "00438060"
+              ]
+            ],
+            "assets": {
+              "sound": "sfx:30:BE\\BHFXXX01.wav"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 6613,
+        "nativeRefs": [
+          [
+            "00401cac",
+            "00401c70"
+          ]
+        ],
+        "asset": "info:20:uberDefault.pcx"
+      },
+      {
+        "at": 6613,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 13,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          3,
+          60,
+          100,
+          100
+        ],
+        "children": [],
+        "resource": 6100,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "SFX",
+        "initial": "",
+        "entries": [
+          {
+            "at": 6675,
+            "image": 0,
+            "sound": 1000079,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Open",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "00409caf",
+                "00409b30"
+              ],
+              [
+                "00409cc6",
+                "00409b30"
+              ],
+              [
+                "0040a158",
+                "00409ef0"
+              ],
+              [
+                "0040a43a",
+                "0040a390"
+              ],
+              [
+                "0040a55a",
+                "0040a390"
+              ],
+              [
+                "0040ac39",
+                "0040abe0"
+              ],
+              [
+                "0040ac50",
+                "0040abe0"
+              ],
+              [
+                "0040ada9",
+                "0040ad50"
+              ],
+              [
+                "0040adc0",
+                "0040ad50"
+              ],
+              [
+                "00421615",
+                "00421010"
+              ],
+              [
+                "00460009",
+                "0045ffe0"
+              ]
+            ],
+            "assets": {
+              "sound": "sfx:137:YK\\YOFXXX01.wav"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 6728,
+        "nativeRefs": [
+          [
+            "00408803",
+            "00408720"
+          ],
+          [
+            "004094d0",
+            "00409380"
+          ],
+          [
+            "0040c8b4",
+            "0040c580"
+          ],
+          [
+            "0040ea6f",
+            "0040e940"
+          ],
+          [
+            "0040ea87",
+            "0040e940"
+          ],
+          [
+            "0040fbda",
+            "0040fb50"
+          ],
+          [
+            "0041060d",
+            "004104b0"
+          ],
+          [
+            "00412c47",
+            "004128e0"
+          ],
+          [
+            "0041454f",
+            "004144e0"
+          ],
+          [
+            "0041841b",
+            "00418390"
+          ],
+          [
+            "00419bba",
+            "00419b70"
+          ],
+          [
+            "0041acf2",
+            "0041ac20"
+          ],
+          [
+            "0041f17e",
+            "0041f160"
+          ],
+          [
+            "0041fdfe",
+            "0041fd70"
+          ],
+          [
+            "00421c1a",
+            "00421b90"
+          ],
+          [
+            "0042265f",
+            "00422510"
+          ],
+          [
+            "00424a02",
+            "004249c0"
+          ],
+          [
+            "00427934",
+            "00427890"
+          ],
+          [
+            "004286cf",
+            "00428650"
+          ],
+          [
+            "0042b205",
+            "0042b0f0"
+          ],
+          [
+            "0042d1cf",
+            "0042cd10"
+          ],
+          [
+            "0042e2e8",
+            "0042e2e0"
+          ],
+          [
+            "004367e4",
+            "00436710"
+          ],
+          [
+            "00436fd0",
+            "00436f90"
+          ],
+          [
+            "00438536",
+            "00438510"
+          ],
+          [
+            "0043923a",
+            "00439200"
+          ],
+          [
+            "0045d593",
+            "0045d550"
+          ],
+          [
+            "0045f278",
+            "0045f270"
+          ],
+          [
+            "0045fef8",
+            "0045fe10"
+          ]
+        ],
+        "asset": "info:20:uberDefault.pcx"
+      }
+    ],
+    "background": 4000939,
+    "screenFields": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "names": [
+      [
+        "BackArrow",
+        4
+      ],
+      [
+        "Background",
+        3
+      ],
+      [
+        "DEFAULT",
+        12
+      ],
+      [
+        "PageDown",
+        6
+      ],
+      [
+        "PageUp",
+        5
+      ],
+      [
+        "Pics",
+        9
+      ],
+      [
+        "PrintButton",
+        7
+      ],
+      [
+        "ReplayButton",
+        10
+      ],
+      [
+        "SFX",
+        13
+      ],
+      [
+        "Text",
+        11
+      ],
+      [
+        "VOItem",
+        8
+      ]
+    ],
+    "end": 6918,
+    "nativeRefs": [
+      [
+        "004069dd",
+        "004067d0"
+      ],
+      [
+        "0040bfc3",
+        "0040b990"
+      ],
+      [
+        "00419228",
+        "004191f0"
+      ],
+      [
+        "00423d08",
+        "004236a0"
+      ],
+      [
+        "0042cb13",
+        "0042c5a0"
+      ],
+      [
+        "0045ed05",
+        "0045ec90"
+      ],
+      [
+        "00460810",
+        "00460810"
+      ]
+    ],
+    "asset": "hd:193:Art\\YK\\nonlang\\YZBMIN01.pcx"
+  },
+  "remainingBytes": 0
+}

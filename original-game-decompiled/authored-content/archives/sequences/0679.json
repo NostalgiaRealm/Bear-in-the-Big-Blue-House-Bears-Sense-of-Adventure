@@ -1,0 +1,116 @@
+{
+  "block": 679,
+  "path": "art\\lr\\nonlang\\ljabct01.bin",
+  "directives": [
+    {
+      "id": 6030893,
+      "fps": 8,
+      "companion": 8030894,
+      "comment": "ljabct01 Touching Stories - Feather Texture, Selection Sequence"
+    }
+  ],
+  "bytes": 72310,
+  "parsed": 45007,
+  "tail": 27303,
+  "tailSha256": "a9d2789fb9ee68e5442bd185c28bf279b5aa2cab40b9e8f39e6038fbc5f687e2",
+  "frames": [
+    {
+      "offset": 8,
+      "frame": 1,
+      "draw": [
+        {
+          "offset": 16,
+          "channel": 1,
+          "cast": 1,
+          "xywh": [
+            241,
+            18,
+            168,
+            200
+          ]
+        }
+      ]
+    },
+    {
+      "offset": 28,
+      "frame": 2,
+      "draw": [
+        {
+          "offset": 36,
+          "channel": 1,
+          "cast": 2,
+          "xywh": [
+            244,
+            16,
+            166,
+            197
+          ]
+        }
+      ]
+    },
+    {
+      "offset": 48,
+      "frame": 3,
+      "draw": [
+        {
+          "offset": 56,
+          "channel": 1,
+          "cast": 3,
+          "xywh": [
+            241,
+            16,
+            171,
+            202
+          ]
+        }
+      ]
+    }
+  ],
+  "paths": [],
+  "width": 168,
+  "height": 202,
+  "assets": [
+    {
+      "offset": 88,
+      "cast": 1,
+      "width": 168,
+      "height": 198,
+      "a": 0,
+      "pixelStart": 112,
+      "pixelCount": 10684,
+      "runStart": 10796,
+      "runBytes": 4412,
+      "extra": 0,
+      "indexSha256": "73e9fb5cde6dd6a9a1659364c59fab1826a053cb160ad850892d8f1e5ed6802c",
+      "coverageSha256": "bbb3a0b86c4e9b8bb436ce7e9581466e5af94651546ed5385a65c5e463f489aa"
+    },
+    {
+      "offset": 15208,
+      "cast": 2,
+      "width": 165,
+      "height": 196,
+      "a": 0,
+      "pixelStart": 15232,
+      "pixelCount": 10154,
+      "runStart": 25386,
+      "runBytes": 4508,
+      "extra": 0,
+      "indexSha256": "521b36556533742ce8feec56cbf9589ff025d0485345f23827c1051291d02c30",
+      "coverageSha256": "ebb848741d2bf7d792b400fc4660d0518e1a49af7864f4a8292f2ae8488e6a13"
+    },
+    {
+      "offset": 29894,
+      "cast": 3,
+      "width": 171,
+      "height": 200,
+      "a": 0,
+      "pixelStart": 29918,
+      "pixelCount": 10555,
+      "runStart": 40473,
+      "runBytes": 4534,
+      "extra": 0,
+      "indexSha256": "97f48cb582ce8eecec7b32f543d86bfdb6fd978de3603b9b33723a22aaaca661",
+      "coverageSha256": "43eab19a7db8bb625a6f515b07160f8255664164f5b7e17877339ca8f26bad7c"
+    }
+  ]
+}

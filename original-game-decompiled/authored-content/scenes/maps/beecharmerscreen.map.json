@@ -1,0 +1,1201 @@
+{
+  "block": 71,
+  "version": 1,
+  "classes": [
+    [
+      "BasicObject",
+      0
+    ],
+    [
+      "ObjectNameEntry",
+      0
+    ],
+    [
+      "ScreenTransitEntry",
+      0
+    ],
+    [
+      "TransitHelper",
+      0
+    ],
+    [
+      "BasicScreen",
+      0
+    ],
+    [
+      "TransitDoor",
+      1
+    ],
+    [
+      "TransitSOB",
+      0
+    ],
+    [
+      "RsrcLabelEntry",
+      0
+    ],
+    [
+      "SpriteResourceEntry",
+      0
+    ],
+    [
+      "UberSprite",
+      2
+    ],
+    [
+      "SerialObject",
+      0
+    ],
+    [
+      "KeyedObject",
+      0
+    ],
+    [
+      "mString",
+      0
+    ],
+    [
+      "GOB",
+      0
+    ],
+    [
+      "SOB",
+      0
+    ],
+    [
+      "CSOB",
+      0
+    ],
+    [
+      "TiledSOB",
+      0
+    ],
+    [
+      "Button",
+      0
+    ],
+    [
+      "Draggable",
+      0
+    ],
+    [
+      "TimerEntry",
+      0
+    ],
+    [
+      "Timer",
+      0
+    ],
+    [
+      "Shield",
+      0
+    ],
+    [
+      "Fader",
+      0
+    ],
+    [
+      "mPoint",
+      0
+    ],
+    [
+      "mRect",
+      0
+    ],
+    [
+      "frameRect",
+      0
+    ],
+    [
+      "Handler",
+      0
+    ],
+    [
+      "Entry",
+      0
+    ],
+    [
+      "DDatabase",
+      0
+    ],
+    [
+      "DResourceSound",
+      0
+    ],
+    [
+      "mStream",
+      0
+    ],
+    [
+      "SARStream",
+      0
+    ],
+    [
+      "DResourceData",
+      0
+    ],
+    [
+      "DResource",
+      0
+    ],
+    [
+      "Vertex",
+      0
+    ],
+    [
+      "DesignPolygon",
+      1
+    ],
+    [
+      "TextBox",
+      0
+    ],
+    [
+      "TextEntryBox",
+      0
+    ],
+    [
+      "SimpleDialog",
+      0
+    ],
+    [
+      "MultiDialog",
+      0
+    ],
+    [
+      "PopupMenu",
+      0
+    ],
+    [
+      "ListBox",
+      0
+    ],
+    [
+      "Curve",
+      0
+    ],
+    [
+      "DResourcePolygon",
+      0
+    ],
+    [
+      "Event",
+      0
+    ],
+    [
+      "CollideEvent",
+      0
+    ],
+    [
+      "NetworkEvent",
+      0
+    ],
+    [
+      "InterruptEvent",
+      0
+    ],
+    [
+      "PointEvent",
+      0
+    ],
+    [
+      "ClickEvent",
+      0
+    ],
+    [
+      "CurseEvent",
+      0
+    ],
+    [
+      "KeyEvent",
+      0
+    ],
+    [
+      "RectEvent",
+      0
+    ],
+    [
+      "PaintEvent",
+      0
+    ],
+    [
+      "ScrollEvent",
+      0
+    ],
+    [
+      "UserEvent",
+      0
+    ],
+    [
+      "UserClick",
+      0
+    ],
+    [
+      "UserCurse",
+      0
+    ],
+    [
+      "UserStop",
+      0
+    ],
+    [
+      "UserSelect",
+      0
+    ],
+    [
+      "UserTimer",
+      0
+    ],
+    [
+      "UserFrameTag",
+      0
+    ],
+    [
+      "DResourceSpriteMovie",
+      0
+    ],
+    [
+      "DResourceDirAnimation",
+      0
+    ],
+    [
+      "DResourceBitmap",
+      0
+    ],
+    [
+      "DResourceMovie",
+      0
+    ],
+    [
+      "Path",
+      0
+    ],
+    [
+      "CollisionType",
+      0
+    ],
+    [
+      "CollisionManager",
+      0
+    ],
+    [
+      "DResourceRedirect",
+      0
+    ],
+    [
+      "DResourceText",
+      0
+    ],
+    [
+      "DResourceAnimation",
+      0
+    ],
+    [
+      "DResourceNumber",
+      0
+    ],
+    [
+      "TransImage",
+      0
+    ]
+  ],
+  "root": {
+    "at": 1365,
+    "kind": "BasicScreen",
+    "version": 0,
+    "id": 449,
+    "base": [
+      0,
+      0,
+      0
+    ],
+    "rect": [
+      0,
+      0,
+      640,
+      480
+    ],
+    "children": [
+      {
+        "at": 1394,
+        "kind": "UberSprite",
+        "version": 2,
+        "id": 450,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          101,
+          22,
+          100,
+          100
+        ],
+        "children": [],
+        "resource": 6100,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "Bear",
+        "initial": "",
+        "entries": [
+          {
+            "at": 1457,
+            "image": 0,
+            "sound": 3100398,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "SmellsLikeApplesauce",
+            "tags": [],
+            "extra": [],
+            "nativeRefs": [
+              [
+                "00437f94",
+                "00437ef0"
+              ]
+            ],
+            "assets": {
+              "sound": "vo:123:CY\\CBDEBE03.wav"
+            }
+          },
+          {
+            "at": 1514,
+            "image": 0,
+            "sound": 3100396,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "SmellsLikeHoney",
+            "tags": [],
+            "extra": [],
+            "nativeRefs": [
+              [
+                "00437fcd",
+                "00437ef0"
+              ]
+            ],
+            "assets": {
+              "sound": "vo:119:CY\\CBDEBE01.wav"
+            }
+          },
+          {
+            "at": 1566,
+            "image": 0,
+            "sound": 3100397,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "SmellsLikeJam",
+            "tags": [],
+            "extra": [],
+            "nativeRefs": [
+              [
+                "00438000",
+                "00437ef0"
+              ]
+            ],
+            "assets": {
+              "sound": "vo:120:CY\\CBDEBE02.wav"
+            }
+          },
+          {
+            "at": 1616,
+            "image": 0,
+            "sound": 3100404,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "WhatASweetSmell",
+            "tags": [],
+            "extra": [],
+            "nativeRefs": [
+              [
+                "004380a5",
+                "00438060"
+              ]
+            ],
+            "assets": {
+              "sound": "vo:118:CY\\CBDEBE07.wav"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "end": 1678,
+        "nativeRefs": [
+          [
+            "00408442",
+            "00408430"
+          ],
+          [
+            "00408756",
+            "00408720"
+          ],
+          [
+            "00409425",
+            "00409380"
+          ],
+          [
+            "0040c221",
+            "0040c210"
+          ],
+          [
+            "0040c593",
+            "0040c580"
+          ],
+          [
+            "0040d89d",
+            "0040d840"
+          ],
+          [
+            "0040e9db",
+            "0040e940"
+          ],
+          [
+            "0040fb77",
+            "0040fb50"
+          ],
+          [
+            "004104e7",
+            "004104b0"
+          ],
+          [
+            "004128f2",
+            "004128e0"
+          ],
+          [
+            "004144f5",
+            "004144e0"
+          ],
+          [
+            "00416c40",
+            "00416c30"
+          ],
+          [
+            "00417270",
+            "00417260"
+          ],
+          [
+            "004176b2",
+            "004176a0"
+          ],
+          [
+            "004183ba",
+            "00418390"
+          ],
+          [
+            "00418e80",
+            "00418e70"
+          ],
+          [
+            "00419910",
+            "00419900"
+          ],
+          [
+            "00419b96",
+            "00419b70"
+          ],
+          [
+            "0041a200",
+            "0041a1f0"
+          ],
+          [
+            "0041ace0",
+            "0041ac20"
+          ],
+          [
+            "0041e502",
+            "0041e4f0"
+          ],
+          [
+            "0041f195",
+            "0041f160"
+          ],
+          [
+            "0041fd82",
+            "0041fd70"
+          ],
+          [
+            "004208c2",
+            "004208b0"
+          ],
+          [
+            "00421ba0",
+            "00421b90"
+          ],
+          [
+            "00422550",
+            "00422510"
+          ],
+          [
+            "00423f25",
+            "00423f10"
+          ],
+          [
+            "00424a14",
+            "004249c0"
+          ],
+          [
+            "00426f60",
+            "00426f50"
+          ],
+          [
+            "004271a2",
+            "00427190"
+          ],
+          [
+            "004278a2",
+            "00427890"
+          ],
+          [
+            "0042869f",
+            "00428650"
+          ],
+          [
+            "0042929b",
+            "00429280"
+          ],
+          [
+            "0042b116",
+            "0042b0f0"
+          ],
+          [
+            "0042cd39",
+            "0042cd10"
+          ],
+          [
+            "004354e0",
+            "004354d0"
+          ],
+          [
+            "004359d2",
+            "004359c0"
+          ],
+          [
+            "004363b0",
+            "004363a0"
+          ],
+          [
+            "00436720",
+            "00436710"
+          ],
+          [
+            "00436fa0",
+            "00436f90"
+          ],
+          [
+            "00437902",
+            "004378f0"
+          ],
+          [
+            "00437e87",
+            "00437e60"
+          ],
+          [
+            "00438f70",
+            "00438f60"
+          ],
+          [
+            "0045d57a",
+            "0045d550"
+          ],
+          [
+            "0045d901",
+            "0045d550"
+          ],
+          [
+            "0045da3d",
+            "0045d550"
+          ],
+          [
+            "0045db1b",
+            "0045d550"
+          ],
+          [
+            "0045dbf9",
+            "0045d550"
+          ],
+          [
+            "0045ec20",
+            "0045ec10"
+          ],
+          [
+            "0045f2de",
+            "0045f270"
+          ]
+        ],
+        "asset": "info:20:uberDefault.pcx"
+      },
+      {
+        "at": 1678,
+        "kind": "UberSprite",
+        "version": 2,
+        "id": 451,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          -2,
+          0,
+          640,
+          480
+        ],
+        "children": [],
+        "resource": 4000644,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "Honey",
+        "initial": "Rollover",
+        "entries": [
+          {
+            "at": 1751,
+            "image": 4000644,
+            "sound": 0,
+            "overImage": 7000097,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Rollover",
+            "tags": [],
+            "extra": [],
+            "nativeRefs": [
+              [
+                "00420c56",
+                "004208b0"
+              ],
+              [
+                "00421ce0",
+                "00421c50"
+              ],
+              [
+                "00421d01",
+                "00421c50"
+              ],
+              [
+                "00421d22",
+                "00421c50"
+              ],
+              [
+                "0043801f",
+                "00437ef0"
+              ]
+            ],
+            "assets": {
+              "image": "cd:368:Art\\CY\\nonlang\\CBIDDU02.pcx",
+              "overImage": "hd:199:Art\\ZZ\\nonlang\\ZORGXX01.pcx"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          7000097,
+          0
+        ],
+        "end": 1806,
+        "nativeRefs": [
+          [
+            "00410651",
+            "004104b0"
+          ],
+          [
+            "00410666",
+            "004104b0"
+          ],
+          [
+            "004107ac",
+            "004104b0"
+          ],
+          [
+            "00418f06",
+            "00418e70"
+          ],
+          [
+            "00437919",
+            "004378f0"
+          ],
+          [
+            "00437a64",
+            "004379f0"
+          ],
+          [
+            "00437ea0",
+            "00437e60"
+          ],
+          [
+            "00437fb3",
+            "00437ef0"
+          ],
+          [
+            "004c5698",
+            ""
+          ]
+        ],
+        "asset": "cd:368:Art\\CY\\nonlang\\CBIDDU02.pcx"
+      },
+      {
+        "at": 1806,
+        "kind": "UberSprite",
+        "version": 2,
+        "id": 452,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          -2,
+          0,
+          640,
+          480
+        ],
+        "children": [],
+        "resource": 4000648,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "StrawberryJam",
+        "initial": "Roolover",
+        "entries": [
+          {
+            "at": 1887,
+            "image": 4000648,
+            "sound": 0,
+            "overImage": 7000097,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Rollover",
+            "tags": [],
+            "extra": [],
+            "nativeRefs": [
+              [
+                "00420c56",
+                "004208b0"
+              ],
+              [
+                "00421ce0",
+                "00421c50"
+              ],
+              [
+                "00421d01",
+                "00421c50"
+              ],
+              [
+                "00421d22",
+                "00421c50"
+              ],
+              [
+                "0043801f",
+                "00437ef0"
+              ]
+            ],
+            "assets": {
+              "image": "cd:372:Art\\CY\\nonlang\\CBIDEY02.pcx",
+              "overImage": "hd:199:Art\\ZZ\\nonlang\\ZORGXX01.pcx"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          7000097,
+          0
+        ],
+        "end": 1942,
+        "nativeRefs": [
+          [
+            "00410694",
+            "004104b0"
+          ],
+          [
+            "004106a9",
+            "004104b0"
+          ],
+          [
+            "00418f38",
+            "00418e70"
+          ],
+          [
+            "0043794a",
+            "004378f0"
+          ],
+          [
+            "00437a94",
+            "004379f0"
+          ],
+          [
+            "00437eb8",
+            "00437e60"
+          ],
+          [
+            "00437fe6",
+            "00437ef0"
+          ],
+          [
+            "004c56a0",
+            ""
+          ]
+        ],
+        "asset": "cd:372:Art\\CY\\nonlang\\CBIDEY02.pcx"
+      },
+      {
+        "at": 1942,
+        "kind": "UberSprite",
+        "version": 2,
+        "id": 454,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          -1,
+          0,
+          640,
+          480
+        ],
+        "children": [],
+        "resource": 4000646,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "Applesauce",
+        "initial": "Rollover",
+        "entries": [
+          {
+            "at": 2020,
+            "image": 4000646,
+            "sound": 0,
+            "overImage": 7000097,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Rollover",
+            "tags": [],
+            "extra": [],
+            "nativeRefs": [
+              [
+                "00420c56",
+                "004208b0"
+              ],
+              [
+                "00421ce0",
+                "00421c50"
+              ],
+              [
+                "00421d01",
+                "00421c50"
+              ],
+              [
+                "00421d22",
+                "00421c50"
+              ],
+              [
+                "0043801f",
+                "00437ef0"
+              ]
+            ],
+            "assets": {
+              "image": "cd:366:Art\\CY\\eng\\CBIDDW02.pcx",
+              "overImage": "hd:199:Art\\ZZ\\nonlang\\ZORGXX01.pcx"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          7000097,
+          0
+        ],
+        "end": 2075,
+        "nativeRefs": [
+          [
+            "00410673",
+            "004104b0"
+          ],
+          [
+            "00410687",
+            "004104b0"
+          ],
+          [
+            "00418f1f",
+            "00418e70"
+          ],
+          [
+            "00437932",
+            "004378f0"
+          ],
+          [
+            "00437a34",
+            "004379f0"
+          ],
+          [
+            "00437e70",
+            "00437e60"
+          ],
+          [
+            "00437f80",
+            "00437ef0"
+          ],
+          [
+            "004c569c",
+            ""
+          ],
+          [
+            "004c5ec8",
+            ""
+          ]
+        ],
+        "asset": "cd:366:Art\\CY\\eng\\CBIDDW02.pcx"
+      },
+      {
+        "at": 2075,
+        "kind": "UberSprite",
+        "version": 2,
+        "id": 456,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          314,
+          83,
+          100,
+          100
+        ],
+        "children": [],
+        "resource": 6100,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "Background",
+        "initial": "",
+        "entries": [
+          {
+            "at": 2145,
+            "image": 0,
+            "sound": 1000222,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              1,
+              0,
+              0
+            ],
+            "label": "Music",
+            "tags": [],
+            "extra": [],
+            "nativeRefs": [
+              [
+                "00401cd2",
+                "00401c70"
+              ],
+              [
+                "00410899",
+                "00410830"
+              ],
+              [
+                "00411aff",
+                "00410a10"
+              ],
+              [
+                "00416dd2",
+                "00416d20"
+              ],
+              [
+                "0041996f",
+                "00419940"
+              ],
+              [
+                "004199a4",
+                "00419980"
+              ],
+              [
+                "0041b619",
+                "0041b0b0"
+              ],
+              [
+                "00421cb9",
+                "00421c50"
+              ],
+              [
+                "00422317",
+                "00421e20"
+              ],
+              [
+                "004253a7",
+                "00424ec0"
+              ],
+              [
+                "00425477",
+                "00424ec0"
+              ],
+              [
+                "0042b389",
+                "0042b320"
+              ],
+              [
+                "0042bf4e",
+                "0042b4f0"
+              ],
+              [
+                "00437f59",
+                "00437ef0"
+              ],
+              [
+                "0043812c",
+                "00438060"
+              ]
+            ],
+            "assets": {
+              "sound": "sfx:142:ZZ\\ZOFXKY01.wav"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "end": 2197,
+        "nativeRefs": [
+          [
+            "0041062c",
+            "004104b0"
+          ],
+          [
+            "00416c88",
+            "00416c30"
+          ],
+          [
+            "00419927",
+            "00419900"
+          ],
+          [
+            "00421c32",
+            "00421b90"
+          ],
+          [
+            "0042b21e",
+            "0042b0f0"
+          ],
+          [
+            "00437ed1",
+            "00437e60"
+          ],
+          [
+            "0045fe95",
+            "0045fe10"
+          ]
+        ],
+        "asset": "info:20:uberDefault.pcx"
+      }
+    ],
+    "background": 4000010,
+    "screenFields": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "names": [
+      [
+        "Applesauce",
+        454
+      ],
+      [
+        "BackArrow",
+        453
+      ],
+      [
+        "Background",
+        456
+      ],
+      [
+        "Bear",
+        450
+      ],
+      [
+        "Honey",
+        451
+      ],
+      [
+        "StrawberryJam",
+        452
+      ]
+    ],
+    "end": 2318,
+    "nativeRefs": [
+      [
+        "00437b1b",
+        "00437b00"
+      ],
+      [
+        "004382b0",
+        "004382b0"
+      ]
+    ],
+    "asset": "hd:181:Art\\CY\\nonlang\\CBBCXX01.pcx"
+  },
+  "remainingBytes": 242
+}

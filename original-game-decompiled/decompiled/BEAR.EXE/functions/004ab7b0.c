@@ -1,0 +1,11 @@
+/* BEAR.EXE 004ab7b0 FUN_004ab7b0 | reconstructed */
+
+void FUN_004ab7b0(void)
+
+{
+  int unaff_EBP;
+  
+  *(undefined ***)(unaff_EBP + 4) = &PTR_FUN_004b11d0;
+  return;
+}
+

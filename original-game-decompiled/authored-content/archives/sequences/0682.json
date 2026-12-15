@@ -1,0 +1,116 @@
+{
+  "block": 682,
+  "path": "art\\lr\\nonlang\\ljabcw01.bin",
+  "directives": [
+    {
+      "id": 6013067,
+      "fps": 8,
+      "companion": 8013068,
+      "comment": "ljabcw01 Touching Stories - Animation of Fireplace, Selection Item"
+    }
+  ],
+  "bytes": 106226,
+  "parsed": 106210,
+  "tail": 16,
+  "tailSha256": "a72df576a0d610f6284450fae3d078b485c515e25e886a3bab6588d7551cb245",
+  "frames": [
+    {
+      "offset": 8,
+      "frame": 1,
+      "draw": [
+        {
+          "offset": 16,
+          "channel": 3,
+          "cast": 1,
+          "xywh": [
+            9,
+            44,
+            225,
+            202
+          ]
+        }
+      ]
+    },
+    {
+      "offset": 27,
+      "frame": 2,
+      "draw": [
+        {
+          "offset": 35,
+          "channel": 3,
+          "cast": 2,
+          "xywh": [
+            8,
+            44,
+            229,
+            202
+          ]
+        }
+      ]
+    },
+    {
+      "offset": 46,
+      "frame": 3,
+      "draw": [
+        {
+          "offset": 54,
+          "channel": 3,
+          "cast": 3,
+          "xywh": [
+            8,
+            43,
+            227,
+            204
+          ]
+        }
+      ]
+    }
+  ],
+  "paths": [],
+  "width": 226,
+  "height": 203,
+  "assets": [
+    {
+      "offset": 85,
+      "cast": 1,
+      "width": 225,
+      "height": 202,
+      "a": 0,
+      "pixelStart": 109,
+      "pixelCount": 33931,
+      "runStart": 34040,
+      "runBytes": 1194,
+      "extra": 0,
+      "indexSha256": "d1fb0d9e3e6fd5bef3ccc8c660410bf9d7405e2c0499d2d58eca3bed8d09d3a2",
+      "coverageSha256": "b49e5c73c53940d6b1213f235f85d2e317d07e859c4f96151904fa536d76eff0"
+    },
+    {
+      "offset": 35234,
+      "cast": 2,
+      "width": 229,
+      "height": 202,
+      "a": 0,
+      "pixelStart": 35258,
+      "pixelCount": 34170,
+      "runStart": 69428,
+      "runBytes": 1194,
+      "extra": 0,
+      "indexSha256": "d1808a9c5d0ee4317fc3b35eab9b693369fc8583c9b72a81850d8e932d55cd43",
+      "coverageSha256": "8bff2332f5f172e05faed036ce62423eb9ca0aac11a2ee114b54f5c34179627a"
+    },
+    {
+      "offset": 70622,
+      "cast": 3,
+      "width": 227,
+      "height": 204,
+      "a": 0,
+      "pixelStart": 70646,
+      "pixelCount": 34358,
+      "runStart": 105004,
+      "runBytes": 1206,
+      "extra": 0,
+      "indexSha256": "d797da7efbc17fe3747d14e3328cd0622f7ee55d7e8401c016b4b030384499dc",
+      "coverageSha256": "52a8270f628e1a1df51b3636e444334eb7cdb7c58f57c439b3f484689d66386a"
+    }
+  ]
+}

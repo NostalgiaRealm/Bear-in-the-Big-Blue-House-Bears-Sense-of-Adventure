@@ -1,0 +1,14 @@
+/* BEAR.EXE 0049d640 FUN_0049d640 | reconstructed */
+
+void FUN_0049d640(void)
+
+{
+  PTR_FUN_004ccb54 = FUN_004a13f0;
+  PTR_FUN_004ccb50 = FUN_004a1830;
+  PTR_FUN_004ccb58 = FUN_004a1480;
+  PTR_FUN_004ccb5c = FUN_004a1390;
+  PTR_FUN_004ccb60 = FUN_004a1460;
+  PTR_FUN_004ccb64 = FUN_004a1830;
+  return;
+}
+

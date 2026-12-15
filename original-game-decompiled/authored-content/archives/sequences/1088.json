@@ -1,0 +1,91 @@
+{
+  "block": 1088,
+  "path": "art\\op\\nonlang\\okadje01.bin",
+  "directives": [],
+  "bytes": 5610,
+  "parsed": 5610,
+  "tail": 0,
+  "tailSha256": null,
+  "frames": [
+    {
+      "offset": 8,
+      "frame": 1,
+      "draw": [
+        {
+          "offset": 16,
+          "channel": 1,
+          "cast": 1,
+          "xywh": [
+            0,
+            0,
+            640,
+            480
+          ]
+        }
+      ]
+    },
+    {
+      "offset": 25,
+      "frame": 2,
+      "draw": [
+        {
+          "offset": 33,
+          "channel": 1,
+          "cast": 2,
+          "xywh": [
+            0,
+            0,
+            640,
+            480
+          ]
+        }
+      ]
+    }
+  ],
+  "paths": [
+    {
+      "offset": 46,
+      "label": "static",
+      "first": 1,
+      "last": 1
+    },
+    {
+      "offset": 64,
+      "label": "active",
+      "first": 2,
+      "last": 2
+    }
+  ],
+  "width": 640,
+  "height": 480,
+  "assets": [
+    {
+      "offset": 98,
+      "cast": 1,
+      "width": 58,
+      "height": 52,
+      "a": 0,
+      "pixelStart": 122,
+      "pixelCount": 2448,
+      "runStart": 2570,
+      "runBytes": 284,
+      "extra": 0,
+      "indexSha256": "be3ae6757e6d37fd94417785ef37a647cfd5b30036363b6d950d4ac3d2e04b3d",
+      "coverageSha256": "edda630fffa33c2f12884f377d8deea9ba4f70daec871d96987116fe0cd95e06"
+    },
+    {
+      "offset": 2854,
+      "cast": 2,
+      "width": 58,
+      "height": 52,
+      "a": 0,
+      "pixelStart": 2878,
+      "pixelCount": 2448,
+      "runStart": 5326,
+      "runBytes": 284,
+      "extra": 0,
+      "indexSha256": "52f655d6c4a20c98912b286bc791bd407def56f4a5d0aad8185c3f0a9ec944d0",
+      "coverageSha256": "edda630fffa33c2f12884f377d8deea9ba4f70daec871d96987116fe0cd95e06"
+    }
+  ]
+}

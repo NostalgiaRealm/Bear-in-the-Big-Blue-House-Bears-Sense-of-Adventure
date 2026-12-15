@@ -1,0 +1,116 @@
+{
+  "block": 674,
+  "path": "art\\lr\\nonlang\\ljabak01.bin",
+  "directives": [
+    {
+      "id": 6012549,
+      "fps": 8,
+      "companion": 8012550,
+      "comment": "ljabak01 Touching Stories - Chair Animation, Pet Story"
+    }
+  ],
+  "bytes": 53108,
+  "parsed": 53108,
+  "tail": 0,
+  "tailSha256": null,
+  "frames": [
+    {
+      "offset": 8,
+      "frame": 1,
+      "draw": [
+        {
+          "offset": 16,
+          "channel": 4,
+          "cast": 1,
+          "xywh": [
+            446,
+            208,
+            155,
+            169
+          ]
+        }
+      ]
+    },
+    {
+      "offset": 29,
+      "frame": 2,
+      "draw": [
+        {
+          "offset": 37,
+          "channel": 4,
+          "cast": 2,
+          "xywh": [
+            447,
+            208,
+            153,
+            169
+          ]
+        }
+      ]
+    },
+    {
+      "offset": 50,
+      "frame": 3,
+      "draw": [
+        {
+          "offset": 58,
+          "channel": 4,
+          "cast": 3,
+          "xywh": [
+            446,
+            208,
+            154,
+            168
+          ]
+        }
+      ]
+    }
+  ],
+  "paths": [],
+  "width": 155,
+  "height": 169,
+  "assets": [
+    {
+      "offset": 91,
+      "cast": 1,
+      "width": 155,
+      "height": 169,
+      "a": 0,
+      "pixelStart": 115,
+      "pixelCount": 16615,
+      "runStart": 16730,
+      "runBytes": 1026,
+      "extra": 0,
+      "indexSha256": "383b4248fe3dcd4f2221c4afabce50b5d268041f0d40b9386958d327a6061b6d",
+      "coverageSha256": "2ee3bfb1cf62bd3e50cea7238c454fa6bc0cc8ab25704a2c073203ee531bc2dc"
+    },
+    {
+      "offset": 17756,
+      "cast": 2,
+      "width": 153,
+      "height": 169,
+      "a": 0,
+      "pixelStart": 17780,
+      "pixelCount": 16610,
+      "runStart": 34390,
+      "runBytes": 1030,
+      "extra": 0,
+      "indexSha256": "36458d6eb8686a031e9abdabc3ee3fcac695ba0544e0dcf59a82e597e78f1287",
+      "coverageSha256": "ea8d7f315faff78e48449d919b6a4379f15b9a29e8509af0945face73eab7398"
+    },
+    {
+      "offset": 35420,
+      "cast": 3,
+      "width": 154,
+      "height": 168,
+      "a": 0,
+      "pixelStart": 35444,
+      "pixelCount": 16688,
+      "runStart": 52132,
+      "runBytes": 976,
+      "extra": 0,
+      "indexSha256": "153bfb77af28e544452854b7ec752355b13b966a5b64daa098263e7c551dd7e6",
+      "coverageSha256": "b38207905745662236aae364e0f4daaff41970e949a1b8869b2a4dac65ee4e39"
+    }
+  ]
+}

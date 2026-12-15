@@ -1,0 +1,85 @@
+address	type	category	comment
+10009250	Info	PE Header	IMAGE_DIRECTORY_ENTRY_EXPORT
+10008d48	Info	PE Header	IMAGE_DIRECTORY_ENTRY_IMPORT
+1000e000	Info	PE Header	IMAGE_DIRECTORY_ENTRY_RESOURCE
+1000f000	Info	PE Header	IMAGE_DIRECTORY_ENTRY_BASERELOC
+10008000	Info	PE Header	IMAGE_DIRECTORY_ENTRY_IAT
+10002e5b	Analysis	Non-Returning Function	Non-Returning Function Found
+10002944	Analysis	Found Code	Found code from operand reference
+100063a4	Analysis	Found Code	Found code from operand reference
+10007d82	Analysis	Found Code	Found code from operand reference
+10007db8	Analysis	Found Code	Found code from operand reference
+10007dd0	Analysis	Found Code	Found code from operand reference
+10007de8	Analysis	Found Code	Found code from operand reference
+10007dfc	Analysis	Found Code	Found code from operand reference
+10007e10	Analysis	Found Code	Found code from operand reference
+10007e24	Analysis	Found Code	Found code from operand reference
+10007e38	Analysis	Found Code	Found code from operand reference
+10007e4c	Analysis	Found Code	Found code from operand reference
+10007e60	Analysis	Found Code	Found code from operand reference
+10007e74	Analysis	Found Code	Found code from operand reference
+10002630	Analysis	Function ID Analyzer	Library Function - Single Match,  ??2@YAPAXI@Z
+10002924	Analysis	Function ID Analyzer	Library Function - Single Match,  __global_unwind2
+10002966	Analysis	Function ID Analyzer	Library Function - Single Match,  __local_unwind2
+100029ce	Analysis	Function ID Analyzer	Library Function - Single Match,  __abnormal_termination
+100029f1	Analysis	Function ID Analyzer	Library Function - Single Match,  __NLG_Notify1
+10002b91	Analysis	Function ID Analyzer	Library Function - Single Match,  __amsg_exit
+10002d50	Analysis	Function ID Analyzer	Library Function - Single Match,  ??1exception@@UAE@XZ
+10002dc0	Analysis	Function ID Analyzer	Library Function - Single Match,  _strlen
+10002e5b	Analysis	Function ID Analyzer	Library Function - Single Match,  __CxxThrowException@8
+10003542	Analysis	Function ID Analyzer	Library Function - Single Match,  __exit
+10003a49	Analysis	Function ID Analyzer	Library Function - Single Match,  _malloc
+10003a5b	Analysis	Function ID Analyzer	Library Function - Single Match,  __nh_malloc
+100043a0	Analysis	Function ID Analyzer	Library Function - Single Match,  __CallSettingFrame@12
+10006570	Analysis	Function ID Analyzer	Library Function - Single Match,  _strcmp
+10006e40	Analysis	Function ID Analyzer	Library Function - Single Match,  _strchr
+10006f00	Analysis	Function ID Analyzer	Library Function - Single Match,  _strstr
+10006f80	Analysis	Function ID Analyzer	Library Function - Single Match,  _strncmp
+10007080	Analysis	Function ID Analyzer	Library Function - Single Match,  _strncpy
+10007180	Analysis	Function ID Analyzer	Library Function - Single Match,  _memset
+10001234	Analysis	Address Table	Address table[5] created
+10002f04	Analysis	Address Table	Address table[3] created
+10002fe8	Analysis	Address Table	Address table[4] created
+1000308c	Analysis	Address Table	Address table[3] created
+10003180	Analysis	Address Table	Address table[4] created
+10003244	Analysis	Address Table	Address table[3] created
+10003328	Analysis	Address Table	Address table[4] created
+100033cc	Analysis	Address Table	Address table[3] created
+100034c0	Analysis	Address Table	Address table[4] created
+1000814c	Analysis	Address Table	Address table[8] created
+1000816c	Analysis	Address Table	Address table[8] created
+1000818c	Analysis	Address Table	Address table[8] created
+100081ac	Analysis	Address Table	Address table[7] created
+100081d0	Analysis	Address Table	Address table[8] created
+10008210	Analysis	Address Table	Address table[9] created
+10008234	Analysis	Address Table	Address table[3] created
+10008254	Analysis	Address Table	Address table[3] created
+1000826c	Analysis	Address Table	Address table[3] created
+100082a4	Analysis	Address Table	Address table[2] created
+100082ac	Analysis	Address Table	Address table[2] created
+1000833c	Analysis	Address Table	Address table[2] created
+10008358	Analysis	Address Table	Address table[2] created
+10008364	Analysis	Address Table	Address table[2] created
+10008374	Analysis	Address Table	Address table[2] created
+10008390	Analysis	Address Table	Address table[2] created
+100083a8	Analysis	Address Table	Address table[2] created
+10008734	Analysis	Address Table	Address table[2] created
+10008740	Analysis	Address Table	Address table[2] created
+1000874c	Analysis	Address Table	Address table[2] created
+10008900	Analysis	Address Table	Address table[3] created
+1000892c	Analysis	Address Table	Address table[2] created
+10008938	Analysis	Address Table	Address table[2] created
+10008964	Analysis	Address Table	Address table[2] created
+10008988	Analysis	Address Table	Address table[3] created
+100089b4	Analysis	Address Table	Address table[3] created
+100089e4	Analysis	Address Table	Address table[2] created
+10008a2c	Analysis	Address Table	Address table[2] created
+10008bb4	Analysis	Address Table	Address table[3] created
+10008c24	Analysis	Address Table	Address table[2] created
+10008cdc	Analysis	Address Table	Address table[3] created
+1000a004	Analysis	Address Table	Address table[5] created
+1000a020	Analysis	Address Table	Address table[3] created
+1000c5b8	Analysis	Address Table	Address table[2] created
+1000c8e8	Analysis	Address Table	Address table[43] created
+1000c9a0	Analysis	Address Table	Address table[10] created
+1000ca6c	Analysis	Address Table	Address table[2] created

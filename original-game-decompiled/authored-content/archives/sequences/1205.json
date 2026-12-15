@@ -1,0 +1,91 @@
+{
+  "block": 1205,
+  "path": "art\\yk\\nonlang\\yzacit01.bin",
+  "directives": [],
+  "bytes": 5268,
+  "parsed": 5268,
+  "tail": 0,
+  "tailSha256": null,
+  "frames": [
+    {
+      "offset": 8,
+      "frame": 1,
+      "draw": [
+        {
+          "offset": 16,
+          "channel": 1,
+          "cast": 1,
+          "xywh": [
+            0,
+            0,
+            640,
+            480
+          ]
+        }
+      ]
+    },
+    {
+      "offset": 25,
+      "frame": 2,
+      "draw": [
+        {
+          "offset": 33,
+          "channel": 1,
+          "cast": 2,
+          "xywh": [
+            0,
+            0,
+            640,
+            480
+          ]
+        }
+      ]
+    }
+  ],
+  "paths": [
+    {
+      "offset": 46,
+      "label": "static",
+      "first": 1,
+      "last": 1
+    },
+    {
+      "offset": 64,
+      "label": "active",
+      "first": 2,
+      "last": 2
+    }
+  ],
+  "width": 640,
+  "height": 480,
+  "assets": [
+    {
+      "offset": 98,
+      "cast": 1,
+      "width": 55,
+      "height": 51,
+      "a": 0,
+      "pixelStart": 122,
+      "pixelCount": 2281,
+      "runStart": 2403,
+      "runBytes": 280,
+      "extra": 0,
+      "indexSha256": "a4d0ad24b5709ac07f00f49f3d2babe7f47e2e7803ba854401994adbd05f515c",
+      "coverageSha256": "bc786bd49847ea1459bcb968ece21255a4583043ebdc25f908df1d07ce911617"
+    },
+    {
+      "offset": 2683,
+      "cast": 2,
+      "width": 55,
+      "height": 51,
+      "a": 0,
+      "pixelStart": 2707,
+      "pixelCount": 2281,
+      "runStart": 4988,
+      "runBytes": 280,
+      "extra": 0,
+      "indexSha256": "ad9696e94edca3931d2b6b5a22977245d095b02a948e7728bf4d36b0afc0f549",
+      "coverageSha256": "bc786bd49847ea1459bcb968ece21255a4583043ebdc25f908df1d07ce911617"
+    }
+  ]
+}

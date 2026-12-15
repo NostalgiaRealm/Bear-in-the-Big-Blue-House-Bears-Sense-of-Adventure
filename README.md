@@ -27,6 +27,14 @@ Select **Play**, type a name in the blue box, choose a birthday with the arrows 
 
 The desktop app and each browser profile keep separate saves. For offline browser play, reuse the same local address and port. Clearing site data removes guests and progress.
 
+## Decompiled game source
+
+Browse the [decompilation guide](original-game-decompiled/README.markdown), [native code](original-game-decompiled/decompiled/) and [authored programs](original-game-decompiled/authored-content/). The listings cover the Stucco engine, Smacker decoder and launch utilities. The scene and archive indexes trace activities including Tutter’s Cheese Maze.
+
+The C listings are reconstructed pseudocode. The port translates the original machine code from CD to WebAssembly. You can read the listings without a CD.
+
+The v1.0.0 downloads include `Bears-Sense-of-Adventure-1.0.0-original-game-decompiled.tar.gz`, a matching `.sha256` checksum and a per-file manifest. The manifest identifies the source commit added after the original release tag.
+
 ## Build from your own CD
 
 The source repository contains the browser player, Windows compatibility code, static recompiler, compact build indexes and desktop packaging tools. To build, supply an ISO or extracted directory from the English 1999 CD. Keep the CD’s original filenames and directory structure. For a compressed disc archive, extract the ISO first.

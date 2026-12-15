@@ -1,0 +1,222 @@
+{
+  "block": 607,
+  "path": "art\\ki\\nonlang\\kbadbt01.bin",
+  "directives": [
+    {
+      "id": 6018239,
+      "fps": 15,
+      "companion": 8018240,
+      "comment": "KBADBT01 Pie Maker Activity - Rolling Pin attached to cursor"
+    }
+  ],
+  "bytes": 115251,
+  "parsed": 115251,
+  "tail": 0,
+  "tailSha256": null,
+  "frames": [
+    {
+      "offset": 8,
+      "frame": 1,
+      "draw": [
+        {
+          "offset": 16,
+          "channel": 10,
+          "cast": 1,
+          "xywh": [
+            150,
+            388,
+            367,
+            87
+          ]
+        }
+      ]
+    },
+    {
+      "offset": 28,
+      "frame": 2,
+      "draw": [
+        {
+          "offset": 36,
+          "channel": 10,
+          "cast": 2,
+          "xywh": [
+            152,
+            390,
+            361,
+            69
+          ]
+        }
+      ]
+    },
+    {
+      "offset": 48,
+      "frame": 3,
+      "draw": [
+        {
+          "offset": 56,
+          "channel": 10,
+          "cast": 3,
+          "xywh": [
+            152,
+            390,
+            361,
+            69
+          ]
+        }
+      ]
+    },
+    {
+      "offset": 68,
+      "frame": 4,
+      "draw": [
+        {
+          "offset": 76,
+          "channel": 10,
+          "cast": 4,
+          "xywh": [
+            152,
+            390,
+            361,
+            69
+          ]
+        }
+      ]
+    },
+    {
+      "offset": 88,
+      "frame": 5,
+      "draw": [
+        {
+          "offset": 96,
+          "channel": 10,
+          "cast": 5,
+          "xywh": [
+            152,
+            390,
+            361,
+            69
+          ]
+        }
+      ]
+    },
+    {
+      "offset": 108,
+      "frame": 6,
+      "draw": [
+        {
+          "offset": 116,
+          "channel": 10,
+          "cast": 6,
+          "xywh": [
+            152,
+            390,
+            361,
+            69
+          ]
+        }
+      ]
+    }
+  ],
+  "paths": [
+    {
+      "offset": 132,
+      "label": "path_1",
+      "first": 1,
+      "last": 1
+    },
+    {
+      "offset": 150,
+      "label": "path_2",
+      "first": 2,
+      "last": 6
+    }
+  ],
+  "width": 367,
+  "height": 87,
+  "assets": [
+    {
+      "offset": 184,
+      "cast": 1,
+      "width": 367,
+      "height": 87,
+      "a": 0,
+      "pixelStart": 208,
+      "pixelCount": 30487,
+      "runStart": 30695,
+      "runBytes": 524,
+      "extra": 0,
+      "indexSha256": "c19bcd9f8766b92b5de4af659e09d297d58ab1a7ae2f3df671e60d57b04b89cd",
+      "coverageSha256": "9323994f551a8b58289b576b8df0a958e1e0626b0a2e48f969fe0facbb36edf7"
+    },
+    {
+      "offset": 31219,
+      "cast": 2,
+      "width": 361,
+      "height": 69,
+      "a": 0,
+      "pixelStart": 31243,
+      "pixelCount": 16280,
+      "runStart": 47523,
+      "runBytes": 500,
+      "extra": 0,
+      "indexSha256": "90db20357ca2b63de9ba60772a9cab7123f8ad917307ad118d5c9384ba646fc3",
+      "coverageSha256": "7bd19a21ab3e550e374456b6779e43b1224428b1f47e05044e57ce52fec7ee11"
+    },
+    {
+      "offset": 48023,
+      "cast": 3,
+      "width": 361,
+      "height": 69,
+      "a": 0,
+      "pixelStart": 48047,
+      "pixelCount": 16283,
+      "runStart": 64330,
+      "runBytes": 500,
+      "extra": 0,
+      "indexSha256": "48ae15ce0769cd403b5dc010073d28d5b4f86a3dde028f7f466ca04dcb60fa0f",
+      "coverageSha256": "598a5912a5c534bef1a8bd4df0d5aea8a9ffeb7fa56ebc5e075a525ab5b09064"
+    },
+    {
+      "offset": 64830,
+      "cast": 4,
+      "width": 361,
+      "height": 69,
+      "a": 0,
+      "pixelStart": 64854,
+      "pixelCount": 16283,
+      "runStart": 81137,
+      "runBytes": 500,
+      "extra": 0,
+      "indexSha256": "c0ec3968e9d882203029ead0e47f947c2b8c475720d0fbb5d757c148f3ef1dff",
+      "coverageSha256": "598a5912a5c534bef1a8bd4df0d5aea8a9ffeb7fa56ebc5e075a525ab5b09064"
+    },
+    {
+      "offset": 81637,
+      "cast": 5,
+      "width": 361,
+      "height": 69,
+      "a": 0,
+      "pixelStart": 81661,
+      "pixelCount": 16283,
+      "runStart": 97944,
+      "runBytes": 500,
+      "extra": 0,
+      "indexSha256": "e845b5a70b6e87bec4ec0df7624cfb721595395a2f7376bf21fdcf122e88803e",
+      "coverageSha256": "598a5912a5c534bef1a8bd4df0d5aea8a9ffeb7fa56ebc5e075a525ab5b09064"
+    },
+    {
+      "offset": 98444,
+      "cast": 6,
+      "width": 361,
+      "height": 69,
+      "a": 0,
+      "pixelStart": 98468,
+      "pixelCount": 16283,
+      "runStart": 114751,
+      "runBytes": 500,
+      "extra": 0,
+      "indexSha256": "b551af5a0409198451b5b800f73f23198b06d8935c9de8efb3e38073a4971ede",
+      "coverageSha256": "598a5912a5c534bef1a8bd4df0d5aea8a9ffeb7fa56ebc5e075a525ab5b09064"
+    }
+  ]
+}

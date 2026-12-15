@@ -1,0 +1,2710 @@
+{
+  "block": 74,
+  "version": 1,
+  "classes": [
+    [
+      "BasicObject",
+      0
+    ],
+    [
+      "ObjectNameEntry",
+      0
+    ],
+    [
+      "ScreenTransitEntry",
+      0
+    ],
+    [
+      "TransitHelper",
+      0
+    ],
+    [
+      "BasicScreen",
+      0
+    ],
+    [
+      "TransitDoor",
+      1
+    ],
+    [
+      "TransitSOB",
+      0
+    ],
+    [
+      "RsrcLabelEntry",
+      0
+    ],
+    [
+      "SpriteResourceEntry",
+      1
+    ],
+    [
+      "UberSprite",
+      3
+    ],
+    [
+      "SerialObject",
+      0
+    ],
+    [
+      "KeyedObject",
+      0
+    ],
+    [
+      "mString",
+      0
+    ],
+    [
+      "GOB",
+      0
+    ],
+    [
+      "SOB",
+      0
+    ],
+    [
+      "CSOB",
+      0
+    ],
+    [
+      "TiledSOB",
+      0
+    ],
+    [
+      "Button",
+      0
+    ],
+    [
+      "Draggable",
+      0
+    ],
+    [
+      "TimerEntry",
+      0
+    ],
+    [
+      "Timer",
+      0
+    ],
+    [
+      "Shield",
+      0
+    ],
+    [
+      "Fader",
+      0
+    ],
+    [
+      "mPoint",
+      0
+    ],
+    [
+      "mRect",
+      0
+    ],
+    [
+      "frameRect",
+      0
+    ],
+    [
+      "Handler",
+      0
+    ],
+    [
+      "Entry",
+      0
+    ],
+    [
+      "DDatabase",
+      0
+    ],
+    [
+      "DResourceSound",
+      0
+    ],
+    [
+      "mStream",
+      0
+    ],
+    [
+      "SARStream",
+      0
+    ],
+    [
+      "DResourceData",
+      0
+    ],
+    [
+      "DResource",
+      0
+    ],
+    [
+      "Event",
+      0
+    ],
+    [
+      "CollideEvent",
+      0
+    ],
+    [
+      "NetworkEvent",
+      0
+    ],
+    [
+      "InterruptEvent",
+      0
+    ],
+    [
+      "PointEvent",
+      0
+    ],
+    [
+      "ClickEvent",
+      0
+    ],
+    [
+      "CurseEvent",
+      0
+    ],
+    [
+      "KeyEvent",
+      0
+    ],
+    [
+      "RectEvent",
+      0
+    ],
+    [
+      "PaintEvent",
+      0
+    ],
+    [
+      "ScrollEvent",
+      0
+    ],
+    [
+      "UserEvent",
+      0
+    ],
+    [
+      "UserClick",
+      0
+    ],
+    [
+      "UserCurse",
+      0
+    ],
+    [
+      "UserStop",
+      0
+    ],
+    [
+      "UserSelect",
+      0
+    ],
+    [
+      "UserTimer",
+      0
+    ],
+    [
+      "UserFrameTag",
+      0
+    ],
+    [
+      "UserCursorChange",
+      0
+    ],
+    [
+      "Vertex",
+      0
+    ],
+    [
+      "DesignPolygon",
+      1
+    ],
+    [
+      "TextBox",
+      0
+    ],
+    [
+      "TextEntryBox",
+      0
+    ],
+    [
+      "SimpleDialog",
+      0
+    ],
+    [
+      "MultiDialog",
+      0
+    ],
+    [
+      "PopupMenu",
+      0
+    ],
+    [
+      "ListBox",
+      0
+    ],
+    [
+      "Curve",
+      0
+    ],
+    [
+      "DResourcePolygon",
+      0
+    ],
+    [
+      "DResourceSpriteMovie",
+      0
+    ],
+    [
+      "DResourceDirAnimation",
+      0
+    ],
+    [
+      "DResourceBitmap",
+      0
+    ],
+    [
+      "DResourceMovie",
+      0
+    ],
+    [
+      "Path",
+      0
+    ],
+    [
+      "CollisionType",
+      0
+    ],
+    [
+      "CollisionManager",
+      0
+    ],
+    [
+      "DResourceRedirect",
+      0
+    ],
+    [
+      "DResourceText",
+      0
+    ],
+    [
+      "DResourceAnimation",
+      0
+    ],
+    [
+      "DResourceNumber",
+      0
+    ],
+    [
+      "TransImage",
+      0
+    ]
+  ],
+  "root": {
+    "at": 1389,
+    "kind": "BasicScreen",
+    "version": 0,
+    "id": 2,
+    "base": [
+      0,
+      0,
+      0
+    ],
+    "rect": [
+      0,
+      0,
+      640,
+      480
+    ],
+    "children": [
+      {
+        "at": 1418,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 3,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          100,
+          100
+        ],
+        "children": [],
+        "resource": 6100,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "Bear",
+        "initial": "",
+        "entries": [
+          {
+            "at": 1479,
+            "image": 0,
+            "sound": 3100204,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "ToysAreUpsideDown",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "0043720b",
+                "00437130"
+              ]
+            ],
+            "assets": {
+              "sound": "vo:550:TH\\TCDEBE02.wav"
+            }
+          },
+          {
+            "at": 1534,
+            "image": 0,
+            "sound": 3100205,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "WrongToy",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "0043742d",
+                "00437340"
+              ]
+            ],
+            "assets": {
+              "sound": "vo:549:TH\\TCDBBE02.wav"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 1591,
+        "nativeRefs": [
+          [
+            "00408442",
+            "00408430"
+          ],
+          [
+            "00408756",
+            "00408720"
+          ],
+          [
+            "00409425",
+            "00409380"
+          ],
+          [
+            "0040c221",
+            "0040c210"
+          ],
+          [
+            "0040c593",
+            "0040c580"
+          ],
+          [
+            "0040d89d",
+            "0040d840"
+          ],
+          [
+            "0040e9db",
+            "0040e940"
+          ],
+          [
+            "0040fb77",
+            "0040fb50"
+          ],
+          [
+            "004104e7",
+            "004104b0"
+          ],
+          [
+            "004128f2",
+            "004128e0"
+          ],
+          [
+            "004144f5",
+            "004144e0"
+          ],
+          [
+            "00416c40",
+            "00416c30"
+          ],
+          [
+            "00417270",
+            "00417260"
+          ],
+          [
+            "004176b2",
+            "004176a0"
+          ],
+          [
+            "004183ba",
+            "00418390"
+          ],
+          [
+            "00418e80",
+            "00418e70"
+          ],
+          [
+            "00419910",
+            "00419900"
+          ],
+          [
+            "00419b96",
+            "00419b70"
+          ],
+          [
+            "0041a200",
+            "0041a1f0"
+          ],
+          [
+            "0041ace0",
+            "0041ac20"
+          ],
+          [
+            "0041e502",
+            "0041e4f0"
+          ],
+          [
+            "0041f195",
+            "0041f160"
+          ],
+          [
+            "0041fd82",
+            "0041fd70"
+          ],
+          [
+            "004208c2",
+            "004208b0"
+          ],
+          [
+            "00421ba0",
+            "00421b90"
+          ],
+          [
+            "00422550",
+            "00422510"
+          ],
+          [
+            "00423f25",
+            "00423f10"
+          ],
+          [
+            "00424a14",
+            "004249c0"
+          ],
+          [
+            "00426f60",
+            "00426f50"
+          ],
+          [
+            "004271a2",
+            "00427190"
+          ],
+          [
+            "004278a2",
+            "00427890"
+          ],
+          [
+            "0042869f",
+            "00428650"
+          ],
+          [
+            "0042929b",
+            "00429280"
+          ],
+          [
+            "0042b116",
+            "0042b0f0"
+          ],
+          [
+            "0042cd39",
+            "0042cd10"
+          ],
+          [
+            "004354e0",
+            "004354d0"
+          ],
+          [
+            "004359d2",
+            "004359c0"
+          ],
+          [
+            "004363b0",
+            "004363a0"
+          ],
+          [
+            "00436720",
+            "00436710"
+          ],
+          [
+            "00436fa0",
+            "00436f90"
+          ],
+          [
+            "00437902",
+            "004378f0"
+          ],
+          [
+            "00437e87",
+            "00437e60"
+          ],
+          [
+            "00438f70",
+            "00438f60"
+          ],
+          [
+            "0045d57a",
+            "0045d550"
+          ],
+          [
+            "0045d901",
+            "0045d550"
+          ],
+          [
+            "0045da3d",
+            "0045d550"
+          ],
+          [
+            "0045db1b",
+            "0045d550"
+          ],
+          [
+            "0045dbf9",
+            "0045d550"
+          ],
+          [
+            "0045ec20",
+            "0045ec10"
+          ],
+          [
+            "0045f2de",
+            "0045f270"
+          ]
+        ],
+        "asset": "info:20:uberDefault.pcx"
+      },
+      {
+        "at": 1591,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 4,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          100,
+          100
+        ],
+        "children": [],
+        "resource": 6100,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "Elephant",
+        "initial": "BobDown",
+        "entries": [
+          {
+            "at": 1663,
+            "image": 6010777,
+            "sound": 0,
+            "overImage": 7000097,
+            "overSound": 0,
+            "flags": [
+              0,
+              1,
+              0,
+              0
+            ],
+            "label": "BobDown",
+            "tags": [
+              [
+                -1,
+                "path_1"
+              ]
+            ],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "00437197",
+                "00437130"
+              ],
+              [
+                "004371b4",
+                "00437130"
+              ],
+              [
+                "004371cb",
+                "00437130"
+              ],
+              [
+                "004371f0",
+                "00437130"
+              ],
+              [
+                "00437487",
+                "00437340"
+              ]
+            ],
+            "assets": {
+              "image": "cd:1097:Art\\TH\\nonlang\\TCADED01.bin",
+              "overImage": "hd:199:Art\\ZZ\\nonlang\\ZORGXX01.pcx"
+            }
+          },
+          {
+            "at": 1722,
+            "image": 6010777,
+            "sound": 1000063,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              1,
+              0,
+              0
+            ],
+            "label": "BobUp",
+            "tags": [
+              [
+                -1,
+                "path_3"
+              ]
+            ],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "004373fb",
+                "00437340"
+              ],
+              [
+                "00437501",
+                "00437340"
+              ]
+            ],
+            "assets": {
+              "image": "cd:1097:Art\\TH\\nonlang\\TCADED01.bin",
+              "sound": "sfx:136:TH\\TCFXED01.wav"
+            }
+          },
+          {
+            "at": 1779,
+            "image": 6010777,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "TurnDown",
+            "tags": [
+              [
+                -1,
+                "path_4"
+              ]
+            ],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "00437464",
+                "00437340"
+              ]
+            ],
+            "assets": {
+              "image": "cd:1097:Art\\TH\\nonlang\\TCADED01.bin"
+            }
+          },
+          {
+            "at": 1839,
+            "image": 6010777,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "TurnUp",
+            "tags": [
+              [
+                -1,
+                "path_2"
+              ]
+            ],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "004373dd",
+                "00437340"
+              ],
+              [
+                "004374c7",
+                "00437340"
+              ]
+            ],
+            "assets": {
+              "image": "cd:1097:Art\\TH\\nonlang\\TCADED01.bin"
+            }
+          }
+        ],
+        "options": [
+          0,
+          0,
+          33,
+          27344,
+          0
+        ],
+        "end": 1908,
+        "nativeRefs": [
+          [
+            "00437032",
+            "00436f90"
+          ]
+        ],
+        "asset": "info:20:uberDefault.pcx"
+      },
+      {
+        "at": 1908,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 5,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          100,
+          100
+        ],
+        "children": [],
+        "resource": 6100,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "SFX",
+        "initial": "",
+        "entries": [
+          {
+            "at": 1968,
+            "image": 0,
+            "sound": 1000066,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Cat",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "004233b2",
+                "00423310"
+              ],
+              [
+                "004238b8",
+                "004236a0"
+              ],
+              [
+                "0042401c",
+                "00423f10"
+              ],
+              [
+                "004241e5",
+                "00423f10"
+              ],
+              [
+                "00435c26",
+                "004359c0"
+              ],
+              [
+                "0043707c",
+                "00436f90"
+              ],
+              [
+                "004370fa",
+                "00436f90"
+              ],
+              [
+                "0043710e",
+                "00436f90"
+              ],
+              [
+                "004c5694",
+                ""
+              ]
+            ],
+            "assets": {
+              "sound": "sfx:134:TH\\TCFXBA01.wav"
+            }
+          },
+          {
+            "at": 2009,
+            "image": 0,
+            "sound": 1000064,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Duck",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "004233cb",
+                "00423310"
+              ],
+              [
+                "0042387b",
+                "004236a0"
+              ],
+              [
+                "00424035",
+                "00423f10"
+              ],
+              [
+                "004241a1",
+                "00423f10"
+              ],
+              [
+                "0042653e",
+                "00426110"
+              ],
+              [
+                "00435bfe",
+                "004359c0"
+              ],
+              [
+                "00436737",
+                "00436710"
+              ],
+              [
+                "0043704b",
+                "00436f90"
+              ],
+              [
+                "00437094",
+                "00436f90"
+              ],
+              [
+                "004370a8",
+                "00436f90"
+              ],
+              [
+                "004c568c",
+                ""
+              ]
+            ],
+            "assets": {
+              "sound": "sfx:129:TH\\TCFXAY01.wav"
+            }
+          },
+          {
+            "at": 2051,
+            "image": 0,
+            "sound": 1000065,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Frog",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "004233fc",
+                "00423310"
+              ],
+              [
+                "00423899",
+                "004236a0"
+              ],
+              [
+                "0042404d",
+                "00423f10"
+              ],
+              [
+                "004241c3",
+                "00423f10"
+              ],
+              [
+                "00435c12",
+                "004359c0"
+              ],
+              [
+                "00437064",
+                "00436f90"
+              ],
+              [
+                "004370c7",
+                "00436f90"
+              ],
+              [
+                "004370dd",
+                "00436f90"
+              ],
+              [
+                "004c5690",
+                ""
+              ]
+            ],
+            "assets": {
+              "sound": "sfx:133:TH\\TCFXAZ01.wav"
+            }
+          },
+          {
+            "at": 2093,
+            "image": 0,
+            "sound": 1000175,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Splash",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "004373c8",
+                "00437340"
+              ],
+              [
+                "00437449",
+                "00437340"
+              ],
+              [
+                "004374ac",
+                "00437340"
+              ]
+            ],
+            "assets": {
+              "sound": "sfx:132:TH\\TCFXLI01.wav"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 2148,
+        "nativeRefs": [
+          [
+            "00408803",
+            "00408720"
+          ],
+          [
+            "004094d0",
+            "00409380"
+          ],
+          [
+            "0040c8b4",
+            "0040c580"
+          ],
+          [
+            "0040ea6f",
+            "0040e940"
+          ],
+          [
+            "0040ea87",
+            "0040e940"
+          ],
+          [
+            "0040fbda",
+            "0040fb50"
+          ],
+          [
+            "0041060d",
+            "004104b0"
+          ],
+          [
+            "00412c47",
+            "004128e0"
+          ],
+          [
+            "0041454f",
+            "004144e0"
+          ],
+          [
+            "0041841b",
+            "00418390"
+          ],
+          [
+            "00419bba",
+            "00419b70"
+          ],
+          [
+            "0041acf2",
+            "0041ac20"
+          ],
+          [
+            "0041f17e",
+            "0041f160"
+          ],
+          [
+            "0041fdfe",
+            "0041fd70"
+          ],
+          [
+            "00421c1a",
+            "00421b90"
+          ],
+          [
+            "0042265f",
+            "00422510"
+          ],
+          [
+            "00424a02",
+            "004249c0"
+          ],
+          [
+            "00427934",
+            "00427890"
+          ],
+          [
+            "004286cf",
+            "00428650"
+          ],
+          [
+            "0042b205",
+            "0042b0f0"
+          ],
+          [
+            "0042d1cf",
+            "0042cd10"
+          ],
+          [
+            "0042e2e8",
+            "0042e2e0"
+          ],
+          [
+            "004367e4",
+            "00436710"
+          ],
+          [
+            "00436fd0",
+            "00436f90"
+          ],
+          [
+            "00438536",
+            "00438510"
+          ],
+          [
+            "0043923a",
+            "00439200"
+          ],
+          [
+            "0045d593",
+            "0045d550"
+          ],
+          [
+            "0045f278",
+            "0045f270"
+          ],
+          [
+            "0045fef8",
+            "0045fe10"
+          ]
+        ],
+        "asset": "info:20:uberDefault.pcx"
+      },
+      {
+        "at": 2148,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 6,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          100,
+          100
+        ],
+        "children": [],
+        "resource": 6100,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "SFX2",
+        "initial": "",
+        "entries": [
+          {
+            "at": 2209,
+            "image": 0,
+            "sound": 1000170,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Right",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "00408f08",
+                "00408dd0"
+              ],
+              [
+                "0040d94d",
+                "0040d840"
+              ],
+              [
+                "0040eeec",
+                "0040ee90"
+              ],
+              [
+                "004188db",
+                "00418790"
+              ],
+              [
+                "0041f949",
+                "0041f4c0"
+              ],
+              [
+                "00420325",
+                "00420260"
+              ],
+              [
+                "00422efc",
+                "00422ca0"
+              ],
+              [
+                "00427ed3",
+                "00427eb0"
+              ],
+              [
+                "00436c4a",
+                "00436ae0"
+              ],
+              [
+                "004374e3",
+                "00437340"
+              ]
+            ],
+            "assets": {
+              "sound": "sfx:140:ZZ\\ZOFXLG03.wav"
+            }
+          },
+          {
+            "at": 2252,
+            "image": 0,
+            "sound": 1000169,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Wrong",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "00408e24",
+                "00408dd0"
+              ],
+              [
+                "00408e57",
+                "00408dd0"
+              ],
+              [
+                "00408e8a",
+                "00408dd0"
+              ],
+              [
+                "0040d9a7",
+                "0040d840"
+              ],
+              [
+                "0040f746",
+                "0040efd0"
+              ],
+              [
+                "00418984",
+                "00418790"
+              ],
+              [
+                "004189e7",
+                "00418790"
+              ],
+              [
+                "0041f700",
+                "0041f4c0"
+              ],
+              [
+                "0041f7c3",
+                "0041f4c0"
+              ],
+              [
+                "0041f886",
+                "0041f4c0"
+              ],
+              [
+                "00422dc8",
+                "00422ca0"
+              ],
+              [
+                "0042d572",
+                "0042d490"
+              ],
+              [
+                "0042d939",
+                "0042d490"
+              ],
+              [
+                "0042df93",
+                "0042d490"
+              ],
+              [
+                "00436b6f",
+                "00436ae0"
+              ],
+              [
+                "00437412",
+                "00437340"
+              ]
+            ],
+            "assets": {
+              "sound": "sfx:139:ZZ\\ZOFXLG02.wav"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 2306,
+        "nativeRefs": [
+          [
+            "00415013",
+            "00415010"
+          ],
+          [
+            "00418434",
+            "00418390"
+          ],
+          [
+            "00430523",
+            "00430520"
+          ],
+          [
+            "004367fc",
+            "00436710"
+          ],
+          [
+            "00436fe8",
+            "00436f90"
+          ],
+          [
+            "0043a4f6",
+            "0043a0e0"
+          ]
+        ],
+        "asset": "info:20:uberDefault.pcx"
+      },
+      {
+        "at": 2306,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 7,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          100,
+          100
+        ],
+        "children": [],
+        "resource": 6100,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "Duck",
+        "initial": "BobDown",
+        "entries": [
+          {
+            "at": 2374,
+            "image": 6010063,
+            "sound": 0,
+            "overImage": 7000097,
+            "overSound": 0,
+            "flags": [
+              0,
+              1,
+              0,
+              0
+            ],
+            "label": "BobDown",
+            "tags": [
+              [
+                -1,
+                "path_1"
+              ]
+            ],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "00437197",
+                "00437130"
+              ],
+              [
+                "004371b4",
+                "00437130"
+              ],
+              [
+                "004371cb",
+                "00437130"
+              ],
+              [
+                "004371f0",
+                "00437130"
+              ],
+              [
+                "00437487",
+                "00437340"
+              ]
+            ],
+            "assets": {
+              "image": "cd:1120:Art\\TH\\nonlang\\TCADAY01.bin",
+              "overImage": "hd:199:Art\\ZZ\\nonlang\\ZORGXX01.pcx"
+            }
+          },
+          {
+            "at": 2433,
+            "image": 6010063,
+            "sound": 1000064,
+            "overImage": 7000097,
+            "overSound": 0,
+            "flags": [
+              0,
+              1,
+              0,
+              0
+            ],
+            "label": "BobUp",
+            "tags": [
+              [
+                -1,
+                "path_3"
+              ]
+            ],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "004373fb",
+                "00437340"
+              ],
+              [
+                "00437501",
+                "00437340"
+              ]
+            ],
+            "assets": {
+              "image": "cd:1120:Art\\TH\\nonlang\\TCADAY01.bin",
+              "sound": "sfx:129:TH\\TCFXAY01.wav",
+              "overImage": "hd:199:Art\\ZZ\\nonlang\\ZORGXX01.pcx"
+            }
+          },
+          {
+            "at": 2490,
+            "image": 6010063,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "TurnDown",
+            "tags": [
+              [
+                -1,
+                "path_4"
+              ]
+            ],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "00437464",
+                "00437340"
+              ]
+            ],
+            "assets": {
+              "image": "cd:1120:Art\\TH\\nonlang\\TCADAY01.bin"
+            }
+          },
+          {
+            "at": 2550,
+            "image": 6010063,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "TurnUp",
+            "tags": [
+              [
+                -1,
+                "path_2"
+              ]
+            ],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "004373dd",
+                "00437340"
+              ],
+              [
+                "004374c7",
+                "00437340"
+              ]
+            ],
+            "assets": {
+              "image": "cd:1120:Art\\TH\\nonlang\\TCADAY01.bin"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          33,
+          27344,
+          0
+        ],
+        "end": 2619,
+        "nativeRefs": [
+          [
+            "004233cb",
+            "00423310"
+          ],
+          [
+            "0042387b",
+            "004236a0"
+          ],
+          [
+            "00424035",
+            "00423f10"
+          ],
+          [
+            "004241a1",
+            "00423f10"
+          ],
+          [
+            "0042653e",
+            "00426110"
+          ],
+          [
+            "00435bfe",
+            "004359c0"
+          ],
+          [
+            "00436737",
+            "00436710"
+          ],
+          [
+            "0043704b",
+            "00436f90"
+          ],
+          [
+            "00437094",
+            "00436f90"
+          ],
+          [
+            "004370a8",
+            "00436f90"
+          ],
+          [
+            "004c568c",
+            ""
+          ]
+        ],
+        "asset": "info:20:uberDefault.pcx"
+      },
+      {
+        "at": 2619,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 8,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          100,
+          100
+        ],
+        "children": [],
+        "resource": 6100,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "Cat",
+        "initial": "BobDown",
+        "entries": [
+          {
+            "at": 2686,
+            "image": 6010267,
+            "sound": 0,
+            "overImage": 7000097,
+            "overSound": 0,
+            "flags": [
+              0,
+              1,
+              0,
+              0
+            ],
+            "label": "BobDown",
+            "tags": [
+              [
+                -1,
+                "path_1"
+              ]
+            ],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "00437197",
+                "00437130"
+              ],
+              [
+                "004371b4",
+                "00437130"
+              ],
+              [
+                "004371cb",
+                "00437130"
+              ],
+              [
+                "004371f0",
+                "00437130"
+              ],
+              [
+                "00437487",
+                "00437340"
+              ]
+            ],
+            "assets": {
+              "image": "cd:1118:Art\\TH\\nonlang\\TCADBA01.bin",
+              "overImage": "hd:199:Art\\ZZ\\nonlang\\ZORGXX01.pcx"
+            }
+          },
+          {
+            "at": 2745,
+            "image": 6010267,
+            "sound": 1000066,
+            "overImage": 7000097,
+            "overSound": 0,
+            "flags": [
+              0,
+              1,
+              0,
+              0
+            ],
+            "label": "BobUp",
+            "tags": [
+              [
+                -1,
+                "path_3"
+              ]
+            ],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "004373fb",
+                "00437340"
+              ],
+              [
+                "00437501",
+                "00437340"
+              ]
+            ],
+            "assets": {
+              "image": "cd:1118:Art\\TH\\nonlang\\TCADBA01.bin",
+              "sound": "sfx:134:TH\\TCFXBA01.wav",
+              "overImage": "hd:199:Art\\ZZ\\nonlang\\ZORGXX01.pcx"
+            }
+          },
+          {
+            "at": 2802,
+            "image": 6010267,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "TurnDown",
+            "tags": [
+              [
+                -1,
+                "path_4"
+              ]
+            ],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "00437464",
+                "00437340"
+              ]
+            ],
+            "assets": {
+              "image": "cd:1118:Art\\TH\\nonlang\\TCADBA01.bin"
+            }
+          },
+          {
+            "at": 2862,
+            "image": 6010267,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "TurnUp",
+            "tags": [
+              [
+                -1,
+                "path_2"
+              ]
+            ],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "004373dd",
+                "00437340"
+              ],
+              [
+                "004374c7",
+                "00437340"
+              ]
+            ],
+            "assets": {
+              "image": "cd:1118:Art\\TH\\nonlang\\TCADBA01.bin"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          33,
+          27344,
+          0
+        ],
+        "end": 2931,
+        "nativeRefs": [
+          [
+            "004233b2",
+            "00423310"
+          ],
+          [
+            "004238b8",
+            "004236a0"
+          ],
+          [
+            "0042401c",
+            "00423f10"
+          ],
+          [
+            "004241e5",
+            "00423f10"
+          ],
+          [
+            "00435c26",
+            "004359c0"
+          ],
+          [
+            "0043707c",
+            "00436f90"
+          ],
+          [
+            "004370fa",
+            "00436f90"
+          ],
+          [
+            "0043710e",
+            "00436f90"
+          ],
+          [
+            "004c5694",
+            ""
+          ]
+        ],
+        "asset": "info:20:uberDefault.pcx"
+      },
+      {
+        "at": 2931,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 9,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          100,
+          100
+        ],
+        "children": [],
+        "resource": 6100,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "Frog",
+        "initial": "BobDown",
+        "entries": [
+          {
+            "at": 2999,
+            "image": 6010165,
+            "sound": 0,
+            "overImage": 7000097,
+            "overSound": 0,
+            "flags": [
+              0,
+              1,
+              0,
+              0
+            ],
+            "label": "BobDown",
+            "tags": [
+              [
+                -1,
+                "path_1"
+              ]
+            ],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "00437197",
+                "00437130"
+              ],
+              [
+                "004371b4",
+                "00437130"
+              ],
+              [
+                "004371cb",
+                "00437130"
+              ],
+              [
+                "004371f0",
+                "00437130"
+              ],
+              [
+                "00437487",
+                "00437340"
+              ]
+            ],
+            "assets": {
+              "image": "cd:1119:Art\\TH\\nonlang\\TCADAZ01.bin",
+              "overImage": "hd:199:Art\\ZZ\\nonlang\\ZORGXX01.pcx"
+            }
+          },
+          {
+            "at": 3058,
+            "image": 6010165,
+            "sound": 1000065,
+            "overImage": 7000097,
+            "overSound": 0,
+            "flags": [
+              0,
+              1,
+              0,
+              0
+            ],
+            "label": "BobUp",
+            "tags": [
+              [
+                -1,
+                "path_3"
+              ]
+            ],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "004373fb",
+                "00437340"
+              ],
+              [
+                "00437501",
+                "00437340"
+              ]
+            ],
+            "assets": {
+              "image": "cd:1119:Art\\TH\\nonlang\\TCADAZ01.bin",
+              "sound": "sfx:133:TH\\TCFXAZ01.wav",
+              "overImage": "hd:199:Art\\ZZ\\nonlang\\ZORGXX01.pcx"
+            }
+          },
+          {
+            "at": 3115,
+            "image": 6010165,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "TurnDown",
+            "tags": [
+              [
+                -1,
+                "path_4"
+              ]
+            ],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "00437464",
+                "00437340"
+              ]
+            ],
+            "assets": {
+              "image": "cd:1119:Art\\TH\\nonlang\\TCADAZ01.bin"
+            }
+          },
+          {
+            "at": 3175,
+            "image": 6010165,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "TurnUp",
+            "tags": [
+              [
+                -1,
+                "path_2"
+              ]
+            ],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "004373dd",
+                "00437340"
+              ],
+              [
+                "004374c7",
+                "00437340"
+              ]
+            ],
+            "assets": {
+              "image": "cd:1119:Art\\TH\\nonlang\\TCADAZ01.bin"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          33,
+          27344,
+          0
+        ],
+        "end": 3244,
+        "nativeRefs": [
+          [
+            "004233fc",
+            "00423310"
+          ],
+          [
+            "00423899",
+            "004236a0"
+          ],
+          [
+            "0042404d",
+            "00423f10"
+          ],
+          [
+            "004241c3",
+            "00423f10"
+          ],
+          [
+            "00435c12",
+            "004359c0"
+          ],
+          [
+            "00437064",
+            "00436f90"
+          ],
+          [
+            "004370c7",
+            "00436f90"
+          ],
+          [
+            "004370dd",
+            "00436f90"
+          ],
+          [
+            "004c5690",
+            ""
+          ]
+        ],
+        "asset": "info:20:uberDefault.pcx"
+      },
+      {
+        "at": 3244,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 10,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          100,
+          100
+        ],
+        "children": [],
+        "resource": 6100,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "Pig",
+        "initial": "BobDown",
+        "entries": [
+          {
+            "at": 3311,
+            "image": 6010369,
+            "sound": 0,
+            "overImage": 7000097,
+            "overSound": 0,
+            "flags": [
+              0,
+              1,
+              0,
+              0
+            ],
+            "label": "BobDown",
+            "tags": [
+              [
+                -1,
+                "path_1"
+              ]
+            ],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "00437197",
+                "00437130"
+              ],
+              [
+                "004371b4",
+                "00437130"
+              ],
+              [
+                "004371cb",
+                "00437130"
+              ],
+              [
+                "004371f0",
+                "00437130"
+              ],
+              [
+                "00437487",
+                "00437340"
+              ]
+            ],
+            "assets": {
+              "image": "cd:1117:Art\\TH\\nonlang\\TCADDY01.bin",
+              "overImage": "hd:199:Art\\ZZ\\nonlang\\ZORGXX01.pcx"
+            }
+          },
+          {
+            "at": 3370,
+            "image": 6010369,
+            "sound": 1000059,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              1,
+              0,
+              0
+            ],
+            "label": "BobUp",
+            "tags": [
+              [
+                -1,
+                "path_3"
+              ]
+            ],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "004373fb",
+                "00437340"
+              ],
+              [
+                "00437501",
+                "00437340"
+              ]
+            ],
+            "assets": {
+              "image": "cd:1117:Art\\TH\\nonlang\\TCADDY01.bin",
+              "sound": "sfx:128:TH\\TCFXDY01.wav"
+            }
+          },
+          {
+            "at": 3427,
+            "image": 6010369,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "TurnDown",
+            "tags": [
+              [
+                -1,
+                "path_4"
+              ]
+            ],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "00437464",
+                "00437340"
+              ]
+            ],
+            "assets": {
+              "image": "cd:1117:Art\\TH\\nonlang\\TCADDY01.bin"
+            }
+          },
+          {
+            "at": 3487,
+            "image": 6010369,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "TurnUp",
+            "tags": [
+              [
+                -1,
+                "path_2"
+              ]
+            ],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "004373dd",
+                "00437340"
+              ],
+              [
+                "004374c7",
+                "00437340"
+              ]
+            ],
+            "assets": {
+              "image": "cd:1117:Art\\TH\\nonlang\\TCADDY01.bin"
+            }
+          }
+        ],
+        "options": [
+          0,
+          0,
+          33,
+          27344,
+          0
+        ],
+        "end": 3556,
+        "nativeRefs": [
+          [
+            "00426534",
+            "00426110"
+          ],
+          [
+            "00437001",
+            "00436f90"
+          ]
+        ],
+        "asset": "info:20:uberDefault.pcx"
+      },
+      {
+        "at": 3556,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 11,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          100,
+          100
+        ],
+        "children": [],
+        "resource": 6100,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "Sheep",
+        "initial": "BobDown",
+        "entries": [
+          {
+            "at": 3625,
+            "image": 6010675,
+            "sound": 0,
+            "overImage": 7000097,
+            "overSound": 0,
+            "flags": [
+              0,
+              1,
+              0,
+              0
+            ],
+            "label": "BobDown",
+            "tags": [
+              [
+                -1,
+                "path_1"
+              ]
+            ],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "00437197",
+                "00437130"
+              ],
+              [
+                "004371b4",
+                "00437130"
+              ],
+              [
+                "004371cb",
+                "00437130"
+              ],
+              [
+                "004371f0",
+                "00437130"
+              ],
+              [
+                "00437487",
+                "00437340"
+              ]
+            ],
+            "assets": {
+              "image": "cd:1116:Art\\TH\\nonlang\\TCADEC02.bin",
+              "overImage": "hd:199:Art\\ZZ\\nonlang\\ZORGXX01.pcx"
+            }
+          },
+          {
+            "at": 3684,
+            "image": 6010675,
+            "sound": 1000062,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              1,
+              0,
+              0
+            ],
+            "label": "BobUp",
+            "tags": [
+              [
+                -1,
+                "path_3"
+              ]
+            ],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "004373fb",
+                "00437340"
+              ],
+              [
+                "00437501",
+                "00437340"
+              ]
+            ],
+            "assets": {
+              "image": "cd:1116:Art\\TH\\nonlang\\TCADEC02.bin",
+              "sound": "sfx:130:TH\\TCFXEC01.wav"
+            }
+          },
+          {
+            "at": 3741,
+            "image": 6010675,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "TurnDown",
+            "tags": [
+              [
+                -1,
+                "path_4"
+              ]
+            ],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "00437464",
+                "00437340"
+              ]
+            ],
+            "assets": {
+              "image": "cd:1116:Art\\TH\\nonlang\\TCADEC02.bin"
+            }
+          },
+          {
+            "at": 3801,
+            "image": 6010675,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "TurnUp",
+            "tags": [
+              [
+                -1,
+                "path_2"
+              ]
+            ],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "004373dd",
+                "00437340"
+              ],
+              [
+                "004374c7",
+                "00437340"
+              ]
+            ],
+            "assets": {
+              "image": "cd:1116:Art\\TH\\nonlang\\TCADEC02.bin"
+            }
+          }
+        ],
+        "options": [
+          0,
+          0,
+          33,
+          27344,
+          0
+        ],
+        "end": 3870,
+        "nativeRefs": [
+          [
+            "0043701a",
+            "00436f90"
+          ]
+        ],
+        "asset": "info:20:uberDefault.pcx"
+      },
+      {
+        "at": 3870,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 12,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          100,
+          100
+        ],
+        "children": [],
+        "resource": 6100,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "Treelo",
+        "initial": "",
+        "entries": [
+          {
+            "at": 3933,
+            "image": 5000112,
+            "sound": 1000171,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Thanks",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "00409133",
+                "00408dd0"
+              ],
+              [
+                "00410059",
+                "0040fdf0"
+              ],
+              [
+                "00418b9c",
+                "00418790"
+              ],
+              [
+                "00419fb6",
+                "00419d50"
+              ],
+              [
+                "0041fa22",
+                "0041f4c0"
+              ],
+              [
+                "00422ff8",
+                "00422ca0"
+              ],
+              [
+                "00423026",
+                "00422ca0"
+              ],
+              [
+                "00428cb7",
+                "00428960"
+              ],
+              [
+                "00436d08",
+                "00436ae0"
+              ],
+              [
+                "00437612",
+                "00437340"
+              ]
+            ],
+            "assets": {
+              "image": "cd:198:movies\\TH\\eng\\TCTBTR01.smk",
+              "sound": "sfx:141:ZZ\\ZOFXLG04.wav"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 3988,
+        "nativeRefs": [
+          [
+            "0041293a",
+            "004128e0"
+          ],
+          [
+            "00413da0",
+            "00413d90"
+          ],
+          [
+            "0042090a",
+            "004208b0"
+          ],
+          [
+            "00421c01",
+            "00421b90"
+          ],
+          [
+            "00422537",
+            "00422510"
+          ],
+          [
+            "00423381",
+            "00423310"
+          ],
+          [
+            "00428731",
+            "00428650"
+          ],
+          [
+            "00435b13",
+            "004359c0"
+          ],
+          [
+            "00436fb7",
+            "00436f90"
+          ]
+        ],
+        "asset": "info:20:uberDefault.pcx"
+      }
+    ],
+    "background": 4000058,
+    "screenFields": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "names": [
+      [
+        "BackArrow",
+        13
+      ],
+      [
+        "Bear",
+        3
+      ],
+      [
+        "Cat",
+        8
+      ],
+      [
+        "Duck",
+        7
+      ],
+      [
+        "Elephant",
+        4
+      ],
+      [
+        "Frog",
+        9
+      ],
+      [
+        "Pig",
+        10
+      ],
+      [
+        "SFX",
+        5
+      ],
+      [
+        "SFX2",
+        6
+      ],
+      [
+        "Sheep",
+        11
+      ],
+      [
+        "Treelo",
+        12
+      ]
+    ],
+    "end": 4151,
+    "nativeRefs": [
+      [
+        "00437830",
+        "00437830"
+      ]
+    ],
+    "asset": "hd:182:Art\\TH\\nonlang\\TCBCXX01.pcx"
+  },
+  "remainingBytes": 0
+}

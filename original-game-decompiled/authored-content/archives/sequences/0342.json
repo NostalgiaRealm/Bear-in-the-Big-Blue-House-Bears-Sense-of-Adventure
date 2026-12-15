@@ -1,0 +1,172 @@
+{
+  "block": 342,
+  "path": "art\\be\\nonlang\\bcadbh01.bin",
+  "directives": [
+    {
+      "id": 6011185,
+      "fps": 15,
+      "companion": 8011186,
+      "comment": "bcadbh01 Sound Mission, Trumpet Valve Animation"
+    }
+  ],
+  "bytes": 219576,
+  "parsed": 219576,
+  "tail": 0,
+  "tailSha256": null,
+  "frames": [
+    {
+      "offset": 8,
+      "frame": 1,
+      "draw": [
+        {
+          "offset": 16,
+          "channel": 5,
+          "cast": 4,
+          "xywh": [
+            429,
+            106,
+            211,
+            255
+          ]
+        }
+      ]
+    },
+    {
+      "offset": 28,
+      "frame": 2,
+      "draw": [
+        {
+          "offset": 36,
+          "channel": 5,
+          "cast": 2,
+          "xywh": [
+            429,
+            106,
+            211,
+            255
+          ]
+        }
+      ]
+    },
+    {
+      "offset": 48,
+      "frame": 3,
+      "draw": [
+        {
+          "offset": 56,
+          "channel": 5,
+          "cast": 3,
+          "xywh": [
+            429,
+            106,
+            211,
+            255
+          ]
+        }
+      ]
+    },
+    {
+      "offset": 68,
+      "frame": 4,
+      "draw": [
+        {
+          "offset": 76,
+          "channel": 5,
+          "cast": 1,
+          "xywh": [
+            429,
+            106,
+            211,
+            255
+          ]
+        }
+      ]
+    }
+  ],
+  "paths": [
+    {
+      "offset": 92,
+      "label": "path_1",
+      "first": 1,
+      "last": 1
+    },
+    {
+      "offset": 110,
+      "label": "path_2",
+      "first": 2,
+      "last": 2
+    },
+    {
+      "offset": 128,
+      "label": "path_3",
+      "first": 3,
+      "last": 3
+    },
+    {
+      "offset": 146,
+      "label": "path_4",
+      "first": 4,
+      "last": 4
+    }
+  ],
+  "width": 211,
+  "height": 255,
+  "assets": [
+    {
+      "offset": 180,
+      "cast": 1,
+      "width": 211,
+      "height": 255,
+      "a": 0,
+      "pixelStart": 204,
+      "pixelCount": 53805,
+      "runStart": 54009,
+      "runBytes": 1020,
+      "extra": 0,
+      "indexSha256": "2cc62969a022ec1b57e204fb290853ea1a03892a9dcfae8958e6a3b222e26311",
+      "coverageSha256": "a5f964e4fe110c05b2548250c45c0a42efc3e307ab6a29e7c67070e4cb21e31c"
+    },
+    {
+      "offset": 55029,
+      "cast": 2,
+      "width": 211,
+      "height": 255,
+      "a": 0,
+      "pixelStart": 55053,
+      "pixelCount": 53805,
+      "runStart": 108858,
+      "runBytes": 1020,
+      "extra": 0,
+      "indexSha256": "53927167007b717dca01f9f3636b85e0d93cfe54049128cdd7d4a86e7c7c99c2",
+      "coverageSha256": "a5f964e4fe110c05b2548250c45c0a42efc3e307ab6a29e7c67070e4cb21e31c"
+    },
+    {
+      "offset": 109878,
+      "cast": 3,
+      "width": 211,
+      "height": 255,
+      "a": 0,
+      "pixelStart": 109902,
+      "pixelCount": 53805,
+      "runStart": 163707,
+      "runBytes": 1020,
+      "extra": 0,
+      "indexSha256": "1e55732af2512c98ccb0e4da2855be4b20af8be9c563a0269121956f28d2937c",
+      "coverageSha256": "a5f964e4fe110c05b2548250c45c0a42efc3e307ab6a29e7c67070e4cb21e31c"
+    },
+    {
+      "offset": 164727,
+      "cast": 4,
+      "width": 211,
+      "height": 255,
+      "a": 0,
+      "pixelStart": 164751,
+      "pixelCount": 53805,
+      "runStart": 218556,
+      "runBytes": 1020,
+      "extra": 0,
+      "indexSha256": "52efa7e73d85263901d4745ab1afbf543ffd0d275a3dae58db9bf2853facf899",
+      "coverageSha256": "a5f964e4fe110c05b2548250c45c0a42efc3e307ab6a29e7c67070e4cb21e31c"
+    }
+  ]
+}

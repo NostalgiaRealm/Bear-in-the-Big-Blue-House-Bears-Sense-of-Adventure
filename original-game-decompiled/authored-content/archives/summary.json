@@ -1,0 +1,57 @@
+{
+  "archives": 5,
+  "blocks": 2463,
+  "retailMatches": 2463,
+  "packedBytes": 647854624,
+  "extractedBytes": 838670824,
+  "types": {
+    "smk": 283,
+    "pcx": 1006,
+    "bin": 281,
+    "(listfile)": 5,
+    "wav": 800,
+    "txt": 10,
+    "map": 78
+  },
+  "includes": 7,
+  "declarations": 2536,
+  "distinctIDs": 2535,
+  "declaredTypes": {
+    "n": 1,
+    "a": 103,
+    "b": 878,
+    "d": 79,
+    "c": 349,
+    "v": 287,
+    "r": 4,
+    "s": 835
+  },
+  "missing": {
+    "b": 1,
+    "d": 1,
+    "c": 78,
+    "v": 4,
+    "s": 49
+  },
+  "unreferencedByDirectives": 70,
+  "sequences": 281,
+  "director": {
+    "bytes": 64726140,
+    "parsed": 62918395,
+    "tail": 1807745,
+    "frameCount": 8591,
+    "pathCount": 719,
+    "drawCount": 11355,
+    "castCount": 3467
+  },
+  "movies": 283,
+  "frames": 41272,
+  "pcmBytes": 127170760,
+  "silent": 8,
+  "audioWav": {
+    "22050Hz/16-bit/1ch": 791,
+    "22050Hz/8-bit/1ch": 1,
+    "44100Hz/16-bit/1ch": 4,
+    "11025Hz/8-bit/1ch": 4
+  }
+}

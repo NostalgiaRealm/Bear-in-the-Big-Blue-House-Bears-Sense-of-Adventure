@@ -1,0 +1,102 @@
+{
+  "block": 800,
+  "path": "art\\lr\\nonlang\\ljabcz01.bin",
+  "directives": [
+    {
+      "id": 6013585,
+      "fps": 8,
+      "companion": 8013586,
+      "comment": "ljabcz01 Touching Stories - Animation of Fan, Selection Item"
+    }
+  ],
+  "bytes": 51785,
+  "parsed": 34110,
+  "tail": 17675,
+  "tailSha256": "1e2c13c8b4840666eb489ad67846e3c78e1f8f7becf6aa6258b1b4c760b0d209",
+  "frames": [
+    {
+      "offset": 8,
+      "frame": 1,
+      "draw": [
+        {
+          "offset": 16,
+          "channel": 3,
+          "cast": 1,
+          "xywh": [
+            30,
+            16,
+            138,
+            188
+          ]
+        }
+      ]
+    },
+    {
+      "offset": 27,
+      "frame": 2,
+      "draw": [
+        {
+          "offset": 35,
+          "channel": 3,
+          "cast": 2,
+          "xywh": [
+            32,
+            16,
+            136,
+            188
+          ]
+        }
+      ]
+    },
+    {
+      "offset": 46,
+      "frame": 3,
+      "draw": [
+        {
+          "offset": 54,
+          "channel": 3,
+          "cast": 2,
+          "xywh": [
+            31,
+            15,
+            138,
+            189
+          ]
+        }
+      ]
+    }
+  ],
+  "paths": [],
+  "width": 138,
+  "height": 189,
+  "assets": [
+    {
+      "offset": 85,
+      "cast": 1,
+      "width": 138,
+      "height": 188,
+      "a": 0,
+      "pixelStart": 109,
+      "pixelCount": 15487,
+      "runStart": 15596,
+      "runBytes": 1642,
+      "extra": 0,
+      "indexSha256": "490f371626f19e9a1c6cdb851a204c56743fbee8c5e6c4d86bd14b118954fb8d",
+      "coverageSha256": "51c65f303fb1442006aa67f2c6d422a0fa6652d1ed065ee912a6f24513d79018"
+    },
+    {
+      "offset": 17238,
+      "cast": 2,
+      "width": 136,
+      "height": 188,
+      "a": 0,
+      "pixelStart": 17262,
+      "pixelCount": 15242,
+      "runStart": 32504,
+      "runBytes": 1606,
+      "extra": 0,
+      "indexSha256": "932cc56e45e8627d1289dd9c256379bb07b77b90c18456942f1151482d92020b",
+      "coverageSha256": "0f7307c9bb434ed5780849f56b308bc5e3e340da4a9a27d01bccb5801720254c"
+    }
+  ]
+}

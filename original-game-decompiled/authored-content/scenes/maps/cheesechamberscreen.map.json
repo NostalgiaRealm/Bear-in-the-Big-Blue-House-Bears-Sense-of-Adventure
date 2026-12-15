@@ -1,0 +1,1658 @@
+{
+  "block": 37,
+  "version": 1,
+  "classes": [
+    [
+      "BasicObject",
+      0
+    ],
+    [
+      "ObjectNameEntry",
+      0
+    ],
+    [
+      "ScreenTransitEntry",
+      0
+    ],
+    [
+      "TransitHelper",
+      0
+    ],
+    [
+      "BasicScreen",
+      0
+    ],
+    [
+      "TransitDoor",
+      1
+    ],
+    [
+      "TransitSOB",
+      0
+    ],
+    [
+      "RsrcLabelEntry",
+      0
+    ],
+    [
+      "SpriteResourceEntry",
+      1
+    ],
+    [
+      "UberSprite",
+      3
+    ],
+    [
+      "SerialObject",
+      0
+    ],
+    [
+      "KeyedObject",
+      0
+    ],
+    [
+      "mString",
+      0
+    ],
+    [
+      "GOB",
+      0
+    ],
+    [
+      "SOB",
+      0
+    ],
+    [
+      "CSOB",
+      0
+    ],
+    [
+      "TiledSOB",
+      0
+    ],
+    [
+      "Button",
+      0
+    ],
+    [
+      "Draggable",
+      0
+    ],
+    [
+      "TimerEntry",
+      0
+    ],
+    [
+      "Timer",
+      0
+    ],
+    [
+      "Shield",
+      0
+    ],
+    [
+      "Fader",
+      0
+    ],
+    [
+      "mPoint",
+      0
+    ],
+    [
+      "mRect",
+      0
+    ],
+    [
+      "frameRect",
+      0
+    ],
+    [
+      "Handler",
+      0
+    ],
+    [
+      "Entry",
+      0
+    ],
+    [
+      "DDatabase",
+      0
+    ],
+    [
+      "DResourceSound",
+      0
+    ],
+    [
+      "mStream",
+      0
+    ],
+    [
+      "SARStream",
+      0
+    ],
+    [
+      "DResourceData",
+      0
+    ],
+    [
+      "DResource",
+      0
+    ],
+    [
+      "Vertex",
+      0
+    ],
+    [
+      "DesignPolygon",
+      1
+    ],
+    [
+      "TextBox",
+      0
+    ],
+    [
+      "TextEntryBox",
+      0
+    ],
+    [
+      "SimpleDialog",
+      0
+    ],
+    [
+      "MultiDialog",
+      0
+    ],
+    [
+      "PopupMenu",
+      0
+    ],
+    [
+      "ListBox",
+      0
+    ],
+    [
+      "Curve",
+      0
+    ],
+    [
+      "DResourcePolygon",
+      0
+    ],
+    [
+      "Event",
+      0
+    ],
+    [
+      "CollideEvent",
+      0
+    ],
+    [
+      "NetworkEvent",
+      0
+    ],
+    [
+      "InterruptEvent",
+      0
+    ],
+    [
+      "PointEvent",
+      0
+    ],
+    [
+      "ClickEvent",
+      0
+    ],
+    [
+      "CurseEvent",
+      0
+    ],
+    [
+      "KeyEvent",
+      0
+    ],
+    [
+      "RectEvent",
+      0
+    ],
+    [
+      "PaintEvent",
+      0
+    ],
+    [
+      "ScrollEvent",
+      0
+    ],
+    [
+      "UserEvent",
+      0
+    ],
+    [
+      "UserClick",
+      0
+    ],
+    [
+      "UserCurse",
+      0
+    ],
+    [
+      "UserStop",
+      0
+    ],
+    [
+      "UserSelect",
+      0
+    ],
+    [
+      "UserTimer",
+      0
+    ],
+    [
+      "UserFrameTag",
+      0
+    ],
+    [
+      "UserCursorChange",
+      0
+    ],
+    [
+      "DResourceSpriteMovie",
+      0
+    ],
+    [
+      "DResourceDirAnimation",
+      0
+    ],
+    [
+      "DResourceBitmap",
+      0
+    ],
+    [
+      "DResourceMovie",
+      0
+    ],
+    [
+      "Path",
+      0
+    ],
+    [
+      "CollisionType",
+      0
+    ],
+    [
+      "CollisionManager",
+      0
+    ],
+    [
+      "DResourceRedirect",
+      0
+    ],
+    [
+      "DResourceText",
+      0
+    ],
+    [
+      "DResourceAnimation",
+      0
+    ],
+    [
+      "DResourceNumber",
+      0
+    ],
+    [
+      "TransImage",
+      0
+    ]
+  ],
+  "root": {
+    "at": 1389,
+    "kind": "BasicScreen",
+    "version": 0,
+    "id": 48,
+    "base": [
+      0,
+      0,
+      0
+    ],
+    "rect": [
+      0,
+      0,
+      640,
+      480
+    ],
+    "children": [
+      {
+        "at": 1418,
+        "kind": "DesignPolygon",
+        "version": 1,
+        "id": 53,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          175,
+          258,
+          321,
+          239
+        ],
+        "children": [
+          {
+            "at": 1451,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              0,
+              148,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              -131071,
+              131071,
+              0
+            ],
+            "end": 1508,
+            "nativeRefs": [],
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 1508,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              76,
+              0,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 1564,
+            "nativeRefs": [],
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 1564,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              189,
+              0,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              -196607,
+              131071,
+              0
+            ],
+            "end": 1621,
+            "nativeRefs": [],
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 1621,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              289,
+              144,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              -196607,
+              131071,
+              0
+            ],
+            "end": 1680,
+            "nativeRefs": [],
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 1680,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              146,
+              105,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6007,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              655361,
+              851968,
+              0
+            ],
+            "end": 1738,
+            "nativeRefs": [],
+            "asset": "info:10:uiCenterVertex.pcx"
+          },
+          {
+            "at": 1738,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              92,
+              207,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              -131071,
+              196607,
+              0
+            ],
+            "end": 1796,
+            "nativeRefs": [],
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 1796,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              197,
+              207,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              -262143,
+              131071,
+              0
+            ],
+            "end": 1855,
+            "nativeRefs": [],
+            "asset": "info:21:uiSmVertex.pcx"
+          }
+        ],
+        "resource": 0,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "polyheader": [
+          1,
+          43
+        ],
+        "magic": "YLOP",
+        "points": [
+          [
+            478,
+            416
+          ],
+          [
+            378,
+            272
+          ],
+          [
+            265,
+            272
+          ],
+          [
+            189,
+            420
+          ],
+          [
+            281,
+            479
+          ],
+          [
+            386,
+            479
+          ]
+        ],
+        "name": "tutterPoly",
+        "cursor": [
+          1,
+          7000097
+        ],
+        "end": 1953,
+        "nativeRefs": [
+          [
+            "00412a08",
+            "004128e0"
+          ]
+        ],
+        "asset": ""
+      },
+      {
+        "at": 1953,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 49,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          -8,
+          76,
+          640,
+          480
+        ],
+        "children": [],
+        "resource": 6030281,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "Tutter",
+        "initial": "",
+        "entries": [
+          {
+            "at": 2020,
+            "image": 6030281,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "BlueB",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "0043874f",
+                "00438590"
+              ]
+            ],
+            "assets": {
+              "image": "cd:867:Art\\MH\\nonlang\\MFSBFF05.bin"
+            }
+          },
+          {
+            "at": 2063,
+            "image": 6029975,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "BrieB",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "0043866e",
+                "00438590"
+              ]
+            ],
+            "assets": {
+              "image": "cd:913:Art\\MH\\nonlang\\MFSBFF02.bin"
+            }
+          },
+          {
+            "at": 2106,
+            "image": 6030485,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "CamembertB",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "004387dd",
+                "00438590"
+              ]
+            ],
+            "assets": {
+              "image": "cd:869:Art\\MH\\nonlang\\MFSBFF07.bin"
+            }
+          },
+          {
+            "at": 2154,
+            "image": 6029873,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "CheddarB",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "00438623",
+                "00438590"
+              ]
+            ],
+            "assets": {
+              "image": "cd:912:Art\\MH\\nonlang\\MFSBFF01.bin"
+            }
+          },
+          {
+            "at": 2200,
+            "image": 6030383,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "FetaB",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "00438796",
+                "00438590"
+              ]
+            ],
+            "assets": {
+              "image": "cd:868:Art\\MH\\nonlang\\MFSBFF06.bin"
+            }
+          },
+          {
+            "at": 2243,
+            "image": 6030689,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "GoudaB",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "00438882",
+                "00438590"
+              ]
+            ],
+            "assets": {
+              "image": "cd:871:Art\\MH\\nonlang\\MFSBFF09.bin"
+            }
+          },
+          {
+            "at": 2287,
+            "image": 6030587,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "MontereyB",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "00438824",
+                "00438590"
+              ]
+            ],
+            "assets": {
+              "image": "cd:870:Art\\MH\\nonlang\\MFSBFF08.bin"
+            }
+          },
+          {
+            "at": 2334,
+            "image": 6030179,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "ParmesanB",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "00438704",
+                "00438590"
+              ]
+            ],
+            "assets": {
+              "image": "cd:866:Art\\MH\\nonlang\\MFSBFF04.bin"
+            }
+          },
+          {
+            "at": 2381,
+            "image": 6030791,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "RicottaB",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "004388d9",
+                "00438590"
+              ]
+            ],
+            "assets": {
+              "image": "cd:872:Art\\MH\\nonlang\\MFSBFF10.bin"
+            }
+          },
+          {
+            "at": 2427,
+            "image": 6030077,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "SwissB",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "004386b9",
+                "00438590"
+              ]
+            ],
+            "assets": {
+              "image": "cd:914:Art\\MH\\nonlang\\MFSBFF03.bin"
+            }
+          },
+          {
+            "at": 2471,
+            "image": 0,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [],
+            "assets": {}
+          }
+        ],
+        "options": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 2520,
+        "nativeRefs": [
+          [
+            "0040c6fe",
+            "0040c580"
+          ],
+          [
+            "0040fb90",
+            "0040fb50"
+          ],
+          [
+            "00412953",
+            "004128e0"
+          ],
+          [
+            "00414020",
+            "00414010"
+          ],
+          [
+            "004172b8",
+            "00417260"
+          ],
+          [
+            "0041fd99",
+            "0041fd70"
+          ],
+          [
+            "004278b9",
+            "00427890"
+          ],
+          [
+            "0042874a",
+            "00428650"
+          ],
+          [
+            "00438518",
+            "00438510"
+          ],
+          [
+            "00438c78",
+            "00438c70"
+          ],
+          [
+            "00438f87",
+            "00438f60"
+          ],
+          [
+            "0043920a",
+            "00439200"
+          ],
+          [
+            "0045d563",
+            "0045d550"
+          ],
+          [
+            "0045d955",
+            "0045d550"
+          ]
+        ],
+        "asset": "cd:867:Art\\MH\\nonlang\\MFSBFF05.bin"
+      },
+      {
+        "at": 2520,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 50,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          79,
+          72,
+          100,
+          100
+        ],
+        "children": [],
+        "resource": 6100,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "TutterTalk",
+        "initial": "",
+        "entries": [
+          {
+            "at": 2589,
+            "image": 0,
+            "sound": 3100540,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Blue",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "0041fff1",
+                "0041fea0"
+              ],
+              [
+                "0042019d",
+                "00420160"
+              ],
+              [
+                "00427f61",
+                "00427f20"
+              ],
+              [
+                "00428181",
+                "00428030"
+              ],
+              [
+                "00438734",
+                "00438590"
+              ],
+              [
+                "0045dc13",
+                "0045d550"
+              ],
+              [
+                "0045dc1b",
+                "0045d550"
+              ]
+            ],
+            "assets": {
+              "sound": "vo:428:MH\\MFDETU12.wav"
+            }
+          },
+          {
+            "at": 2631,
+            "image": 0,
+            "sound": 3100537,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Brie",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "00438653",
+                "00438590"
+              ]
+            ],
+            "assets": {
+              "sound": "vo:421:MH\\MFDETU09.wav"
+            }
+          },
+          {
+            "at": 2673,
+            "image": 0,
+            "sound": 3100542,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Camembert",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "004387c6",
+                "00438590"
+              ]
+            ],
+            "assets": {
+              "sound": "vo:430:MH\\MFDETU14.wav"
+            }
+          },
+          {
+            "at": 2720,
+            "image": 0,
+            "sound": 3100536,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Cheddar",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "00438608",
+                "00438590"
+              ]
+            ],
+            "assets": {
+              "sound": "vo:453:MH\\MFDETU08.wav"
+            }
+          },
+          {
+            "at": 2765,
+            "image": 0,
+            "sound": 3100541,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Feta",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "0043877f",
+                "00438590"
+              ]
+            ],
+            "assets": {
+              "sound": "vo:429:MH\\MFDETU13.wav"
+            }
+          },
+          {
+            "at": 2807,
+            "image": 0,
+            "sound": 3100544,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Gouda",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "0043886b",
+                "00438590"
+              ]
+            ],
+            "assets": {
+              "sound": "vo:432:MH\\MFDETU16.wav"
+            }
+          },
+          {
+            "at": 2850,
+            "image": 0,
+            "sound": 3100543,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Monterey",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "0043880d",
+                "00438590"
+              ]
+            ],
+            "assets": {
+              "sound": "vo:431:MH\\MFDETU15.wav"
+            }
+          },
+          {
+            "at": 2896,
+            "image": 0,
+            "sound": 3100546,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "MoreCheese",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [],
+            "assets": {
+              "sound": "vo:436:MH\\MFDETU20.wav"
+            }
+          },
+          {
+            "at": 2944,
+            "image": 0,
+            "sound": 3100546,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "NextMaze",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "004389e8",
+                "00438970"
+              ]
+            ],
+            "assets": {
+              "sound": "vo:436:MH\\MFDETU20.wav"
+            }
+          },
+          {
+            "at": 2990,
+            "image": 0,
+            "sound": 3100539,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Parmesan",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "004386e9",
+                "00438590"
+              ]
+            ],
+            "assets": {
+              "sound": "vo:455:MH\\MFDETU11.wav"
+            }
+          },
+          {
+            "at": 3036,
+            "image": 0,
+            "sound": 3100545,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Ricotta",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "004388c2",
+                "00438590"
+              ]
+            ],
+            "assets": {
+              "sound": "vo:435:MH\\MFDETU19.wav"
+            }
+          },
+          {
+            "at": 3081,
+            "image": 0,
+            "sound": 3100538,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Swiss",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "0043869e",
+                "00438590"
+              ]
+            ],
+            "assets": {
+              "sound": "vo:454:MH\\MFDETU10.wav"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 3135,
+        "nativeRefs": [
+          [
+            "00438524",
+            "00438510"
+          ],
+          [
+            "00439216",
+            "00439200"
+          ]
+        ],
+        "asset": "info:20:uberDefault.pcx"
+      },
+      {
+        "at": 3135,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 51,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          17,
+          221,
+          100,
+          100
+        ],
+        "children": [],
+        "resource": 6100,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "SFX",
+        "initial": "",
+        "entries": [
+          {
+            "at": 3198,
+            "image": 0,
+            "sound": 1000011,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "SFX3",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "00414f15",
+                "00414f10"
+              ],
+              [
+                "00438a85",
+                "00438970"
+              ],
+              [
+                "0043ac2d",
+                "0043a970"
+              ]
+            ],
+            "assets": {
+              "sound": "sfx:64:KI\\KDFFXX04.wav"
+            }
+          },
+          {
+            "at": 3240,
+            "image": 0,
+            "sound": 1000216,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "SFX4",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [],
+            "assets": {
+              "sound": "sfx:104:MH\\MFFSXX01.wav"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 3293,
+        "nativeRefs": [
+          [
+            "00408803",
+            "00408720"
+          ],
+          [
+            "004094d0",
+            "00409380"
+          ],
+          [
+            "0040c8b4",
+            "0040c580"
+          ],
+          [
+            "0040ea6f",
+            "0040e940"
+          ],
+          [
+            "0040ea87",
+            "0040e940"
+          ],
+          [
+            "0040fbda",
+            "0040fb50"
+          ],
+          [
+            "0041060d",
+            "004104b0"
+          ],
+          [
+            "00412c47",
+            "004128e0"
+          ],
+          [
+            "0041454f",
+            "004144e0"
+          ],
+          [
+            "0041841b",
+            "00418390"
+          ],
+          [
+            "00419bba",
+            "00419b70"
+          ],
+          [
+            "0041acf2",
+            "0041ac20"
+          ],
+          [
+            "0041f17e",
+            "0041f160"
+          ],
+          [
+            "0041fdfe",
+            "0041fd70"
+          ],
+          [
+            "00421c1a",
+            "00421b90"
+          ],
+          [
+            "0042265f",
+            "00422510"
+          ],
+          [
+            "00424a02",
+            "004249c0"
+          ],
+          [
+            "00427934",
+            "00427890"
+          ],
+          [
+            "004286cf",
+            "00428650"
+          ],
+          [
+            "0042b205",
+            "0042b0f0"
+          ],
+          [
+            "0042d1cf",
+            "0042cd10"
+          ],
+          [
+            "0042e2e8",
+            "0042e2e0"
+          ],
+          [
+            "004367e4",
+            "00436710"
+          ],
+          [
+            "00436fd0",
+            "00436f90"
+          ],
+          [
+            "00438536",
+            "00438510"
+          ],
+          [
+            "0043923a",
+            "00439200"
+          ],
+          [
+            "0045d593",
+            "0045d550"
+          ],
+          [
+            "0045f278",
+            "0045f270"
+          ],
+          [
+            "0045fef8",
+            "0045fe10"
+          ]
+        ],
+        "asset": "info:20:uberDefault.pcx"
+      }
+    ],
+    "background": 4001231,
+    "screenFields": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "names": [
+      [
+        "HallDoor",
+        52
+      ],
+      [
+        "SFX",
+        51
+      ],
+      [
+        "Tutter",
+        49
+      ],
+      [
+        "TutterTalk",
+        50
+      ],
+      [
+        "tutterPoly",
+        53
+      ]
+    ],
+    "end": 3392,
+    "nativeRefs": [
+      [
+        "00438c30",
+        "00438c30"
+      ],
+      [
+        "0043a856",
+        "0043a6d0"
+      ]
+    ],
+    "asset": "hd:92:Art\\MH\\nonlang\\MFBCTU01.pcx"
+  },
+  "remainingBytes": 2482
+}

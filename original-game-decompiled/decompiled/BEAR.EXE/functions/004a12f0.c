@@ -1,0 +1,14 @@
+/* BEAR.EXE 004a12f0 __setdefaultprecision | reconstructed */
+
+/* Library Function - Single Match
+    __setdefaultprecision
+   
+   Library: Visual Studio 1998 Release */
+
+void __setdefaultprecision(void)
+
+{
+  FUN_004a6700((void *)0x10000,0x30000);
+  return;
+}
+

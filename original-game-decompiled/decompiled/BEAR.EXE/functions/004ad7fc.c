@@ -1,0 +1,17 @@
+/* BEAR.EXE 004ad7fc FUN_004ad7fc | reconstructed */
+
+void FUN_004ad7fc(void)
+
+{
+  int unaff_EBP;
+  
+  *(undefined ***)(unaff_EBP + -0x2c4) = &PTR_FUN_004b1d9c;
+  if (*(void **)(unaff_EBP + -0x2b8) != (void *)0x0) {
+    FUN_004738ac(*(void **)(unaff_EBP + -0x2b8),(uint *)s_D__work_storm_h_sapi_h_004c5310,0x2c2);
+    *(undefined4 *)(unaff_EBP + -0x2b8) = 0;
+  }
+  *(undefined4 *)(unaff_EBP + -700) = 0;
+  *(undefined4 *)(unaff_EBP + -0x2c0) = 0;
+  return;
+}
+

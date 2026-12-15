@@ -1,0 +1,1809 @@
+address	bytes	type	value
+10000000	128	IMAGE_DOS_HEADER	
+10000080	80	IMAGE_RICH_HEADER	
+100000d8	248	IMAGE_NT_HEADERS32	
+100001d0	40	IMAGE_SECTION_HEADER	
+100001f8	40	IMAGE_SECTION_HEADER	
+10000220	40	IMAGE_SECTION_HEADER	
+10000248	40	IMAGE_SECTION_HEADER	
+10000270	40	IMAGE_SECTION_HEADER	
+10001234	4	pointer	100011c5
+10001238	4	pointer	100010b6
+1000123c	4	pointer	10001103
+10001240	4	pointer	10001145
+10001244	4	pointer	10001187
+10002f04	4	pointer	10002f10
+10002f08	4	pointer	10002f3c
+10002f0c	4	pointer	10002f60
+10002f7c	4	pointer	10002fdf
+10002f80	4	pointer	10002fcc
+10002f84	4	pointer	10002fc4
+10002f88	4	pointer	10002fbc
+10002f8c	4	pointer	10002fb4
+10002f90	4	pointer	10002fac
+10002f94	4	pointer	10002fa4
+10002f98	4	pointer	10002f9c
+10002fe8	4	pointer	10002ff8
+10002fec	4	pointer	10003000
+10002ff0	4	pointer	1000300c
+10002ff4	4	pointer	10003020
+1000308c	4	pointer	10003098
+10003090	4	pointer	100030b8
+10003094	4	pointer	100030e0
+10003114	4	pointer	10003134
+10003118	4	pointer	1000313c
+1000311c	4	pointer	10003144
+10003120	4	pointer	1000314c
+10003124	4	pointer	10003154
+10003128	4	pointer	1000315c
+1000312c	4	pointer	10003164
+10003130	4	pointer	10003177
+10003180	4	pointer	10003190
+10003184	4	pointer	10003198
+10003188	4	pointer	100031a8
+1000318c	4	pointer	100031bc
+10003244	4	pointer	10003250
+10003248	4	pointer	1000327c
+1000324c	4	pointer	100032a0
+100032bc	4	pointer	1000331f
+100032c0	4	pointer	1000330c
+100032c4	4	pointer	10003304
+100032c8	4	pointer	100032fc
+100032cc	4	pointer	100032f4
+100032d0	4	pointer	100032ec
+100032d4	4	pointer	100032e4
+100032d8	4	pointer	100032dc
+10003328	4	pointer	10003338
+1000332c	4	pointer	10003340
+10003330	4	pointer	1000334c
+10003334	4	pointer	10003360
+100033cc	4	pointer	100033d8
+100033d0	4	pointer	100033f8
+100033d4	4	pointer	10003420
+10003454	4	pointer	10003474
+10003458	4	pointer	1000347c
+1000345c	4	pointer	10003484
+10003460	4	pointer	1000348c
+10003464	4	pointer	10003494
+10003468	4	pointer	1000349c
+1000346c	4	pointer	100034a4
+10003470	4	pointer	100034b7
+100034c0	4	pointer	100034d0
+100034c4	4	pointer	100034d8
+100034c8	4	pointer	100034e8
+100034cc	4	pointer	100034fc
+10008000	4	pointer	000090b6
+10008004	4	pointer	00008e60
+10008008	4	pointer	00008e72
+1000800c	4	pointer	00008e80
+10008010	4	pointer	00008e8c
+10008014	4	pointer	00008e9e
+10008018	4	pointer	00008eac
+1000801c	4	pointer	00008ec0
+10008020	4	pointer	00008ed4
+10008024	4	pointer	00008ee2
+10008028	4	pointer	00008eee
+1000802c	4	pointer	00008efa
+10008030	4	pointer	00008f10
+10008034	4	pointer	00008f1e
+10008038	4	pointer	00008f2a
+1000803c	4	pointer	00008f34
+10008040	4	pointer	00008f44
+10008044	4	pointer	00008f52
+10008048	4	pointer	00008f62
+1000804c	4	pointer	00008f74
+10008050	4	pointer	00008f84
+10008054	4	pointer	00008f92
+10008058	4	pointer	00008fa4
+1000805c	4	pointer	00008fbc
+10008060	4	pointer	00008fd2
+10008064	4	pointer	00008fec
+10008068	4	pointer	00009006
+1000806c	4	pointer	0000901c
+10008070	4	pointer	00009034
+10008074	4	pointer	0000904e
+10008078	4	pointer	00009062
+1000807c	4	pointer	0000907c
+10008080	4	pointer	0000908c
+10008084	4	pointer	0000909a
+10008088	4	pointer	000090a8
+1000808c	4	pointer	00008e54
+10008090	4	pointer	000090c2
+10008094	4	pointer	000090d2
+10008098	4	pointer	000090e2
+1000809c	4	pointer	000090fe
+100080a0	4	pointer	00009116
+100080a4	4	pointer	0000912e
+100080a8	4	pointer	0000914c
+100080ac	4	pointer	0000915c
+100080b0	4	pointer	0000916c
+100080b4	4	pointer	00009178
+100080b8	4	pointer	00009182
+100080bc	4	pointer	0000918e
+100080c0	4	pointer	000091a0
+100080c4	4	pointer	000091b0
+100080c8	4	pointer	000091c6
+100080cc	4	pointer	000091d6
+100080d0	4	pointer	000091e6
+100080d4	4	pointer	000091f8
+100080d8	4	pointer	0000920a
+100080dc	4	pointer	00009222
+100080f8	16	string	"CyrixInstead"
+10008110	16	string	"AuthenticAMD"
+10008124	8	string	"WinChip"
+1000812c	16	string	"CentaurHauls"
+1000813c	8	string	"Unknown"
+10008144	8	string	"Unknown"
+1000814c	4	undefined *	10001270
+10008150	4	undefined *	10001e70
+10008154	4	undefined *	10001e90
+10008158	4	undefined *	10001250
+1000815c	4	undefined *	10001250
+10008160	4	undefined *	10001250
+10008164	4	undefined *	10001250
+10008168	4	undefined *	10001260
+1000816c	4	undefined *	10001270
+10008170	4	undefined *	10001e70
+10008174	4	undefined *	10001e90
+10008178	4	undefined *	10001250
+1000817c	4	undefined *	10001250
+10008180	4	undefined *	10001250
+10008184	4	undefined *	10001250
+10008188	4	undefined *	10001260
+1000818c	4	undefined *	10001270
+10008190	4	undefined *	10001e70
+10008194	4	undefined *	10001e90
+10008198	4	undefined *	10001250
+1000819c	4	undefined *	10001250
+100081a0	4	undefined *	10001250
+100081a4	4	undefined *	10001250
+100081a8	4	undefined *	10001260
+100081ac	4	undefined *	10001270
+100081b0	4	undefined *	10001e70
+100081b4	4	undefined *	10001e90
+100081b8	4	undefined *	10001250
+100081bc	4	undefined *	10001250
+100081c0	4	undefined *	10001250
+100081c4	4	undefined *	10001250
+100081cb	1	undefined1	10h
+100081cc	1	undefined1	00h
+100081cd	1	undefined1	00h
+100081d0	4	undefined *	10001e20
+100081d4	4	undefined *	10001e70
+100081d8	4	undefined *	10001e90
+100081dc	4	undefined *	10001250
+100081e0	4	undefined *	10001250
+100081e4	4	undefined *	10001250
+100081e8	4	undefined *	10001250
+100081ec	4	undefined *	10002a12
+100081f0	8	string	"Intel"
+100081f8	8	string	"Intel"
+10008200	16	string	"GenuineIntel"
+10008210	4	undefined *	10001f20
+10008214	4	undefined *	10001e70
+10008218	4	undefined *	10001e90
+1000821c	4	undefined *	10001fa0
+10008220	4	undefined *	10001250
+10008224	4	undefined *	10001250
+10008228	4	undefined *	10001250
+1000822c	4	undefined *	10001f50
+10008230	4	undefined *	10008920
+10008234	4	undefined *	100021f3
+10008238	4	undefined *	100020b9
+1000823c	4	undefined *	100021d6
+10008240	16	string	"string too long"
+10008254	4	undefined *	10002120
+10008258	4	undefined *	100020b9
+1000825c	4	undefined *	100020c6
+10008260	4	undefined4	FFFFFFFFh
+1000826c	4	undefined *	100022db
+10008270	4	undefined *	100020b9
+10008274	4	undefined *	100022be
+10008278	24	string	"invalid string position"
+100082a4	4	undefined *	10002c86
+100082a8	4	undefined *	100089d8
+100082ac	4	pointer	10002cad
+100082b0	4	undefined *	10002d66
+100082b4	18	string	"Unknown exception"
+100082cc	4	pointer	10002d9c
+100082d0	4	undefined4	E06D7363h
+100082d4	4	undefined4	00000001h
+1000833c	4	undefined *	10003f3f
+10008340	4	undefined *	10003f49
+10008358	4	undefined *	100040ac
+1000835c	4	undefined *	100040b6
+10008364	4	undefined *	10004304
+10008368	4	undefined *	10004308
+10008374	4	undefined *	10004366
+10008378	4	undefined *	1000436f
+10008390	4	undefined *	100045c0
+10008394	4	undefined *	100045c4
+100083a8	4	undefined *	10004616
+100083ac	4	undefined *	1000461a
+100083b0	23	string	"__GLOBAL_HEAP_SELECTED"
+100083c8	21	string	"__MSVCRT_HEAP_SELECT"
+100083e0	16	string	"runtime error "
+100083f4	16	string	"TLOSS error\r\n"
+10008404	16	string	"SING error\r\n"
+10008414	16	string	"DOMAIN error\r\n"
+10008424	40	string	"R6028\r\n- unable to initialize heap\r\n"
+1000844c	56	string	"R6027\r\n- not enough space for lowio initialization\r\n"
+10008484	56	string	"R6026\r\n- not enough space for stdio initialization\r\n"
+100084bc	40	string	"R6025\r\n- pure virtual function call\r\n"
+100084e4	56	string	"R6024\r\n- not enough space for _onexit/atexit table\r\n"
+1000851c	44	string	"R6019\r\n- unable to open console device\r\n"
+10008548	36	string	"R6018\r\n- unexpected heap error\r\n"
+1000856c	48	string	"R6017\r\n- unexpected multithread lock error\r\n"
+1000859c	44	string	"R6016\r\n- not enough space for thread data\r\n"
+100085c8	36	string	"\r\nabnormal program termination\r\n"
+100085ec	44	string	"R6009\r\n- not enough space for environment\r\n"
+10008618	44	string	"R6008\r\n- not enough space for arguments\r\n"
+10008644	40	string	"R6002\r\n- floating point not loaded\r\n"
+1000866c	37	string	"Microsoft Visual C++ Runtime Library"
+10008698	26	string	"Runtime Error!\n\nProgram: "
+100086b8	23	string	"<program name unknown>"
+100086e8	19	string	"GetLastActivePopup"
+100086fc	16	string	"GetActiveWindow"
+1000870c	12	string	"MessageBoxA"
+10008718	11	string	"user32.dll"
+10008734	4	undefined *	100074a7
+10008738	4	undefined *	100074ab
+10008740	4	undefined *	1000755b
+10008744	4	undefined *	1000755f
+1000874c	4	undefined *	100076df
+10008750	4	undefined *	100076e3
+10008754	8	string	"H:mm:ss"
+1000875c	20	string	"dddd, MMMM dd, yyyy"
+10008770	7	string	"M/d/yy"
+10008780	9	string	"December"
+1000878c	9	string	"November"
+10008798	8	string	"October"
+100087a0	10	string	"September"
+100087ac	7	string	"August"
+100087c4	6	string	"April"
+100087cc	6	string	"March"
+100087d4	9	string	"February"
+100087e0	8	string	"January"
+10008818	9	string	"Saturday"
+10008824	7	string	"Friday"
+1000882c	9	string	"Thursday"
+10008838	10	string	"Wednesday"
+10008844	8	string	"Tuesday"
+1000884c	7	string	"Monday"
+10008854	7	string	"Sunday"
+10008878	24	string	"SunMonTueWedThuFriSat"
+10008890	40	string	"JanFebMarAprMayJunJulAugSepOctNovDec"
+100088b8	4	pointer	1000a050
+100088d0	4	pointer	1000a068
+100088e8	4	pointer	1000a088
+10008900	4	undefined *	100088e8
+10008904	4	undefined *	100088d0
+10008908	4	undefined *	100088b8
+1000892c	4	undefined *	1000a088
+10008930	4	undefined *	10008910
+10008938	4	undefined *	100088d0
+1000893c	4	undefined *	100088b8
+10008964	4	undefined *	1000a068
+10008968	4	undefined *	10008948
+10008970	4	pointer	1000a0a8
+10008988	4	undefined *	10008970
+1000898c	4	undefined *	100088d0
+10008990	4	undefined *	100088b8
+100089b4	4	undefined *	1000a0a8
+100089b8	4	undefined *	10008998
+100089bc	4	undefined *	100088b8
+100089e4	4	undefined *	1000a050
+100089e8	4	undefined *	100089c8
+10008a2c	4	undefined *	1000a0e0
+10008a30	4	undefined *	10008a10
+10008a38	28	FuncInfo	
+10008a58	48	UnwindMapEntry[6]	
+10008a88	28	FuncInfo	
+10008aa8	40	UnwindMapEntry[5]	
+10008ad0	28	FuncInfo	
+10008af0	16	UnwindMapEntry[2]	
+10008b00	20	TryBlockMapEntry	
+10008b18	16	HandlerType	
+10008b28	28	FuncInfo	
+10008b48	8	UnwindMapEntry	
+10008bb4	4	undefined *	10008b90
+10008bb8	4	undefined *	10008b70
+10008bbc	4	undefined *	10008b50
+10008bd0	28	FuncInfo	
+10008bf0	8	UnwindMapEntry	
+10008bf8	28	FuncInfo	
+10008c18	8	UnwindMapEntry	
+10008c24	4	undefined *	10008b70
+10008c28	4	undefined *	10008b50
+10008c40	28	FuncInfo	
+10008c60	8	UnwindMapEntry	
+10008c68	28	FuncInfo	
+10008c88	8	UnwindMapEntry	
+10008c90	28	FuncInfo	
+10008cb0	8	UnwindMapEntry	
+10008cdc	4	undefined *	10008cb8
+10008ce0	4	undefined *	10008b70
+10008ce4	4	undefined *	10008b50
+10008cf8	28	FuncInfo	
+10008d18	8	UnwindMapEntry	
+10008d20	28	FuncInfo	
+10008d40	8	UnwindMapEntry	
+10008d48	4	dword	8D70h
+10008d4c	4	dword	0h
+10008d50	4	dword	0h
+10008d54	4	dword	923Ah
+10008d58	4	dword	8000h
+10008d70	4	dword	90B6h
+10008d74	4	dword	8E60h
+10008d78	4	dword	8E72h
+10008d7c	4	dword	8E80h
+10008d80	4	dword	8E8Ch
+10008d84	4	dword	8E9Eh
+10008d88	4	dword	8EACh
+10008d8c	4	dword	8EC0h
+10008d90	4	dword	8ED4h
+10008d94	4	dword	8EE2h
+10008d98	4	dword	8EEEh
+10008d9c	4	dword	8EFAh
+10008da0	4	dword	8F10h
+10008da4	4	dword	8F1Eh
+10008da8	4	dword	8F2Ah
+10008dac	4	dword	8F34h
+10008db0	4	dword	8F44h
+10008db4	4	dword	8F52h
+10008db8	4	dword	8F62h
+10008dbc	4	dword	8F74h
+10008dc0	4	dword	8F84h
+10008dc4	4	dword	8F92h
+10008dc8	4	dword	8FA4h
+10008dcc	4	dword	8FBCh
+10008dd0	4	dword	8FD2h
+10008dd4	4	dword	8FECh
+10008dd8	4	dword	9006h
+10008ddc	4	dword	901Ch
+10008de0	4	dword	9034h
+10008de4	4	dword	904Eh
+10008de8	4	dword	9062h
+10008dec	4	dword	907Ch
+10008df0	4	dword	908Ch
+10008df4	4	dword	909Ah
+10008df8	4	dword	90A8h
+10008dfc	4	dword	8E54h
+10008e00	4	dword	90C2h
+10008e04	4	dword	90D2h
+10008e08	4	dword	90E2h
+10008e0c	4	dword	90FEh
+10008e10	4	dword	9116h
+10008e14	4	dword	912Eh
+10008e18	4	dword	914Ch
+10008e1c	4	dword	915Ch
+10008e20	4	dword	916Ch
+10008e24	4	dword	9178h
+10008e28	4	dword	9182h
+10008e2c	4	dword	918Eh
+10008e30	4	dword	91A0h
+10008e34	4	dword	91B0h
+10008e38	4	dword	91C6h
+10008e3c	4	dword	91D6h
+10008e40	4	dword	91E6h
+10008e44	4	dword	91F8h
+10008e48	4	dword	920Ah
+10008e4c	4	dword	9222h
+10008e54	2	word	22Fh
+10008e56	10	TerminatedCString	"RtlUnwind"
+10008e60	2	word	CAh
+10008e62	16	TerminatedCString	"GetCommandLineA"
+10008e72	2	word	174h
+10008e74	11	TerminatedCString	"GetVersion"
+10008e80	2	word	19Fh
+10008e82	9	TerminatedCString	"HeapFree"
+10008e8c	2	word	20Bh
+10008e8e	15	TerminatedCString	"RaiseException"
+10008e9e	2	word	7Dh
+10008ea0	12	TerminatedCString	"ExitProcess"
+10008eac	2	word	29Eh
+10008eae	17	TerminatedCString	"TerminateProcess"
+10008ec0	2	word	F7h
+10008ec2	18	TerminatedCString	"GetCurrentProcess"
+10008ed4	2	word	1A2h
+10008ed6	12	TerminatedCString	"HeapReAlloc"
+10008ee2	2	word	199h
+10008ee4	10	TerminatedCString	"HeapAlloc"
+10008eee	2	word	1A3h
+10008ef0	9	TerminatedCString	"HeapSize"
+10008efa	2	word	FAh
+10008efc	19	TerminatedCString	"GetCurrentThreadId"
+10008f10	2	word	2A5h
+10008f12	12	TerminatedCString	"TlsSetValue"
+10008f1e	2	word	2A2h
+10008f20	9	TerminatedCString	"TlsAlloc"
+10008f2a	2	word	2A3h
+10008f2c	8	TerminatedCString	"TlsFree"
+10008f34	2	word	271h
+10008f36	13	TerminatedCString	"SetLastError"
+10008f44	2	word	2A4h
+10008f46	12	TerminatedCString	"TlsGetValue"
+10008f52	2	word	11Ah
+10008f54	13	TerminatedCString	"GetLastError"
+10008f62	2	word	26Dh
+10008f64	15	TerminatedCString	"SetHandleCount"
+10008f74	2	word	152h
+10008f76	13	TerminatedCString	"GetStdHandle"
+10008f84	2	word	115h
+10008f86	12	TerminatedCString	"GetFileType"
+10008f92	2	word	150h
+10008f94	16	TerminatedCString	"GetStartupInfoA"
+10008fa4	2	word	55h
+10008fa6	22	TerminatedCString	"DeleteCriticalSection"
+10008fbc	2	word	124h
+10008fbe	19	TerminatedCString	"GetModuleFileNameA"
+10008fd2	2	word	B2h
+10008fd4	24	TerminatedCString	"FreeEnvironmentStringsA"
+10008fec	2	word	B3h
+10008fee	24	TerminatedCString	"FreeEnvironmentStringsW"
+10009006	2	word	2D2h
+10009008	20	TerminatedCString	"WideCharToMultiByte"
+1000901c	2	word	106h
+1000901e	22	TerminatedCString	"GetEnvironmentStrings"
+10009034	2	word	108h
+10009036	23	TerminatedCString	"GetEnvironmentStringsW"
+1000904e	2	word	126h
+10009050	17	TerminatedCString	"GetModuleHandleA"
+10009062	2	word	109h
+10009064	24	TerminatedCString	"GetEnvironmentVariableA"
+1000907c	2	word	175h
+1000907e	14	TerminatedCString	"GetVersionExA"
+1000908c	2	word	19Dh
+1000908e	12	TerminatedCString	"HeapDestroy"
+1000909a	2	word	19Bh
+1000909c	11	TerminatedCString	"HeapCreate"
+100090a8	2	word	2BFh
+100090aa	12	TerminatedCString	"VirtualFree"
+100090b6	2	word	2DFh
+100090b8	10	TerminatedCString	"WriteFile"
+100090c2	2	word	2BBh
+100090c4	13	TerminatedCString	"VirtualAlloc"
+100090d2	2	word	1B8h
+100090d4	14	TerminatedCString	"IsBadWritePtr"
+100090e2	2	word	1AAh
+100090e4	26	TerminatedCString	"InitializeCriticalSection"
+100090fe	2	word	66h
+10009100	21	TerminatedCString	"EnterCriticalSection"
+10009116	2	word	1C1h
+10009118	21	TerminatedCString	"LeaveCriticalSection"
+1000912e	2	word	28Bh
+10009130	28	TerminatedCString	"SetUnhandledExceptionFilter"
+1000914c	2	word	1B5h
+1000914e	13	TerminatedCString	"IsBadReadPtr"
+1000915c	2	word	1B2h
+1000915e	13	TerminatedCString	"IsBadCodePtr"
+1000916c	2	word	BFh
+1000916e	10	TerminatedCString	"GetCPInfo"
+10009178	2	word	B9h
+1000917a	7	TerminatedCString	"GetACP"
+10009182	2	word	131h
+10009184	9	TerminatedCString	"GetOEMCP"
+1000918e	2	word	13Eh
+10009190	15	TerminatedCString	"GetProcAddress"
+100091a0	2	word	1C2h
+100091a2	13	TerminatedCString	"LoadLibraryA"
+100091b0	2	word	1E4h
+100091b2	20	TerminatedCString	"MultiByteToWideChar"
+100091c6	2	word	1BFh
+100091c8	13	TerminatedCString	"LCMapStringA"
+100091d6	2	word	1C0h
+100091d8	13	TerminatedCString	"LCMapStringW"
+100091e6	2	word	153h
+100091e8	15	TerminatedCString	"GetStringTypeA"
+100091f8	2	word	156h
+100091fa	15	TerminatedCString	"GetStringTypeW"
+1000920a	2	word	1ADh
+1000920c	21	TerminatedCString	"InterlockedDecrement"
+10009222	2	word	1B0h
+10009224	21	TerminatedCString	"InterlockedIncrement"
+1000923a	13	TerminatedCString	"KERNEL32.dll"
+10009250	40	IMAGE_DIRECTORY_ENTRY_EXPORT	
+10009278	4	ImageBaseOffset32	10001010
+1000927c	4	ImageBaseOffset32	1000928f
+10009280	2	word	0h
+10009282	13	TerminatedCString	"kadetect.dll"
+1000928f	12	TerminatedCString	"supportsSSE"
+1000a004	4	undefined *	10001040
+1000a008	4	undefined *	10001dd0
+1000a00c	4	undefined *	10001ea0
+1000a010	4	undefined *	10001fc0
+1000a014	4	undefined *	1000252e
+1000a020	4	undefined *	10002601
+1000a024	4	undefined *	10006bef
+1000a028	4	undefined *	1000663a
+1000a050	8	TypeDescriptor	
+1000a058	16	char[16]	".?AVexception@@"
+1000a068	8	TypeDescriptor	
+1000a070	24	char[24]	".?AVlogic_error@std@@"
+1000a088	8	TypeDescriptor	
+1000a090	24	char[24]	".?AVlength_error@std@@"
+1000a0a8	8	TypeDescriptor	
+1000a0b0	24	char[24]	".?AVout_of_range@std@@"
+1000a0cc	4	undefined4	00000000h
+1000a0d0	4	undefined4	00000000h
+1000a0d4	4	undefined4	00000000h
+1000a0d8	4	pointer	10003542
+1000a0e0	8	TypeDescriptor	
+1000a0e8	16	char[16]	".?AVtype_info@@"
+1000a120	4	undefined4	FFFFFFFFh
+1000a124	4	pointer	10004578
+1000a150	4	undefined4	00000002h
+1000a158	4	undefined4	00000008h
+1000a160	4	undefined4	00000009h
+1000a164	4	pointer	100085ec
+1000a1e0	4	pointer	1000a1e0
+1000a1e4	4	pointer	1000a1e0
+1000a1e8	4	pointer	1000a1f8
+1000a1ec	4	pointer	1000a1f8
+1000a1f0	4	undefined4	FFFFFFFFh
+1000a1f4	4	undefined4	FFFFFFFFh
+1000a1f8	4	undefined4	000000F0h
+1000a1fc	4	undefined4	000000F1h
+1000a200	4	undefined4	00000000h
+1000a204	4	undefined4	00000000h
+1000a208	4	undefined4	00000000h
+1000c1e8	4	undefined4	00000000h
+1000c1f0	4	undefined4	00000000h
+1000c200	4	pointer	1000a1e0
+1000c204	4	undefined4	000001E0h
+1000c208	4	undefined4	00000000h
+1000c20c	4	pointer	1000cc70
+1000c22c	4	pointer	1000cca0
+1000c23c	4	pointer	1000ccb8
+1000c24c	4	pointer	1000cc88
+1000c348	4	undefined4	00000003h
+1000c34c	4	undefined4	00000007h
+1000c354	4	undefined4	0000000Ah
+1000c360	4	undefined4	000003A4h
+1000c390	4	undefined4	000003A8h
+1000c394	4	undefined4	A3DAA3C1h
+1000c398	4	undefined4	00000020h
+1000c39c	4	undefined4	00000000h
+1000c3a0	1	undefined1	00h
+1000c3a1	1	undefined1	00h
+1000c3a2	1	undefined1	00h
+1000c3a8	1	undefined1	00h
+1000c3a9	1	undefined1	00h
+1000c3aa	1	undefined1	00h
+1000c3ab	1	undefined1	00h
+1000c5b8	4	pointer	1000c5c2
+1000c5bc	4	undefined *	1000c5c2
+1000c7c4	4	undefined4	00000001h
+1000c8e8	4	undefined *	10008874
+1000c8ec	4	undefined *	10008870
+1000c8f0	4	undefined *	1000886c
+1000c8f4	4	undefined *	10008868
+1000c8f8	4	undefined *	10008864
+1000c8fc	4	undefined *	10008860
+1000c900	4	undefined *	1000885c
+1000c904	4	undefined *	10008854
+1000c908	4	undefined *	1000884c
+1000c90c	4	undefined *	10008844
+1000c910	4	undefined *	10008838
+1000c914	4	undefined *	1000882c
+1000c918	4	undefined *	10008824
+1000c91c	4	undefined *	10008818
+1000c920	4	undefined *	10008814
+1000c924	4	undefined *	10008810
+1000c928	4	undefined *	1000880c
+1000c92c	4	undefined *	10008808
+1000c930	4	undefined *	10008804
+1000c934	4	undefined *	10008800
+1000c938	4	undefined *	100087fc
+1000c93c	4	undefined *	100087f8
+1000c940	4	undefined *	100087f4
+1000c944	4	undefined *	100087f0
+1000c948	4	undefined *	100087ec
+1000c94c	4	undefined *	100087e8
+1000c950	4	undefined *	100087e0
+1000c954	4	undefined *	100087d4
+1000c958	4	undefined *	100087cc
+1000c95c	4	undefined *	100087c4
+1000c960	4	undefined *	10008804
+1000c964	4	undefined *	100087bc
+1000c968	4	undefined *	100087b4
+1000c96c	4	undefined *	100087ac
+1000c970	4	undefined *	100087a0
+1000c974	4	undefined *	10008798
+1000c978	4	undefined *	1000878c
+1000c97c	4	undefined *	10008780
+1000c980	4	undefined *	1000877c
+1000c984	4	undefined *	10008778
+1000c988	4	undefined *	10008770
+1000c98c	4	undefined *	1000875c
+1000c990	4	undefined *	10008754
+1000c9a0	4	undefined *	1000c998
+1000c9a4	4	undefined *	1000cda0
+1000c9a8	4	undefined *	1000cda0
+1000c9ac	4	undefined *	1000cda0
+1000c9b0	4	undefined *	1000cda0
+1000c9b4	4	undefined *	1000cda0
+1000c9b8	4	undefined *	1000cda0
+1000c9bc	4	undefined *	1000cda0
+1000c9c0	4	undefined *	1000cda0
+1000c9c4	4	undefined *	1000cda0
+1000ca6c	4	undefined *	1000c9ec
+1000ca70	4	undefined *	1000ca2c
+1000cb08	4	undefined4	00000000h
+1000cb0c	4	undefined4	00000000h
+1000cb14	4	undefined4	00000000h
+1000cb18	4	undefined4	00000000h
+1000cb20	4	undefined4	00000000h
+1000cb58	4	undefined4	00000000h
+1000cb5c	4	undefined4	00000000h
+1000cc64	4	undefined4	00000000h
+1000cc68	4	undefined4	00000000h
+1000cc6c	4	undefined4	00000000h
+1000ccd0	4	undefined4	00000000h
+1000ccd4	4	undefined4	00000000h
+1000ccd8	4	undefined4	00000000h
+1000ccdc	4	undefined4	00000000h
+1000cce0	4	undefined4	00000000h
+1000cce4	4	undefined4	00000000h
+1000cce8	4	undefined4	00000000h
+1000ccec	4	undefined4	00000000h
+1000ccf0	4	undefined4	00000000h
+1000ccf4	4	undefined4	00000000h
+1000ccf8	4	undefined4	00000000h
+1000cd08	4	undefined4	00000000h
+1000cd18	4	undefined4	00000000h
+1000cd20	4	undefined4	00000000h
+1000cd24	4	undefined4	00000000h
+1000ce70	1	undefined1	00h
+1000ce74	4	undefined4	00000000h
+1000ce7c	4	undefined4	00000000h
+1000ce80	4	undefined4	00000000h
+1000ce84	4	undefined4	00000000h
+1000ce88	4	undefined4	00000000h
+1000cea0	1	undefined1	00h
+1000cea1	1	undefined1	00h
+1000cfa0	4	undefined4	00000000h
+1000cfa4	1	undefined1	00h
+1000d0a4	4	undefined4	00000000h
+1000d0a8	4	undefined4	00000000h
+1000d0ac	4	undefined4	00000000h
+1000d0b0	4	undefined4	00000000h
+1000d0b4	4	undefined4	00000000h
+1000d0b8	4	undefined4	00000000h
+1000d0bc	4	undefined4	00000000h
+1000d0c0	4	undefined4	00000000h
+1000d0c4	4	undefined4	00000000h
+1000d0c8	4	undefined4	00000000h
+1000d0e0	4	undefined4	00000000h
+1000d0e4	4	undefined4	00000000h
+1000d1e0	4	undefined4	00000000h
+1000d1e8	4	undefined4	00000000h
+1000d1ec	4	undefined4	00000000h
+1000d1f0	4	undefined4	00000000h
+1000d1f4	4	undefined4	00000000h
+1000d1f8	4	undefined4	00000000h
+1000d1fc	4	undefined4	00000000h
+1000e000	16	IMAGE_RESOURCE_DIRECTORY	
+1000e010	8	IMAGE_RESOURCE_DIRECTORY_ENTRY	
+1000e018	16	IMAGE_RESOURCE_DIRECTORY	
+1000e028	8	IMAGE_RESOURCE_DIRECTORY_ENTRY	
+1000e030	16	IMAGE_RESOURCE_DIRECTORY	
+1000e040	8	IMAGE_RESOURCE_DIRECTORY_ENTRY	
+1000e048	16	IMAGE_RESOURCE_DATA_ENTRY	
+1000e060	92	VS_VERSION_INFO	
+1000e0bc	6	StringFileInfo	
+1000e0c2	30	TerminatedUnicode	u"StringFileInfo"
+1000e0e0	6	StringTable	
+1000e0e6	18	TerminatedUnicode	u"040904b0"
+1000e0f8	6	StringInfo	
+1000e0fe	18	TerminatedUnicode	u"Comments"
+1000e110	86	TerminatedUnicode	u"Various Detection Routines for KA products"
+1000e168	6	StringInfo	
+1000e16e	24	TerminatedUnicode	u"CompanyName"
+1000e188	40	TerminatedUnicode	u"Knowledge Adventure"
+1000e1b0	6	StringInfo	
+1000e1b6	32	TerminatedUnicode	u"FileDescription"
+1000e1d8	160	TerminatedUnicode	u"Detection Routines for KA Products, currently defined for Katmai SIMD detection"
+1000e278	6	StringInfo	
+1000e27e	24	TerminatedUnicode	u"FileVersion"
+1000e298	22	TerminatedUnicode	u"1, 0, 0, 1"
+1000e2b0	6	StringInfo	
+1000e2b6	26	TerminatedUnicode	u"InternalName"
+1000e2d0	26	TerminatedUnicode	u"kadetect.dll"
+1000e2ec	6	StringInfo	
+1000e2f2	30	TerminatedUnicode	u"LegalCopyright"
+1000e310	74	TerminatedUnicode	u"Copyright © 1999 Knowledge Adventure"
+1000e35c	6	StringInfo	
+1000e362	32	TerminatedUnicode	u"LegalTrademarks"
+1000e384	6	StringInfo	
+1000e38a	34	TerminatedUnicode	u"OriginalFilename"
+1000e3ac	26	TerminatedUnicode	u"kadetect.exe"
+1000e3c8	6	StringInfo	
+1000e3ce	26	TerminatedUnicode	u"PrivateBuild"
+1000e3e8	6	StringInfo	
+1000e3ee	24	TerminatedUnicode	u"ProductName"
+1000e408	58	TerminatedUnicode	u"Knowledge Adventure Products"
+1000e444	6	StringInfo	
+1000e44a	30	TerminatedUnicode	u"ProductVersion"
+1000e468	22	TerminatedUnicode	u"1, 0, 0, 1"
+1000e480	6	StringInfo	
+1000e486	26	TerminatedUnicode	u"SpecialBuild"
+1000e4a0	6	VarFileInfo	
+1000e4a6	24	TerminatedUnicode	u"VarFileInfo"
+1000e4c0	6	Var	
+1000e4c6	24	TerminatedUnicode	u"Translation"
+1000e4e0	4	dword	4B00409h
+1000f000	8	IMAGE_BASE_RELOCATION	
+1000f008	2	word	3042h
+1000f00a	2	word	3050h
+1000f00c	2	word	3061h
+1000f00e	2	word	3083h
+1000f010	2	word	30B2h
+1000f012	2	word	312Ch
+1000f014	2	word	316Eh
+1000f016	2	word	31ACh
+1000f018	2	word	31EAh
+1000f01a	2	word	3234h
+1000f01c	2	word	3238h
+1000f01e	2	word	323Ch
+1000f020	2	word	3240h
+1000f022	2	word	3244h
+1000f024	2	word	32B9h
+1000f026	2	word	3373h
+1000f028	2	word	33E7h
+1000f02a	2	word	345Bh
+1000f02c	2	word	3533h
+1000f02e	2	word	35BFh
+1000f030	2	word	3603h
+1000f032	2	word	368Fh
+1000f034	2	word	36D3h
+1000f036	2	word	375Fh
+1000f038	2	word	37A3h
+1000f03a	2	word	382Fh
+1000f03c	2	word	39D3h
+1000f03e	2	word	3A5Fh
+1000f040	2	word	3C06h
+1000f042	2	word	3C75h
+1000f044	2	word	3D23h
+1000f046	2	word	3DD2h
+1000f048	2	word	3DE0h
+1000f04a	2	word	3DF1h
+1000f04c	2	word	3E05h
+1000f04e	2	word	3E42h
+1000f050	2	word	3EA2h
+1000f052	2	word	3EB0h
+1000f054	2	word	3EC1h
+1000f056	2	word	3ED3h
+1000f058	2	word	3F01h
+1000f05a	2	word	3F42h
+1000f05c	2	word	3FC2h
+1000f05e	2	word	3FD0h
+1000f060	2	word	3FE1h
+1000f062	2	word	3FFCh
+1000f064	8	IMAGE_BASE_RELOCATION	
+1000f06c	2	word	301Ah
+1000f06e	2	word	3043h
+1000f070	2	word	304Bh
+1000f072	2	word	3056h
+1000f074	2	word	3070h
+1000f076	2	word	3092h
+1000f078	2	word	30A5h
+1000f07a	2	word	30C1h
+1000f07c	2	word	30D9h
+1000f07e	2	word	30E4h
+1000f080	2	word	30F6h
+1000f082	2	word	313Dh
+1000f084	2	word	3172h
+1000f086	2	word	3185h
+1000f088	2	word	319Ah
+1000f08a	2	word	31ACh
+1000f08c	2	word	31E9h
+1000f08e	2	word	321Dh
+1000f090	2	word	3228h
+1000f092	2	word	3246h
+1000f094	2	word	326Fh
+1000f096	2	word	3277h
+1000f098	2	word	3282h
+1000f09a	2	word	3294h
+1000f09c	2	word	32D1h
+1000f09e	2	word	3305h
+1000f0a0	2	word	333Fh
+1000f0a2	2	word	336Bh
+1000f0a4	2	word	3386h
+1000f0a6	2	word	33B4h
+1000f0a8	2	word	3530h
+1000f0aa	2	word	3539h
+1000f0ac	2	word	3545h
+1000f0ae	2	word	354Eh
+1000f0b0	2	word	3559h
+1000f0b2	2	word	3565h
+1000f0b4	2	word	3579h
+1000f0b6	2	word	3584h
+1000f0b8	2	word	358Bh
+1000f0ba	2	word	35A6h
+1000f0bc	2	word	35BCh
+1000f0be	2	word	35C2h
+1000f0c0	2	word	35C7h
+1000f0c2	2	word	35D3h
+1000f0c4	2	word	35DFh
+1000f0c6	2	word	360Fh
+1000f0c8	2	word	361Dh
+1000f0ca	2	word	3626h
+1000f0cc	2	word	362Bh
+1000f0ce	2	word	3694h
+1000f0d0	2	word	371Eh
+1000f0d2	2	word	378Eh
+1000f0d4	2	word	37BDh
+1000f0d6	2	word	3930h
+1000f0d8	2	word	3971h
+1000f0da	2	word	39DAh
+1000f0dc	2	word	39F4h
+1000f0de	2	word	39FDh
+1000f0e0	2	word	3A2Ah
+1000f0e2	2	word	3A31h
+1000f0e4	2	word	3A40h
+1000f0e6	2	word	3A48h
+1000f0e8	2	word	3A53h
+1000f0ea	2	word	3A59h
+1000f0ec	2	word	3A5Fh
+1000f0ee	2	word	3A69h
+1000f0f0	2	word	3A81h
+1000f0f2	2	word	3A86h
+1000f0f4	2	word	3A90h
+1000f0f6	2	word	3AAAh
+1000f0f8	2	word	3AB8h
+1000f0fa	2	word	3AC0h
+1000f0fc	2	word	3AC6h
+1000f0fe	2	word	3B09h
+1000f100	2	word	3B1Bh
+1000f102	2	word	3B77h
+1000f104	2	word	3B92h
+1000f106	2	word	3BA1h
+1000f108	2	word	3BBDh
+1000f10a	2	word	3BCAh
+1000f10c	2	word	3BCFh
+1000f10e	2	word	3BF3h
+1000f110	2	word	3C94h
+1000f112	2	word	3C9Ah
+1000f114	2	word	3CD3h
+1000f116	2	word	3D10h
+1000f118	2	word	3D56h
+1000f11a	2	word	3D6Eh
+1000f11c	2	word	3D7Ah
+1000f11e	2	word	3E6Ah
+1000f120	2	word	3E8Bh
+1000f122	2	word	3ED8h
+1000f124	2	word	3EF0h
+1000f126	2	word	3EF7h
+1000f128	2	word	3EFFh
+1000f12a	2	word	3F04h
+1000f12c	2	word	3F08h
+1000f12e	2	word	3F0Ch
+1000f130	2	word	3F35h
+1000f132	2	word	3F5Bh
+1000f134	2	word	3F75h
+1000f136	2	word	3F7Ch
+1000f138	2	word	3F80h
+1000f13a	2	word	3F84h
+1000f13c	2	word	3F88h
+1000f13e	2	word	3F8Ch
+1000f140	2	word	3F90h
+1000f142	2	word	3F94h
+1000f144	2	word	3F98h
+1000f146	2	word	3FE2h
+1000f148	2	word	3FE8h
+1000f14a	2	word	3FECh
+1000f14c	2	word	3FF0h
+1000f14e	2	word	3FF4h
+1000f150	8	IMAGE_BASE_RELOCATION	
+1000f158	2	word	305Ah
+1000f15a	2	word	3065h
+1000f15c	2	word	3080h
+1000f15e	2	word	3087h
+1000f160	2	word	308Ch
+1000f162	2	word	3090h
+1000f164	2	word	3094h
+1000f166	2	word	30B1h
+1000f168	2	word	30DBh
+1000f16a	2	word	310Dh
+1000f16c	2	word	3114h
+1000f16e	2	word	3118h
+1000f170	2	word	311Ch
+1000f172	2	word	3120h
+1000f174	2	word	3124h
+1000f176	2	word	3128h
+1000f178	2	word	312Ch
+1000f17a	2	word	3130h
+1000f17c	2	word	317Ah
+1000f17e	2	word	3180h
+1000f180	2	word	3184h
+1000f182	2	word	3188h
+1000f184	2	word	318Ch
+1000f186	2	word	3218h
+1000f188	2	word	3230h
+1000f18a	2	word	3237h
+1000f18c	2	word	323Fh
+1000f18e	2	word	3244h
+1000f190	2	word	3248h
+1000f192	2	word	324Ch
+1000f194	2	word	3275h
+1000f196	2	word	329Bh
+1000f198	2	word	32B5h
+1000f19a	2	word	32BCh
+1000f19c	2	word	32C0h
+1000f19e	2	word	32C4h
+1000f1a0	2	word	32C8h
+1000f1a2	2	word	32CCh
+1000f1a4	2	word	32D0h
+1000f1a6	2	word	32D4h
+1000f1a8	2	word	32D8h
+1000f1aa	2	word	3322h
+1000f1ac	2	word	3328h
+1000f1ae	2	word	332Ch
+1000f1b0	2	word	3330h
+1000f1b2	2	word	3334h
+1000f1b4	2	word	339Ah
+1000f1b6	2	word	33A5h
+1000f1b8	2	word	33C0h
+1000f1ba	2	word	33C7h
+1000f1bc	2	word	33CCh
+1000f1be	2	word	33D0h
+1000f1c0	2	word	33D4h
+1000f1c2	2	word	33F1h
+1000f1c4	2	word	341Bh
+1000f1c6	2	word	344Dh
+1000f1c8	2	word	3454h
+1000f1ca	2	word	3458h
+1000f1cc	2	word	345Ch
+1000f1ce	2	word	3460h
+1000f1d0	2	word	3464h
+1000f1d2	2	word	3468h
+1000f1d4	2	word	346Ch
+1000f1d6	2	word	3470h
+1000f1d8	2	word	34BAh
+1000f1da	2	word	34C0h
+1000f1dc	2	word	34C4h
+1000f1de	2	word	34C8h
+1000f1e0	2	word	34CCh
+1000f1e2	2	word	3516h
+1000f1e4	2	word	3521h
+1000f1e6	2	word	3526h
+1000f1e8	2	word	3530h
+1000f1ea	2	word	3535h
+1000f1ec	2	word	356Dh
+1000f1ee	2	word	3579h
+1000f1f0	2	word	3580h
+1000f1f2	2	word	3590h
+1000f1f4	2	word	3596h
+1000f1f6	2	word	359Dh
+1000f1f8	2	word	35A7h
+1000f1fa	2	word	35C0h
+1000f1fc	2	word	35C8h
+1000f1fe	2	word	35CDh
+1000f200	2	word	35D9h
+1000f202	2	word	35DEh
+1000f204	2	word	35FBh
+1000f206	2	word	3601h
+1000f208	2	word	3639h
+1000f20a	2	word	363Eh
+1000f20c	2	word	3681h
+1000f20e	2	word	36B9h
+1000f210	2	word	3720h
+1000f212	2	word	3726h
+1000f214	2	word	3777h
+1000f216	2	word	377Dh
+1000f218	2	word	3791h
+1000f21a	2	word	381Bh
+1000f21c	2	word	3888h
+1000f21e	2	word	388Eh
+1000f220	2	word	38C9h
+1000f222	2	word	38CFh
+1000f224	2	word	38E8h
+1000f226	2	word	3929h
+1000f228	2	word	392Fh
+1000f22a	2	word	3939h
+1000f22c	2	word	3961h
+1000f22e	2	word	3966h
+1000f230	2	word	397Fh
+1000f232	2	word	3A20h
+1000f234	2	word	3A26h
+1000f236	2	word	3A4Bh
+1000f238	2	word	3A8Dh
+1000f23a	2	word	3A92h
+1000f23c	2	word	3AABh
+1000f23e	2	word	3AB9h
+1000f240	2	word	3B13h
+1000f242	2	word	3B6Ah
+1000f244	2	word	3B70h
+1000f246	2	word	3EDEh
+1000f248	2	word	3EE3h
+1000f24a	2	word	0h
+1000f24c	8	IMAGE_BASE_RELOCATION	
+1000f254	2	word	300Dh
+1000f256	2	word	3012h
+1000f258	2	word	3152h
+1000f25a	2	word	3157h
+1000f25c	2	word	3316h
+1000f25e	2	word	331Bh
+1000f260	2	word	33F4h
+1000f262	2	word	33FCh
+1000f264	2	word	3416h
+1000f266	2	word	341Ch
+1000f268	2	word	342Dh
+1000f26a	2	word	3446h
+1000f26c	2	word	3452h
+1000f26e	2	word	3458h
+1000f270	2	word	3465h
+1000f272	2	word	3475h
+1000f274	2	word	347Bh
+1000f276	2	word	3483h
+1000f278	2	word	34A1h
+1000f27a	2	word	34A7h
+1000f27c	2	word	34B8h
+1000f27e	2	word	34CFh
+1000f280	2	word	34D9h
+1000f282	2	word	34F2h
+1000f284	2	word	3554h
+1000f286	2	word	356Ch
+1000f288	2	word	3572h
+1000f28a	2	word	357Eh
+1000f28c	2	word	3583h
+1000f28e	2	word	35DFh
+1000f290	2	word	35E4h
+1000f292	2	word	3603h
+1000f294	2	word	3653h
+1000f296	2	word	3659h
+1000f298	2	word	367Bh
+1000f29a	2	word	368Fh
+1000f29c	2	word	36C1h
+1000f29e	2	word	36C8h
+1000f2a0	2	word	36DDh
+1000f2a2	2	word	370Fh
+1000f2a4	2	word	3719h
+1000f2a6	2	word	373Ah
+1000f2a8	2	word	374Fh
+1000f2aa	2	word	3773h
+1000f2ac	2	word	379Dh
+1000f2ae	2	word	37ABh
+1000f2b0	2	word	37DCh
+1000f2b2	2	word	37E2h
+1000f2b4	2	word	37EFh
+1000f2b6	2	word	3810h
+1000f2b8	2	word	3835h
+1000f2ba	2	word	3844h
+1000f2bc	2	word	3853h
+1000f2be	2	word	3885h
+1000f2c0	2	word	3895h
+1000f2c2	2	word	38D8h
+1000f2c4	2	word	38E4h
+1000f2c6	2	word	38EEh
+1000f2c8	2	word	3902h
+1000f2ca	2	word	3910h
+1000f2cc	2	word	391Dh
+1000f2ce	2	word	3922h
+1000f2d0	2	word	3928h
+1000f2d2	2	word	3983h
+1000f2d4	2	word	398Ah
+1000f2d6	2	word	39D2h
+1000f2d8	2	word	3A17h
+1000f2da	2	word	3AFAh
+1000f2dc	2	word	3B13h
+1000f2de	2	word	3B48h
+1000f2e0	2	word	3B50h
+1000f2e2	2	word	3B6Ah
+1000f2e4	2	word	3B76h
+1000f2e6	2	word	3B86h
+1000f2e8	2	word	3BC5h
+1000f2ea	2	word	3C15h
+1000f2ec	2	word	3C28h
+1000f2ee	2	word	3C66h
+1000f2f0	2	word	3C83h
+1000f2f2	2	word	3CC5h
+1000f2f4	2	word	3CF4h
+1000f2f6	2	word	3CFAh
+1000f2f8	2	word	3D33h
+1000f2fa	2	word	3D5Ah
+1000f2fc	2	word	3DFFh
+1000f2fe	2	word	3E06h
+1000f300	2	word	3E15h
+1000f302	2	word	3E38h
+1000f304	2	word	3E3Eh
+1000f306	2	word	3E4Ah
+1000f308	2	word	3E5Ah
+1000f30a	2	word	3E61h
+1000f30c	2	word	3E68h
+1000f30e	2	word	3E6Eh
+1000f310	2	word	3E95h
+1000f312	2	word	3EA1h
+1000f314	2	word	3EA9h
+1000f316	2	word	3EB1h
+1000f318	2	word	3EC1h
+1000f31a	2	word	3ED8h
+1000f31c	2	word	3EE4h
+1000f31e	2	word	3EEAh
+1000f320	2	word	3EF2h
+1000f322	2	word	3F01h
+1000f324	2	word	3F13h
+1000f326	2	word	3F39h
+1000f328	2	word	3F46h
+1000f32a	2	word	3F54h
+1000f32c	2	word	3F5Fh
+1000f32e	2	word	3F72h
+1000f330	2	word	3F99h
+1000f332	2	word	3FA8h
+1000f334	2	word	3FEAh
+1000f336	2	word	3FFEh
+1000f338	8	IMAGE_BASE_RELOCATION	
+1000f340	2	word	301Ch
+1000f342	2	word	3028h
+1000f344	2	word	3044h
+1000f346	2	word	3059h
+1000f348	2	word	306Fh
+1000f34a	2	word	3076h
+1000f34c	2	word	3086h
+1000f34e	2	word	308Ch
+1000f350	2	word	3093h
+1000f352	2	word	30A0h
+1000f354	2	word	30A7h
+1000f356	2	word	30AFh
+1000f358	2	word	30B5h
+1000f35a	2	word	30BBh
+1000f35c	2	word	30C6h
+1000f35e	2	word	30CEh
+1000f360	2	word	331Eh
+1000f362	2	word	332Ch
+1000f364	2	word	3332h
+1000f366	2	word	334Ch
+1000f368	2	word	3351h
+1000f36a	2	word	3360h
+1000f36c	2	word	3366h
+1000f36e	2	word	3376h
+1000f370	2	word	3381h
+1000f372	2	word	3393h
+1000f374	2	word	33A6h
+1000f376	2	word	33B1h
+1000f378	2	word	33B7h
+1000f37a	2	word	33BCh
+1000f37c	2	word	33C2h
+1000f37e	2	word	33CFh
+1000f380	2	word	33ECh
+1000f382	2	word	33F2h
+1000f384	2	word	33FDh
+1000f386	2	word	3402h
+1000f388	2	word	340Bh
+1000f38a	2	word	3410h
+1000f38c	2	word	3420h
+1000f38e	2	word	3426h
+1000f390	2	word	346Ah
+1000f392	2	word	3510h
+1000f394	2	word	36FDh
+1000f396	2	word	3708h
+1000f398	2	word	3710h
+1000f39a	2	word	3723h
+1000f39c	2	word	3729h
+1000f39e	2	word	373Fh
+1000f3a0	2	word	3746h
+1000f3a2	2	word	374Ch
+1000f3a4	2	word	3756h
+1000f3a6	2	word	375Ch
+1000f3a8	2	word	3761h
+1000f3aa	2	word	3767h
+1000f3ac	2	word	3777h
+1000f3ae	2	word	3780h
+1000f3b0	2	word	379Ah
+1000f3b2	2	word	37ABh
+1000f3b4	2	word	37B1h
+1000f3b6	2	word	37C4h
+1000f3b8	2	word	3826h
+1000f3ba	2	word	3BC6h
+1000f3bc	2	word	3BD2h
+1000f3be	2	word	3BE1h
+1000f3c0	2	word	3BE7h
+1000f3c2	2	word	3BF7h
+1000f3c4	2	word	3C2Eh
+1000f3c6	2	word	3C38h
+1000f3c8	2	word	3C40h
+1000f3ca	2	word	3C46h
+1000f3cc	2	word	3C4Eh
+1000f3ce	2	word	3C57h
+1000f3d0	2	word	3C60h
+1000f3d2	2	word	3CE6h
+1000f3d4	2	word	3CECh
+1000f3d6	2	word	3CF7h
+1000f3d8	2	word	3CFDh
+1000f3da	2	word	3D19h
+1000f3dc	2	word	3D1Fh
+1000f3de	2	word	3D29h
+1000f3e0	2	word	3D2Fh
+1000f3e2	2	word	3D49h
+1000f3e4	2	word	3D4Fh
+1000f3e6	2	word	3D57h
+1000f3e8	2	word	3D66h
+1000f3ea	2	word	3D9Eh
+1000f3ec	2	word	3DABh
+1000f3ee	2	word	3E0Bh
+1000f3f0	2	word	3E25h
+1000f3f2	2	word	3EA6h
+1000f3f4	2	word	3EACh
+1000f3f6	2	word	3EC5h
+1000f3f8	2	word	3F7Ch
+1000f3fa	2	word	3F89h
+1000f3fc	2	word	3F98h
+1000f3fe	2	word	3FF9h
+1000f400	8	IMAGE_BASE_RELOCATION	
+1000f408	2	word	304Eh
+1000f40a	2	word	309Fh
+1000f40c	2	word	3294h
+1000f40e	2	word	329Ah
+1000f410	2	word	32A2h
+1000f412	2	word	32AAh
+1000f414	2	word	32B2h
+1000f416	2	word	32BEh
+1000f418	2	word	32C3h
+1000f41a	2	word	32CFh
+1000f41c	2	word	32D7h
+1000f41e	2	word	32DFh
+1000f420	2	word	32E7h
+1000f422	2	word	32FDh
+1000f424	2	word	3305h
+1000f426	2	word	330Dh
+1000f428	2	word	3315h
+1000f42a	2	word	331Dh
+1000f42c	2	word	3330h
+1000f42e	2	word	3338h
+1000f430	2	word	3365h
+1000f432	2	word	3380h
+1000f434	2	word	3390h
+1000f436	2	word	3396h
+1000f438	2	word	3618h
+1000f43a	2	word	362Eh
+1000f43c	2	word	363Bh
+1000f43e	2	word	3641h
+1000f440	2	word	3646h
+1000f442	2	word	364Dh
+1000f444	2	word	3653h
+1000f446	2	word	3659h
+1000f448	2	word	3681h
+1000f44a	2	word	369Dh
+1000f44c	2	word	36B5h
+1000f44e	2	word	36C9h
+1000f450	2	word	36CEh
+1000f452	2	word	371Bh
+1000f454	2	word	3729h
+1000f456	2	word	376Ch
+1000f458	2	word	37B5h
+1000f45a	2	word	37BBh
+1000f45c	2	word	37C9h
+1000f45e	2	word	3834h
+1000f460	2	word	3850h
+1000f462	2	word	385Dh
+1000f464	2	word	386Ah
+1000f466	2	word	387Dh
+1000f468	2	word	3886h
+1000f46a	2	word	3892h
+1000f46c	2	word	38C4h
+1000f46e	2	word	38D6h
+1000f470	2	word	38E5h
+1000f472	2	word	3906h
+1000f474	2	word	390Ch
+1000f476	2	word	392Dh
+1000f478	2	word	3937h
+1000f47a	2	word	3942h
+1000f47c	2	word	3947h
+1000f47e	2	word	394Fh
+1000f480	2	word	3966h
+1000f482	2	word	397Bh
+1000f484	2	word	3981h
+1000f486	2	word	3989h
+1000f488	2	word	3991h
+1000f48a	2	word	399Ch
+1000f48c	2	word	39CAh
+1000f48e	2	word	39D6h
+1000f490	2	word	39E0h
+1000f492	2	word	39EBh
+1000f494	2	word	39F5h
+1000f496	2	word	39FFh
+1000f498	2	word	3A05h
+1000f49a	2	word	3A48h
+1000f49c	2	word	3A52h
+1000f49e	2	word	3A57h
+1000f4a0	2	word	3A5Ch
+1000f4a2	2	word	3A61h
+1000f4a4	2	word	3A7Ah
+1000f4a6	2	word	3A80h
+1000f4a8	2	word	3AEFh
+1000f4aa	2	word	3AF5h
+1000f4ac	2	word	3B13h
+1000f4ae	2	word	3B24h
+1000f4b0	2	word	3B37h
+1000f4b2	2	word	3B4Ch
+1000f4b4	2	word	3B6Ah
+1000f4b6	2	word	3B78h
+1000f4b8	2	word	3B85h
+1000f4ba	2	word	3B95h
+1000f4bc	2	word	3BB6h
+1000f4be	2	word	3BC2h
+1000f4c0	2	word	3BD4h
+1000f4c2	2	word	3BE2h
+1000f4c4	2	word	3BF1h
+1000f4c6	2	word	3C02h
+1000f4c8	2	word	3C3Ch
+1000f4ca	2	word	3C54h
+1000f4cc	2	word	3CF9h
+1000f4ce	2	word	3D10h
+1000f4d0	2	word	3D28h
+1000f4d2	2	word	3D3Bh
+1000f4d4	2	word	3FF4h
+1000f4d6	2	word	3FFDh
+1000f4d8	8	IMAGE_BASE_RELOCATION	
+1000f4e0	2	word	3003h
+1000f4e2	2	word	300Fh
+1000f4e4	2	word	3014h
+1000f4e6	2	word	301Eh
+1000f4e8	2	word	3025h
+1000f4ea	2	word	302Dh
+1000f4ec	2	word	3033h
+1000f4ee	2	word	303Ah
+1000f4f0	2	word	303Fh
+1000f4f2	2	word	3050h
+1000f4f4	2	word	306Ch
+1000f4f6	2	word	3211h
+1000f4f8	2	word	3216h
+1000f4fa	2	word	321Eh
+1000f4fc	2	word	3223h
+1000f4fe	2	word	322Bh
+1000f500	2	word	3230h
+1000f502	2	word	3255h
+1000f504	2	word	325Ah
+1000f506	2	word	32D9h
+1000f508	2	word	32DEh
+1000f50a	2	word	32FBh
+1000f50c	2	word	3301h
+1000f50e	2	word	3360h
+1000f510	2	word	339Dh
+1000f512	2	word	33A2h
+1000f514	2	word	33C1h
+1000f516	2	word	33CEh
+1000f518	2	word	33DBh
+1000f51a	2	word	33E5h
+1000f51c	2	word	33EFh
+1000f51e	2	word	33F7h
+1000f520	2	word	3405h
+1000f522	2	word	3423h
+1000f524	2	word	3440h
+1000f526	2	word	3458h
+1000f528	2	word	3478h
+1000f52a	2	word	34D0h
+1000f52c	2	word	34E6h
+1000f52e	2	word	3519h
+1000f530	2	word	3581h
+1000f532	2	word	35A6h
+1000f534	2	word	35ECh
+1000f536	2	word	35F1h
+1000f538	2	word	360Dh
+1000f53a	2	word	3620h
+1000f53c	2	word	3627h
+1000f53e	2	word	3639h
+1000f540	2	word	3641h
+1000f542	2	word	3651h
+1000f544	2	word	3662h
+1000f546	2	word	3675h
+1000f548	2	word	368Dh
+1000f54a	2	word	36ADh
+1000f54c	2	word	3703h
+1000f54e	2	word	3715h
+1000f550	2	word	373Dh
+1000f552	2	word	3758h
+1000f554	2	word	3760h
+1000f556	2	word	3766h
+1000f558	2	word	376Ch
+1000f55a	2	word	37ADh
+1000f55c	2	word	37DFh
+1000f55e	2	word	37F3h
+1000f560	2	word	3807h
+1000f562	2	word	3848h
+1000f564	2	word	3887h
+1000f566	2	word	3896h
+1000f568	2	word	397Eh
+1000f56a	2	word	39C6h
+1000f56c	2	word	39CCh
+1000f56e	2	word	39DAh
+1000f570	2	word	3A29h
+1000f572	2	word	3A59h
+1000f574	2	word	3AB4h
+1000f576	2	word	3ABAh
+1000f578	2	word	3AC8h
+1000f57a	2	word	3B26h
+1000f57c	2	word	3C3Bh
+1000f57e	2	word	3C73h
+1000f580	2	word	3C85h
+1000f582	2	word	3C98h
+1000f584	2	word	3CD4h
+1000f586	2	word	3D36h
+1000f588	2	word	3D83h
+1000f58a	2	word	3DB9h
+1000f58c	2	word	3DD1h
+1000f58e	2	word	3DE9h
+1000f590	2	word	3DFDh
+1000f592	2	word	3E11h
+1000f594	2	word	3E25h
+1000f596	2	word	3E39h
+1000f598	2	word	3E4Dh
+1000f59a	2	word	3E61h
+1000f59c	2	word	3E75h
+1000f59e	2	word	0h
+1000f5a0	8	IMAGE_BASE_RELOCATION	
+1000f5a8	2	word	314Ch
+1000f5aa	2	word	3150h
+1000f5ac	2	word	3154h
+1000f5ae	2	word	3158h
+1000f5b0	2	word	315Ch
+1000f5b2	2	word	3160h
+1000f5b4	2	word	3164h
+1000f5b6	2	word	3168h
+1000f5b8	2	word	316Ch
+1000f5ba	2	word	3170h
+1000f5bc	2	word	3174h
+1000f5be	2	word	3178h
+1000f5c0	2	word	317Ch
+1000f5c2	2	word	3180h
+1000f5c4	2	word	3184h
+1000f5c6	2	word	3188h
+1000f5c8	2	word	318Ch
+1000f5ca	2	word	3190h
+1000f5cc	2	word	3194h
+1000f5ce	2	word	3198h
+1000f5d0	2	word	319Ch
+1000f5d2	2	word	31A0h
+1000f5d4	2	word	31A4h
+1000f5d6	2	word	31A8h
+1000f5d8	2	word	31ACh
+1000f5da	2	word	31B0h
+1000f5dc	2	word	31B4h
+1000f5de	2	word	31B8h
+1000f5e0	2	word	31BCh
+1000f5e2	2	word	31C0h
+1000f5e4	2	word	31C4h
+1000f5e6	2	word	31C8h
+1000f5e8	2	word	31D0h
+1000f5ea	2	word	31D4h
+1000f5ec	2	word	31D8h
+1000f5ee	2	word	31DCh
+1000f5f0	2	word	31E0h
+1000f5f2	2	word	31E4h
+1000f5f4	2	word	31E8h
+1000f5f6	2	word	31ECh
+1000f5f8	2	word	3210h
+1000f5fa	2	word	3214h
+1000f5fc	2	word	3218h
+1000f5fe	2	word	321Ch
+1000f600	2	word	3220h
+1000f602	2	word	3224h
+1000f604	2	word	3228h
+1000f606	2	word	322Ch
+1000f608	2	word	3230h
+1000f60a	2	word	3234h
+1000f60c	2	word	3238h
+1000f60e	2	word	323Ch
+1000f610	2	word	3250h
+1000f612	2	word	3254h
+1000f614	2	word	3258h
+1000f616	2	word	325Ch
+1000f618	2	word	3268h
+1000f61a	2	word	326Ch
+1000f61c	2	word	3270h
+1000f61e	2	word	3274h
+1000f620	2	word	3298h
+1000f622	2	word	32A4h
+1000f624	2	word	32A8h
+1000f626	2	word	32ACh
+1000f628	2	word	32B0h
+1000f62a	2	word	32C8h
+1000f62c	2	word	32CCh
+1000f62e	2	word	32F8h
+1000f630	2	word	3304h
+1000f632	2	word	3310h
+1000f634	2	word	331Ch
+1000f636	2	word	3328h
+1000f638	2	word	3334h
+1000f63a	2	word	333Ch
+1000f63c	2	word	3340h
+1000f63e	2	word	3350h
+1000f640	2	word	3358h
+1000f642	2	word	335Ch
+1000f644	2	word	3364h
+1000f646	2	word	3368h
+1000f648	2	word	3374h
+1000f64a	2	word	3378h
+1000f64c	2	word	3388h
+1000f64e	2	word	3390h
+1000f650	2	word	3394h
+1000f652	2	word	33A0h
+1000f654	2	word	33A8h
+1000f656	2	word	33ACh
+1000f658	2	word	36D8h
+1000f65a	2	word	36E4h
+1000f65c	2	word	3734h
+1000f65e	2	word	3738h
+1000f660	2	word	3740h
+1000f662	2	word	3744h
+1000f664	2	word	374Ch
+1000f666	2	word	3750h
+1000f668	2	word	38B8h
+1000f66a	2	word	38D0h
+1000f66c	2	word	38E8h
+1000f66e	2	word	3900h
+1000f670	2	word	3904h
+1000f672	2	word	3908h
+1000f674	2	word	391Ch
+1000f676	2	word	392Ch
+1000f678	2	word	3930h
+1000f67a	2	word	3938h
+1000f67c	2	word	393Ch
+1000f67e	2	word	3954h
+1000f680	2	word	3964h
+1000f682	2	word	3968h
+1000f684	2	word	3970h
+1000f686	2	word	3988h
+1000f688	2	word	398Ch
+1000f68a	2	word	3990h
+1000f68c	2	word	39A4h
+1000f68e	2	word	39B4h
+1000f690	2	word	39B8h
+1000f692	2	word	39BCh
+1000f694	2	word	39D4h
+1000f696	2	word	39E4h
+1000f698	2	word	39E8h
+1000f69a	2	word	39F0h
+1000f69c	2	word	3A08h
+1000f69e	2	word	3A1Ch
+1000f6a0	2	word	3A2Ch
+1000f6a2	2	word	3A30h
+1000f6a4	2	word	3A40h
+1000f6a6	2	word	3A5Ch
+1000f6a8	2	word	3A64h
+1000f6aa	2	word	3A6Ch
+1000f6ac	2	word	3A74h
+1000f6ae	2	word	3A7Ch
+1000f6b0	2	word	3A84h
+1000f6b2	2	word	3A90h
+1000f6b4	2	word	3AACh
+1000f6b6	2	word	3AB4h
+1000f6b8	2	word	3ABCh
+1000f6ba	2	word	3AC4h
+1000f6bc	2	word	3ACCh
+1000f6be	2	word	3AD8h
+1000f6c0	2	word	3AE0h
+1000f6c2	2	word	3B10h
+1000f6c4	2	word	3B24h
+1000f6c6	2	word	3B30h
+1000f6c8	2	word	3B4Ch
+1000f6ca	2	word	3B54h
+1000f6cc	2	word	3B68h
+1000f6ce	2	word	3B74h
+1000f6d0	2	word	3B88h
+1000f6d2	2	word	3B94h
+1000f6d4	2	word	3BA8h
+1000f6d6	2	word	3BB4h
+1000f6d8	2	word	3BB8h
+1000f6da	2	word	3BBCh
+1000f6dc	2	word	3BC4h
+1000f6de	2	word	3BCCh
+1000f6e0	2	word	3BD8h
+1000f6e2	2	word	3BF4h
+1000f6e4	2	word	3C00h
+1000f6e6	2	word	3C1Ch
+1000f6e8	2	word	3C24h
+1000f6ea	2	word	3C28h
+1000f6ec	2	word	3C34h
+1000f6ee	2	word	3C3Ch
+1000f6f0	2	word	3C48h
+1000f6f2	2	word	3C64h
+1000f6f4	2	word	3C70h
+1000f6f6	2	word	3C8Ch
+1000f6f8	2	word	3C98h
+1000f6fa	2	word	3CB4h
+1000f6fc	2	word	3CBCh
+1000f6fe	2	word	3CD0h
+1000f700	2	word	3CDCh
+1000f702	2	word	3CE0h
+1000f704	2	word	3CE4h
+1000f706	2	word	3CECh
+1000f708	2	word	3CF4h
+1000f70a	2	word	3D00h
+1000f70c	2	word	3D1Ch
+1000f70e	2	word	3D28h
+1000f710	2	word	3D44h
+1000f712	2	word	0h
+1000f714	8	IMAGE_BASE_RELOCATION	
+1000f71c	2	word	3004h
+1000f71e	2	word	3008h
+1000f720	2	word	300Ch
+1000f722	2	word	3010h
+1000f724	2	word	3014h
+1000f726	2	word	3020h
+1000f728	2	word	3024h
+1000f72a	2	word	3028h
+1000f72c	2	word	303Ch
+1000f72e	2	word	3050h
+1000f730	2	word	3068h
+1000f732	2	word	3088h
+1000f734	2	word	30A8h
+1000f736	2	word	30D8h
+1000f738	2	word	30E0h
+1000f73a	2	word	3100h
+1000f73c	2	word	3110h
+1000f73e	2	word	3124h
+1000f740	2	word	3154h
+1000f742	2	word	315Ch
+1000f744	2	word	3164h
+1000f746	2	word	316Ch
+1000f748	2	word	3174h
+1000f74a	2	word	317Ch
+1000f74c	2	word	3184h
+1000f74e	2	word	318Ch
+1000f750	2	word	3194h
+1000f752	2	word	319Ch
+1000f754	2	word	31A4h
+1000f756	2	word	31ACh
+1000f758	2	word	31B4h
+1000f75a	2	word	31BCh
+1000f75c	2	word	31C4h
+1000f75e	2	word	31CCh
+1000f760	2	word	31D4h
+1000f762	2	word	31DCh
+1000f764	2	word	31E0h
+1000f766	2	word	31E4h
+1000f768	2	word	31E8h
+1000f76a	2	word	31ECh
+1000f76c	8	IMAGE_BASE_RELOCATION	
+1000f774	2	word	3200h
+1000f776	2	word	320Ch
+1000f778	2	word	322Ch
+1000f77a	2	word	323Ch
+1000f77c	2	word	324Ch
+1000f77e	2	word	35B8h
+1000f780	2	word	35BCh
+1000f782	2	word	38E0h
+1000f784	2	word	38E8h
+1000f786	2	word	38ECh
+1000f788	2	word	38F0h
+1000f78a	2	word	38F4h
+1000f78c	2	word	38F8h
+1000f78e	2	word	38FCh
+1000f790	2	word	3900h
+1000f792	2	word	3904h
+1000f794	2	word	3908h
+1000f796	2	word	390Ch
+1000f798	2	word	3910h
+1000f79a	2	word	3914h
+1000f79c	2	word	3918h
+1000f79e	2	word	391Ch
+1000f7a0	2	word	3920h
+1000f7a2	2	word	3924h
+1000f7a4	2	word	3928h
+1000f7a6	2	word	392Ch
+1000f7a8	2	word	3930h
+1000f7aa	2	word	3934h
+1000f7ac	2	word	3938h
+1000f7ae	2	word	393Ch
+1000f7b0	2	word	3940h
+1000f7b2	2	word	3944h
+1000f7b4	2	word	3948h
+1000f7b6	2	word	394Ch
+1000f7b8	2	word	3950h
+1000f7ba	2	word	3954h
+1000f7bc	2	word	3958h
+1000f7be	2	word	395Ch
+1000f7c0	2	word	3960h
+1000f7c2	2	word	3964h
+1000f7c4	2	word	3968h
+1000f7c6	2	word	396Ch
+1000f7c8	2	word	3970h
+1000f7ca	2	word	3974h
+1000f7cc	2	word	3978h
+1000f7ce	2	word	397Ch
+1000f7d0	2	word	3980h
+1000f7d2	2	word	3984h
+1000f7d4	2	word	3988h
+1000f7d6	2	word	398Ch
+1000f7d8	2	word	3990h
+1000f7da	2	word	39A0h
+1000f7dc	2	word	39A4h
+1000f7de	2	word	39A8h
+1000f7e0	2	word	39ACh
+1000f7e2	2	word	39B0h
+1000f7e4	2	word	39B4h
+1000f7e6	2	word	39B8h
+1000f7e8	2	word	39BCh
+1000f7ea	2	word	39C0h
+1000f7ec	2	word	39C4h
+1000f7ee	2	word	39D0h
+1000f7f0	2	word	3A6Ch
+1000f7f2	2	word	3A70h
+ffdff000	4	void *32	00000000
+ffdff004	4	void *32	00000000
+ffdff008	4	void *32	00000000
+ffdff00c	4	void *32	00000000
+ffdff010	4	void *32	00000000
+ffdff014	4	void *32	00000000
+ffdff018	4	void *32	ffdff000
+ffdff01c	4	void *32	00000000
+ffdff020	8	CLIENT_ID	
+ffdff028	4	void *32	00000000
+ffdff02c	4	void *32	00000000
+ffdff030	4	void *32	00000000
+ffdff034	4	dword	0h
+ffdff038	4	dword	0h
+ffdff03c	4	void *32	00000000
+ffdff040	4	void *32	00000000
+ffdff044	104	dword[26]	
+ffdff0ac	20	dword[5]	
+ffdff0c0	4	void *32	00000000
+ffdff0c4	4	dword	0h
+ffdff0c8	4	dword	0h
+ffdff0cc	216	void *32[54]	
+ffdff1a4	4	dword	0h
+ffdff1a8	4	void *32	00000000
+ffdff1ac	36	uchar[36]	""
+ffdff1d0	4	dword	0h
+ffdff1d4	4	dword	0h
+ffdff6b4	8	CLIENT_ID	
+ffdff6bc	4	void *32	00000000
+ffdff6c0	4	dword	0h
+ffdff6c4	4	dword	0h
+ffdff6c8	4	void *32	00000000
+ffdff6cc	248	void *32[62]	
+ffdff7c4	932	void *32[233]	
+ffdffb68	116	void *32[29]	
+ffdffbdc	4	void *32	00000000
+ffdffbe0	4	void *32	00000000
+ffdffbe4	4	void *32	00000000
+ffdffbe8	4	void *32	00000000
+ffdffbec	4	void *32	00000000
+ffdffbf0	4	void *32	00000000
+ffdffbf4	4	dword	0h
+ffdffc00	522	wchar16[261]	u""
+ffdffe0c	4	void *32	00000000
+ffdffe10	256	void *32[64]	
+ffdfff10	4	void *32	00000000
+ffdfff14	4	void *32	00000000
+ffdfff18	4	void *32	00000000
+ffdfff1c	4	void *32	00000000
+ffdfff20	8	void *32[2]	
+ffdfff28	4	dword	0h
+ffdfff2c	36	void *32[9]	
+ffdfff50	16	GUID	00000000-0000-0000-0000-000000000000
+ffdfff60	4	void *32	00000000
+ffdfff64	4	void *32	00000000
+ffdfff68	4	void *32	00000000
+ffdfff6c	4	void *32	00000000
+ffdfff70	4	dword	0h
+ffdfff74	4	dword	0h
+ffdfff78	4	dword	0h
+ffdfff7c	4	void *32	00000000
+ffdfff80	4	void *32	00000000
+ffdfff84	4	dword	0h
+ffdfff88	4	void *32	00000000
+ffdfff8c	4	void *32	00000000
+ffdfff90	4	void *32	00000000
+ffdfff94	4	void *32	00000000
+ffdfff98	4	dword	0h
+ffdfff9c	4	dword	0h
+ffdfffa0	4	void *32	00000000
+ffdfffa4	4	void *32	00000000
+ffdfffa8	4	dword	0h
+ffdfffac	4	void *32	00000000
+ffdfffb0	4	void *32	00000000
+ffdfffb4	4	void *32	00000000
+ffdfffb8	4	void *32	00000000
+ffdfffbc	4	void *32	00000000
+ffdfffc0	4	void *32	00000000
+ffdfffc4	4	dword	0h
+ffdfffc8	2	ushort	0h
+ffdfffca	2	ushort	0h
+ffdfffcc	4	void *32	00000000
+ffdfffd0	4	void *32	00000000
+ffdfffd4	4	void *32	00000000
+ffdfffd8	4	dword	0h
+ffdfffe0	4	void *32	00000000

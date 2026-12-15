@@ -1,0 +1,211 @@
+{
+  "block": 358,
+  "path": "art\\be\\nonlang\\bvaclj01.bin",
+  "directives": [
+    {
+      "id": 6039627,
+      "fps": 10,
+      "companion": 8039628,
+      "comment": "bvaclj01 Clickable - pip in cabinet"
+    }
+  ],
+  "bytes": 37253,
+  "parsed": 37253,
+  "tail": 0,
+  "tailSha256": null,
+  "frames": [
+    {
+      "offset": 8,
+      "frame": 1,
+      "draw": [
+        {
+          "offset": 16,
+          "channel": 1,
+          "cast": 1,
+          "xywh": [
+            523,
+            176,
+            117,
+            79
+          ]
+        }
+      ]
+    },
+    {
+      "offset": 27,
+      "frame": 2,
+      "draw": [
+        {
+          "offset": 35,
+          "channel": 1,
+          "cast": 2,
+          "xywh": [
+            523,
+            176,
+            117,
+            79
+          ]
+        }
+      ]
+    },
+    {
+      "offset": 46,
+      "frame": 3,
+      "draw": [
+        {
+          "offset": 54,
+          "channel": 1,
+          "cast": 3,
+          "xywh": [
+            523,
+            176,
+            117,
+            79
+          ]
+        }
+      ]
+    },
+    {
+      "offset": 65,
+      "frame": 4,
+      "draw": [
+        {
+          "offset": 73,
+          "channel": 1,
+          "cast": 4,
+          "xywh": [
+            523,
+            176,
+            117,
+            79
+          ]
+        }
+      ]
+    },
+    {
+      "offset": 84,
+      "frame": 5,
+      "draw": [
+        {
+          "offset": 92,
+          "channel": 1,
+          "cast": 3,
+          "xywh": [
+            523,
+            176,
+            117,
+            79
+          ]
+        }
+      ]
+    },
+    {
+      "offset": 103,
+      "frame": 6,
+      "draw": [
+        {
+          "offset": 111,
+          "channel": 1,
+          "cast": 2,
+          "xywh": [
+            523,
+            176,
+            117,
+            79
+          ]
+        }
+      ]
+    },
+    {
+      "offset": 122,
+      "frame": 7,
+      "draw": [
+        {
+          "offset": 130,
+          "channel": 1,
+          "cast": 1,
+          "xywh": [
+            523,
+            176,
+            117,
+            79
+          ]
+        }
+      ]
+    }
+  ],
+  "paths": [
+    {
+      "offset": 145,
+      "label": "path_1",
+      "first": 1,
+      "last": 4
+    },
+    {
+      "offset": 163,
+      "label": "path_2",
+      "first": 5,
+      "last": 7
+    }
+  ],
+  "width": 117,
+  "height": 79,
+  "assets": [
+    {
+      "offset": 197,
+      "cast": 1,
+      "width": 116,
+      "height": 77,
+      "a": 0,
+      "pixelStart": 221,
+      "pixelCount": 8932,
+      "runStart": 9153,
+      "runBytes": 308,
+      "extra": 0,
+      "indexSha256": "29be1f9e4aaae732b4ead012258ef6b6397d87da3029f0982217fb0e1150235e",
+      "coverageSha256": "84c9ee9bd5c55d48e8c36f04c68a84200efb2d1bfa8d42947bb745ddd0beff3f"
+    },
+    {
+      "offset": 9461,
+      "cast": 2,
+      "width": 116,
+      "height": 77,
+      "a": 0,
+      "pixelStart": 9485,
+      "pixelCount": 8932,
+      "runStart": 18417,
+      "runBytes": 308,
+      "extra": 0,
+      "indexSha256": "c07f995e9a475c216aa8f2fdeae2503e17c29cb4e1ae8f032ae87931c4676e54",
+      "coverageSha256": "84c9ee9bd5c55d48e8c36f04c68a84200efb2d1bfa8d42947bb745ddd0beff3f"
+    },
+    {
+      "offset": 18725,
+      "cast": 3,
+      "width": 116,
+      "height": 77,
+      "a": 0,
+      "pixelStart": 18749,
+      "pixelCount": 8932,
+      "runStart": 27681,
+      "runBytes": 308,
+      "extra": 0,
+      "indexSha256": "7cc19572adc07aa4157f2c336f43b7aaf4115776574720810e9d2f3eafabdb59",
+      "coverageSha256": "84c9ee9bd5c55d48e8c36f04c68a84200efb2d1bfa8d42947bb745ddd0beff3f"
+    },
+    {
+      "offset": 27989,
+      "cast": 4,
+      "width": 116,
+      "height": 77,
+      "a": 0,
+      "pixelStart": 28013,
+      "pixelCount": 8932,
+      "runStart": 36945,
+      "runBytes": 308,
+      "extra": 0,
+      "indexSha256": "04e7a9563608234424c3158bf4a887d89d8e94296c7507f892ce6e4c7a5cfdd0",
+      "coverageSha256": "84c9ee9bd5c55d48e8c36f04c68a84200efb2d1bfa8d42947bb745ddd0beff3f"
+    }
+  ]
+}

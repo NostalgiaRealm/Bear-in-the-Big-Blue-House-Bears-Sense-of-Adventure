@@ -70,3 +70,15 @@
 !/tools/native/runtime.sha256
 !/tools/serve-release.py
 !/tools/browser-zip.py
+
+# Track only reviewed recovery text. Local disc, installed files, analysis and
+# generated build inputs remain ignored alongside the published material.
+!/original-game-decompiled/
+/original-game-decompiled/*
+!/original-game-decompiled/README.markdown
+!/original-game-decompiled/decompiled/
+!/original-game-decompiled/authored-content/
+!/original-game-decompiled/inventory/
+!/original-game-decompiled/scripts/
+!/original-game-decompiled/docs/
+!/tools/package-decompilation.mjs

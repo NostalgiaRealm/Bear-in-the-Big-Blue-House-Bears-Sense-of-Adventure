@@ -1,0 +1,2849 @@
+{
+  "edition": "Knowledge Adventure BEAR, English, GoldVer 1.0",
+  "files": [
+    {
+      "path": "media/Bear in the Big Blue House - Bear's Sense of Adventure (1999, PC).iso",
+      "size": 678854656,
+      "sha256": "f369549b2b4df87d62ff4688e6b91e2c7650e7fe2a52cd2fb6b23d51b57d8c7e",
+      "role": "distribution data"
+    },
+    {
+      "path": "disc/AUTORUN.EXE",
+      "size": 86016,
+      "sha256": "f5799f3efa7a69bbe4929fb96739fbd3ae2f6af9489916656164906c6b485244",
+      "role": "CD Play and installation menu"
+    },
+    {
+      "path": "disc/AUTORUN.INF",
+      "size": 7301,
+      "sha256": "5c5e8523db9f66bfd68d61c1923e2f32842d66cd0d021b59e811ff9adc087e53",
+      "role": "distribution data"
+    },
+    {
+      "path": "disc/BEAR/cd.sar",
+      "size": 565892773,
+      "sha256": "95263f38cb304b23811bcc13736b1ac022c7a36a317669ce1e5dbb42751ba612",
+      "role": "distribution data"
+    },
+    {
+      "path": "disc/BEAR/vo.sar",
+      "size": 38325364,
+      "sha256": "ff5525f30656954f3b7cb871d64773cf4c1515b7a610c76475aeddb33cddbb44",
+      "role": "distribution data"
+    },
+    {
+      "path": "disc/DATA.TAG",
+      "size": 87,
+      "sha256": "5b018397f1e5b15c48297c2d34f8ed85bf30e23581fbbf94b1cbd20b5bac5d0a",
+      "role": "distribution data"
+    },
+    {
+      "path": "disc/DATA1.CAB",
+      "size": 2621,
+      "sha256": "cc2d9674773292759762953cfcfbfacd44c977ab8cf4a2891867148f63c4514f",
+      "role": "InstallShield setup engine or support"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/5631_dig.ini",
+      "size": 38690,
+      "sha256": "0cfbd2bada2dc84fe9665212942ccd93e85b6392d50e6df1a9ce1d47ce9873a3",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/5631_hwc.ini",
+      "size": 38120,
+      "sha256": "d3851a8e924820b3bcf507dfa729496a722617650d7f710e0efaf83d21147aed",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/5631_swc.ini",
+      "size": 103445,
+      "sha256": "efdffb375b78b5dd6f4efc55e33a719d4dd73248552c4c9b19d0d2f7a60ed20f",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/8811_dig.ini",
+      "size": 33422,
+      "sha256": "cd0472be26b6369bea3eb8219b74a3ec196497cbbaf048effdc10f2415b37a1b",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/8811_hwc.ini",
+      "size": 34675,
+      "sha256": "f7c0c60d51b99d8d199c91519df11890372e13ee3ca40fd5aa0238730f78e8b9",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/8811_swc.ini",
+      "size": 36613,
+      "sha256": "b3a642b234b5b6d8dd13fe74db25bd57328b78e5cfc5925b8ff862a9374a8f81",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/8814_dig.ini",
+      "size": 47471,
+      "sha256": "92d5d8776cab9e124d6fea6093ade3aaf09be740a670ede08f6cb2bde6920d2a",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/8814_hwc.ini",
+      "size": 37651,
+      "sha256": "210ee517be154b93a0e3ba15ff9afe5daaf8297fc1cfd8edaf4e5c74092f6ba9",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/8814_swc.ini",
+      "size": 37651,
+      "sha256": "5d60f4553a57cfcbc4a5cc466f28d6bce48ebd1b92db4f7255e90210c7669095",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/ati.vxd",
+      "size": 27427,
+      "sha256": "65988d693ed8da92b7049baae16a5eb294493d43fb558721b59428f03843c4a5",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/ati_d3d.dll",
+      "size": 169472,
+      "sha256": "7ccd24576e221e9425163934ff8fdec8fc0d6b456d9db556aa574f535072153e",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/ati_dd16.dll",
+      "size": 10960,
+      "sha256": "b58cce587431db12416e0dcb2aa49c98140e65023405388455e1a2cdc9e705c1",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/ati_dd32.dll",
+      "size": 335360,
+      "sha256": "47171e1b0d10782065fb499dfc5ede7e2e1c257a2634e714d21f5ea8f838cb56",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/ati_hal.dll",
+      "size": 85440,
+      "sha256": "c40746a1d9dac7b266724ca1a5fb749d9e16f699e034f3a57cf2be61786d7af5",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/ati_m64.drv",
+      "size": 325696,
+      "sha256": "dcec66f7f932bb21955abb7633f28a0c9349585ebe3b884e44db856ff35b7da9",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/ati_m64.vxd",
+      "size": 29827,
+      "sha256": "5d2071bc781c141379cef9d194f57e50a65ddfe950e81653323b2ba8e6d90588",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/ati_vpe.dll",
+      "size": 18944,
+      "sha256": "1b2606626b565cf0266bd367a2608c52a762b1a1566eac8782bb498a3fac218a",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/atim32.dll",
+      "size": 10752,
+      "sha256": "f4693779f2a98ccdad3fc441ce339b5d230d4d01fd8974f46a6759e786d584cd",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/atim32.drv",
+      "size": 99184,
+      "sha256": "ff31777ae66acc912663f1b693e0e16d98197c69a6c326f931f03dc6eb34afb3",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/atim64.dll",
+      "size": 18432,
+      "sha256": "178a55609de60873cf3139e1dde0f599b4c575dd4adafbabe36d7365dd98def4",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/atim64.drv",
+      "size": 84992,
+      "sha256": "1eddfbee82c6d675eac1295e1d1210feef5d543cd8679eb4050d227937eaf5ee",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/atim8.drv",
+      "size": 129584,
+      "sha256": "303565704b22b3e0fd2a4d437d388dabe0985d8a2a4364cb60f83d5d064910f6",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/azt16.vxd",
+      "size": 26770,
+      "sha256": "2f3fc70ecd791fa41b6d97e32de572c4633da7d558cf83741978f176cdc5994c",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/azt16c.drv",
+      "size": 42080,
+      "sha256": "f6fca7606f25a802658afe28aa79894ed0fd410b919b8a80333ead26ac56e39e",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/azt16w.drv",
+      "size": 43664,
+      "sha256": "dbc7ce21abb5788fcccb6b5cce92b6fc93c16d01a4c01bf4c521978bf5c04f6d",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/chipmm.dll",
+      "size": 13824,
+      "sha256": "ca51c73f53b00cca336c8bafce901ef23b9b73ea0c767b3c7ce5012c3838c11e",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/chipmm.drv",
+      "size": 53984,
+      "sha256": "3efb83e99e97898c0003217ab79e533bfbd058b7b7ed57fdd5e3a4426500b21b",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/chipmm.vxd",
+      "size": 24672,
+      "sha256": "4efff3bf678b9598c41e52141df114b77fb68f54cceac8822d29bdcb2d0b33c7",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/chips.dll",
+      "size": 9216,
+      "sha256": "0e4e9a4984699e29b9067322764528b7d500fd5982edcba6ef305843859563ee",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/chips.drv",
+      "size": 29280,
+      "sha256": "180211f4e3efe3bd42fbdd070baad6f6387655ea3c975b09d1969f460d1ef27e",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/chips.vxd",
+      "size": 18591,
+      "sha256": "d1a2d8cd06bfcdb2602b7eb1b19c2d0d7b21cb32bd70b3a1d781e209762800b3",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/cirrus.dll",
+      "size": 23040,
+      "sha256": "3130cc187ab2d4c33c7abd7801ebfcb9c040150e2e208fd8e2adda73a4092d04",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/cirrus.drv",
+      "size": 70704,
+      "sha256": "fad25aa80fd7af730fcf6962f78407d943216ba6a60cc3316c33f60fce363cbd",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/cirrus.vxd",
+      "size": 18477,
+      "sha256": "3b11c5bc8659f613a7079cff25a1132dbb577a42c27be90f29b56c26ff5ff4b3",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/cirruslg.dll",
+      "size": 24576,
+      "sha256": "5a7fea4d7099950cfe1e0c6bd5d568f24a5672b379fcf0296059170fc2ce41a8",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/cirruslg.drv",
+      "size": 199568,
+      "sha256": "baea088a2d92805a65d79f7ca45f0ecb99c82cd8d566fb87ff25da56258e76a4",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/cirruslg.vxd",
+      "size": 16549,
+      "sha256": "d0d94182d278977da93ad5de5d31075b6958a3bb6744dead02816737f3ac5fee",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/cirrusmm.dll",
+      "size": 46592,
+      "sha256": "64be695bf09fad4b8fa75bbf305a78f820518b6edef0ac306eddb8d65ffdeb10",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/cirrusmm.drv",
+      "size": 77584,
+      "sha256": "ba2a49babbc45208ef248108577b2b9e5f241b176b20e44fcfd2a822a78c810c",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/cld3d.dll",
+      "size": 402432,
+      "sha256": "1ade0e940f71d4ba7fe740f71698be0a59bbbe2a4a902582ba713267f64c9c46",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/cpq_bb.dll",
+      "size": 3552,
+      "sha256": "ca3a4b3ba62c5cfa0dc8846275fa37428b45c9f2f9d31551d3d97657edadc236",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/cspman.dll",
+      "size": 18576,
+      "sha256": "09cecdf18d6f6d7bfc05b29e43404768d956480fc416177e72e04c920ebcc132",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/ct_65550.dll",
+      "size": 3600,
+      "sha256": "3df2c14883418baf4eb436d115619c2be5651191774b355e7a79aa5556f25d52",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/cwbaudio.bin",
+      "size": 8225,
+      "sha256": "d711cf9b6425a4875ede5002c63a9d7647c947b078d280d01e84a1805fa8807e",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/cwbaudio.drv",
+      "size": 227904,
+      "sha256": "06e7cfecbd2a94be42d8fbf2eebacf0a3b936f169de6d4e94e4dd5f0708eb891",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/cwbaudio.inf",
+      "size": 27971,
+      "sha256": "71ca7e4e6227dd671295c400fbc31dfaacb4b9ba236d507fa75b6d1e1c70c4cb",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/cwbaudix.vxd",
+      "size": 101399,
+      "sha256": "2624ce648910eefe5025f5c10e1b25bee35b29b27b7c3b21270bb088a968ca21",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/cwbfm.drv",
+      "size": 21152,
+      "sha256": "ff882c291b2bd0e03f47e05144fc2907267923619549767d8a15040119d7c577",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/cwbjoy.vxd",
+      "size": 8124,
+      "sha256": "fc3ad053acdd8508638a1dd1e1ef1b4108271521748a90d73564c9fae7295621",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/cwbmidi.drv",
+      "size": 9152,
+      "sha256": "b251e30fb2fcd5b20da75ca7720fdf2d4444519f9fdf86012599c868687dd6ea",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/cwbmidi.vxd",
+      "size": 14513,
+      "sha256": "4732e1d9fb167c10eccae1e829d11b07ac1796b5d01d690f6a054b44e3529ddc",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/cwbpcple.dll",
+      "size": 38912,
+      "sha256": "903c8203e3cd76485dd4853eb914600270284c4adf8f1d847a7b425ece24e259",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/drivers.ddb",
+      "size": 19409,
+      "sha256": "fa2e74da82d80821f4c6a059ced48de66290965e771f1fdb34e594f6f8ad3a73",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/dx_ver.dll",
+      "size": 3952,
+      "sha256": "820c0cf5bd6ada73d549a91e4d3b872ddb222703bd0e01a724ada82ef26019ac",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/dxati.inf",
+      "size": 9752,
+      "sha256": "08a23d6d1e8929759d3e219bd97bb74e781646eb0d84793f3cb2e15d4f1fa389",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/dxchips.inf",
+      "size": 5283,
+      "sha256": "b5824c616a126825c3011ffb84a063cf7cb71e8adcb9fae43265b2e3d204176c",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/dxcirrus.inf",
+      "size": 9815,
+      "sha256": "d8b742522d4cc44795b56330ef2ed07fd8b2d19253be6979616bcd0f07181051",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/dxglint.inf",
+      "size": 531,
+      "sha256": "42dd95635b16306d3df03ef3d901dcd073c1b19a673df0253f9e4c4dc3c1dddd",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/dxi128.inf",
+      "size": 2931,
+      "sha256": "41e6825577b7ff78763eb511ebea65c1f813d20b61086f787d36913db5d3ef00",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/dxmga.inf",
+      "size": 2469,
+      "sha256": "6fbeef747fe968c874f464856db57b895177ec5f2b4d90f6872711bfea13e472",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/dxmm3dfx.inf",
+      "size": 1578,
+      "sha256": "92fd91190c08aa0292dbabef9bd4af4993ca90f7b352615b911cdb8799193558",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/dxneom.inf",
+      "size": 2257,
+      "sha256": "86f187585a1d7c52991595910a69e38a64bad460c761974a81df999aa12f2b97",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/dxpmedia.inf",
+      "size": 6296,
+      "sha256": "c1fb8a73d3039919bbd278aa90215a134b3c8621632c9e8fd2296782363a553f",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/dxrend.inf",
+      "size": 3717,
+      "sha256": "f601bd5e15c24a69cedecda71075002600837278b0c31bf13fe9a8920d3dd2c4",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/dxs3.inf",
+      "size": 17315,
+      "sha256": "9ff0c06c7461ce8cc205ecb311f47d0ec7da3ea121b0b2b10063aa2f5e37a758",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/dxtrid.inf",
+      "size": 2571,
+      "sha256": "25f73fcd4114ce3db1672ac270f4da12e3dcc8b3c6f88ed828588a3ba5df30c4",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/dxtseng.inf",
+      "size": 5961,
+      "sha256": "9d5a55d8c9eae24183b37a9eed84013db6d11cc31667fd10010bc94a6c14b12d",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/dxwd.inf",
+      "size": 3579,
+      "sha256": "90c3c182b24890f41e9f20858daa51ef0816e9495e25b172b05e9d1020408f5f",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/es1488.drv",
+      "size": 43936,
+      "sha256": "6d4486074325d86ce8486158d71546b97e55b9dfee1c21f1dc523897d109ce09",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/es1488.vxd",
+      "size": 20116,
+      "sha256": "d609ed5fae36de4c0dd1e75e570575661e380a36f96df5567d480d4eaf8e64c7",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/es1688.drv",
+      "size": 56192,
+      "sha256": "59060098caec6269faf620ec42fa55051dc2146956a7ea0535c8d9ec7c112d91",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/es1688.vxd",
+      "size": 32382,
+      "sha256": "1b9bf4c15d15a75ea30829750130666821846b26458861111350f1ffdb98533e",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/es1788.drv",
+      "size": 57472,
+      "sha256": "8a6f02f8f5b171c1a449ed63df19c4b6b12c0989257d0f946ab3aca2ddb2a914",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/es1788.vxd",
+      "size": 32382,
+      "sha256": "d4447884ccd78bc11223f8ee01def05852fa314a894e4965108c686b5a072dce",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/es488.drv",
+      "size": 36976,
+      "sha256": "9c27c9424a333e75f6014cc6d3d1bbf35615b76c273f3b2c332d3315f2e818ce",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/es488.vxd",
+      "size": 19603,
+      "sha256": "1cbce3294665a0b50211d07408a9e1dc5cb71dcafdfc9e5ac19ae0b3a042cff6",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/es688.drv",
+      "size": 47008,
+      "sha256": "c02d324daaed8f05e33aeef308d6a81228fa853430474ad674e84ee4bbffb15d",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/es688.vxd",
+      "size": 22675,
+      "sha256": "7780872c0da1bb255d9dada8f7cc26ab7b09caac39af62ee2bc5a57de434c16e",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/esfm.drv",
+      "size": 20320,
+      "sha256": "0fc19a17c6ecdd7450e074e197cbca38255e7260dc4dd0e6c0d7c5a10b101a5e",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/essfm.drv",
+      "size": 17920,
+      "sha256": "4babee43ec465b5b116bdb706df89cbff985452e191d1942163048eca987ce9a",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/essmport.drv",
+      "size": 9904,
+      "sha256": "130b5a893242d2765b422650beb1babf410420c0150a255e68a0d1bd85e1d247",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/essmpu.drv",
+      "size": 9776,
+      "sha256": "d69d1252d6649efad58c3ffb61942ecb86bc823334d1ad8f7814e22e8fb62795",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/et6000.dll",
+      "size": 41472,
+      "sha256": "0c8b044baf7351c264c77b9939c72afc2fe216402b9eae3881e66bd7101f711a",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/et6000.drv",
+      "size": 69920,
+      "sha256": "81f3c97347a23106cf68243df40e2ecffcd237891e82666f90dcc7c493f5fea1",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/et6000.vxd",
+      "size": 17443,
+      "sha256": "09f3e323bcfd423183fcc0eeecd963065b528d5662b0ac092bdf13e70b9914e9",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/f3audio.inf",
+      "size": 6500,
+      "sha256": "a22c5f53189a2d3e1b40afeea5e8f3957d14c6146f0f3fd049e774092d1829b0",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/f3driver.vxd",
+      "size": 87152,
+      "sha256": "4b87fa7764c74292e1b854f9bca526536123e50c3006dbeff1b3a99ebc63dd1e",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/f3dsound.vxd",
+      "size": 96851,
+      "sha256": "1fc6372f79bec417529da974861dc89beaffdd4a8239ef7d4ce665442bbbe766",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/f3joystk.vxd",
+      "size": 5945,
+      "sha256": "70cf319b7ad1c69ad7de23e0c67385db168b3527e4cace17aad151ce27aa4b11",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/f3midi.drv",
+      "size": 8720,
+      "sha256": "402df33c1d5dc0e66466be3bdb692174e7772bfb5c0ad23ae3172a82d938ab28",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/f3vrtsb.vxd",
+      "size": 23160,
+      "sha256": "a4d9899a3ae6b28e3874034304a89be0691178fb240ddbd25bdfeb8b1708fd73",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/f3wavmix.drv",
+      "size": 47504,
+      "sha256": "b7841ae77544223436911a10b39e5a42ae27c97655a75243544a988a17a274a7",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/findmvi.dll",
+      "size": 5728,
+      "sha256": "81fc79eca3f41f3915963800c9d4d63025c0fadb14589ec04c3c17fb85f50e5d",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/framebuf.dll",
+      "size": 8192,
+      "sha256": "4d19a075f21339d3881ad968b636cd314bc912f8ff42a470de281140f0f639b9",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/framebuf.drv",
+      "size": 22192,
+      "sha256": "b35dd1b6a5b7a8f1656fb612fe085102d5641d5514b57a6fd26322ded4119d41",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/i128.dll",
+      "size": 115200,
+      "sha256": "14c06ca2584da36581b14ebd2d33aca22d009b9cff8e782a059645074aeb71c0",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/i128.drv",
+      "size": 42624,
+      "sha256": "6b9fb37c0370ad1625e0c76381352dd937d4aca52c6125a82e1a1048bd30011e",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/i128.vxd",
+      "size": 14972,
+      "sha256": "2bde593d178a5ab24a913a7cf208cc1b67a3b8113d307a44b2ccf2ae94d11b5a",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/isna.dll",
+      "size": 6064,
+      "sha256": "8f4e7d6d86c83b267a25d1f6d3c0334c8bc98c43d0676dafb15b881a582a56e0",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/iss3_765.dll",
+      "size": 3520,
+      "sha256": "cb00cb595584a49a0d8123729fc62f2e8d13f6d532eac6c76dd2091b6f3e8d53",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/license.txt",
+      "size": 1315,
+      "sha256": "e76173bcf900501328a990f5ec03ee55a2e5ab98d23b44512c5335c669d298a0",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/mgallx64.dll",
+      "size": 96304,
+      "sha256": "c0a16c38fbc1093c5a89cd51693e2dc9d063afbaf5a1aad2d26034aa44160bc6",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/mgapdx64.drv",
+      "size": 125984,
+      "sha256": "5b4aa129d4c346accadacb51bff127dff485210317f2364ce76276846cd9d70a",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/mgapdx64.vxd",
+      "size": 31798,
+      "sha256": "7efa96080be0533a6d2751254bb22292e39fe5cbb25fd3e7f970d9d95072b1f8",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/mgaxdd.drv",
+      "size": 21532,
+      "sha256": "04309fc43e2ab4d709ed3392cfcb28bb11546ac16c0912162d42ff05b5405b8a",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/mgaxdd.vxd",
+      "size": 9846,
+      "sha256": "d1f6f887b095ce7ea9baa0d9fd74b895e76abbd422189fb82eb6e1e2c0da7678",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/mgaxdd32.dll",
+      "size": 225792,
+      "sha256": "a83a87e632e61856890f95bab38ee1e98f6905b21abae1ebbf01afbc267bc3d8",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/mm3dfx.drv",
+      "size": 12592,
+      "sha256": "8ad683854a06890e2b61a20960e0b3461ee2a47e00dd84c143b426dbc3cc6822",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/mm3dfx.vxd",
+      "size": 6077,
+      "sha256": "bd91439451aac4f0e486ddbfedb104ce538821942ff029524d3467b15e9aac95",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/mm3dfx16.dll",
+      "size": 4816,
+      "sha256": "8ecd6080352598677683e551bca2661e450d67a6da4bda36dbb0c3bb3e471f37",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/mm3dfx32.dll",
+      "size": 220672,
+      "sha256": "22b96252273f8f05a79030671310f4067f9d246327625808dee27f6c4e893b7c",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/mmmixer.dll",
+      "size": 5152,
+      "sha256": "7ee8ff2b21b587e54f0fd1c7f7de2b2edd8e4dd19ea2065f1fb4de2699b4e137",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/msanalog.vxd",
+      "size": 12101,
+      "sha256": "d5481789f15f29f8b95895a031d17f8897617d2eb2a6ec1119e76102f508f495",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/msddraw.inf",
+      "size": 386,
+      "sha256": "6e65280956bdc6b72e2e770acdd503967bc916ec07fcb76a72d5f351612db832",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/msdsound.inf",
+      "size": 313,
+      "sha256": "77662d1e460a573b48d69e2912e5b8dd99962b86969e05022de96ca0f1925aca",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/msjstick.drv",
+      "size": 7744,
+      "sha256": "54fbb042f67e0e2d26d28213f645f0316a4a3d8af0c69cbecb4dd7fffa507f44",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/msmpu401.drv",
+      "size": 8704,
+      "sha256": "41283e55d8b347c17b852c5c5fcf5766266f718835b4c29ab0e10c0f4b33ba1e",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/msopl.drv",
+      "size": 17952,
+      "sha256": "5dca92c31c495cdeb1b5d8f078e09207620da440637bbfcb59cd075ce057451a",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/mssblst.drv",
+      "size": 40848,
+      "sha256": "5973d6f8b6807729ee198959d79c4c0b4ce3c9290b10909789cf81c4fde5398d",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/mssblst.vxd",
+      "size": 21154,
+      "sha256": "b3cf4618893afbb562196b257c59cb018d2ca8bbe1facfa6f43bb0c7f78fda2c",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/mssndsys.drv",
+      "size": 40816,
+      "sha256": "31655566c63142050d89d2185bd55e0c2d46a99941dbf7c2064e8bc0a0b5afc4",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/mssndsys.vxd",
+      "size": 31472,
+      "sha256": "920a57d11cfe0071542e9816bf3fe47fcc89813b14e318daf74db1b9b9c54e5e",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/mvi514mx.drv",
+      "size": 38432,
+      "sha256": "5267d509605abc6b6d1c7bf02c07edd01fb459610c0757696895e4a90e10558d",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/mviwave.drv",
+      "size": 19760,
+      "sha256": "8995fc6d0407f4d51fa8c51def222f6bdec17a31ce81527aa54e76c1e0b6869a",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/mvmixer.drv",
+      "size": 59568,
+      "sha256": "077731085dacddacb9a64ed6d1df8c265d152d2ea6fe425113e2c9fcfac1a0cf",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/mvpas.vxd",
+      "size": 8898,
+      "sha256": "0c8ab89f75bcc6ad55cd6f0e67d17285e609c72be3e03c758a57a5912aaf968a",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/mvproaud.drv",
+      "size": 26128,
+      "sha256": "22d8fd3c958e18f0d5833c67edcbf0fd17b37b6e0c0fa8203b760d49ac6fd87c",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/neom.dll",
+      "size": 15360,
+      "sha256": "756ae0007d2e59ea5d9686df28e6bb538457436c34e54dd5eb9af8eae17bff46",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/neom.drv",
+      "size": 70128,
+      "sha256": "1a2462b34f8ebfe21bb5f978d611b7f0db12f05f4ccd50e0b7e242a98eb0a030",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/neom.vxd",
+      "size": 16119,
+      "sha256": "0df2783dae315fb7e0c1c2dca896c81801080f2330db4677fbbb36e010450969",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/oak.vxd",
+      "size": 14477,
+      "sha256": "8107ecf9bea5e1c883a4a142717803d9bdf7f85d6583faeb14768610fbbfa934",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/pa3dmxd.drv",
+      "size": 53200,
+      "sha256": "6f5a42d50f074e86a45d823ab76cfaab5f9bb5b6ccbac131f158401697f6a225",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/pmedia.drv",
+      "size": 57696,
+      "sha256": "6f26aa98878b5a1ae10737945f02d393fac8bf5b7b0ea28c175489a373ca7393",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/pmedia.vxd",
+      "size": 45329,
+      "sha256": "32c9cc3608765b32d77747c960906b897092231717b5342c12eac0d5ee017280",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/pmedia32.dll",
+      "size": 371200,
+      "sha256": "bb73d0584e90e6ffe5f14dfc2ce7b21682d19c36ad4ccd9473d292d2c580c091",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/rend.drv",
+      "size": 51344,
+      "sha256": "ccd5ff10f518670cbdb2d003da353bbf64e23396d9e2adbe13410ba07d2b75b9",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/rend.vxd",
+      "size": 10851,
+      "sha256": "d95e042a8c4c837d37ebdad57321b6c76600f18ad600d9f49ca7551bea53bc17",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/rend2d.uc",
+      "size": 22213,
+      "sha256": "481cee13c14dc4e955b6420ef3ca99c49cadbc56fb0b6a107eeed1f3e7fec627",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/rend32.dll",
+      "size": 295424,
+      "sha256": "9cc3b161a1ca9951cddfcd3d7514391cb9c63a80c6292716913108ea9ef6d6c5",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/rend3d.uc",
+      "size": 70905,
+      "sha256": "06e248cf16039bd0c2f6132f4f4a330e474ab9923a036e14019e2de74774c8f7",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/renduc.dll",
+      "size": 21488,
+      "sha256": "68254ea0981dba9324d482439644500c91898f2def0e4141bce6c2171eefeb72",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/s3.dll",
+      "size": 33792,
+      "sha256": "356083d9aeb5e31de7e1f851101f1f9f72dde57618d91c45453850c84939af02",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/s3.drv",
+      "size": 136352,
+      "sha256": "67c3ab8dd3a7c23d8fda9373fec8256c682ed62c193e2035aef05f32f9245e6b",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/s3.vxd",
+      "size": 33854,
+      "sha256": "21469dd35563b5faaf9176cfa68087916567700f63e5dcf300c7d5e1e9033819",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/s3_cp3cq.dll",
+      "size": 4560,
+      "sha256": "15a455a7e69cdf70f05f75ceb3adc767e5b27ed1b8ef9ac239ec3d5aaf8e210d",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/s3m65.dll",
+      "size": 27136,
+      "sha256": "e5a9fe5959a2d708927e13cf0f164d66c7aba70ef3e34af25b77cfd8c0ed951c",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/s3m65.drv",
+      "size": 141952,
+      "sha256": "d211e1acf8051a972fc12f3d5af5caebc39597936b42e45de5fefdecbcffaa80",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/s3m65.vxd",
+      "size": 25811,
+      "sha256": "8d0554a486b07c27bf450aa92083541c55e3d868886a2aa640ed23da6be92c6d",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/s3mm.dll",
+      "size": 74240,
+      "sha256": "d1c222cfc118198b3f50f0cecf6d40494f610b761ee42b478afd1bca1985433a",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/s3mm.drv",
+      "size": 142736,
+      "sha256": "a7c39fd888de678b2a69de1546fcf7fed3d7a90f14e51170b14b9e09722d3703",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/s3v.dll",
+      "size": 326144,
+      "sha256": "9303193b0de7cf993e5bf5ebe4555596c4299080849aca879e57771d233aaf96",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/s3v.drv",
+      "size": 117296,
+      "sha256": "e8885c47f3dba4d026012ee6c7fb9ba05459b9c162b6d841e4d70d07d9549878",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/sb16.vxd",
+      "size": 114237,
+      "sha256": "c1f5f2f0f2fa8e9e9eaa1767f5ed29a6b5304e6721119990e1a7f5dc83e7f0dc",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/sb16awe.inf",
+      "size": 28317,
+      "sha256": "d8f2309c51fe8e5e7d54cf2ac2a742eb9001ae217a4ddd5db4fa95876f98a228",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/sb16snd.drv",
+      "size": 75392,
+      "sha256": "e3ecd9adb8ac16351155f016b583335a9ef12227ec375812592c8c508a17b10f",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/sbawe.vxd",
+      "size": 78954,
+      "sha256": "daef4c025b8ea855008234f2e6e68ce892d9ea2e3d470b1f92e2302c8a41cb4d",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/sbawe32.drv",
+      "size": 31456,
+      "sha256": "4f7b7c8415e4d679fe2a1c8b45430e819a05b1fe82ad5fd0952f3c34a20fb5c6",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/sbfm.drv",
+      "size": 4128,
+      "sha256": "6a13eade0ecafaa92a5dd088c5f1a958525a433a670bda91d3452e709e448a93",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/supervga.drv",
+      "size": 52320,
+      "sha256": "15a273ffad2e690ce35d2565d2e2d3f71d2111714502f7d09b3ed879bf4327fe",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/synthgm.sbk",
+      "size": 34832,
+      "sha256": "fd2e35a260fef22fe809918dda3c921c6d48d53a29c3515af8a41019ce72d586",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/tmv1.mpd",
+      "size": 12048,
+      "sha256": "dd7353ff51b896bba290e6823ed5e64c262aed466fc1b3cc840aa60250026cc2",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/trid_bio.dll",
+      "size": 30400,
+      "sha256": "6e0b0b2d160e3dc61c79ea440831512597d9dc704a6274e0b6fb760c50e5fe69",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/trid_pci.dll",
+      "size": 22016,
+      "sha256": "87551635ad2762277a0176237304c31164a4ad3cb7f9fab701adec1ad2e8d4a3",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/trid_pci.drv",
+      "size": 50096,
+      "sha256": "846d94eb2fe630d73ecae0d78f566560993f04c2eac6e87f04de6bed0a04e0d1",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/trid_pci.vxd",
+      "size": 14313,
+      "sha256": "13810a250c03afee2438bd6c5a0439183e90320356df299b4324b945c77d2432",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/tsd32.dll",
+      "size": 17408,
+      "sha256": "5eb3b2462a057eb7a50aa41eaa7a9b5f4daec313493e46439188e23de35e7a89",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/tseng.dll",
+      "size": 10240,
+      "sha256": "edb037e8f7e283b257f4d0da629efb4bd0fa690d2bad5b4425b778401d6200e7",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/tseng.drv",
+      "size": 37824,
+      "sha256": "2411f7deabf761716ed7fc5b5f86ba73d20c7101e9327826c76e8a7304391e62",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/tseng.vxd",
+      "size": 14536,
+      "sha256": "30b132cd6810b80802c53424378cebb207c5e129aafd62d80c4234bf0305dfe4",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/vga.drv",
+      "size": 52064,
+      "sha256": "1856a8dad0893d036240313df67152ed0f0d2ac04de7146a9b21ccd37247ef12",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/video7.vxd",
+      "size": 14943,
+      "sha256": "d8f06c5967d70f0145a77fd5c8c0dfc84bcc5d24d1eb1ee7bd561bfb12a3ce77",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/vjoyd.vxd",
+      "size": 30320,
+      "sha256": "4d00959d7763a8786643e2005d7b95b5a86b09cbc94d86eda6db36a7a001347c",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/vmvid.vxd",
+      "size": 18586,
+      "sha256": "4c9133238e73f7bbf05db8f77c1621f568a4eaf9e3c25c9b7b09423235f38814",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/vpasd.vxd",
+      "size": 24162,
+      "sha256": "a5e7d394377c51a679945765d873323ff34c431af9fb9b9e2a040913edf27968",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/vwstream.vxd",
+      "size": 5175,
+      "sha256": "572ed2fbf7822dd8f2f054d1155f9820edd153fc886c63fd28096809c6581419",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/wave.inf",
+      "size": 58179,
+      "sha256": "8b1e3f833679f36b9e11aa48f62cf3d00725d9378676c5494b995cd6474bf7d5",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/wd.dll",
+      "size": 10752,
+      "sha256": "0371b725cd368d335c4fe6496b0a4a948d0e1db565c45916ba69f89f08a43a1d",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/wd.drv",
+      "size": 25840,
+      "sha256": "77e12dd4388ad9f9afec1291b2800bde31cac2c44dffccfde01506d34bf89633",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/wd.vxd",
+      "size": 18333,
+      "sha256": "65f4508c24102df31ae11860f0c0a36a8859c290aa4d70295e4bed65f500b27c",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/wfm0200.acv",
+      "size": 13456,
+      "sha256": "f1ba7c1dab278454e6bddc48f71118c0514e54cb898f38dba275ead29e43da16",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/wfm0200a.csp",
+      "size": 2238,
+      "sha256": "fecd9e22612ca089412b30a72688544b166d8e84dee4cb09adb1359e9fedca14",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/wfm0201.acv",
+      "size": 5184,
+      "sha256": "e1e8615a5d789ff005b89fa306ff0a4b9ec1ff844248f1a48923968264bb784d",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/wfm0201a.csp",
+      "size": 6776,
+      "sha256": "a917422449b168714a955afeabfb7ff825f5e12a79353f499530b0d410ea75b4",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/wfm0202.acv",
+      "size": 9056,
+      "sha256": "5b0493d395d1dcf10cf50762d93d2b02890270a805c05bc122d639d96073886b",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/wfm0202a.csp",
+      "size": 9004,
+      "sha256": "1a366490e6ed0c2bcec52bfe9a81dc61be51f0f3a6ba49ea815de23cb6e71671",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/wfm0203.acv",
+      "size": 9056,
+      "sha256": "02aaf0dedd47e82ede36c9fa7306dbc107ec23e98068e66de965fc613ed5a9b5",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/wfm0203a.csp",
+      "size": 9004,
+      "sha256": "edb3a97141d29ef53ad56dcb5995cd095890c3ab9225c5211da559afc3d4153a",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DRIVERS/ENG/wstream.dll",
+      "size": 9712,
+      "sha256": "5a191868a5d43aa58b7dacdc7e8d7d4e293d9f0d170f42f2716c77f44f1d5476",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/DXAPI.sys",
+      "size": 2384,
+      "sha256": "a05ff1195d8a10ee728675f292fbb038390945291f65ae58b6f2640b11e7b6b7",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/d3d.inf",
+      "size": 1580,
+      "sha256": "7107d8f5e9fd0688ee10f6dbc0c499f95c958ee4db1cc03539fb33b21ab2326b",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/d3dim.dll",
+      "size": 610064,
+      "sha256": "7c1d066070aa5743ca12a62afcbed2e39faf7a576d118520e2f60b8aa168caf2",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/d3dpmesh.dll",
+      "size": 87312,
+      "sha256": "eee6397b6a19d71c3514910bf6ead1b28fe068834ec49e2ceb9d72e9fd45ae2e",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/d3dramp.dll",
+      "size": 590096,
+      "sha256": "4b7c16cab3631715f38f89dfbee14148e2d17d79504f1652a97248f0790f307d",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/d3drm.dll",
+      "size": 437008,
+      "sha256": "ef5384bd48b78fe7bc93cb04191b79930ac2e456cfa6e22e8ba7ce9092945583",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/d3drm.inf",
+      "size": 693,
+      "sha256": "9c3fc116dba3efef31876ea2e723d2743187e8fdfbe57bb88f50326551563d3f",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/d3dxof.dll",
+      "size": 107792,
+      "sha256": "6b6fe278c17a24af476d2ddf72857cc272b13d395710bcadfdfe031c8c3c3a87",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/ddhelp.exe",
+      "size": 38672,
+      "sha256": "352902e1c7d0e8e153d8c9bb9549357d2bd579fa81e896b770719fff6d29d291",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/ddraw.dll",
+      "size": 310544,
+      "sha256": "9e5d2f561f1ee37a638aeef9b40df41e27bad9415cdf09a175d392b160856789",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/ddraw.inf",
+      "size": 4466,
+      "sha256": "e1ac6c388db6d0edc369c723250f7c6194fa2e7190148bb78b3b5abe4c7e3c1b",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/ddraw.vxd",
+      "size": 30389,
+      "sha256": "aaa714f18e61f8e5ec4ade66ba6e8961ef34d001c84ffca58f6c2339dc6ab7d7",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/ddraw16.dll",
+      "size": 28000,
+      "sha256": "e374c2d0ea99dd21828f57172e307db0fb90e061862b07158241f80f5264943d",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/ddrawex.dll",
+      "size": 24848,
+      "sha256": "7620dff94126393d3b4ad68b676efd72e2489950fbc0846ef36cf90fb2e3864e",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/dijoy.hlp",
+      "size": 16339,
+      "sha256": "05d319e57d459b7f5be7d93ef1138ee113d71f17ab5446512c548be6486f23b6",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/dijoybrz.hlp",
+      "size": 13330,
+      "sha256": "704e41874229bc6835fc5f3e0aece8e5ef8b275fd5c9a24074eff4aa768a8867",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/dijoychs.hlp",
+      "size": 12778,
+      "sha256": "4273c8e82bd47f1faafc0ea3093242d471563573964b7f377da8e2da43306cd9",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/dijoycht.hlp",
+      "size": 19401,
+      "sha256": "b7601e40cb01c82e8a272c0d01de117d0a51c1eb0e6dda2a51b7513a1febbc7c",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/dijoycze.hlp",
+      "size": 13511,
+      "sha256": "20083f8bec80be7dd843d7fe5f6b73256e2f05786f8e2e49ad0fe5c62a54670f",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/dijoydut.hlp",
+      "size": 13271,
+      "sha256": "d974aa488939964788f4af80208399fb0c3863c430ec746938b63b1018309b77",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/dijoyfrn.hlp",
+      "size": 13589,
+      "sha256": "67ae0b01370e03b57223f906ef270a7fe91cb578566e61f378b60702f9f5c091",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/dijoyger.hlp",
+      "size": 13678,
+      "sha256": "aac9d620926e8e1c27f35b284920b963e0f9e023c11c1e186005dd2d9fc1ffc8",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/dijoyitn.hlp",
+      "size": 13493,
+      "sha256": "885c62a0e08d1929842a96e9b97cc44ae41c697701779244b32e75d0a61dd4ac",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/dijoyjpn.hlp",
+      "size": 13424,
+      "sha256": "cb94aa28504683c0a4be83b40399d0e8a17ba4e3775ad9930f3d63020cda7afd",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/dijoykor.hlp",
+      "size": 13647,
+      "sha256": "bbb491bc934a0d93aab0c6cf6def2e3e11014e08a3946f22278050369929ed39",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/dijoynec.hlp",
+      "size": 13424,
+      "sha256": "cb94aa28504683c0a4be83b40399d0e8a17ba4e3775ad9930f3d63020cda7afd",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/dijoypol.hlp",
+      "size": 13778,
+      "sha256": "9c0fd6d7d83a5ff6cf8926acd3b6133468fb0513372cdada33ac44cfa2ffb640",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/dijoyrus.hlp",
+      "size": 13812,
+      "sha256": "1df8a7ed94dd4359556b1ef7ae0c90e7a933fecfca0e288d013485a36d3a32f8",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/dijoyspa.hlp",
+      "size": 13618,
+      "sha256": "9a5719a0739d30b68a9fabefc76e90ae94b13c59d1960cd95046dc6fdbd64a9f",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/dijoyswe.hlp",
+      "size": 13343,
+      "sha256": "eb8696018ca70f8973a1dca7bf74ee6a72a16dd26ef0f9df1ecd99963b973818",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/dinput.dll",
+      "size": 175616,
+      "sha256": "5640f0652e2e76f0546244d10ab09fabfc56928e3748068acc0941194c71c46e",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/dinput.inf",
+      "size": 13301,
+      "sha256": "622425235bdf1f725256d59365231167ba9bd1e829b062e6808a7a401c46d3f7",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/dinput.vxd",
+      "size": 16986,
+      "sha256": "aec1233d8bf1d1a3b92984aa1929a76f442178391334e347693ae2f72a57f8b6",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/directx.INF",
+      "size": 5301,
+      "sha256": "6e12b0cadabac43abbc00b7e21de30a8b3f739e4c3b6c357cb0950c9c9a0d1ce",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/dmband.dll",
+      "size": 27920,
+      "sha256": "34bbec6180051a7575366b0ebb75e5fabd8f69ddaa0dadf29597cfe870005641",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/dmcompos.dll",
+      "size": 48912,
+      "sha256": "54b98047affd77b9c41ffb83044b8385877bbc1d4b53c1cae137953406b4c2ee",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/dmime.dll",
+      "size": 79120,
+      "sha256": "d3782fae58ac8486717b2c81e605c63f9e8ac1480e635f27a72cc23867e8fa9e",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/dmloader.dll",
+      "size": 22800,
+      "sha256": "e2588b71262995bf921f18e2759a6593aebc495ff82f8abd3d5f69cd942c18ca",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/dmstyle.dll",
+      "size": 82192,
+      "sha256": "07686a2edcbf5fcb88eeea5bb74c3e7e688096ca528acde3319c36b48b123f0a",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/dmsynth.dll",
+      "size": 51472,
+      "sha256": "901413c8b5b84fbb26fff4b306aec490002853bb440510143c5d16b0b87524f5",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/dmusic.dll",
+      "size": 46352,
+      "sha256": "2700edca65524fce32ccb39a15960da18f3e66e64eaaea75858fe82536282de8",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/dmusic16.dll",
+      "size": 11328,
+      "sha256": "b02f527deee21a9642bd4dac681a27e7505e8ba023b08fd486310e76feb3457d",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/dmusic32.dll",
+      "size": 16144,
+      "sha256": "331d518b16e683e12ac1b37b05229220acbcad96fd3cfffc8ab18f2f62d59c78",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/dplay.dll",
+      "size": 39936,
+      "sha256": "7f3978149dd401c33ab0cf34bf776d794005dccf8307cce5006710976c6df545",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/dplay.inf",
+      "size": 14338,
+      "sha256": "12c609598d6f375c372070b6fd2da940f62fed0afda6f9a9b6baa5c8a6c057ab",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/dplaydx2.inf",
+      "size": 1549,
+      "sha256": "12f12b0ad6d19dfe5e79e6ba1ceb8f394fcd5d7af000cdfedfec3ad4b2d3103b",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/dplaysvr.exe",
+      "size": 29968,
+      "sha256": "b10efcd391ea4238350bf966f2f53095f412d0eecd7456573e7bf9fd4756b5a7",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/dplayx.dll",
+      "size": 215824,
+      "sha256": "f700734583d4b529467a4e72223630a8d841107988450f75f2be0d5c9ac67066",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/dpmodemx.dll",
+      "size": 77072,
+      "sha256": "804ceb1a6d86913c5096dcb0f0dc3de449f662a46322a706ed27c13edfa33b29",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/dpserial.dll",
+      "size": 41472,
+      "sha256": "cb1f629e92f41766ec3eae10779edbd122f5f636ebb4a835de8df28bbc81cdc8",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/dpwsock.dll",
+      "size": 24064,
+      "sha256": "90e28f9d5b7d5f8c84b29b85b8ac94792524f31f0fbcfb93f4e9d1d9cc2f2a49",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/dpwsockx.dll",
+      "size": 65808,
+      "sha256": "46c77f3105a395a31127f0ca6755a7fadd6166d3babfebc5f48d269c5d061046",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/dsetup.dll",
+      "size": 135680,
+      "sha256": "5112c736fa664cfd658c465fad781fe7ffd2753470cbcf7019b5a6ab08c4800f",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/dsetup.inf",
+      "size": 1124,
+      "sha256": "2d580b4c919a47cd4b082a7257dbae72fd98beee58f374116a84004563754cc5",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/dsetup16.dll",
+      "size": 64512,
+      "sha256": "3f0583ae9b6b7598e76062c95d54d97265848ef383307f4f2da40872d83d7b28",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/dsetup32.dll",
+      "size": 57344,
+      "sha256": "da8e37348fb029203ba804658b118720b19a7815ec96d101de865ecee25a0fd3",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/dsound.dll",
+      "size": 134928,
+      "sha256": "1668eb7c6a527d61d7010263fba3d9eb104b8605c84472424f6668edcd4c80d6",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/dsound.inf",
+      "size": 815,
+      "sha256": "81fd5c9031a059ce90165d7aaa12c439ffaeb677456d3ae64b3763c60ee7061d",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/dsound.vxd",
+      "size": 64443,
+      "sha256": "99ebd8991fa4a446bc5056c2bd9e5bc2c52ee5ec9be1681107ea230e4a6c38f9",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/dx6migr.inf",
+      "size": 10301,
+      "sha256": "e490b21a88875d96c8598b3349c0ae603f98b0cf92af9874c376d4a689c3f1ba",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/dxdiabrz.cnt",
+      "size": 621,
+      "sha256": "743e9396ee4315c9f9d2a957d57279934e8045d19bbd8bfac2838ced3365e983",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/dxdiabrz.hlp",
+      "size": 16347,
+      "sha256": "6d29f2512a1a8e3cf2410d63384c7a355aa1313e701c3c8815feaee7c22f321d",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/dxdiachs.cnt",
+      "size": 480,
+      "sha256": "62b8b62b9749be3fff717de49728a602b254f7116d1b22f4d33a781f40b37d28",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/dxdiachs.hlp",
+      "size": 16156,
+      "sha256": "5ecf2e11b24aa8f655e3027c1bdb1a6651739bb23c9bb986141cebb05fd2260b",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/dxdiacht.cnt",
+      "size": 432,
+      "sha256": "f1726dff3280d3447fd9a712ae6b967a655852d4203c169edda18eae97543649",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/dxdiacht.hlp",
+      "size": 15355,
+      "sha256": "cebf67b786c49d57d834a31d8cf07045a38b0c3cab08067a2107487d822669b9",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/dxdiacze.cnt",
+      "size": 680,
+      "sha256": "607d9e9e317b0c2dfdeb66f6bdeac14c692d5fdd46e40f09ef9fd26fc8070880",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/dxdiacze.hlp",
+      "size": 18285,
+      "sha256": "c810d520b354cd366c142c452d91a3187c7117becef61a9f830838b85eda9243",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/dxdiadut.cnt",
+      "size": 587,
+      "sha256": "f419ecff4c7c52484680db4e757c8c1e96096e321832b682d5dafb660db59157",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/dxdiadut.hlp",
+      "size": 16403,
+      "sha256": "37dfab2f51fa41fb18a410641d8e8d506faedb565977d3f5057e993a4bc78f64",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/dxdiafrn.cnt",
+      "size": 579,
+      "sha256": "c892f6cb5ee71c29476f52a63ac1b47cab658d925b6bfbf0c25d0cc7f1864dde",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/dxdiafrn.hlp",
+      "size": 17804,
+      "sha256": "7863d1fd034fbfe4f3ac46dc97dcc8cb275f016e7e07d3388a0a40108502c915",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/dxdiag.cnt",
+      "size": 511,
+      "sha256": "b7ed2b3173875812e06ae5cfbab937045f79711638f11f6738383f214a72519d",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/dxdiag.exe",
+      "size": 1253648,
+      "sha256": "c480edd0035643afe8c5411af1afd9528d9b49149228ada94ca7dc3839a7cfe6",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/dxdiag.hlp",
+      "size": 16032,
+      "sha256": "5de83c048c1d84858e44ac078ff6f0bd0bd9051411748e245b204fd6f55116e4",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/dxdiager.cnt",
+      "size": 612,
+      "sha256": "419d69b3f2556fe968b4d73e3e3d33aeb353de42a539c62d3cf6bce3e0672685",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/dxdiager.hlp",
+      "size": 17853,
+      "sha256": "259c1ebba708920de291b28ae2b484f62905212afbe245e11d7bd7bb23662589",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/dxdiaitn.cnt",
+      "size": 635,
+      "sha256": "dad72a0aad0a211238f5a0f5d0667587f2bc8c2d982bfb7e9014c1771626be68",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/dxdiaitn.hlp",
+      "size": 18135,
+      "sha256": "0c02f7e4a850f9234e8a3407470ffab6cbb4a47682780d6d0cf32f610d0ed305",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/dxdiajpn.cnt",
+      "size": 560,
+      "sha256": "c48776e3216512ab0dcfc70f5847f50aa9b35313fffd80ecb190cc0b0fc566f2",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/dxdiajpn.hlp",
+      "size": 17377,
+      "sha256": "49a34cb8fa85f9920a7b3ab23b30364baa08d48e4c2690259f9c1cf9cbc5cdfa",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/dxdiakor.cnt",
+      "size": 501,
+      "sha256": "3b0cfac98b3b7ff7a6dc6f53bf903cba8252b308e52dee13979ff93c3e740963",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/dxdiakor.hlp",
+      "size": 17447,
+      "sha256": "702af091a359a3d71fc67cc81b4281d00ec0329c0a089a8ac3fbe6d7d762bfc0",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/dxdiapol.cnt",
+      "size": 638,
+      "sha256": "4e438b8aca2012d9680f05a26f76ecf1daf439b4726eb3f40e545f4737e44834",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/dxdiapol.hlp",
+      "size": 18563,
+      "sha256": "6c79867383aef06754c4cf8a123146710f4ff8b09a0dbae16ee78fbfdcd711dc",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/dxdiarus.cnt",
+      "size": 629,
+      "sha256": "bfa508445181a8d978b019fef6a861e24bd829fdf0467720ff2673628bbfe739",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/dxdiarus.hlp",
+      "size": 18274,
+      "sha256": "c60f53e589c2dd5adf2d38e038b5bf1bc06bf2b2b351cdc54fbedf015f14be90",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/dxdiaspa.cnt",
+      "size": 670,
+      "sha256": "d650e0aa8691186a0723c69fa6d8130c4362c049b6afbb7035ced554016b61ad",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/dxdiaspa.hlp",
+      "size": 17415,
+      "sha256": "82bd662b37408b3436a8999cf3409c85154b061dc9230e93b9aa86ac07955273",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/dxdiaswe.cnt",
+      "size": 605,
+      "sha256": "aecb9612d0a7e5e2cec53b64db79f26facc6500d2f73f14ef8ad499feb31d06e",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/dxdiaswe.hlp",
+      "size": 17411,
+      "sha256": "b55ee5afd24f8075b061501dfafb9a612a069be6d81c308280ac33ad46925a64",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/dxmigr.dll",
+      "size": 5440,
+      "sha256": "f9ac632ef3b3f68efe5b616ca554350b9322433d6fa76759a4631b4bbb29d3a8",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/dxsetup.exe",
+      "size": 96768,
+      "sha256": "61dd3bd03b55c78a46aa90ef5890df0a2ce4b64ffefe9d342abc3c314eaa682b",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/dxver.inf",
+      "size": 208,
+      "sha256": "94821d09cb8a9b409c41abb0eff733015fb48a7839b08ad912a8f30af605a1a9",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/gcdef.dll",
+      "size": 564224,
+      "sha256": "e4dd917fc54c334b0e336d13a9ae581c8c566fbd6adaf18c230da17dcc49179f",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/gchand.dll",
+      "size": 80384,
+      "sha256": "4e6ee82c9c6d7d7e0be4ab6b3929f780e446b005f260c64fd6aa94188802964b",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/gm16.dls",
+      "size": 3440660,
+      "sha256": "3229b09b9d7d9f3f4793b0d9b34fe6abc75cfa4a2503c0c90f43ff651ba7f2c0",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/gmreadme.txt",
+      "size": 576,
+      "sha256": "ca6ce6a87482434d985f1b375a1cc2c3ec95329a96bef508b4d9d1b8fa906d0d",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/joy.cpl",
+      "size": 229888,
+      "sha256": "68bc171322bc7b9cc2a4b4b1c6aad4134b52edf7e2fb9ef8ec032d6e8c7e13e0",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/license.txt",
+      "size": 1315,
+      "sha256": "e76173bcf900501328a990f5ec03ee55a2e5ab98d23b44512c5335c669d298a0",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/msanalog.vxd",
+      "size": 12101,
+      "sha256": "d5481789f15f29f8b95895a031d17f8897617d2eb2a6ec1119e76102f508f495",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/msvcrt.dll",
+      "size": 271632,
+      "sha256": "e11e3ede579dddca1f8b7507d51f4ec13bcb419b1ab9b6e993fb7acfe5200553",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/mtrr.inf",
+      "size": 216,
+      "sha256": "0fe3f1022903586beb1a43fb9c4d4527b7de1661c1ec4d20f82309207e848632",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/mtrr.vxd",
+      "size": 12009,
+      "sha256": "05f60a5d3f71b7befa3186ed2d6c5f4fc3088efd778e8321570922c104977ff8",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/regsvr32.exe",
+      "size": 30720,
+      "sha256": "ea8bb5cb31357ee2866e0fce651a29694cb286be9b5e2f96508a92b5f4b3dfeb",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/vjoyd.vxd",
+      "size": 30320,
+      "sha256": "4d00959d7763a8786643e2005d7b95b5a86b09cbc94d86eda6db36a7a001347c",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/vmcpd.nec",
+      "size": 18602,
+      "sha256": "4a4d16d9ec4205e9a427d4c834ad18755f6129d9f5ed8cdb293642f78fe1298c",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/DIRECTX/vmcpd.x86",
+      "size": 18602,
+      "sha256": "42c3e21497fa0750807abcaf6dc5ba293a5997f2529f4c2110778159e29e3541",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/SETUP.EXE",
+      "size": 40960,
+      "sha256": "6f90132e39a8508291bb38020ff6a93254f54eabf732cf529554bd4f9e577ca4",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/dsetup.dll",
+      "size": 135680,
+      "sha256": "5112c736fa664cfd658c465fad781fe7ffd2753470cbcf7019b5a6ab08c4800f",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/dsetup16.dll",
+      "size": 64512,
+      "sha256": "3f0583ae9b6b7598e76062c95d54d97265848ef383307f4f2da40872d83d7b28",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/Directx/dsetup32.dll",
+      "size": 57344,
+      "sha256": "da8e37348fb029203ba804658b118720b19a7815ec96d101de865ecee25a0fd3",
+      "role": "DirectX setup, system library, diagnostic or device driver"
+    },
+    {
+      "path": "disc/EULA.TXT",
+      "size": 9487,
+      "sha256": "8de827e519db1438e2b7a59d110d8af9d6e437a042dfb0fc8ff5c1dd74dfda8f",
+      "role": "distribution data"
+    },
+    {
+      "path": "disc/HI.BAK",
+      "size": 66,
+      "sha256": "ecb49c6fe799461fd0a0777417f55ca3ee011b163dff1b3ef6764fcb8badb3be",
+      "role": "distribution data"
+    },
+    {
+      "path": "disc/HI.FND",
+      "size": 85,
+      "sha256": "f359b031ccfabed6033e950299f1e72e376ae588ca7ccdb8f10923d3f189a11b",
+      "role": "distribution data"
+    },
+    {
+      "path": "disc/KAHELP.EXE",
+      "size": 39424,
+      "sha256": "06b10333c7ced3c3ce9a6157cad2dce016fa8861a7f88c8a966a1bfb1d7d1f08",
+      "role": "HTML help launcher"
+    },
+    {
+      "path": "disc/KAHELP.INI",
+      "size": 2134,
+      "sha256": "3ad719c8323130e05f86eae230a8a6f1d13e5569fb04e3c3c08aafedc0425fde",
+      "role": "distribution data"
+    },
+    {
+      "path": "disc/LANG.DAT",
+      "size": 352,
+      "sha256": "bbd95bb34ea3e0218956828fe931de75efcd666b3d559f0c8fd1912be14833a3",
+      "role": "distribution data"
+    },
+    {
+      "path": "disc/LAYOUT.BIN",
+      "size": 334,
+      "sha256": "1b99d11a970a6216ade271ff4d2ae878dc381e770ffd1467d610aa2fb01c0746",
+      "role": "distribution data"
+    },
+    {
+      "path": "disc/OS.DAT",
+      "size": 419,
+      "sha256": "f0a23096deb887650dbb000c365d5936fa5aa90ba86b645e43b3fa1583384722",
+      "role": "distribution data"
+    },
+    {
+      "path": "disc/README.TXT",
+      "size": 8,
+      "sha256": "b2cbfb93552ef3495074131d099cd4678e4fc3c27c68ca1b4ee80d112eea220e",
+      "role": "distribution data"
+    },
+    {
+      "path": "disc/SETUP.BMP",
+      "size": 136206,
+      "sha256": "d378baaf5c98acb36a56568445838719396b76627dabb2bd6e7cae72216e9b2c",
+      "role": "distribution data"
+    },
+    {
+      "path": "disc/SETUP.DBG",
+      "size": 72215,
+      "sha256": "5fbec6d657234f7570374b77471879d3b7f2b8f447f74ef43b61bc8900982793",
+      "role": "distribution data"
+    },
+    {
+      "path": "disc/SETUP.EXE",
+      "size": 59392,
+      "sha256": "bf9c54e660c33313fe647b5c0647ba69f214a6dfa07dcde97fbc88318c99f0a7",
+      "role": "InstallShield setup engine or support"
+    },
+    {
+      "path": "disc/SETUP.INI",
+      "size": 80,
+      "sha256": "21b240458bd90af5b629c2917760df0cd403ef2519fd630c1aeaf9a729171c24",
+      "role": "distribution data"
+    },
+    {
+      "path": "disc/SETUP.LID",
+      "size": 47,
+      "sha256": "dff6dd773aeaedd00ba76d4f634ec3b63a10f30aae633e1be09861ce739bfd42",
+      "role": "distribution data"
+    },
+    {
+      "path": "disc/SUPPORT/AUTORUN/Click.wav",
+      "size": 1124,
+      "sha256": "65c544adce9774de1e1a953b9f29cc45b89d5de7591831811e64b3e0f12e3a2e",
+      "role": "distribution data"
+    },
+    {
+      "path": "disc/SUPPORT/AUTORUN/Exit.WAV",
+      "size": 30776,
+      "sha256": "c7fe5dab90680f20835079858dd62835450087a1f0715a3417d8fde9eceaf29d",
+      "role": "distribution data"
+    },
+    {
+      "path": "disc/SUPPORT/AUTORUN/NDEXT001.BMP",
+      "size": 14774,
+      "sha256": "4aa5984c5cd2fb61d8e531f92475cb2afa0d9c1a6352f887ce8beafac24c0b44",
+      "role": "distribution data"
+    },
+    {
+      "path": "disc/SUPPORT/AUTORUN/NDEXT002.BMP",
+      "size": 14774,
+      "sha256": "716e34aeb90ddaaa9a160fb719c94dd33c0e6d1277607b9826378ceb26514d79",
+      "role": "distribution data"
+    },
+    {
+      "path": "disc/SUPPORT/AUTORUN/NDEXT003.BMP",
+      "size": 14774,
+      "sha256": "aee0ed11bc47f4a14a07eac2ea89a6eae245a05fdbea732c572aca686bf4c4f4",
+      "role": "distribution data"
+    },
+    {
+      "path": "disc/SUPPORT/AUTORUN/NDHLP001.BMP",
+      "size": 14774,
+      "sha256": "be28832f42c7fc5e4168ec6c8036bc469355805ef79a4dcf573bddbd1b8e1c76",
+      "role": "distribution data"
+    },
+    {
+      "path": "disc/SUPPORT/AUTORUN/NDHLP002.BMP",
+      "size": 14774,
+      "sha256": "88268e179edd6f3c5fc158cebcdcb2c4ad8dfb58d29233f767e8048b20757893",
+      "role": "distribution data"
+    },
+    {
+      "path": "disc/SUPPORT/AUTORUN/NDHLP003.BMP",
+      "size": 14774,
+      "sha256": "ca7790f73ecd132fa23ff76facd8d1c11e9ede362b497f4d90dd36c650581ba7",
+      "role": "distribution data"
+    },
+    {
+      "path": "disc/SUPPORT/AUTORUN/NDINS001.BMP",
+      "size": 14774,
+      "sha256": "8af1717a105555ef769c66f5c0b0f5d59ea6a4a834b7e130ebecfd33bb592408",
+      "role": "distribution data"
+    },
+    {
+      "path": "disc/SUPPORT/AUTORUN/NDINS002.BMP",
+      "size": 14774,
+      "sha256": "cf07e2738c8ef4fd73755e00843578f94bfac3271ee6012bd812380103514065",
+      "role": "distribution data"
+    },
+    {
+      "path": "disc/SUPPORT/AUTORUN/NDINS003.BMP",
+      "size": 14774,
+      "sha256": "4f16972e3327014516bae92299301a753a98adf71d87ad206d648cdf52c3770f",
+      "role": "distribution data"
+    },
+    {
+      "path": "disc/SUPPORT/AUTORUN/NDPLY001.BMP",
+      "size": 14774,
+      "sha256": "395d0277c0ab05c50ea3aa8324fae0767c8a74de800db69c4184d075a93a4299",
+      "role": "distribution data"
+    },
+    {
+      "path": "disc/SUPPORT/AUTORUN/NDPLY002.BMP",
+      "size": 14774,
+      "sha256": "b210f53631fd4094fbec48f08e36eff8fe63bb8d00a7707f1698d147ca3ed4f4",
+      "role": "distribution data"
+    },
+    {
+      "path": "disc/SUPPORT/AUTORUN/NDPLY003.BMP",
+      "size": 14774,
+      "sha256": "ff599941a0fdcee50ee2da8db105c3150cdf8c5f7721437e3b6822368263aa65",
+      "role": "distribution data"
+    },
+    {
+      "path": "disc/SUPPORT/AUTORUN/NDWEB001.BMP",
+      "size": 14774,
+      "sha256": "6bc85fe6a47f86fb27e518af803812c24a401848d57ef4b5db004daef0395bb5",
+      "role": "distribution data"
+    },
+    {
+      "path": "disc/SUPPORT/AUTORUN/NDWEB002.BMP",
+      "size": 14774,
+      "sha256": "7684e64fb177a5c2cda2291156e0562837340a933f1a73710f0007ffcf952124",
+      "role": "distribution data"
+    },
+    {
+      "path": "disc/SUPPORT/AUTORUN/NDWEB003.BMP",
+      "size": 14774,
+      "sha256": "3f5ae796001512b6d0e7598919e479f70ae394e39c71f12fc5bb1ebacb0cb71b",
+      "role": "distribution data"
+    },
+    {
+      "path": "disc/SUPPORT/AUTORUN/Rollover.WAV",
+      "size": 66604,
+      "sha256": "a93ebe21b83de750a64fa61481f9ccff97373fb9919773963adb6361b34cd4db",
+      "role": "distribution data"
+    },
+    {
+      "path": "disc/SUPPORT/AUTORUN/STARTUP.WAV",
+      "size": 395406,
+      "sha256": "a378ee8018cc06b8437ce5179e9df36b550142ebb5837dfcea834fe90415e077",
+      "role": "distribution data"
+    },
+    {
+      "path": "disc/SUPPORT/AUTORUN/bearbg.bmp",
+      "size": 308278,
+      "sha256": "a063375b0c5a964cb0a9c7d72a8c6f259cfb99b4b160834555189d461a3e47f4",
+      "role": "distribution data"
+    },
+    {
+      "path": "disc/SUPPORT/BEAR1.ICO",
+      "size": 6254,
+      "sha256": "7c626a6083eb5917f31a4933ad677150746fdc534a9eb3f2c44b5a0dec9c14aa",
+      "role": "distribution data"
+    },
+    {
+      "path": "disc/SUPPORT/CMN/Bear/KA.ICO",
+      "size": 766,
+      "sha256": "6506364edfc4085437b52ede77c1832fcfc8517a7ea20173fe80c2de34fec12b",
+      "role": "distribution data"
+    },
+    {
+      "path": "disc/SUPPORT/CMN/Bear/hd.sar",
+      "size": 36388791,
+      "sha256": "8d6f89a93979b6d59f233b20119d652061674edd752b72bbc1fabaa30aa6b066",
+      "role": "distribution data"
+    },
+    {
+      "path": "disc/SUPPORT/CMN/Bear/info.sar",
+      "size": 285354,
+      "sha256": "28f76ff4d119097974ed24812c7754923cf2bb16c3f5c7cee52c54efdb936d02",
+      "role": "distribution data"
+    },
+    {
+      "path": "disc/SUPPORT/CMN/Bear/sfx.sar",
+      "size": 7061302,
+      "sha256": "f82ec3bdf823ee772d8b9560adc7d0984d2fabd483c07f9f6a91d4612591daf7",
+      "role": "distribution data"
+    },
+    {
+      "path": "disc/SUPPORT/CMN/KA.ICO",
+      "size": 766,
+      "sha256": "6506364edfc4085437b52ede77c1832fcfc8517a7ea20173fe80c2de34fec12b",
+      "role": "distribution data"
+    },
+    {
+      "path": "disc/SUPPORT/EREG/EREG.DLL",
+      "size": 262144,
+      "sha256": "8bcc204164b83e9c9232b7d670df56e672c509852a2a909aee2fca4d64afe471",
+      "role": "optional electronic registration"
+    },
+    {
+      "path": "disc/SUPPORT/EREG/EREG.EXE",
+      "size": 106912,
+      "sha256": "6c33edd2ae05c60380a9ee0b086ef6a6539f313ef1f21de1779e3b4a7c8de572",
+      "role": "optional electronic registration"
+    },
+    {
+      "path": "disc/SUPPORT/EREG/EREG1601.DLL",
+      "size": 64864,
+      "sha256": "2664817fa2e2c4819b0c47fe2d48ab8497c153ffbc3c3d196a74bccb72c2542d",
+      "role": "optional electronic registration"
+    },
+    {
+      "path": "disc/SUPPORT/EREG/EREG3201.DLL",
+      "size": 201728,
+      "sha256": "90c30e28142972d05a774eaeeacc43bd4078cedb0270f795a7fc2151102c3cbe",
+      "role": "optional electronic registration"
+    },
+    {
+      "path": "disc/SUPPORT/EREG/EREGLIB.DLL",
+      "size": 34320,
+      "sha256": "ff39e816b84739ff3c001e2c3ab660799141d441bf244304bab84bd027e9ef58",
+      "role": "optional electronic registration"
+    },
+    {
+      "path": "disc/SUPPORT/INSTALL.INS",
+      "size": 32477,
+      "sha256": "653a9b01d453e0616e35dfa9e134e5fb69d19179e560db71c237eed689cdd102",
+      "role": "InstallShield setup engine or support"
+    },
+    {
+      "path": "disc/SUPPORT/INSTIMG.BMP",
+      "size": 307320,
+      "sha256": "339a3a86a8006a3a8f9744cfb672218d68480c3c43f15b0e97198f850cabb344",
+      "role": "distribution data"
+    },
+    {
+      "path": "disc/SUPPORT/ISP.TXT",
+      "size": 465,
+      "sha256": "6bc02dca1625a23bf60aac06fe4e2de97576c08bd3659b96bae7936a268cab26",
+      "role": "distribution data"
+    },
+    {
+      "path": "disc/SUPPORT/KADETECT.DLL",
+      "size": 61440,
+      "sha256": "01cd34117029cf2a211b69b278cd6cdde5e97af9231fa06d64583f3f70a760f4",
+      "role": "installer detection helper"
+    },
+    {
+      "path": "disc/SUPPORT/NOISP.TXT",
+      "size": 79,
+      "sha256": "b6a8a581b85df6dbf28e15cb670d0a301cdce4f75ea94efb1cc446e35ff943ec",
+      "role": "distribution data"
+    },
+    {
+      "path": "disc/SUPPORT/SETUP.INI",
+      "size": 13370,
+      "sha256": "8f755ed6d86cf98f8460fa85cf9e58031394d21557779b48751f7ea054717c07",
+      "role": "distribution data"
+    },
+    {
+      "path": "disc/SUPPORT/SETUP.SRZ",
+      "size": 232881,
+      "sha256": "034e3a831f98edf3c4021607ae573bd6fee1f356bc7ac111c147e8d4ca13b49d",
+      "role": "distribution data"
+    },
+    {
+      "path": "disc/SUPPORT/STRENG.INI",
+      "size": 17546,
+      "sha256": "4a28194dc181fc307cd93d3dc1c9f6599f592abd4aad637b4f1b498abbfca22a",
+      "role": "distribution data"
+    },
+    {
+      "path": "disc/SUPPORT/UNINW32S.EXE",
+      "size": 468307,
+      "sha256": "781d09fe80e786a235ce2fbc8f1017b32c952385a85798958cf32fedbf5db345",
+      "role": "uninstall utility"
+    },
+    {
+      "path": "disc/SUPPORT/UNINWING.EXE",
+      "size": 273920,
+      "sha256": "26aa8d2b0811db5fc3637c8511e1a58322dd1d4aa413d65a69af38b8bedd69a6",
+      "role": "uninstall utility"
+    },
+    {
+      "path": "disc/SUPPORT/W32/BEAR/BEAR.EXE",
+      "size": 860672,
+      "sha256": "28e294b9cd3c98188f96a7d96b6a64e82f2b72c4e596769665ddd100d06bba9a",
+      "role": "Stucco game and linked Storm engine"
+    },
+    {
+      "path": "disc/SUPPORT/W32/BEAR/KAMENU.EXE",
+      "size": 61440,
+      "sha256": "d17261bdf101e8c65237e7a761bf1a6ba02b63af34160f5658e26e645b9e829d",
+      "role": "INI launcher to CD AutoRun"
+    },
+    {
+      "path": "disc/SUPPORT/W32/BEAR/KAMENU.INI",
+      "size": 2032,
+      "sha256": "547d7bb949b2825f273c981fcb1a99150258f4b32d2e3f7c6c0719d4ea1e6a3f",
+      "role": "distribution data"
+    },
+    {
+      "path": "disc/SUPPORT/W32/BEAR/LCHBEAR.EXE",
+      "size": 61440,
+      "sha256": "d17261bdf101e8c65237e7a761bf1a6ba02b63af34160f5658e26e645b9e829d",
+      "role": "alternate video mode launcher to BEAR"
+    },
+    {
+      "path": "disc/SUPPORT/W32/BEAR/LCHBEAR.INI",
+      "size": 3032,
+      "sha256": "1e5a092df28bd5521c0e7a3c378e15ca3c023e85b2f5bed3a65043beffe44c92",
+      "role": "distribution data"
+    },
+    {
+      "path": "disc/SUPPORT/W32/BEAR/SMACKW32.DLL",
+      "size": 96256,
+      "sha256": "7fc857b190bb3ab777db4b75922c3e8bcdfb6f1eb15e43fe4c58c597fbef9506",
+      "role": "RAD Smacker codec, playback and audio"
+    },
+    {
+      "path": "disc/SUPPORT/WINSYS/DVA.386",
+      "size": 1966,
+      "sha256": "19f9c5a1d8dd6a93758741b82578c126263b2892e2b219d6f92ef17f0848bfa7",
+      "role": "Windows graphics or multimedia redistributable"
+    },
+    {
+      "path": "disc/SUPPORT/WINSYS/DXMEDIA.EXE",
+      "size": 3747328,
+      "sha256": "5ee142c4acf5180b62f3f5f4480606f10313d174e84acd26b3292d81dc242648",
+      "role": "Windows graphics or multimedia redistributable"
+    },
+    {
+      "path": "disc/SUPPORT/WINSYS/WING.DLL",
+      "size": 92208,
+      "sha256": "4d21333b4997beecb667181bee4c1081b32be8f1d54ce0e71eeee173fecd3f52",
+      "role": "Windows graphics or multimedia redistributable"
+    },
+    {
+      "path": "disc/SUPPORT/WINSYS/WING32.DLL",
+      "size": 12800,
+      "sha256": "bb1f552e2525e784b61d2fe0ca23f3402adec05aa5f92f4c1dfbea3966a84cbb",
+      "role": "Windows graphics or multimedia redistributable"
+    },
+    {
+      "path": "disc/SUPPORT/WINSYS/WINGDE.DLL",
+      "size": 188960,
+      "sha256": "e3fdd4ee8cb81c4a88371c84364d9aabe90ea0b4286a0a7705929b4189a54fb5",
+      "role": "Windows graphics or multimedia redistributable"
+    },
+    {
+      "path": "disc/SUPPORT/WINSYS/WINGDIB.DRV",
+      "size": 6736,
+      "sha256": "26e2296e247eb7065a90eca42ee82bdb2df8d67d65b9f8f269ae6977223abf81",
+      "role": "Windows graphics or multimedia redistributable"
+    },
+    {
+      "path": "disc/SUPPORT/WINSYS/WINGPAL.WND",
+      "size": 5024,
+      "sha256": "d845868b8dc3551b2b9a3a1c3cd21ec9b7148ef79eed30c82cba83a1d09547a7",
+      "role": "Windows graphics or multimedia redistributable"
+    },
+    {
+      "path": "disc/WEBSITE.EXE",
+      "size": 39424,
+      "sha256": "06b10333c7ced3c3ce9a6157cad2dce016fa8861a7f88c8a966a1bfb1d7d1f08",
+      "role": "website launcher"
+    },
+    {
+      "path": "disc/WEBSITE.INI",
+      "size": 1932,
+      "sha256": "02b6e7b3c0f83a49cae0c2ae4b2e676e2c42e6bf7938678346c4c5e67bf390b4",
+      "role": "distribution data"
+    },
+    {
+      "path": "disc/_INST16.EX_",
+      "size": 280100,
+      "sha256": "7c26b7c256d120460ebc3fcc0a19a9aaad3dd2dd6d055437d069fec5efe5a2e6",
+      "role": "InstallShield setup engine or support"
+    },
+    {
+      "path": "disc/_INST32I.EX_",
+      "size": 316937,
+      "sha256": "c026ceea2f2e5d898dbd7a233853026668573391a7df128a03d5cdab8f34e6ba",
+      "role": "InstallShield setup engine or support"
+    },
+    {
+      "path": "disc/_ISDEL.EXE",
+      "size": 8192,
+      "sha256": "5d7ae29bc460914b7ee2129b51ef68b3235d17227f185c89f05a4336d60dddab",
+      "role": "InstallShield setup engine or support"
+    },
+    {
+      "path": "disc/_SETUP.DLL",
+      "size": 11264,
+      "sha256": "15fa40906b3be8e3901729ca732db02e48ca430135858e195d5aa9444812e1ae",
+      "role": "InstallShield setup engine or support"
+    },
+    {
+      "path": "disc/_SYS1.CAB",
+      "size": 386786,
+      "sha256": "426ab66ed755bdf1578070a4d8a4a82a9512835aa73bb82c2a55417f86c67913",
+      "role": "InstallShield setup engine or support"
+    },
+    {
+      "path": "disc/_USER1.CAB",
+      "size": 8075,
+      "sha256": "f42abc4cfc25747e4297d93d4d43ae1f5a0a78531084ee6e1b931998023504f1",
+      "role": "InstallShield setup engine or support"
+    },
+    {
+      "path": "disc/help/CREDITS.HTM",
+      "size": 6580,
+      "sha256": "59b0802542a7e2006e86da20023a87297a53f46b94f8edb4df52c43ea98bd135",
+      "role": "distribution data"
+    },
+    {
+      "path": "disc/help/EULA.HTM",
+      "size": 10537,
+      "sha256": "ede78235c57c2d3bd7f47a47312a2c159b3ad74a48d81701f9ad6e2ce01c07ba",
+      "role": "distribution data"
+    },
+    {
+      "path": "disc/help/GAME.HTM",
+      "size": 29115,
+      "sha256": "35941bb751fa90b328ac0fee5f2b526ace51b223dfad8f8873aa300a92079742",
+      "role": "distribution data"
+    },
+    {
+      "path": "disc/help/HELP.HTM",
+      "size": 3112,
+      "sha256": "ff9628229bb9adbc0c5fb166867561c7091daf3cc7059a2b555f7421d3340967",
+      "role": "distribution data"
+    },
+    {
+      "path": "disc/help/IMAGES/BANNER.GIF",
+      "size": 2685,
+      "sha256": "b3926f501208f8c67865cadf56e02e195d8537e1eda18b5b3432cbcbe69e8de6",
+      "role": "distribution data"
+    },
+    {
+      "path": "disc/help/IMAGES/Back.gif",
+      "size": 771,
+      "sha256": "1fb4852a50bc017930d8137f0972a3830180772fa4236132d87de127811b85ee",
+      "role": "distribution data"
+    },
+    {
+      "path": "disc/help/IMAGES/Back2.gif",
+      "size": 759,
+      "sha256": "c6b75388e68c82fc9d1e2191996845576fa6f1377c9c230887536d270ad4d257",
+      "role": "distribution data"
+    },
+    {
+      "path": "disc/help/IMAGES/Bear1.GIF",
+      "size": 40225,
+      "sha256": "7a97b4208b1c6ff4995cffa3c1103e27b6b0cc51029a5b6fbc094c67577bbfca",
+      "role": "distribution data"
+    },
+    {
+      "path": "disc/help/IMAGES/CheeseMaze.GIF",
+      "size": 37380,
+      "sha256": "dcb32037583f60ae29d5e1ed06e2944b25834ed3dbebc743e13ca0be17524b97",
+      "role": "distribution data"
+    },
+    {
+      "path": "disc/help/IMAGES/Cursor1.GIF",
+      "size": 1394,
+      "sha256": "dfc33082cea4f73e698e8b1d82727e35ab00520efd1730feb36c1f3f2c652757",
+      "role": "distribution data"
+    },
+    {
+      "path": "disc/help/IMAGES/Cursor2.GIF",
+      "size": 428,
+      "sha256": "c4d8c8cc7e845ca7d114c5fc02699df5f9ef983c0da99aeb6512e45c2b83c65e",
+      "role": "distribution data"
+    },
+    {
+      "path": "disc/help/IMAGES/Cursor3.GIF",
+      "size": 636,
+      "sha256": "7f69f1c71d7b123c2c28c1ed951866f56bef3f7ad11f430f3769fbf52ec16421",
+      "role": "distribution data"
+    },
+    {
+      "path": "disc/help/IMAGES/Exit.GIF",
+      "size": 47093,
+      "sha256": "db1b781a6c3731e0a4db8e83f0b1ccae134e71cb1604575fae923cdfce2c4fd6",
+      "role": "distribution data"
+    },
+    {
+      "path": "disc/help/IMAGES/FollowNose.GIF",
+      "size": 32434,
+      "sha256": "6453b5a7f3fad575ebf2e8fe90e091222bf9296b3563202da9a09f6135a104eb",
+      "role": "distribution data"
+    },
+    {
+      "path": "disc/help/IMAGES/HearingChoice.GIF",
+      "size": 48486,
+      "sha256": "44a2e06d3bfd0b063b1e16e2a5279edccd76f14f9fbfafaac387324c69f211f3",
+      "role": "distribution data"
+    },
+    {
+      "path": "disc/help/IMAGES/House1.GIF",
+      "size": 44969,
+      "sha256": "c419060159a8f0e4e7c494ff9fd79b0b5058b12c303aca951d04797189052ca5",
+      "role": "distribution data"
+    },
+    {
+      "path": "disc/help/IMAGES/KitchenConcentration.GIF",
+      "size": 39883,
+      "sha256": "29f9c1292a77a1142b20e91c616a5746548ea81d5f511d65e027e1a6df779cdf",
+      "role": "distribution data"
+    },
+    {
+      "path": "disc/help/IMAGES/Mainmenu.gif",
+      "size": 49941,
+      "sha256": "3a3287204d50bb9c57ed408665b67250b26a8eb2a616eb41d855f63e2d686d2b",
+      "role": "distribution data"
+    },
+    {
+      "path": "disc/help/IMAGES/NoisyToys.GIF",
+      "size": 39432,
+      "sha256": "a237708c2559c4c2b0330abc3146482fe2f7e4f14cdaaec2507eb7942b657092",
+      "role": "distribution data"
+    },
+    {
+      "path": "disc/help/IMAGES/Ojo1.GIF",
+      "size": 11093,
+      "sha256": "144dbf8d05d68f48a95b161ba1813cc3835045cdccae5bf7289cae81ff7863a7",
+      "role": "distribution data"
+    },
+    {
+      "path": "disc/help/IMAGES/Ojo1.PCX",
+      "size": 17364,
+      "sha256": "31cfdffcaf5c4c0f8cc55f0ba2f082fe6e8c9904427c3d433c446fab29d2caee",
+      "role": "distribution data"
+    },
+    {
+      "path": "disc/help/IMAGES/PipPop1.GIF",
+      "size": 19816,
+      "sha256": "c5758d3d97b178cb24127c96bfaeeaf4d6007a7e22044ab68423f51d103cffd9",
+      "role": "distribution data"
+    },
+    {
+      "path": "disc/help/IMAGES/SIGNIN.GIF",
+      "size": 64893,
+      "sha256": "94b71600c59b762457a5124ddf2047fed8459e1d8c62edb8daf4afe6ed2d49e1",
+      "role": "distribution data"
+    },
+    {
+      "path": "disc/help/IMAGES/SightChoice.GIF",
+      "size": 45798,
+      "sha256": "66684c68332750769f8a50f79031f2cc88afd220f2430403a303712229ab30d3",
+      "role": "distribution data"
+    },
+    {
+      "path": "disc/help/IMAGES/SmellChoice.GIF",
+      "size": 58459,
+      "sha256": "fe4ee050d9e21a5455e549840d791129e1907fc9b29328806c253cfbee34c3db",
+      "role": "distribution data"
+    },
+    {
+      "path": "disc/help/IMAGES/TasteChoice.GIF",
+      "size": 47163,
+      "sha256": "2262874e0d427c51de0972361c5f199d237dec823690c2c5ec2e67db1e5578c4",
+      "role": "distribution data"
+    },
+    {
+      "path": "disc/help/IMAGES/Tool1.gif",
+      "size": 1478,
+      "sha256": "deea01f13150b01120aaf4810f80fc19bc573411ec44fc23e5ce58a34bfc9adb",
+      "role": "distribution data"
+    },
+    {
+      "path": "disc/help/IMAGES/Tool2.GIF",
+      "size": 1536,
+      "sha256": "2d2dbf2bb37fe814eb82281f151939e17ddfd84d6621a4f7766991f92e51e419",
+      "role": "distribution data"
+    },
+    {
+      "path": "disc/help/IMAGES/Tool3.GIF",
+      "size": 1905,
+      "sha256": "93880e39592033ca0afece0fa8586fc6af4e86b81d8d2f3c84985567d6340fda",
+      "role": "distribution data"
+    },
+    {
+      "path": "disc/help/IMAGES/Tool4.GIF",
+      "size": 1689,
+      "sha256": "8bbd44d3fd260c3b734ce4c7b97fd3aa53d7ff6ada1d5b30f5ae4b50eb2711b9",
+      "role": "distribution data"
+    },
+    {
+      "path": "disc/help/IMAGES/Tool5.GIF",
+      "size": 2991,
+      "sha256": "8645d0488e7cbae7698ab166e34498f57bf9e5d204d12b368af1e59f7dc0dd91",
+      "role": "distribution data"
+    },
+    {
+      "path": "disc/help/IMAGES/TouchChoice.GIF",
+      "size": 37868,
+      "sha256": "0c734a0504c8947b425f059c6d7dd65b3f76da1480a6ee58260478d5d9aa37e4",
+      "role": "distribution data"
+    },
+    {
+      "path": "disc/help/IMAGES/TouchingStories.GIF",
+      "size": 31965,
+      "sha256": "6ad35342b163cd7f5c5a299e32c111f4fdc99545b155172e8d696e11265dae19",
+      "role": "distribution data"
+    },
+    {
+      "path": "disc/help/IMAGES/Treelo1.GIF",
+      "size": 24150,
+      "sha256": "470ebdb032ee8da2a88492c66ba25205b44edef86767ad7d79340542455d9599",
+      "role": "distribution data"
+    },
+    {
+      "path": "disc/help/IMAGES/Tutter1.GIF",
+      "size": 10124,
+      "sha256": "f303500ee6b160e3f9e3a957219fed19bc69e1a8c59b859c185cb831d390ee92",
+      "role": "distribution data"
+    },
+    {
+      "path": "disc/help/START.HTM",
+      "size": 3977,
+      "sha256": "7ca6661fc2902a0cfdc6ffa9118379955cf3257b8a690eb9b698b5290d91d48c",
+      "role": "distribution data"
+    },
+    {
+      "path": "disc/help/STYLE.CSS",
+      "size": 507,
+      "sha256": "5a529ef203942eb4f3eb5b72dc4fbf95b036498c794e30317943c78e783a53a2",
+      "role": "distribution data"
+    },
+    {
+      "path": "disc/help/TECH.HTM",
+      "size": 33242,
+      "sha256": "c33c0d50695c4f9bc08b69e9e9c2d45b683aaaf709b494e13eb4764f384c971b",
+      "role": "distribution data"
+    },
+    {
+      "path": "disc/help/VISIT.HTM",
+      "size": 1867,
+      "sha256": "0811e494575e7382235b97990037e496a5f79fbfdc0834bb3d5d5e8dbfbd77e9",
+      "role": "distribution data"
+    },
+    {
+      "path": "disc/help/text/CREDITS.TXT",
+      "size": 3293,
+      "sha256": "c9c9279fbb5f469fa57b0c9198805b6a51d50d69af960ec3980e87f7855a53b3",
+      "role": "distribution data"
+    },
+    {
+      "path": "disc/help/text/EULA.TXT",
+      "size": 9071,
+      "sha256": "1598662c96ea742de5e3046fa8fb2820d6b5b0a32df000d287c48b5fce367d15",
+      "role": "distribution data"
+    },
+    {
+      "path": "disc/help/text/HELP.TXT",
+      "size": 19989,
+      "sha256": "b2d7fba658e4493381b42c14dc6d5bc83df42373b1915b8e4e32852217d48d28",
+      "role": "distribution data"
+    },
+    {
+      "path": "disc/help/text/START.TXT",
+      "size": 1800,
+      "sha256": "f9597f5bf8db60ad8a6c6e321c876f23d047b758176c3894bacaa16284b451a6",
+      "role": "distribution data"
+    },
+    {
+      "path": "disc/help/text/VISIT.TXT",
+      "size": 901,
+      "sha256": "c590e0c82fa43690c9fb84dde4f2d90444cbda4735eea3bd21b64534697c6021",
+      "role": "distribution data"
+    },
+    {
+      "path": "disc/setup.ins",
+      "size": 170636,
+      "sha256": "66ad4ba1b85a11c45b3a062d97caa394286e6cbbb176a74429851eff51fa2f94",
+      "role": "InstallShield setup engine or support"
+    },
+    {
+      "path": "disc/web/KAYOUNG.GIF",
+      "size": 5980,
+      "sha256": "6fb169cc412a075c7a320d8fa053b9fff738feaa588e6790b3d3f8ded0777cf7",
+      "role": "distribution data"
+    },
+    {
+      "path": "disc/web/PLAYZONE.HTM",
+      "size": 1086,
+      "sha256": "072a7aac7496e01386c9e6f721f43e16f1b125d45465ae770344a3929dbd1eb1",
+      "role": "distribution data"
+    },
+    {
+      "path": "disc/web/PURPLEB.GIF",
+      "size": 354,
+      "sha256": "117867abd7d79369b90b9122c68f0c4ecb0849aa812dc23519fb9811ce356e47",
+      "role": "distribution data"
+    },
+    {
+      "path": "disc/web/PZ.GIF",
+      "size": 36139,
+      "sha256": "b78c0e346a0356b5efdad85ea1d5eb6bee0f135e138dc3a9bde570f531314ade",
+      "role": "distribution data"
+    },
+    {
+      "path": "retail/installed/KA/BEAR/BEAR.EXE",
+      "size": 860672,
+      "sha256": "28e294b9cd3c98188f96a7d96b6a64e82f2b72c4e596769665ddd100d06bba9a",
+      "role": "Stucco game and linked Storm engine"
+    },
+    {
+      "path": "retail/installed/KA/BEAR/BEAR.key",
+      "size": 28,
+      "sha256": "f4d94817339dd6823b8705847e4988176380058906126a472a39cd8e0c04239c",
+      "role": "distribution data"
+    },
+    {
+      "path": "retail/installed/KA/BEAR/DeIsL1.isu",
+      "size": 5322,
+      "sha256": "10b5e88fda788dd3e576db0c8cda3dd55b8cf5a76635079e369ee0ce0a199f9d",
+      "role": "distribution data"
+    },
+    {
+      "path": "retail/installed/KA/BEAR/KA.ICO",
+      "size": 766,
+      "sha256": "6506364edfc4085437b52ede77c1832fcfc8517a7ea20173fe80c2de34fec12b",
+      "role": "distribution data"
+    },
+    {
+      "path": "retail/installed/KA/BEAR/KAMENU.EXE",
+      "size": 61440,
+      "sha256": "d17261bdf101e8c65237e7a761bf1a6ba02b63af34160f5658e26e645b9e829d",
+      "role": "INI launcher to CD AutoRun"
+    },
+    {
+      "path": "retail/installed/KA/BEAR/KAMENU.INI",
+      "size": 2032,
+      "sha256": "547d7bb949b2825f273c981fcb1a99150258f4b32d2e3f7c6c0719d4ea1e6a3f",
+      "role": "distribution data"
+    },
+    {
+      "path": "retail/installed/KA/BEAR/LCHBEAR.EXE",
+      "size": 61440,
+      "sha256": "d17261bdf101e8c65237e7a761bf1a6ba02b63af34160f5658e26e645b9e829d",
+      "role": "alternate video mode launcher to BEAR"
+    },
+    {
+      "path": "retail/installed/KA/BEAR/LCHBEAR.INI",
+      "size": 3032,
+      "sha256": "1e5a092df28bd5521c0e7a3c378e15ca3c023e85b2f5bed3a65043beffe44c92",
+      "role": "distribution data"
+    },
+    {
+      "path": "retail/installed/KA/BEAR/SMACKW32.DLL",
+      "size": 96256,
+      "sha256": "7fc857b190bb3ab777db4b75922c3e8bcdfb6f1eb15e43fe4c58c597fbef9506",
+      "role": "RAD Smacker codec, playback and audio"
+    },
+    {
+      "path": "retail/installed/KA/BEAR/hd.sar",
+      "size": 36388791,
+      "sha256": "8d6f89a93979b6d59f233b20119d652061674edd752b72bbc1fabaa30aa6b066",
+      "role": "distribution data"
+    },
+    {
+      "path": "retail/installed/KA/BEAR/info.sar",
+      "size": 285354,
+      "sha256": "28f76ff4d119097974ed24812c7754923cf2bb16c3f5c7cee52c54efdb936d02",
+      "role": "distribution data"
+    },
+    {
+      "path": "retail/installed/KA/BEAR/sfx.sar",
+      "size": 7061302,
+      "sha256": "f82ec3bdf823ee772d8b9560adc7d0984d2fabd483c07f9f6a91d4612591daf7",
+      "role": "distribution data"
+    },
+    {
+      "path": "retail/installed/KA/KA.ICO",
+      "size": 766,
+      "sha256": "6506364edfc4085437b52ede77c1832fcfc8517a7ea20173fe80c2de34fec12b",
+      "role": "distribution data"
+    },
+    {
+      "path": "retail/installed/ProgramData/Microsoft/Windows/Start Menu/Programs/Knowledge Adventure/Play Zone!/Bear's Sense of Adventure.lnk",
+      "size": 435,
+      "sha256": "410446209c87d5e3336827322659f8441992aa3fab2ced685f82b649bf10104d",
+      "role": "distribution data"
+    },
+    {
+      "path": "retail/installed/windows/IsUninst.exe",
+      "size": 314368,
+      "sha256": "943c61c42c9185acceb8acf42375da45d5fe21de7feab73c843196e8b48c6bfd",
+      "role": "InstallShield setup engine or support"
+    },
+    {
+      "path": "retail/installed/windows/KA.INI",
+      "size": 179,
+      "sha256": "8effd695181646859d55f0ff31b40e280b93870110148f9310ce10d2722aa49e",
+      "role": "distribution data"
+    }
+  ],
+  "aliases": {
+    "e76173bcf900501328a990f5ec03ee55a2e5ab98d23b44512c5335c669d298a0": [
+      "disc/Directx/DIRECTX/DRIVERS/ENG/license.txt",
+      "disc/Directx/DIRECTX/license.txt"
+    ],
+    "d5481789f15f29f8b95895a031d17f8897617d2eb2a6ec1119e76102f508f495": [
+      "disc/Directx/DIRECTX/DRIVERS/ENG/msanalog.vxd",
+      "disc/Directx/DIRECTX/msanalog.vxd"
+    ],
+    "4d00959d7763a8786643e2005d7b95b5a86b09cbc94d86eda6db36a7a001347c": [
+      "disc/Directx/DIRECTX/DRIVERS/ENG/vjoyd.vxd",
+      "disc/Directx/DIRECTX/vjoyd.vxd"
+    ],
+    "cb94aa28504683c0a4be83b40399d0e8a17ba4e3775ad9930f3d63020cda7afd": [
+      "disc/Directx/DIRECTX/dijoyjpn.hlp",
+      "disc/Directx/DIRECTX/dijoynec.hlp"
+    ],
+    "5112c736fa664cfd658c465fad781fe7ffd2753470cbcf7019b5a6ab08c4800f": [
+      "disc/Directx/DIRECTX/dsetup.dll",
+      "disc/Directx/dsetup.dll"
+    ],
+    "3f0583ae9b6b7598e76062c95d54d97265848ef383307f4f2da40872d83d7b28": [
+      "disc/Directx/DIRECTX/dsetup16.dll",
+      "disc/Directx/dsetup16.dll"
+    ],
+    "da8e37348fb029203ba804658b118720b19a7815ec96d101de865ecee25a0fd3": [
+      "disc/Directx/DIRECTX/dsetup32.dll",
+      "disc/Directx/dsetup32.dll"
+    ],
+    "06b10333c7ced3c3ce9a6157cad2dce016fa8861a7f88c8a966a1bfb1d7d1f08": [
+      "disc/KAHELP.EXE",
+      "disc/WEBSITE.EXE"
+    ],
+    "6506364edfc4085437b52ede77c1832fcfc8517a7ea20173fe80c2de34fec12b": [
+      "disc/SUPPORT/CMN/Bear/KA.ICO",
+      "disc/SUPPORT/CMN/KA.ICO",
+      "retail/installed/KA/BEAR/KA.ICO",
+      "retail/installed/KA/KA.ICO"
+    ],
+    "8d6f89a93979b6d59f233b20119d652061674edd752b72bbc1fabaa30aa6b066": [
+      "disc/SUPPORT/CMN/Bear/hd.sar",
+      "retail/installed/KA/BEAR/hd.sar"
+    ],
+    "28f76ff4d119097974ed24812c7754923cf2bb16c3f5c7cee52c54efdb936d02": [
+      "disc/SUPPORT/CMN/Bear/info.sar",
+      "retail/installed/KA/BEAR/info.sar"
+    ],
+    "f82ec3bdf823ee772d8b9560adc7d0984d2fabd483c07f9f6a91d4612591daf7": [
+      "disc/SUPPORT/CMN/Bear/sfx.sar",
+      "retail/installed/KA/BEAR/sfx.sar"
+    ],
+    "28e294b9cd3c98188f96a7d96b6a64e82f2b72c4e596769665ddd100d06bba9a": [
+      "disc/SUPPORT/W32/BEAR/BEAR.EXE",
+      "retail/installed/KA/BEAR/BEAR.EXE"
+    ],
+    "d17261bdf101e8c65237e7a761bf1a6ba02b63af34160f5658e26e645b9e829d": [
+      "disc/SUPPORT/W32/BEAR/KAMENU.EXE",
+      "disc/SUPPORT/W32/BEAR/LCHBEAR.EXE",
+      "retail/installed/KA/BEAR/KAMENU.EXE",
+      "retail/installed/KA/BEAR/LCHBEAR.EXE"
+    ],
+    "547d7bb949b2825f273c981fcb1a99150258f4b32d2e3f7c6c0719d4ea1e6a3f": [
+      "disc/SUPPORT/W32/BEAR/KAMENU.INI",
+      "retail/installed/KA/BEAR/KAMENU.INI"
+    ],
+    "1e5a092df28bd5521c0e7a3c378e15ca3c023e85b2f5bed3a65043beffe44c92": [
+      "disc/SUPPORT/W32/BEAR/LCHBEAR.INI",
+      "retail/installed/KA/BEAR/LCHBEAR.INI"
+    ],
+    "7fc857b190bb3ab777db4b75922c3e8bcdfb6f1eb15e43fe4c58c597fbef9506": [
+      "disc/SUPPORT/W32/BEAR/SMACKW32.DLL",
+      "retail/installed/KA/BEAR/SMACKW32.DLL"
+    ]
+  },
+  "modules": {
+    "AUTORUN.EXE": {
+      "index": "decompiled/AUTORUN.EXE/functions.tsv",
+      "counts": {
+        "decompiled": 568
+      },
+      "source": "199326747aebefc0da95c42204f22515e2356f58f32be4e26d8ef3f1aab74717",
+      "assembly": "54efd2ffd9d38e7faec4dd5588ac495e6055bcf21af6cb2f67f2ba628f364d23"
+    },
+    "BEAR.EXE": {
+      "index": "decompiled/BEAR.EXE/functions.tsv",
+      "counts": {
+        "decompiled": 5344,
+        "manual": 1
+      },
+      "source": "1c982a71b099965094ee28581e691d9dbf11aa80ae08bc9b99df1b6d1b4760ee",
+      "assembly": "21e94847d2d67e0a6f283d7143f3a3b4c017d95121ae811be4a0f0f89f0d6a66"
+    },
+    "KADETECT.DLL": {
+      "index": "decompiled/KADETECT.DLL/functions.tsv",
+      "counts": {
+        "decompiled": 290
+      },
+      "source": "50020f1d86be48c3793a6fc213febdb3ab4c78f2979c81420326d9aa0f5beb6d",
+      "assembly": "7e93b67ae62e78df9811b0abc7030142ffd07ff56708529f9df89dc5e420af4d"
+    },
+    "KAHELP.EXE": {
+      "index": "decompiled/KAHELP.EXE/functions.tsv",
+      "counts": {
+        "decompiled": 179
+      },
+      "source": "4f410436c4384bafbbf977965ee03680673e69c50377c2a5a3ffd6798737ac2b",
+      "assembly": "463b125e195ab3b5d35c340ec385ed957bd8ee1a84e738f0ef9338e2809ff540"
+    },
+    "KAMENU.EXE": {
+      "index": "decompiled/KAMENU.EXE/functions.tsv",
+      "counts": {
+        "decompiled": 283
+      },
+      "source": "f5fa3995af4a1bb5ad9229bc844ccc719a3f5d0036753bd563186204df01e98f",
+      "assembly": "9fc09cdc230959e278782b94e0c3c6e4dce276678376eb120306ca7d8779ddd8"
+    },
+    "SMACKW32.DLL": {
+      "index": "decompiled/SMACKW32.DLL/functions.tsv",
+      "counts": {
+        "decompiled": 482
+      },
+      "source": "e9c29e84dd389befde01de58f9206a8a492c185763df4bac223e9e5a9472830e",
+      "assembly": "faee54495ad874275b7728dcb3338c6ddeb0eba0ea275371edd5fbd66155862b"
+    }
+  },
+  "counts": {
+    "disc": 431,
+    "installed": 16,
+    "members": 2463,
+    "resources": 2535,
+    "declarations": 2536,
+    "classes": 80,
+    "mazes": 15,
+    "maps": 78,
+    "bytes": 441857,
+    "decoded": 400251,
+    "tail": 41606,
+    "BasicScreen": 78,
+    "UberSprite": 757,
+    "entries": 2505,
+    "TransitDoor": 46,
+    "transitions": 47,
+    "Vertex": 1226,
+    "Curve": 2,
+    "DesignPolygon": 141,
+    "TransitSOB": 1,
+    "MultiDialog": 9,
+    "TextBox": 7,
+    "TextEntryBox": 7
+  },
+  "members": "authored-content/archives/members.json",
+  "resources": "authored-content/archives/resources.json",
+  "events": "authored-content/scenes/events.tsv",
+  "screens": "authored-content/scenes/handlers.json",
+  "limitations": "docs/COVERAGE.md",
+  "pathNotes": "The source-only export contains analysis text. files and aliases describe external disc, installed and ISO inputs. Analysis paths start at the recovery README.markdown."
+}

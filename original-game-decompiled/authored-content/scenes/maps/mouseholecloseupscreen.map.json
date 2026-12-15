@@ -1,0 +1,878 @@
+{
+  "block": 84,
+  "version": 1,
+  "classes": [
+    [
+      "BasicObject",
+      0
+    ],
+    [
+      "ObjectNameEntry",
+      0
+    ],
+    [
+      "ScreenTransitEntry",
+      0
+    ],
+    [
+      "TransitHelper",
+      0
+    ],
+    [
+      "BasicScreen",
+      0
+    ],
+    [
+      "TransitDoor",
+      1
+    ],
+    [
+      "TransitSOB",
+      0
+    ],
+    [
+      "RsrcLabelEntry",
+      0
+    ],
+    [
+      "SpriteResourceEntry",
+      0
+    ],
+    [
+      "UberSprite",
+      2
+    ],
+    [
+      "SerialObject",
+      0
+    ],
+    [
+      "KeyedObject",
+      0
+    ],
+    [
+      "mString",
+      0
+    ],
+    [
+      "GOB",
+      0
+    ],
+    [
+      "SOB",
+      0
+    ],
+    [
+      "CSOB",
+      0
+    ],
+    [
+      "TiledSOB",
+      0
+    ],
+    [
+      "Button",
+      0
+    ],
+    [
+      "Draggable",
+      0
+    ],
+    [
+      "TimerEntry",
+      0
+    ],
+    [
+      "Timer",
+      0
+    ],
+    [
+      "Shield",
+      0
+    ],
+    [
+      "Fader",
+      0
+    ],
+    [
+      "mPoint",
+      0
+    ],
+    [
+      "mRect",
+      0
+    ],
+    [
+      "frameRect",
+      0
+    ],
+    [
+      "Handler",
+      0
+    ],
+    [
+      "Entry",
+      0
+    ],
+    [
+      "DDatabase",
+      0
+    ],
+    [
+      "DResourceSound",
+      0
+    ],
+    [
+      "mStream",
+      0
+    ],
+    [
+      "SARStream",
+      0
+    ],
+    [
+      "DResourceData",
+      0
+    ],
+    [
+      "DResource",
+      0
+    ],
+    [
+      "Vertex",
+      0
+    ],
+    [
+      "DesignPolygon",
+      1
+    ],
+    [
+      "TextBox",
+      0
+    ],
+    [
+      "TextEntryBox",
+      0
+    ],
+    [
+      "SimpleDialog",
+      0
+    ],
+    [
+      "MultiDialog",
+      0
+    ],
+    [
+      "PopupMenu",
+      0
+    ],
+    [
+      "ListBox",
+      0
+    ],
+    [
+      "Curve",
+      0
+    ],
+    [
+      "DResourcePolygon",
+      0
+    ],
+    [
+      "Event",
+      0
+    ],
+    [
+      "CollideEvent",
+      0
+    ],
+    [
+      "NetworkEvent",
+      0
+    ],
+    [
+      "InterruptEvent",
+      0
+    ],
+    [
+      "PointEvent",
+      0
+    ],
+    [
+      "ClickEvent",
+      0
+    ],
+    [
+      "CurseEvent",
+      0
+    ],
+    [
+      "KeyEvent",
+      0
+    ],
+    [
+      "RectEvent",
+      0
+    ],
+    [
+      "PaintEvent",
+      0
+    ],
+    [
+      "ScrollEvent",
+      0
+    ],
+    [
+      "UserEvent",
+      0
+    ],
+    [
+      "UserClick",
+      0
+    ],
+    [
+      "UserCurse",
+      0
+    ],
+    [
+      "UserStop",
+      0
+    ],
+    [
+      "UserSelect",
+      0
+    ],
+    [
+      "UserTimer",
+      0
+    ],
+    [
+      "UserFrameTag",
+      0
+    ],
+    [
+      "DResourceSpriteMovie",
+      0
+    ],
+    [
+      "DResourceDirAnimation",
+      0
+    ],
+    [
+      "DResourceBitmap",
+      0
+    ],
+    [
+      "DResourceMovie",
+      0
+    ],
+    [
+      "Path",
+      0
+    ],
+    [
+      "CollisionType",
+      0
+    ],
+    [
+      "CollisionManager",
+      0
+    ],
+    [
+      "DResourceRedirect",
+      0
+    ],
+    [
+      "DResourceText",
+      0
+    ],
+    [
+      "DResourceAnimation",
+      0
+    ],
+    [
+      "DResourceNumber",
+      0
+    ],
+    [
+      "TransImage",
+      0
+    ]
+  ],
+  "root": {
+    "at": 1365,
+    "kind": "BasicScreen",
+    "version": 0,
+    "id": 2,
+    "base": [
+      0,
+      0,
+      0
+    ],
+    "rect": [
+      0,
+      0,
+      640,
+      480
+    ],
+    "children": [
+      {
+        "at": 1394,
+        "kind": "UberSprite",
+        "version": 2,
+        "id": 3,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          21,
+          6,
+          100,
+          100
+        ],
+        "children": [],
+        "resource": 6100,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "Bear",
+        "initial": "",
+        "entries": [
+          {
+            "at": 1457,
+            "image": 0,
+            "sound": 3100309,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Intro",
+            "tags": [],
+            "extra": [],
+            "nativeRefs": [
+              [
+                "0041a25c",
+                "0041a230"
+              ],
+              [
+                "00427b6f",
+                "00427a50"
+              ],
+              [
+                "00439004",
+                "00438fa0"
+              ],
+              [
+                "0045cc34",
+                "0045cb10"
+              ],
+              [
+                "0045de81",
+                "0045dc90"
+              ]
+            ],
+            "assets": {
+              "sound": "vo:137:KI\\KADEBE01.wav"
+            }
+          },
+          {
+            "at": 1499,
+            "image": 0,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "NA",
+            "tags": [],
+            "extra": [],
+            "nativeRefs": [],
+            "assets": {}
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "end": 1548,
+        "nativeRefs": [
+          [
+            "00408442",
+            "00408430"
+          ],
+          [
+            "00408756",
+            "00408720"
+          ],
+          [
+            "00409425",
+            "00409380"
+          ],
+          [
+            "0040c221",
+            "0040c210"
+          ],
+          [
+            "0040c593",
+            "0040c580"
+          ],
+          [
+            "0040d89d",
+            "0040d840"
+          ],
+          [
+            "0040e9db",
+            "0040e940"
+          ],
+          [
+            "0040fb77",
+            "0040fb50"
+          ],
+          [
+            "004104e7",
+            "004104b0"
+          ],
+          [
+            "004128f2",
+            "004128e0"
+          ],
+          [
+            "004144f5",
+            "004144e0"
+          ],
+          [
+            "00416c40",
+            "00416c30"
+          ],
+          [
+            "00417270",
+            "00417260"
+          ],
+          [
+            "004176b2",
+            "004176a0"
+          ],
+          [
+            "004183ba",
+            "00418390"
+          ],
+          [
+            "00418e80",
+            "00418e70"
+          ],
+          [
+            "00419910",
+            "00419900"
+          ],
+          [
+            "00419b96",
+            "00419b70"
+          ],
+          [
+            "0041a200",
+            "0041a1f0"
+          ],
+          [
+            "0041ace0",
+            "0041ac20"
+          ],
+          [
+            "0041e502",
+            "0041e4f0"
+          ],
+          [
+            "0041f195",
+            "0041f160"
+          ],
+          [
+            "0041fd82",
+            "0041fd70"
+          ],
+          [
+            "004208c2",
+            "004208b0"
+          ],
+          [
+            "00421ba0",
+            "00421b90"
+          ],
+          [
+            "00422550",
+            "00422510"
+          ],
+          [
+            "00423f25",
+            "00423f10"
+          ],
+          [
+            "00424a14",
+            "004249c0"
+          ],
+          [
+            "00426f60",
+            "00426f50"
+          ],
+          [
+            "004271a2",
+            "00427190"
+          ],
+          [
+            "004278a2",
+            "00427890"
+          ],
+          [
+            "0042869f",
+            "00428650"
+          ],
+          [
+            "0042929b",
+            "00429280"
+          ],
+          [
+            "0042b116",
+            "0042b0f0"
+          ],
+          [
+            "0042cd39",
+            "0042cd10"
+          ],
+          [
+            "004354e0",
+            "004354d0"
+          ],
+          [
+            "004359d2",
+            "004359c0"
+          ],
+          [
+            "004363b0",
+            "004363a0"
+          ],
+          [
+            "00436720",
+            "00436710"
+          ],
+          [
+            "00436fa0",
+            "00436f90"
+          ],
+          [
+            "00437902",
+            "004378f0"
+          ],
+          [
+            "00437e87",
+            "00437e60"
+          ],
+          [
+            "00438f70",
+            "00438f60"
+          ],
+          [
+            "0045d57a",
+            "0045d550"
+          ],
+          [
+            "0045d901",
+            "0045d550"
+          ],
+          [
+            "0045da3d",
+            "0045d550"
+          ],
+          [
+            "0045db1b",
+            "0045d550"
+          ],
+          [
+            "0045dbf9",
+            "0045d550"
+          ],
+          [
+            "0045ec20",
+            "0045ec10"
+          ],
+          [
+            "0045f2de",
+            "0045f270"
+          ]
+        ],
+        "asset": "info:20:uberDefault.pcx"
+      },
+      {
+        "at": 1548,
+        "kind": "UberSprite",
+        "version": 2,
+        "id": 4,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          640,
+          480
+        ],
+        "children": [],
+        "resource": 7000311,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "BackArrow",
+        "initial": "",
+        "entries": [
+          {
+            "at": 1616,
+            "image": 7000311,
+            "sound": 0,
+            "overImage": 7000097,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "BackArrow",
+            "tags": [],
+            "extra": [],
+            "nativeRefs": [
+              [
+                "0042abb0",
+                "0042aba0"
+              ],
+              [
+                "0042acbc",
+                "0042aca0"
+              ],
+              [
+                "0042e480",
+                "0042e2e0"
+              ],
+              [
+                "004392a6",
+                "00439200"
+              ],
+              [
+                "0045fe34",
+                "0045fe10"
+              ]
+            ],
+            "assets": {
+              "image": "hd:217:Art\\ZZ\\nonlang\\ZOUUXX01.pcx",
+              "overImage": "hd:199:Art\\ZZ\\nonlang\\ZORGXX01.pcx"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "end": 1672,
+        "nativeRefs": [
+          [
+            "0042abb0",
+            "0042aba0"
+          ],
+          [
+            "0042acbc",
+            "0042aca0"
+          ],
+          [
+            "0042e480",
+            "0042e2e0"
+          ],
+          [
+            "004392a6",
+            "00439200"
+          ],
+          [
+            "0045fe34",
+            "0045fe10"
+          ]
+        ],
+        "asset": "hd:217:Art\\ZZ\\nonlang\\ZOUUXX01.pcx"
+      },
+      {
+        "at": 1672,
+        "kind": "UberSprite",
+        "version": 2,
+        "id": 5,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          100,
+          100
+        ],
+        "children": [],
+        "resource": 6100,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "Tutter",
+        "initial": "",
+        "entries": [
+          {
+            "at": 1735,
+            "image": 5000473,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "FlyThrough",
+            "tags": [],
+            "extra": [],
+            "nativeRefs": [
+              [
+                "00438fe9",
+                "00438fa0"
+              ]
+            ],
+            "assets": {
+              "image": "cd:25:movies\\EH\\eng\\EAMFTU03.smk"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "end": 1792,
+        "nativeRefs": [
+          [
+            "0040c6fe",
+            "0040c580"
+          ],
+          [
+            "0040fb90",
+            "0040fb50"
+          ],
+          [
+            "00412953",
+            "004128e0"
+          ],
+          [
+            "00414020",
+            "00414010"
+          ],
+          [
+            "004172b8",
+            "00417260"
+          ],
+          [
+            "0041fd99",
+            "0041fd70"
+          ],
+          [
+            "004278b9",
+            "00427890"
+          ],
+          [
+            "0042874a",
+            "00428650"
+          ],
+          [
+            "00438518",
+            "00438510"
+          ],
+          [
+            "00438c78",
+            "00438c70"
+          ],
+          [
+            "00438f87",
+            "00438f60"
+          ],
+          [
+            "0043920a",
+            "00439200"
+          ],
+          [
+            "0045d563",
+            "0045d550"
+          ],
+          [
+            "0045d955",
+            "0045d550"
+          ]
+        ],
+        "asset": "info:20:uberDefault.pcx"
+      }
+    ],
+    "background": 4000021,
+    "screenFields": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "names": [
+      [
+        "BackArrow",
+        4
+      ],
+      [
+        "Bear",
+        3
+      ],
+      [
+        "Tutter",
+        5
+      ]
+    ],
+    "end": 1857,
+    "nativeRefs": [
+      [
+        "004140fc",
+        "004140b0"
+      ],
+      [
+        "004391c0",
+        "004391c0"
+      ],
+      [
+        "0045ceca",
+        "0045cd10"
+      ]
+    ],
+    "asset": "hd:61:Art\\KI\\nonlang\\KABCTU02.pcx"
+  },
+  "remainingBytes": 0
+}

@@ -1,0 +1,147 @@
+{
+  "block": 346,
+  "path": "art\\be\\nonlang\\bcadgi01.bin",
+  "directives": [
+    {
+      "id": 6011695,
+      "fps": 15,
+      "companion": 8011696,
+      "comment": "bcadgi01 Sound Mission, Music Case opening at Master"
+    }
+  ],
+  "bytes": 16441,
+  "parsed": 4528,
+  "tail": 11913,
+  "tailSha256": "8262fcc99562004ce90d36e229135af32a087e22155a7722c9fdc65cb6d55fca",
+  "frames": [
+    {
+      "offset": 8,
+      "frame": 1,
+      "draw": [
+        {
+          "offset": 16,
+          "channel": 1,
+          "cast": 1,
+          "xywh": [
+            27,
+            238,
+            48,
+            20
+          ]
+        }
+      ]
+    },
+    {
+      "offset": 26,
+      "frame": 2,
+      "draw": [
+        {
+          "offset": 34,
+          "channel": 1,
+          "cast": 2,
+          "xywh": [
+            27,
+            236,
+            48,
+            22
+          ]
+        }
+      ]
+    },
+    {
+      "offset": 44,
+      "frame": 3,
+      "draw": [
+        {
+          "offset": 52,
+          "channel": 1,
+          "cast": 3,
+          "xywh": [
+            27,
+            234,
+            48,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "offset": 62,
+      "frame": 4,
+      "draw": [
+        {
+          "offset": 70,
+          "channel": 1,
+          "cast": 4,
+          "xywh": [
+            26,
+            233,
+            49,
+            25
+          ]
+        }
+      ]
+    }
+  ],
+  "paths": [],
+  "width": 49,
+  "height": 25,
+  "assets": [
+    {
+      "offset": 100,
+      "cast": 1,
+      "width": 48,
+      "height": 20,
+      "a": 0,
+      "pixelStart": 124,
+      "pixelCount": 867,
+      "runStart": 991,
+      "runBytes": 114,
+      "extra": 0,
+      "indexSha256": "4d9ee2961994b4e140f70f75c6c7177f6036ba75971956e0ac7ed267c6320111",
+      "coverageSha256": "fd819bd6f44f9b116ed599467613f3b6da799514b00f3ce4c72cd483ef650c3f"
+    },
+    {
+      "offset": 1105,
+      "cast": 2,
+      "width": 48,
+      "height": 22,
+      "a": 0,
+      "pixelStart": 1129,
+      "pixelCount": 913,
+      "runStart": 2042,
+      "runBytes": 126,
+      "extra": 0,
+      "indexSha256": "20b46c600a36176c9a1a11bbfb00be8024fbe8c4fbccc167ca1c66485b7f9f14",
+      "coverageSha256": "22e6f1fb248e32ee515cfdb2092b05be6b5fb01d16e415c77c9674b36fc75e52"
+    },
+    {
+      "offset": 2168,
+      "cast": 3,
+      "width": 48,
+      "height": 24,
+      "a": 0,
+      "pixelStart": 2192,
+      "pixelCount": 983,
+      "runStart": 3175,
+      "runBytes": 140,
+      "extra": 0,
+      "indexSha256": "2d49221bf78f297a400ab3b200e2b4ba6940e1f4445fcb0b12ba86d6b01215c7",
+      "coverageSha256": "16ae82b2898822189fffff26b0cb53d7c52c91f52765d8fe2565117e2ca1e9fa"
+    },
+    {
+      "offset": 3315,
+      "cast": 4,
+      "width": 49,
+      "height": 25,
+      "a": 0,
+      "pixelStart": 3339,
+      "pixelCount": 1041,
+      "runStart": 4380,
+      "runBytes": 148,
+      "extra": 0,
+      "indexSha256": "058973984ab3e1cc3747c53c0a5fb477bfa2fdaeca0c336ceb462484de35bd99",
+      "coverageSha256": "b168d52791c2360102574a6277e2d15c152893bda6f2dc6b40a97d45488f7f49"
+    }
+  ]
+}

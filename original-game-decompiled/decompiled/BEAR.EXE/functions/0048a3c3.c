@@ -1,0 +1,39 @@
+/* BEAR.EXE 0048a3c3 FUN_0048a3c3 | reconstructed */
+
+void FUN_0048a3c3(uint param_1,int param_2,int param_3)
+
+{
+  int *piVar1;
+  int *piVar2;
+  int iVar3;
+  
+  if (param_1 == 0) {
+    FUN_00496897(0x57);
+  }
+  else {
+    piVar1 = FUN_00489209(&DAT_004d1cf0,param_1,(int *)&param_1,0);
+    if (piVar1 != (int *)0x0) {
+      if (piVar1[4] == 0) {
+        FUN_004892ef(piVar1 + 3,1);
+      }
+      iVar3 = piVar1[5];
+      if (iVar3 != 0) {
+        piVar2 = (int *)(piVar1[4] + 8);
+        do {
+          piVar2[-2] = piVar2[-2] + param_2;
+          piVar2[-1] = piVar2[-1] + param_3;
+          *piVar2 = *piVar2 + param_2;
+          piVar2[1] = piVar2[1] + param_3;
+          piVar2 = piVar2 + 7;
+          iVar3 = iVar3 + -1;
+        } while (iVar3 != 0);
+      }
+      FUN_00489943((int)piVar1);
+      if (param_1 != 0) {
+        LeaveCriticalSection((LPCRITICAL_SECTION)&DAT_004d1d14);
+      }
+    }
+  }
+  return;
+}
+

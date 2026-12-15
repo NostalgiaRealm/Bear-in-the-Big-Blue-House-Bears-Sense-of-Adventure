@@ -1,0 +1,1353 @@
+address	bytes	type	value
+00400000	128	IMAGE_DOS_HEADER	
+00400080	80	IMAGE_RICH_HEADER	
+004000e0	248	IMAGE_NT_HEADERS32	
+004001d8	40	IMAGE_SECTION_HEADER	
+00400200	40	IMAGE_SECTION_HEADER	
+00400228	40	IMAGE_SECTION_HEADER	
+00400250	40	IMAGE_SECTION_HEADER	
+004054c8	4	undefined *	0040518b
+004054cc	4	undefined *	004051d3
+004054d0	4	undefined *	0040521a
+004054d4	4	undefined *	00405261
+004054d8	4	undefined *	004052f0
+004054dc	4	undefined *	00405337
+004054e0	4	undefined *	004053c6
+004054e4	4	undefined *	0040540d
+004054e8	4	undefined *	00405452
+004054ec	4	undefined *	0040537f
+004054f0	4	undefined *	004052a9
+004054f4	4	undefined *	004054bd
+00405b24	4	pointer	00405aec
+00405b28	4	pointer	00405afa
+00405b2c	4	pointer	00405b08
+00405b30	4	pointer	00405b16
+00406e4c	4	pointer	00406b46
+00406e50	4	pointer	00406b89
+00406e54	4	pointer	00406bcc
+00406e58	4	pointer	00406c0f
+00406e5c	4	pointer	00406c95
+00406e60	4	pointer	00406cd8
+00406e64	4	pointer	00406d1b
+00406e68	4	pointer	00406d5e
+00406e6c	4	pointer	00406d9e
+00406e70	4	pointer	00406dde
+00406e74	4	pointer	00406c52
+00406e78	4	pointer	00406e41
+00406e7c	1	byte	0h
+00406e7d	1	byte	1h
+00406e7e	1	byte	Bh
+00406e7f	1	byte	2h
+00406e80	1	byte	Bh
+00406e81	1	byte	Bh
+00406e82	1	byte	3h
+00406e83	1	byte	Bh
+00406e84	1	byte	Bh
+00406e85	1	byte	Bh
+00406e86	1	byte	Bh
+00406e87	1	byte	Bh
+00406e88	1	byte	Bh
+00406e89	1	byte	Bh
+00406e8a	1	byte	Bh
+00406e8b	1	byte	Bh
+00406e8c	1	byte	Bh
+00406e8d	1	byte	Bh
+00406e8e	1	byte	Bh
+00406e8f	1	byte	Bh
+00406e90	1	byte	Bh
+00406e91	1	byte	Bh
+00406e92	1	byte	Bh
+00406e93	1	byte	Bh
+00406e94	1	byte	4h
+00406e95	1	byte	5h
+00406e96	1	byte	6h
+00406e97	1	byte	7h
+00406e98	1	byte	8h
+00406e99	1	byte	9h
+00406e9a	1	byte	Ah
+004095ea	4	pointer	00409068
+004095ee	4	pointer	00408f3e
+004095f2	4	pointer	00408f59
+004095f6	4	pointer	00408fa5
+004095fa	4	pointer	00408fdc
+004095fe	4	pointer	00408fe4
+00409602	4	pointer	00409019
+00409606	4	pointer	004090ac
+0040b9c4	4	pointer	0040b9d0
+0040b9c8	4	pointer	0040b9fc
+0040b9cc	4	pointer	0040ba20
+0040ba3c	4	pointer	0040ba9f
+0040ba40	4	pointer	0040ba8c
+0040ba44	4	pointer	0040ba84
+0040ba48	4	pointer	0040ba7c
+0040ba4c	4	pointer	0040ba74
+0040ba50	4	pointer	0040ba6c
+0040ba54	4	pointer	0040ba64
+0040ba58	4	pointer	0040ba5c
+0040baa8	4	pointer	0040bab8
+0040baac	4	pointer	0040bac0
+0040bab0	4	pointer	0040bacc
+0040bab4	4	pointer	0040bae0
+0040bb4c	4	pointer	0040bb58
+0040bb50	4	pointer	0040bb78
+0040bb54	4	pointer	0040bba0
+0040bbd4	4	pointer	0040bbf4
+0040bbd8	4	pointer	0040bbfc
+0040bbdc	4	pointer	0040bc04
+0040bbe0	4	pointer	0040bc0c
+0040bbe4	4	pointer	0040bc14
+0040bbe8	4	pointer	0040bc1c
+0040bbec	4	pointer	0040bc24
+0040bbf0	4	pointer	0040bc37
+0040bc40	4	pointer	0040bc50
+0040bc44	4	pointer	0040bc58
+0040bc48	4	pointer	0040bc68
+0040bc4c	4	pointer	0040bc7c
+0040cb42	4	pointer	0040c70b
+0040cb46	4	pointer	0040c75a
+0040cb4a	4	pointer	0040c7b1
+0040cb4e	4	pointer	0040c7db
+0040cb52	4	pointer	0040c836
+0040cb56	4	pointer	0040c8ad
+0040cb5a	4	pointer	0040c8e3
+0040cb5e	4	pointer	0040c92d
+0040cb62	4	pointer	0040c90c
+0040cb66	4	pointer	0040c991
+0040cb6a	4	pointer	0040c97b
+0040cb6e	4	pointer	0040c947
+0040d114	4	pointer	0040d120
+0040d118	4	pointer	0040d14c
+0040d11c	4	pointer	0040d170
+0040d18c	4	pointer	0040d1ef
+0040d190	4	pointer	0040d1dc
+0040d194	4	pointer	0040d1d4
+0040d198	4	pointer	0040d1cc
+0040d19c	4	pointer	0040d1c4
+0040d1a0	4	pointer	0040d1bc
+0040d1a4	4	pointer	0040d1b4
+0040d1a8	4	pointer	0040d1ac
+0040d1f8	4	pointer	0040d208
+0040d1fc	4	pointer	0040d210
+0040d200	4	pointer	0040d21c
+0040d204	4	pointer	0040d230
+0040d29c	4	pointer	0040d2a8
+0040d2a0	4	pointer	0040d2c8
+0040d2a4	4	pointer	0040d2f0
+0040d324	4	pointer	0040d344
+0040d328	4	pointer	0040d34c
+0040d32c	4	pointer	0040d354
+0040d330	4	pointer	0040d35c
+0040d334	4	pointer	0040d364
+0040d338	4	pointer	0040d36c
+0040d33c	4	pointer	0040d374
+0040d340	4	pointer	0040d387
+0040d390	4	pointer	0040d3a0
+0040d394	4	pointer	0040d3a8
+0040d398	4	pointer	0040d3b8
+0040d39c	4	pointer	0040d3cc
+00410000	4	pointer	000113aa
+00410004	4	pointer	0001130e
+00410008	4	pointer	00011396
+0041000c	4	pointer	00011324
+00410010	4	pointer	00011336
+00410014	4	pointer	0001131a
+00410018	4	pointer	000113d4
+0041001c	4	pointer	000113ba
+00410020	4	pointer	00011356
+00410024	4	pointer	0001136c
+00410028	4	pointer	00011386
+0041002c	4	pointer	00011346
+00410034	4	pointer	000110a8
+00410038	4	pointer	000110be
+0041003c	4	pointer	0001107e
+00410040	4	pointer	0001109e
+00410044	4	pointer	00011096
+00410048	4	pointer	0001104c
+0041004c	4	pointer	0001147c
+00410050	4	pointer	00011468
+00410054	4	pointer	00011744
+00410058	4	pointer	0001172e
+0041005c	4	pointer	00011720
+00410060	4	pointer	0001170c
+00410064	4	pointer	000116fc
+00410068	4	pointer	000116ec
+0041006c	4	pointer	000116dc
+00410070	4	pointer	000116cc
+00410074	4	pointer	000116ba
+00410078	4	pointer	000116aa
+0041007c	4	pointer	00011698
+00410080	4	pointer	00011686
+00410084	4	pointer	00011670
+00410088	4	pointer	00011660
+0041008c	4	pointer	00011650
+00410090	4	pointer	00011632
+00410094	4	pointer	00011622
+00410098	4	pointer	00011612
+0041009c	4	pointer	00011606
+004100a0	4	pointer	000115f8
+004100a4	4	pointer	000115ea
+004100a8	4	pointer	000115dc
+004100ac	4	pointer	000115ce
+004100b0	4	pointer	000115be
+004100b4	4	pointer	000115ac
+004100b8	4	pointer	00011592
+004100bc	4	pointer	0001157a
+004100c0	4	pointer	00011564
+004100c4	4	pointer	0001154a
+004100c8	4	pointer	00011530
+004100cc	4	pointer	00011514
+004100d0	4	pointer	00011508
+004100d4	4	pointer	00011068
+004100d8	4	pointer	000114f2
+004100dc	4	pointer	000114e6
+004100e0	4	pointer	0001175e
+004100e4	4	pointer	00011750
+004100e8	4	pointer	00011426
+004100ec	4	pointer	00011432
+004100f0	4	pointer	00011440
+004100f4	4	pointer	00011454
+004100f8	4	pointer	000114fe
+004100fc	4	pointer	0001148e
+00410100	4	pointer	000114a0
+00410104	4	pointer	000114ae
+00410108	4	pointer	000114ba
+0041010c	4	pointer	000114c6
+00410110	4	pointer	000114d8
+00410118	4	pointer	000113f0
+00410120	4	pointer	000110e4
+00410124	4	pointer	000110fa
+00410128	4	pointer	00011108
+0041012c	4	pointer	00011118
+00410130	4	pointer	0001112a
+00410134	4	pointer	0001113e
+00410138	4	pointer	0001114a
+0041013c	4	pointer	0001115a
+00410140	4	pointer	00011166
+00410144	4	pointer	00011178
+00410148	4	pointer	00011186
+0041014c	4	pointer	00011192
+00410150	4	pointer	000112ee
+00410154	4	pointer	000112e0
+00410158	4	pointer	000112cc
+0041015c	4	pointer	000112bc
+00410160	4	pointer	000112ae
+00410164	4	pointer	0001129c
+00410168	4	pointer	00011290
+0041016c	4	pointer	00011282
+00410170	4	pointer	0001126e
+00410174	4	pointer	0001125a
+00410178	4	pointer	0001124a
+0041017c	4	pointer	0001123e
+00410180	4	pointer	0001122c
+00410184	4	pointer	0001121c
+00410188	4	pointer	0001120c
+0041018c	4	pointer	000111fa
+00410190	4	pointer	000111ea
+00410194	4	pointer	000111d8
+00410198	4	pointer	000111d0
+0041019c	4	pointer	000111c4
+004101a0	4	pointer	000111b2
+004101a4	4	pointer	000111a6
+004101ac	4	pointer	0001140e
+004101d0	4	pointer	004031a0
+004101d4	4	undefined *	00407f32
+004101d8	4	undefined *	004031c0
+004101dc	4	undefined *	00403160
+004101e0	4	undefined *	00403080
+004101e8	4	undefined *	00403970
+004101ec	4	undefined *	004032a0
+004101f0	4	undefined *	00403700
+004101f4	4	undefined *	00406820
+0041020c	4	pointer	004069c0
+00410210	4	undefined *	00407f32
+00410214	4	undefined *	004069e0
+00410218	4	undefined *	00407f32
+0041021c	4	undefined *	00407f32
+00410220	4	undefined *	00406820
+00410224	4	undefined *	00406a00
+00410228	4	undefined *	00407f32
+0041022c	4	undefined *	00407f32
+00410230	4	undefined *	00406a20
+00410234	4	undefined *	00406930
+00410238	4	undefined *	00406990
+0041023c	4	undefined *	00406f10
+00410240	4	undefined *	00406a80
+00410244	4	undefined *	00406ea0
+00410248	4	undefined *	00406a70
+0041024c	4	pointer	00406f20
+00410250	4	undefined *	00407f32
+00410254	4	pointer	00406ef0
+00410258	4	undefined *	00406b10
+0041025c	4	undefined *	004072a0
+00410260	4	undefined *	004072c0
+00410264	4	undefined *	00407510
+00410268	4	undefined *	004073f0
+0041026c	4	undefined *	00407400
+00410270	4	undefined *	00407410
+00410274	4	undefined *	00407420
+00410278	4	undefined *	00407300
+0041027c	4	undefined *	004073b0
+00410280	4	undefined *	004072b0
+00410284	4	undefined *	004072d0
+00410288	4	undefined *	004072e0
+0041028c	4	undefined *	004072f0
+00410290	4	undefined *	00407320
+00410294	4	undefined *	00407330
+00410298	4	undefined *	00407340
+0041029c	4	undefined *	00407350
+004102a0	4	undefined *	00407490
+004102a4	4	undefined *	004072c0
+004102a8	4	undefined *	00407530
+004102ac	4	undefined *	004073f0
+004102b0	4	undefined *	00407500
+004102b4	4	undefined *	00407410
+004102b8	4	undefined *	00407420
+004102bc	4	undefined *	00407300
+004102c0	4	undefined *	004073b0
+004102c4	4	undefined *	004074f0
+004102c8	4	undefined *	004072d0
+004102cc	4	undefined *	004072e0
+004102d0	4	undefined *	004072f0
+004102d4	4	undefined *	00407320
+004102d8	4	undefined *	00407330
+004102dc	4	undefined *	00407340
+004102e0	4	undefined *	00407350
+004102fc	4	undefined *	004087c1
+00410300	4	undefined *	004087cb
+00410318	4	undefined *	00408925
+0041031c	4	undefined *	0040892f
+00410324	4	undefined *	00408b77
+00410328	4	undefined *	00408b7b
+00410334	4	undefined *	00408bd9
+00410338	4	undefined *	00408be2
+00410350	4	pointer	00408c99
+00410354	4	undefined *	00408c9d
+00410368	4	undefined *	00408cef
+0041036c	4	undefined *	00408cf3
+004103cc	2	undefined2	0028h
+004103ce	12	unicode	u"null)"
+004103dc	1	undefined1	28h
+004103dd	6	string	"null)"
+004103fe	30	string	"GAIsProcessorFeaturePresent"
+0041041c	9	string	"KERNEL32"
+00410428	6	string	"e+000"
+00410430	16	string	"runtime error "
+00410444	16	string	"TLOSS error\r\n"
+00410454	16	string	"SING error\r\n"
+00410464	16	string	"DOMAIN error\r\n"
+00410474	40	string	"R6028\r\n- unable to initialize heap\r\n"
+0041049c	56	string	"R6027\r\n- not enough space for lowio initialization\r\n"
+004104d4	56	string	"R6026\r\n- not enough space for stdio initialization\r\n"
+0041050c	40	string	"R6025\r\n- pure virtual function call\r\n"
+00410534	56	string	"R6024\r\n- not enough space for _onexit/atexit table\r\n"
+0041056c	44	string	"R6019\r\n- unable to open console device\r\n"
+00410598	36	string	"R6018\r\n- unexpected heap error\r\n"
+004105bc	48	string	"R6017\r\n- unexpected multithread lock error\r\n"
+004105ec	44	string	"R6016\r\n- not enough space for thread data\r\n"
+00410618	36	string	"\r\nabnormal program termination\r\n"
+0041063c	44	string	"R6009\r\n- not enough space for environment\r\n"
+00410668	44	string	"R6008\r\n- not enough space for arguments\r\n"
+00410694	40	string	"R6002\r\n- floating point not loaded\r\n"
+004106bc	37	string	"Microsoft Visual C++ Runtime Library"
+004106e8	26	string	"Runtime Error!\n\nProgram: "
+00410708	23	string	"<program name unknown>"
+0041072c	4	undefined *	0040bda5
+00410730	4	undefined *	0040bda9
+0041073c	4	undefined *	0040d4f5
+00410740	4	undefined *	0040d4f9
+00410748	4	undefined *	0040d5a9
+0041074c	4	undefined *	0040d5ad
+00410750	19	string	"GetLastActivePopup"
+00410764	16	string	"GetActiveWindow"
+00410774	12	string	"MessageBoxA"
+00410780	11	string	"user32.dll"
+0041078c	7	string	"1#QNAN"
+00410794	6	string	"1#INF"
+0041079c	6	string	"1#IND"
+004107a4	7	string	"1#SNAN"
+004107bc	4	pointer	0040e622
+004107c0	4	undefined *	00410910
+004107c4	4	pointer	0040e696
+004107cc	4	undefined4	0000000Ch
+004107d0	4	undefined4	000001A4h
+004107d4	4	undefined4	00000800h
+004107ec	4	undefined *	0040e7e6
+004107f0	4	undefined *	0040e9ef
+004107f4	4	undefined *	0040eac7
+004107f8	4	undefined *	0040e9ab
+004107fc	4	undefined *	0040f07e
+00410800	4	undefined *	0040eef9
+00410804	4	undefined *	0040ef4f
+00410808	4	undefined *	0040e878
+0041080c	4	undefined *	0040e90b
+00410810	4	undefined *	0040f090
+00410814	4	undefined *	0040f01b
+00410818	4	undefined *	004109b0
+0041081c	4	pointer	0040eb06
+00410824	4	undefined4	0000000Ch
+0041082c	4	undefined *	0040ee85
+00410830	4	undefined *	0040efe6
+00410834	4	undefined *	0040eec5
+00410838	4	undefined *	0040f078
+0041083c	4	undefined *	0040f07e
+00410840	4	undefined *	0040eef9
+00410844	4	undefined *	0040ef4f
+00410848	4	undefined *	00407f32
+0041084c	4	undefined *	00407f32
+00410850	4	undefined *	0040f090
+00410854	4	undefined *	0040f01b
+00410858	4	undefined *	00410a28
+0041085c	4	pointer	0040f2b2
+00410860	4	undefined *	00413b40
+0041089c	4	undefined *	00413b40
+004108a0	4	undefined *	00410880
+004108a8	4	pointer	00413b40
+004108c0	4	pointer	00413b58
+004108d8	4	pointer	00413b70
+004108f0	4	undefined *	004108d8
+004108f4	4	undefined *	004108c0
+004108f8	4	undefined *	004108a8
+0041091c	4	undefined *	00413b70
+00410920	4	undefined *	00410900
+00410928	4	pointer	00413b88
+00410940	4	pointer	00413ba0
+00410958	4	undefined *	00410940
+0041095c	4	undefined *	00410928
+00410984	4	undefined *	00413ba0
+00410988	4	undefined *	00410968
+00410990	4	undefined *	004108c0
+00410994	4	undefined *	004108a8
+004109bc	4	undefined *	00413b58
+004109c0	4	undefined *	004109a0
+004109c4	4	undefined *	00410928
+004109ec	4	undefined *	00413b88
+004109f0	4	undefined *	004109d0
+00410a34	4	undefined *	00413bc0
+00410a38	4	undefined *	00410a18
+00410a40	28	FuncInfo	
+00410a60	40	UnwindMapEntry[5]	
+00410a88	28	FuncInfo	
+00410aa8	32	UnwindMapEntry[4]	
+00410ac8	28	FuncInfo	
+00410ae8	8	UnwindMapEntry	
+00410af0	28	FuncInfo	
+00410b10	56	UnwindMapEntry[7]	
+00410b48	28	FuncInfo	
+00410b68	24	UnwindMapEntry[3]	
+00410b80	28	FuncInfo	
+00410ba0	16	UnwindMapEntry[2]	
+00410bb0	28	FuncInfo	
+00410bd0	8	UnwindMapEntry	
+00410bd8	28	FuncInfo	
+00410bf8	8	UnwindMapEntry	
+00410c00	28	FuncInfo	
+00410c20	16	UnwindMapEntry[2]	
+00410c30	28	FuncInfo	
+00410c50	8	UnwindMapEntry	
+00410c58	28	FuncInfo	
+00410c78	8	UnwindMapEntry	
+00410c80	28	FuncInfo	
+00410ca0	8	UnwindMapEntry	
+00410ca8	28	FuncInfo	
+00410cc8	8	UnwindMapEntry	
+00410cd0	28	FuncInfo	
+00410cf0	8	UnwindMapEntry	
+00410cf8	28	FuncInfo	
+00410d18	8	UnwindMapEntry	
+00410d20	28	FuncInfo	
+00410d40	8	UnwindMapEntry	
+00410d48	28	FuncInfo	
+00410d68	8	UnwindMapEntry	
+00410d70	28	FuncInfo	
+00410d90	8	UnwindMapEntry	
+00410d98	28	FuncInfo	
+00410db8	24	UnwindMapEntry[3]	
+00410dd0	28	FuncInfo	
+00410df0	8	UnwindMapEntry	
+00410df8	28	FuncInfo	
+00410e18	8	UnwindMapEntry	
+00410e20	4	dword	10ECCh
+00410e24	4	dword	0h
+00410e28	4	dword	0h
+00410e2c	4	dword	110D6h
+00410e30	4	dword	10034h
+00410e34	4	dword	10FB8h
+00410e38	4	dword	0h
+00410e3c	4	dword	0h
+00410e40	4	dword	11302h
+00410e44	4	dword	10120h
+00410e48	4	dword	10E98h
+00410e4c	4	dword	0h
+00410e50	4	dword	0h
+00410e54	4	dword	113E6h
+00410e58	4	dword	10000h
+00410e5c	4	dword	10FB0h
+00410e60	4	dword	0h
+00410e64	4	dword	0h
+00410e68	4	dword	11402h
+00410e6c	4	dword	10118h
+00410e70	4	dword	11044h
+00410e74	4	dword	0h
+00410e78	4	dword	0h
+00410e7c	4	dword	1141Ch
+00410e80	4	dword	101ACh
+00410e98	4	dword	113AAh
+00410e9c	4	dword	1130Eh
+00410ea0	4	dword	11396h
+00410ea4	4	dword	11324h
+00410ea8	4	dword	11336h
+00410eac	4	dword	1131Ah
+00410eb0	4	dword	113D4h
+00410eb4	4	dword	113BAh
+00410eb8	4	dword	11356h
+00410ebc	4	dword	1136Ch
+00410ec0	4	dword	11386h
+00410ec4	4	dword	11346h
+00410ecc	4	dword	110A8h
+00410ed0	4	dword	110BEh
+00410ed4	4	dword	1107Eh
+00410ed8	4	dword	1109Eh
+00410edc	4	dword	11096h
+00410ee0	4	dword	1104Ch
+00410ee4	4	dword	1147Ch
+00410ee8	4	dword	11468h
+00410eec	4	dword	11744h
+00410ef0	4	dword	1172Eh
+00410ef4	4	dword	11720h
+00410ef8	4	dword	1170Ch
+00410efc	4	dword	116FCh
+00410f00	4	dword	116ECh
+00410f04	4	dword	116DCh
+00410f08	4	dword	116CCh
+00410f0c	4	dword	116BAh
+00410f10	4	dword	116AAh
+00410f14	4	dword	11698h
+00410f18	4	dword	11686h
+00410f1c	4	dword	11670h
+00410f20	4	dword	11660h
+00410f24	4	dword	11650h
+00410f28	4	dword	11632h
+00410f2c	4	dword	11622h
+00410f30	4	dword	11612h
+00410f34	4	dword	11606h
+00410f38	4	dword	115F8h
+00410f3c	4	dword	115EAh
+00410f40	4	dword	115DCh
+00410f44	4	dword	115CEh
+00410f48	4	dword	115BEh
+00410f4c	4	dword	115ACh
+00410f50	4	dword	11592h
+00410f54	4	dword	1157Ah
+00410f58	4	dword	11564h
+00410f5c	4	dword	1154Ah
+00410f60	4	dword	11530h
+00410f64	4	dword	11514h
+00410f68	4	dword	11508h
+00410f6c	4	dword	11068h
+00410f70	4	dword	114F2h
+00410f74	4	dword	114E6h
+00410f78	4	dword	1175Eh
+00410f7c	4	dword	11750h
+00410f80	4	dword	11426h
+00410f84	4	dword	11432h
+00410f88	4	dword	11440h
+00410f8c	4	dword	11454h
+00410f90	4	dword	114FEh
+00410f94	4	dword	1148Eh
+00410f98	4	dword	114A0h
+00410f9c	4	dword	114AEh
+00410fa0	4	dword	114BAh
+00410fa4	4	dword	114C6h
+00410fa8	4	dword	114D8h
+00410fb0	4	dword	113F0h
+00410fb8	4	dword	110E4h
+00410fbc	4	dword	110FAh
+00410fc0	4	dword	11108h
+00410fc4	4	dword	11118h
+00410fc8	4	dword	1112Ah
+00410fcc	4	dword	1113Eh
+00410fd0	4	dword	1114Ah
+00410fd4	4	dword	1115Ah
+00410fd8	4	dword	11166h
+00410fdc	4	dword	11178h
+00410fe0	4	dword	11186h
+00410fe4	4	dword	11192h
+00410fe8	4	dword	112EEh
+00410fec	4	dword	112E0h
+00410ff0	4	dword	112CCh
+00410ff4	4	dword	112BCh
+00410ff8	4	dword	112AEh
+00410ffc	4	dword	1129Ch
+00411000	4	dword	11290h
+00411004	4	dword	11282h
+00411008	4	dword	1126Eh
+0041100c	4	dword	1125Ah
+00411010	4	dword	1124Ah
+00411014	4	dword	1123Eh
+00411018	4	dword	1122Ch
+0041101c	4	dword	1121Ch
+00411020	4	dword	1120Ch
+00411024	4	dword	111FAh
+00411028	4	dword	111EAh
+0041102c	4	dword	111D8h
+00411030	4	dword	111D0h
+00411034	4	dword	111C4h
+00411038	4	dword	111B2h
+0041103c	4	dword	111A6h
+00411044	4	dword	1140Eh
+0041104c	2	word	13Ah
+0041104e	25	TerminatedCString	"GetPrivateProfileStringA"
+00411068	2	word	159h
+0041106a	20	TerminatedCString	"GetSystemDirectoryA"
+0041107e	2	word	17Dh
+00411080	21	TerminatedCString	"GetWindowsDirectoryA"
+00411096	2	word	296h
+00411098	6	TerminatedCString	"Sleep"
+0041109e	2	word	2D3h
+004110a0	8	TerminatedCString	"WinExec"
+004110a8	2	word	124h
+004110aa	19	TerminatedCString	"GetModuleFileNameA"
+004110be	2	word	177h
+004110c0	22	TerminatedCString	"GetVolumeInformationA"
+004110d6	13	TerminatedCString	"KERNEL32.dll"
+004110e4	2	word	230h
+004110e6	20	TerminatedCString	"SetForegroundWindow"
+004110fa	2	word	26Ah
+004110fc	11	TerminatedCString	"ShowWindow"
+00411108	2	word	25Bh
+0041110a	13	TerminatedCString	"SetWindowPos"
+00411118	2	word	59h
+0041111a	16	TerminatedCString	"CreateWindowExA"
+0041112a	2	word	146h
+0041112c	17	TerminatedCString	"GetSystemMetrics"
+0041113e	2	word	2ACh
+00411140	10	TerminatedCString	"wsprintfA"
+0041114a	2	word	FCh
+0041114c	13	TerminatedCString	"GetCursorPos"
+0041115a	2	word	BBh
+0041115c	9	TerminatedCString	"EndPaint"
+00411166	2	word	156h
+00411168	15	TerminatedCString	"GetWindowLongA"
+00411178	2	word	Ch
+0041117a	11	TerminatedCString	"BeginPaint"
+00411186	2	word	252h
+00411188	9	TerminatedCString	"SetTimer"
+00411192	2	word	E3h
+00411194	17	TerminatedCString	"GetAsyncKeyState"
+004111a6	2	word	195h
+004111a8	10	TerminatedCString	"KillTimer"
+004111b2	2	word	17Ah
+004111b4	15	TerminatedCString	"InvalidateRect"
+004111c4	2	word	203h
+004111c6	10	TerminatedCString	"ReleaseDC"
+004111d0	2	word	FDh
+004111d2	6	TerminatedCString	"GetDC"
+004111d8	2	word	1E0h
+004111da	16	TerminatedCString	"PostQuitMessage"
+004111ea	2	word	214h
+004111ec	13	TerminatedCString	"SendMessageA"
+004111fa	2	word	258h
+004111fc	15	TerminatedCString	"SetWindowLongA"
+0041120c	2	word	F0h
+0041120e	14	TerminatedCString	"GetClientRect"
+0041121c	2	word	EDh
+0041121e	14	TerminatedCString	"GetClassNameA"
+0041122c	2	word	15Eh
+0041122e	15	TerminatedCString	"GetWindowTextA"
+0041123e	2	word	152h
+00411240	10	TerminatedCString	"GetWindow"
+0041124a	2	word	14Ch
+0041124c	13	TerminatedCString	"GetTopWindow"
+0041125a	2	word	282h
+0041125c	17	TerminatedCString	"TranslateMessage"
+0041126e	2	word	95h
+00411270	17	TerminatedCString	"DispatchMessageA"
+00411282	2	word	12Ah
+00411284	12	TerminatedCString	"GetMessageA"
+00411290	2	word	19Eh
+00411292	10	TerminatedCString	"LoadIconA"
+0041129c	2	word	84h
+0041129e	15	TerminatedCString	"DefWindowProcA"
+004112ae	2	word	1BEh
+004112b0	12	TerminatedCString	"MessageBoxA"
+004112bc	2	word	179h
+004112be	14	TerminatedCString	"IntersectRect"
+004112cc	2	word	1h
+004112ce	17	TerminatedCString	"AdjustWindowRect"
+004112e0	2	word	19Ah
+004112e2	12	TerminatedCString	"LoadCursorA"
+004112ee	2	word	1F3h
+004112f0	17	TerminatedCString	"RegisterClassExA"
+00411302	11	TerminatedCString	"USER32.dll"
+0041130e	2	word	50h
+00411310	9	TerminatedCString	"DeleteDC"
+0041131a	2	word	11h
+0041131c	7	TerminatedCString	"BitBlt"
+00411324	2	word	1ACh
+00411326	15	TerminatedCString	"RealizePalette"
+00411336	2	word	1C8h
+00411338	14	TerminatedCString	"SelectPalette"
+00411346	2	word	1C7h
+00411348	13	TerminatedCString	"SelectObject"
+00411356	2	word	2Ah
+00411358	19	TerminatedCString	"CreateCompatibleDC"
+0041136c	2	word	29h
+0041136e	23	TerminatedCString	"CreateCompatibleBitmap"
+00411386	2	word	53h
+00411388	13	TerminatedCString	"DeleteObject"
+00411396	2	word	1D7h
+00411398	18	TerminatedCString	"SetDIBitsToDevice"
+004113aa	2	word	42h
+004113ac	14	TerminatedCString	"CreatePalette"
+004113ba	2	word	163h
+004113bc	24	TerminatedCString	"GetSystemPaletteEntries"
+004113d4	2	word	15Fh
+004113d6	15	TerminatedCString	"GetStockObject"
+004113e6	10	TerminatedCString	"GDI32.dll"
+004113f0	2	word	74h
+004113f2	16	TerminatedCString	"ShellExecuteExA"
+00411402	12	TerminatedCString	"SHELL32.dll"
+0041140e	2	word	Ch
+00411410	11	TerminatedCString	"PlaySoundA"
+0041141c	10	TerminatedCString	"WINMM.dll"
+00411426	2	word	22Fh
+00411428	10	TerminatedCString	"RtlUnwind"
+00411432	2	word	7Dh
+00411434	12	TerminatedCString	"ExitProcess"
+00411440	2	word	29Eh
+00411442	17	TerminatedCString	"TerminateProcess"
+00411454	2	word	F7h
+00411456	18	TerminatedCString	"GetCurrentProcess"
+00411468	2	word	126h
+0041146a	17	TerminatedCString	"GetModuleHandleA"
+0041147c	2	word	150h
+0041147e	16	TerminatedCString	"GetStartupInfoA"
+0041148e	2	word	CAh
+00411490	16	TerminatedCString	"GetCommandLineA"
+004114a0	2	word	174h
+004114a2	11	TerminatedCString	"GetVersion"
+004114ae	2	word	19Fh
+004114b0	9	TerminatedCString	"HeapFree"
+004114ba	2	word	199h
+004114bc	10	TerminatedCString	"HeapAlloc"
+004114c6	2	word	13Eh
+004114c8	15	TerminatedCString	"GetProcAddress"
+004114d8	2	word	1A2h
+004114da	12	TerminatedCString	"HeapReAlloc"
+004114e6	2	word	1A3h
+004114e8	9	TerminatedCString	"HeapSize"
+004114f2	2	word	BFh
+004114f4	10	TerminatedCString	"GetCPInfo"
+004114fe	2	word	B9h
+00411500	7	TerminatedCString	"GetACP"
+00411508	2	word	131h
+0041150a	9	TerminatedCString	"GetOEMCP"
+00411514	2	word	2ADh
+00411516	25	TerminatedCString	"UnhandledExceptionFilter"
+00411530	2	word	B2h
+00411532	24	TerminatedCString	"FreeEnvironmentStringsA"
+0041154a	2	word	B3h
+0041154c	24	TerminatedCString	"FreeEnvironmentStringsW"
+00411564	2	word	2D2h
+00411566	20	TerminatedCString	"WideCharToMultiByte"
+0041157a	2	word	106h
+0041157c	22	TerminatedCString	"GetEnvironmentStrings"
+00411592	2	word	108h
+00411594	23	TerminatedCString	"GetEnvironmentStringsW"
+004115ac	2	word	26Dh
+004115ae	15	TerminatedCString	"SetHandleCount"
+004115be	2	word	152h
+004115c0	13	TerminatedCString	"GetStdHandle"
+004115ce	2	word	115h
+004115d0	12	TerminatedCString	"GetFileType"
+004115dc	2	word	19Dh
+004115de	12	TerminatedCString	"HeapDestroy"
+004115ea	2	word	19Bh
+004115ec	11	TerminatedCString	"HeapCreate"
+004115f8	2	word	2BFh
+004115fa	12	TerminatedCString	"VirtualFree"
+00411606	2	word	2DFh
+00411608	10	TerminatedCString	"WriteFile"
+00411612	2	word	2BBh
+00411614	13	TerminatedCString	"VirtualAlloc"
+00411622	2	word	1B8h
+00411624	14	TerminatedCString	"IsBadWritePtr"
+00411632	2	word	28Bh
+00411634	28	TerminatedCString	"SetUnhandledExceptionFilter"
+00411650	2	word	1B5h
+00411652	13	TerminatedCString	"IsBadReadPtr"
+00411660	2	word	1B2h
+00411662	13	TerminatedCString	"IsBadCodePtr"
+00411670	2	word	1E4h
+00411672	20	TerminatedCString	"MultiByteToWideChar"
+00411686	2	word	153h
+00411688	15	TerminatedCString	"GetStringTypeA"
+00411698	2	word	156h
+0041169a	15	TerminatedCString	"GetStringTypeW"
+004116aa	2	word	11Ah
+004116ac	13	TerminatedCString	"GetLastError"
+004116ba	2	word	26Ah
+004116bc	15	TerminatedCString	"SetFilePointer"
+004116cc	2	word	1BFh
+004116ce	13	TerminatedCString	"LCMapStringA"
+004116dc	2	word	1C0h
+004116de	13	TerminatedCString	"LCMapStringW"
+004116ec	2	word	1C2h
+004116ee	13	TerminatedCString	"LoadLibraryA"
+004116fc	2	word	27Ch
+004116fe	13	TerminatedCString	"SetStdHandle"
+0041170c	2	word	AAh
+0041170e	17	TerminatedCString	"FlushFileBuffers"
+00411720	2	word	1Bh
+00411722	12	TerminatedCString	"CloseHandle"
+0041172e	2	word	10Dh
+00411730	19	TerminatedCString	"GetFileAttributesA"
+00411744	2	word	218h
+00411746	9	TerminatedCString	"ReadFile"
+00411750	2	word	34h
+00411752	12	TerminatedCString	"CreateFileA"
+0041175e	2	word	261h
+00411760	13	TerminatedCString	"SetEndOfFile"
+00412010	4	undefined *	004080bb
+00412014	4	undefined *	0040a1ac
+00412018	4	undefined *	0040c0a6
+0041201c	4	undefined *	0040b85c
+00412040	6	string	"Tasks"
+00412048	8	string	"Strings"
+00412050	11	string	"sndStartup"
+0041205c	8	string	"dibBgnd"
+00412064	7	string	"HDRoot"
+0041206c	11	string	"IniPathKey"
+00412078	7	string	"IniGrp"
+00412080	8	string	"IniFile"
+00412088	10	string	"Publisher"
+00412094	6	string	"Title"
+0041209c	9	string	"ShortTit"
+004120a8	23	string	"%EXTRNSTR_DEFAULT_STR%"
+004120c0	10	string	"WinSysDir"
+004120cc	7	string	"WinDir"
+004120d4	7	string	"ApRoot"
+004120e8	13	string	"\\AutoRun.inf"
+004120f8	8	string	"Product"
+00412100	8	string	"ARunAp"
+00412108	11	string	"ButtonExit"
+0041211c	7	string	"Action"
+00412124	16	string	"ExitAfterAction"
+00412134	4	undefined4	6E755241h
+00412138	4	undefined4	736E7442h
+0041213c	1	undefined1	00h
+00412148	10	string	"GfxPushed"
+00412154	10	string	"GfxActive"
+00412160	11	string	"GfxEnabled"
+0041216c	9	string	"Location"
+00412178	14	string	"SndPushedLoop"
+00412188	14	string	"SndActiveLoop"
+00412198	10	string	"SndPushed"
+004121a4	10	string	"SndActive"
+004121b0	19	string	"SingleInstanceOnly"
+004121c8	11	string	"LaunchKeys"
+004121dc	25	string	"Application is Installed"
+004121f8	42	string	"Application can't find hd path check file"
+00412224	38	string	"App has old ver:  InstVer %f MyVer %f"
+0041224c	10	string	"IniVerKey"
+0041225c	1	undefined1	5Ch
+0041225d	1	undefined1	00h
+00412260	27	string	"Application has no ChkFile"
+0041227c	8	string	"ChkFile"
+00412284	26	string	"Application has no HDPath"
+004122a0	30	string	"Application has no IniPathKey"
+004122c0	26	string	"Application has no IniGrp"
+004122dc	27	string	"Application has no IniFile"
+004122f8	27	string	"Application has no Install"
+00412314	1	undefined1	31h
+00412315	1	undefined1	00h
+00412316	1	undefined1	00h
+00412317	1	undefined1	00h
+00412318	10	string	"NoInstall"
+00412324	44	string	"Checking to see if Application is Installed"
+00412350	20	string	"ARunAp::isInstalled"
+00412364	17	string	"Buttons Disabled"
+00412378	24	string	"ARunAp::setButtonStates"
+00412390	16	string	"Autorun is okay"
+004123a0	14	string	"no class name"
+004123b0	4	pointer	004123b4
+004123b4	10	string	"KAAutoRun"
+004123c0	7	string	"KA.INI"
+004123c8	13	string	"%NO_PROGRAM%"
+004123d8	11	string	"ReplaceExe"
+004123e4	8	string	"AutoRun"
+004123f8	21	string	"Can't open DIB '%s'!"
+00412410	8	string	"DIB ERR"
+00412418	42	string	"The file '%s' is not a valid bitmap file!"
+00412444	8	string	"DIB ERR"
+0041244c	40	string	"The file '%s' is not a 256 color Bitmap"
+00412474	8	string	"DIB ERR"
+0041247c	37	string	"The file '%s' is a compressed bitmap"
+004124a4	8	string	"DIB ERR"
+004124ac	24	string	"%EXTRNSTR_DEFAULT_STR%"
+004124c4	24	string	"%EXTRNSTR_DEFAULT_STR%"
+004124dc	23	string	"%EXTRNSTR_DEFAULT_STR%"
+004124f4	24	string	"%EXTRNSTR_DEFAULT_STR%"
+0041250c	1	undefined1	25h
+00412518	2	undefined2	0025h
+00412520	2	undefined2	002Ch
+00412528	4	pointer	00412534
+0041252c	4	pointer	0041253c
+00412530	4	pointer	00412544
+00412534	8	string	"Product"
+0041253c	6	string	"Paths"
+00412544	8	string	"Strings"
+0041254c	16	string	"Debug Message"
+0041255c	7	string	"KA.INI"
+00412568	8	string	"showMsg"
+00412570	6	string	"DEBUG"
+00412578	7	string	"ApRoot"
+00412580	9	string	"ShortTit"
+0041258c	9	string	"ShortTit"
+00412598	6	string	"Title"
+004125a0	8	string	"Product"
+004125a8	10	string	"Publisher"
+004125b4	10	string	"Publisher"
+004125c0	8	string	"Version"
+004125c8	8	string	"Version"
+004125d0	7	string	"WinDir"
+004125d8	10	string	"WinSysDir"
+004125e4	8	string	"IniFile"
+004125ec	9	string	"IniGroup"
+004125f8	7	string	"KA.INI"
+00412604	9	string	"INSTMISC"
+00412614	9	string	"IniKeyCD"
+00412620	7	string	"CDRoot"
+00412628	9	string	"IniKeyHD"
+00412634	7	string	"HDRoot"
+0041263c	14	string	"IniKeyVersion"
+0041264c	23	string	"%EXTRNSTR_DEFAULT_STR%"
+00412664	23	string	"%EXTRNSTR_DEFAULT_STR%"
+0041267c	17	string	"InstalledVersion"
+00412690	7	string	"Volume"
+00412698	10	string	"VolumeKey"
+004126a4	23	string	"%EXTRNSTR_DEFAULT_STR%"
+004126bc	23	string	"%EXTRNSTR_DEFAULT_STR%"
+004126d4	7	string	"Volume"
+004126dc	8	string	"ChkFile"
+004126e4	8	string	"ChkFile"
+004126ec	7	string	"Launch"
+004126f4	7	string	"Launch"
+004126fc	11	string	"LaunchArgs"
+00412708	11	string	"LaunchArgs"
+00412714	6	string	"Setup"
+0041271c	6	string	"Setup"
+00412724	10	string	"SetupArgs"
+00412730	10	string	"SetupArgs"
+0041273c	4	undefined4	494E492Eh
+00412740	1	undefined1	00h
+00412744	8	string	"CDRoot"
+0041274c	8	string	"Volume"
+0041275c	12	string	"NeedCDTit"
+00412768	24	string	"%EXTRNSTR_DEFAULT_STR%"
+00412780	24	string	"%EXTRNSTR_DEFAULT_STR%"
+004127a4	12	string	"NoCdCheck"
+004127b0	8	string	"DEBUG"
+004127c8	23	string	"%EXTRNSTR_DEFAULT_STR%"
+004127e0	13	string	"FileNotFound"
+004127f0	23	string	"%EXTRNSTR_DEFAULT_STR%"
+00412808	16	string	"FileNotFoundTit"
+00412818	23	string	"%EXTRNSTR_DEFAULT_STR%"
+00412830	13	string	"PathNotFound"
+00412840	23	string	"%EXTRNSTR_DEFAULT_STR%"
+00412858	16	string	"PathNotFoundTit"
+00412868	23	string	"%EXTRNSTR_DEFAULT_STR%"
+00412880	13	string	"AccessDenied"
+00412890	23	string	"%EXTRNSTR_DEFAULT_STR%"
+004128a8	16	string	"AccessDeniedTit"
+004128b8	23	string	"%EXTRNSTR_DEFAULT_STR%"
+004128d0	12	string	"OutOfMemory"
+004128dc	23	string	"%EXTRNSTR_DEFAULT_STR%"
+004128f4	15	string	"OutOfMemoryTit"
+00412904	23	string	"%EXTRNSTR_DEFAULT_STR%"
+0041291c	12	string	"DLLNotFound"
+00412928	23	string	"%EXTRNSTR_DEFAULT_STR%"
+00412940	15	string	"DLLNotFoundTit"
+00412950	23	string	"%EXTRNSTR_DEFAULT_STR%"
+00412968	8	string	"NoShare"
+00412970	23	string	"%EXTRNSTR_DEFAULT_STR%"
+00412988	11	string	"NoShareTit"
+00412994	23	string	"%EXTRNSTR_DEFAULT_STR%"
+004129ac	9	string	"BadAssoc"
+004129b8	23	string	"%EXTRNSTR_DEFAULT_STR%"
+004129d0	12	string	"BadAssocTit"
+004129dc	23	string	"%EXTRNSTR_DEFAULT_STR%"
+004129f4	8	string	"NoAssoc"
+004129fc	23	string	"%EXTRNSTR_DEFAULT_STR%"
+00412a14	11	string	"NoAssocTit"
+00412a20	23	string	"%EXTRNSTR_DEFAULT_STR%"
+00412a38	11	string	"DDETimeout"
+00412a44	23	string	"%EXTRNSTR_DEFAULT_STR%"
+00412a5c	14	string	"DDETimeoutTit"
+00412a6c	23	string	"%EXTRNSTR_DEFAULT_STR%"
+00412a84	8	string	"DDEFail"
+00412a8c	23	string	"%EXTRNSTR_DEFAULT_STR%"
+00412aa4	11	string	"DDEFailTit"
+00412ab0	23	string	"%EXTRNSTR_DEFAULT_STR%"
+00412ac8	8	string	"DDEBusy"
+00412ad0	23	string	"%EXTRNSTR_DEFAULT_STR%"
+00412ae8	11	string	"DDEBusyTit"
+00412af4	12	string	"MayInstall"
+00412b00	16	string	"MayInstallTit"
+00412b10	24	string	"%EXTRNSTR_DEFAULT_STR%"
+00412b28	24	string	"%EXTRNSTR_DEFAULT_STR%"
+00412b4c	4	pointer	00412b50
+00412b50	8	string	"Strings"
+00412b58	23	string	"%EXTRNSTR_DEFAULT_STR%"
+00412b70	13	string	"FileNotFound"
+00412b80	23	string	"%EXTRNSTR_DEFAULT_STR%"
+00412b98	23	string	"%EXTRNSTR_DEFAULT_STR%"
+00412bb0	16	string	"FileNotFoundTit"
+00412bc0	23	string	"%EXTRNSTR_DEFAULT_STR%"
+00412bd8	13	string	"PathNotFound"
+00412be8	23	string	"%EXTRNSTR_DEFAULT_STR%"
+00412c00	23	string	"%EXTRNSTR_DEFAULT_STR%"
+00412c18	16	string	"PathNotFoundTit"
+00412c28	23	string	"%EXTRNSTR_DEFAULT_STR%"
+00412c40	13	string	"AccessDenied"
+00412c50	23	string	"%EXTRNSTR_DEFAULT_STR%"
+00412c68	23	string	"%EXTRNSTR_DEFAULT_STR%"
+00412c80	16	string	"AccessDeniedTit"
+00412c90	23	string	"%EXTRNSTR_DEFAULT_STR%"
+00412ca8	9	string	"OutOfMem"
+00412cb4	23	string	"%EXTRNSTR_DEFAULT_STR%"
+00412ccc	23	string	"%EXTRNSTR_DEFAULT_STR%"
+00412ce4	12	string	"OutOfMemTit"
+00412cf0	23	string	"%EXTRNSTR_DEFAULT_STR%"
+00412d08	12	string	"DllNotFound"
+00412d14	23	string	"%EXTRNSTR_DEFAULT_STR%"
+00412d2c	23	string	"%EXTRNSTR_DEFAULT_STR%"
+00412d44	15	string	"DllNotFoundTit"
+00412d54	23	string	"%EXTRNSTR_DEFAULT_STR%"
+00412d6c	15	string	"ShareViolation"
+00412d7c	23	string	"%EXTRNSTR_DEFAULT_STR%"
+00412d94	23	string	"%EXTRNSTR_DEFAULT_STR%"
+00412dac	18	string	"ShareViolationTit"
+00412dc0	23	string	"%EXTRNSTR_DEFAULT_STR%"
+00412dd8	16	string	"AssocIncomplete"
+00412de8	23	string	"%EXTRNSTR_DEFAULT_STR%"
+00412e00	23	string	"%EXTRNSTR_DEFAULT_STR%"
+00412e18	19	string	"AssocIncompleteTit"
+00412e2c	23	string	"%EXTRNSTR_DEFAULT_STR%"
+00412e44	11	string	"DdeTimeout"
+00412e50	23	string	"%EXTRNSTR_DEFAULT_STR%"
+00412e68	23	string	"%EXTRNSTR_DEFAULT_STR%"
+00412e80	14	string	"DdeTimeoutTit"
+00412e90	23	string	"%EXTRNSTR_DEFAULT_STR%"
+00412ea8	8	string	"DdeFail"
+00412eb0	23	string	"%EXTRNSTR_DEFAULT_STR%"
+00412ec8	23	string	"%EXTRNSTR_DEFAULT_STR%"
+00412ee0	11	string	"DdeFailTit"
+00412eec	23	string	"%EXTRNSTR_DEFAULT_STR%"
+00412f04	8	string	"DdeBusy"
+00412f0c	23	string	"%EXTRNSTR_DEFAULT_STR%"
+00412f24	23	string	"%EXTRNSTR_DEFAULT_STR%"
+00412f3c	11	string	"DdeBusyTit"
+00412f48	23	string	"%EXTRNSTR_DEFAULT_STR%"
+00412f60	8	string	"NoAssoc"
+00412f68	23	string	"%EXTRNSTR_DEFAULT_STR%"
+00412f80	23	string	"%EXTRNSTR_DEFAULT_STR%"
+00412f98	11	string	"NoAssocTit"
+00412fb4	4	undefined4	00000000h
+00412fb8	4	undefined4	00000000h
+00412fbc	4	undefined4	00000000h
+00412fc8	4	undefined *	00407de0
+00412fcc	4	undefined *	00407df7
+00412fd0	4	undefined *	00407df7
+00412fe0	4	pointer	00407e6e
+00412fe4	4	undefined4	00000002h
+00412ff4	4	pointer	00408c5c
+00412ff8	4	pointer	00413002
+00412ffc	4	undefined *	00413002
+00413204	4	undefined4	00000001h
+00413208	1	undefined1	2Eh
+00413210	4	pointer	004103dc
+00413214	4	pointer	004103cc
+00413218	4	pointer	004140b8
+00413220	4	pointer	0040d098
+00413224	4	pointer	0040d098
+00413228	4	pointer	0040d098
+0041322c	4	pointer	0040d098
+00413230	4	pointer	0040d098
+00413234	4	pointer	0040d098
+00413240	4	undefined4	000003A4h
+00413270	4	undefined4	000003A8h
+00413274	4	undefined4	A3DAA3C1h
+00413278	4	undefined4	00000020h
+0041327c	4	undefined4	00000000h
+00413280	1	undefined1	00h
+00413281	1	undefined1	00h
+00413282	1	undefined1	00h
+00413288	1	undefined1	00h
+00413289	1	undefined1	00h
+0041328a	1	undefined1	00h
+0041328b	1	undefined1	00h
+00413330	4	undefined4	C0000005h
+00413334	4	undefined4	0000000Bh
+0041333c	4	undefined4	C000001Dh
+00413340	4	undefined4	00000004h
+00413348	4	undefined4	C0000096h
+0041334c	4	undefined4	00000004h
+0041335c	4	undefined4	00000000h
+00413368	4	undefined4	00000000h
+004133a8	4	undefined4	00000003h
+004133ac	4	undefined4	00000007h
+004133b0	4	undefined4	0000000Ah
+004133b4	4	undefined4	0000008Ch
+004133bc	1	undefined1	00h
+004133c8	4	undefined4	00000002h
+004133d0	4	undefined4	00000008h
+004133d8	4	undefined4	00000009h
+004133dc	4	pointer	0041063c
+00413458	4	undefined4	000003F8h
+00413460	4	pointer	004142a0
+00413470	4	undefined4	00000000h
+00413490	4	undefined4	00000001h
+00413710	4	undefined4	00000001h
+00413718	4	undefined4	00000002h
+0041371c	4	undefined4	00000002h
+00413b40	8	TypeDescriptor	
+00413b48	12	char[12]	".?AVios@@"
+00413b58	8	TypeDescriptor	
+00413b60	16	char[16]	".?AVistream@@"
+00413b70	8	TypeDescriptor	
+00413b78	16	char[16]	".?AVifstream@@"
+00413b88	8	TypeDescriptor	
+00413b90	16	char[16]	".?AVstreambuf@@"
+00413ba0	8	TypeDescriptor	
+00413ba8	16	char[16]	".?AVfilebuf@@"
+00413bc0	8	TypeDescriptor	
+00413bc8	16	char[16]	".?AVtype_info@@"
+00413bd8	1	undefined1	00h
+00413bdc	4	undefined4	00000000h
+00413be0	1	undefined1	00h
+00413be4	1	undefined1	00h
+00413be8	1	undefined1	00h
+00413be9	1	undefined1	00h
+00413bec	1	undefined1	00h
+00413bed	1	undefined1	00h
+00413bf0	1	undefined1	00h
+0041401c	2	undefined2	0000h
+00414028	1	undefined1	00h
+0041403c	1	undefined1	00h
+0041403d	1	undefined1	00h
+00414040	1	undefined1	00h
+00414041	1	undefined1	00h
+00414044	4	undefined4	00000000h
+00414054	4	undefined4	00000000h
+00414058	4	undefined4	00000000h
+00414098	4	undefined4	00000000h
+0041409c	4	undefined4	00000000h
+004140a4	4	undefined4	00000000h
+004140a8	4	undefined4	00000000h
+004140ac	4	undefined4	00000000h
+004140b0	4	undefined4	00000000h
+004140b4	4	undefined4	00000000h
+004140b8	4	undefined4	00000000h
+004140bc	4	undefined4	00000000h
+004140c8	8	undefined8	0000000000000000h
+004140d0	4	undefined4	00000000h
+004140d4	1	undefined1	00h
+004140d8	4	undefined4	00000000h
+004140e0	4	undefined4	00000000h
+004140e4	4	undefined4	00000000h
+004141ec	4	undefined4	00000000h
+004141f0	4	undefined4	00000000h
+004141f4	4	undefined4	00000000h
+004141f8	4	undefined4	00000000h
+004141fc	4	undefined4	00000000h
+00414200	4	undefined4	00000000h
+00414208	2	undefined2	0000h
+0041420a	1	undefined1	00h
+00414240	4	undefined4	00000000h
+00414250	4	undefined4	00000000h
+00414258	4	undefined4	00000000h
+0041425c	4	undefined4	00000000h
+00414260	4	undefined4	00000000h
+00414264	4	undefined4	00000000h
+00414268	4	undefined4	00000000h
+0041426c	4	undefined4	00000000h
+00414270	4	undefined4	00000000h
+00414274	4	undefined4	00000000h
+00414280	4	undefined4	00000000h
+00414284	4	undefined4	00000000h
+004152a0	4	undefined4	00000000h
+004152a4	4	undefined4	00000000h
+004152a8	4	undefined4	00000000h
+004152ac	4	undefined4	00000000h
+004152b0	4	undefined4	00000000h
+004152b4	4	undefined4	00000000h
+004152b8	4	undefined4	00000000h
+004152bc	4	undefined4	00000000h
+004152c0	4	undefined4	00000000h
+004152c4	4	undefined4	00000000h
+004153c0	4	undefined4	00000000h
+004153c4	4	undefined4	00000000h
+004153d0	4	undefined4	00000000h
+004153d4	4	undefined4	00000000h
+004153d8	4	undefined4	00000000h
+004153dc	4	undefined4	00000000h
+004153e0	1	undefined1	00h
+004153e1	1	undefined1	00h
+004154e0	4	undefined4	00000000h
+004154e4	1	undefined1	00h
+004155e4	4	undefined4	00000000h
+004155e8	4	undefined4	00000000h
+004155f0	4	undefined4	00000000h
+004155f4	4	undefined4	00000000h
+004155f8	4	undefined4	00000000h
+00416000	16	IMAGE_RESOURCE_DIRECTORY	
+00416010	8	IMAGE_RESOURCE_DIRECTORY_ENTRY	
+00416018	8	IMAGE_RESOURCE_DIRECTORY_ENTRY	
+00416020	8	IMAGE_RESOURCE_DIRECTORY_ENTRY	
+00416028	16	IMAGE_RESOURCE_DIRECTORY	
+00416038	8	IMAGE_RESOURCE_DIRECTORY_ENTRY	
+00416040	16	IMAGE_RESOURCE_DIRECTORY	
+00416050	8	IMAGE_RESOURCE_DIRECTORY_ENTRY	
+00416058	16	IMAGE_RESOURCE_DIRECTORY	
+00416068	8	IMAGE_RESOURCE_DIRECTORY_ENTRY	
+00416070	16	IMAGE_RESOURCE_DIRECTORY	
+00416080	8	IMAGE_RESOURCE_DIRECTORY_ENTRY	
+00416088	16	IMAGE_RESOURCE_DIRECTORY	
+00416098	8	IMAGE_RESOURCE_DIRECTORY_ENTRY	
+004160a0	16	IMAGE_RESOURCE_DIRECTORY	
+004160b0	8	IMAGE_RESOURCE_DIRECTORY_ENTRY	
+004160b8	16	IMAGE_RESOURCE_DATA_ENTRY	
+004160c8	16	IMAGE_RESOURCE_DATA_ENTRY	
+004160d8	16	IMAGE_RESOURCE_DATA_ENTRY	
+004160f0	744	IconResource	<Icon-Image>
+004163d8	20	GroupIconResource	<GroupIcon-Resource>
+004163f0	92	VS_VERSION_INFO	
+0041644c	6	StringFileInfo	
+00416452	30	TerminatedUnicode	u"StringFileInfo"
+00416470	6	StringTable	
+00416476	18	TerminatedUnicode	u"040904b0"
+00416488	6	StringInfo	
+0041648e	18	TerminatedUnicode	u"Comments"
+004164a0	50	TerminatedUnicode	u"Written by Levon Karayan"
+004164d4	6	StringInfo	
+004164da	24	TerminatedUnicode	u"CompanyName"
+004164f4	40	TerminatedUnicode	u"Knowledge Adventure"
+0041651c	6	StringInfo	
+00416522	32	TerminatedUnicode	u"FileDescription"
+00416544	40	TerminatedUnicode	u"AutoRun Application"
+0041656c	6	StringInfo	
+00416572	24	TerminatedUnicode	u"FileVersion"
+0041658c	10	TerminatedUnicode	u"1.03"
+00416598	6	StringInfo	
+0041659e	26	TerminatedUnicode	u"InternalName"
+004165b8	16	TerminatedUnicode	u"AutoRun"
+004165c8	6	StringInfo	
+004165ce	30	TerminatedUnicode	u"LegalCopyright"
+004165ec	76	TerminatedUnicode	u"Copyright © 1998, Knowledge Adventure"
+00416638	6	StringInfo	
+0041663e	32	TerminatedUnicode	u"LegalTrademarks"
+00416660	6	StringInfo	
+00416666	34	TerminatedUnicode	u"OriginalFilename"
+00416688	16	TerminatedUnicode	u"AutoRun"
+00416698	6	StringInfo	
+0041669e	26	TerminatedUnicode	u"PrivateBuild"
+004166b8	6	StringInfo	
+004166be	24	TerminatedUnicode	u"ProductName"
+004166d8	56	TerminatedUnicode	u"Knowledge Adventure AutoRun"
+00416710	6	StringInfo	
+00416716	30	TerminatedUnicode	u"ProductVersion"
+00416734	16	TerminatedUnicode	u"1,0,0,0"
+00416744	6	StringInfo	
+0041674a	26	TerminatedUnicode	u"SpecialBuild"
+00416764	6	VarFileInfo	
+0041676a	24	TerminatedUnicode	u"VarFileInfo"
+00416784	6	Var	
+0041678a	24	TerminatedUnicode	u"Translation"
+004167a4	4	dword	4B00409h
+ffdff000	4	void *32	00000000
+ffdff004	4	void *32	00000000
+ffdff008	4	void *32	00000000
+ffdff00c	4	void *32	00000000
+ffdff010	4	void *32	00000000
+ffdff014	4	void *32	00000000
+ffdff018	4	void *32	ffdff000
+ffdff01c	4	void *32	00000000
+ffdff020	8	CLIENT_ID	
+ffdff028	4	void *32	00000000
+ffdff02c	4	void *32	00000000
+ffdff030	4	void *32	00000000
+ffdff034	4	dword	0h
+ffdff038	4	dword	0h
+ffdff03c	4	void *32	00000000
+ffdff040	4	void *32	00000000
+ffdff044	104	dword[26]	
+ffdff0ac	20	dword[5]	
+ffdff0c0	4	void *32	00000000
+ffdff0c4	4	dword	0h
+ffdff0c8	4	dword	0h
+ffdff0cc	216	void *32[54]	
+ffdff1a4	4	dword	0h
+ffdff1a8	4	void *32	00000000
+ffdff1ac	36	uchar[36]	""
+ffdff1d0	4	dword	0h
+ffdff1d4	4	dword	0h
+ffdff6b4	8	CLIENT_ID	
+ffdff6bc	4	void *32	00000000
+ffdff6c0	4	dword	0h
+ffdff6c4	4	dword	0h
+ffdff6c8	4	void *32	00000000
+ffdff6cc	248	void *32[62]	
+ffdff7c4	932	void *32[233]	
+ffdffb68	116	void *32[29]	
+ffdffbdc	4	void *32	00000000
+ffdffbe0	4	void *32	00000000
+ffdffbe4	4	void *32	00000000
+ffdffbe8	4	void *32	00000000
+ffdffbec	4	void *32	00000000
+ffdffbf0	4	void *32	00000000
+ffdffbf4	4	dword	0h
+ffdffc00	522	wchar16[261]	u""
+ffdffe0c	4	void *32	00000000
+ffdffe10	256	void *32[64]	
+ffdfff10	4	void *32	00000000
+ffdfff14	4	void *32	00000000
+ffdfff18	4	void *32	00000000
+ffdfff1c	4	void *32	00000000
+ffdfff20	8	void *32[2]	
+ffdfff28	4	dword	0h
+ffdfff2c	36	void *32[9]	
+ffdfff50	16	GUID	00000000-0000-0000-0000-000000000000
+ffdfff60	4	void *32	00000000
+ffdfff64	4	void *32	00000000
+ffdfff68	4	void *32	00000000
+ffdfff6c	4	void *32	00000000
+ffdfff70	4	dword	0h
+ffdfff74	4	dword	0h
+ffdfff78	4	dword	0h
+ffdfff7c	4	void *32	00000000
+ffdfff80	4	void *32	00000000
+ffdfff84	4	dword	0h
+ffdfff88	4	void *32	00000000
+ffdfff8c	4	void *32	00000000
+ffdfff90	4	void *32	00000000
+ffdfff94	4	void *32	00000000
+ffdfff98	4	dword	0h
+ffdfff9c	4	dword	0h
+ffdfffa0	4	void *32	00000000
+ffdfffa4	4	void *32	00000000
+ffdfffa8	4	dword	0h
+ffdfffac	4	void *32	00000000
+ffdfffb0	4	void *32	00000000
+ffdfffb4	4	void *32	00000000
+ffdfffb8	4	void *32	00000000
+ffdfffbc	4	void *32	00000000
+ffdfffc0	4	void *32	00000000
+ffdfffc4	4	dword	0h
+ffdfffc8	2	ushort	0h
+ffdfffca	2	ushort	0h
+ffdfffcc	4	void *32	00000000
+ffdfffd0	4	void *32	00000000
+ffdfffd4	4	void *32	00000000
+ffdfffd8	4	dword	0h
+ffdfffe0	4	void *32	00000000

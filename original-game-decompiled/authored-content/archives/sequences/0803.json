@@ -1,0 +1,116 @@
+{
+  "block": 803,
+  "path": "art\\lr\\nonlang\\ljabdb01.bin",
+  "directives": [
+    {
+      "id": 6013791,
+      "fps": 8,
+      "companion": 8013792,
+      "comment": "ljabdb01 Touching Stories - Animation of Pond Selection Item"
+    }
+  ],
+  "bytes": 62027,
+  "parsed": 62027,
+  "tail": 0,
+  "tailSha256": null,
+  "frames": [
+    {
+      "offset": 8,
+      "frame": 1,
+      "draw": [
+        {
+          "offset": 16,
+          "channel": 7,
+          "cast": 1,
+          "xywh": [
+            371,
+            4,
+            260,
+            175
+          ]
+        }
+      ]
+    },
+    {
+      "offset": 28,
+      "frame": 2,
+      "draw": [
+        {
+          "offset": 36,
+          "channel": 7,
+          "cast": 2,
+          "xywh": [
+            372,
+            4,
+            259,
+            175
+          ]
+        }
+      ]
+    },
+    {
+      "offset": 48,
+      "frame": 3,
+      "draw": [
+        {
+          "offset": 56,
+          "channel": 7,
+          "cast": 3,
+          "xywh": [
+            371,
+            5,
+            261,
+            173
+          ]
+        }
+      ]
+    }
+  ],
+  "paths": [],
+  "width": 260,
+  "height": 175,
+  "assets": [
+    {
+      "offset": 88,
+      "cast": 1,
+      "width": 260,
+      "height": 175,
+      "a": 0,
+      "pixelStart": 112,
+      "pixelCount": 18999,
+      "runStart": 19111,
+      "runBytes": 1664,
+      "extra": 0,
+      "indexSha256": "3202ea2f23379809b5247241e06b93df3486a03510cd7dfe8723ec58bc3ab822",
+      "coverageSha256": "2c9dc1d5c47f922384befa8a0c3d20f29830ad4d9c08b50603681c3b4826da83"
+    },
+    {
+      "offset": 20775,
+      "cast": 2,
+      "width": 259,
+      "height": 175,
+      "a": 0,
+      "pixelStart": 20799,
+      "pixelCount": 19153,
+      "runStart": 39952,
+      "runBytes": 1644,
+      "extra": 0,
+      "indexSha256": "69eb9a2c6f48ec44944e53e92f402cd69e7a36457f82230ea934f7a10a1e48b3",
+      "coverageSha256": "2ee2ee9532ea0f50436439656edb1ac6bde699e055865d90ad283cd4e3dead28"
+    },
+    {
+      "offset": 41596,
+      "cast": 3,
+      "width": 261,
+      "height": 173,
+      "a": 0,
+      "pixelStart": 41620,
+      "pixelCount": 18771,
+      "runStart": 60391,
+      "runBytes": 1636,
+      "extra": 0,
+      "indexSha256": "c56830676a2f1c04b9440ef716900491a683971e6f3cbffb41c7f0ba9bb91089",
+      "coverageSha256": "5cc87c1f2e34d7494fd2dcb2a3fd500d6e168036447482c2094168bd2edc078a"
+    }
+  ]
+}

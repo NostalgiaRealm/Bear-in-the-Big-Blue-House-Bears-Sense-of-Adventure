@@ -1,0 +1,228 @@
+site	owner	instruction	class	observed_or_candidate_targets
+004014e7	004014c0	CALL dword ptr [0x0040b040]	import	KERNEL32.dll!GetPrivateProfileStringA
+00401a12	00401a00	CALL ESI	ghidra	EXTERNAL:0000003a
+00401a18	00401a00	CALL ESI	ghidra	EXTERNAL:0000003a
+00401a20	00401a00	CALL dword ptr [0x0040b144]	import	USER32.dll!GetDC
+00401a31	00401a00	CALL EBX	ghidra	EXTERNAL:0000004b
+00401a38	00401a00	CALL EBX	ghidra	EXTERNAL:0000004b
+00401a40	00401a00	CALL dword ptr [0x0040b13c]	import	USER32.dll!ReleaseDC
+00401ad1	00401a00	CALL EDI	ghidra	EXTERNAL:00000049
+00401b1c	00401a00	CALL EDI	ghidra	EXTERNAL:00000049
+00401b46	00401a00	CALL dword ptr [0x0040b14c]	import	USER32.dll!ChangeDisplaySettingsA
+00401b53	00401a00	CALL dword ptr [0x0040b004]	import	ADVAPI32.dll!RegFlushKey
+00401b61	00401a00	JMP dword ptr [EAX*0x4 + 0x401bd4]	address-table	00401b8c,00401b80,00401bb0,00401ba4,00401b98,00401b68,00401b74
+00401bf4	00401bf0	CALL dword ptr [0x0040b14c]	import	USER32.dll!ChangeDisplaySettingsA
+00401c29	00401c20	CALL dword ptr [0x0040b130]	import	USER32.dll!IsWindowVisible
+00401c4f	00401c20	CALL dword ptr [0x0040b140]	import	USER32.dll!GetWindowPlacement
+00401cbf	00401cb0	CALL dword ptr [0x0040b138]	import	USER32.dll!EnumWindows
+00401d1c	00401d00	CALL EDI	ghidra	EXTERNAL:00000044
+00401d29	00401d00	CALL EBX	ghidra	EXTERNAL:00000042
+00401de6	00401d90	CALL dword ptr [0x0040b028]	import	KERNEL32.dll!OutputDebugStringA
+00401df8	00401d90	CALL ESI	ghidra	EXTERNAL:0000003b
+00401e02	00401d90	CALL EDI	ghidra	EXTERNAL:00000029
+00401e16	00401d90	CALL EDI	ghidra	EXTERNAL:00000029
+00401e20	00401d90	CALL dword ptr [0x0040b04c]	import	KERNEL32.dll!FormatMessageA
+00401e34	00401d90	CALL ESI	ghidra	EXTERNAL:0000003b
+00401eb9	00401e50	CALL dword ptr [0x0040b120]	import	USER32.dll!GetTopWindow
+00401ed6	00401e50	CALL EDI	ghidra	EXTERNAL:0000003d
+00401efc	00401e50	CALL dword ptr [0x0040b124]	import	USER32.dll!GetClassNameA
+00401f1a	00401e50	CALL dword ptr [0x0040b128]	import	USER32.dll!GetWindow
+00402005	00401fc0	CALL EBP	ghidra	EXTERNAL:0000000a
+0040202b	00401fc0	CALL ESI	ghidra	EXTERNAL:00000001
+0040205f	00401fc0	CALL ESI	ghidra	EXTERNAL:00000001
+00402174	00401fc0	CALL dword ptr [0x0040b020]	import	KERNEL32.dll!GetWindowsDirectoryA
+00402198	00401fc0	CALL dword ptr [0x0040b024]	import	KERNEL32.dll!GetSystemDirectoryA
+0040225d	00401fc0	CALL ESI	ghidra	EXTERNAL:0000003e
+00402271	00401fc0	CALL ESI	ghidra	EXTERNAL:0000003e
+004022ef	00401fc0	CALL EBP	ghidra	EXTERNAL:0000000a
+00402382	00401fc0	CALL EBP	ghidra	EXTERNAL:0000000a
+004026cf	00402620	CALL dword ptr [0x0040b040]	import	KERNEL32.dll!GetPrivateProfileStringA
+0040271b	00402620	CALL EDI	ghidra	EXTERNAL:0000003b
+00402785	00402770	CALL dword ptr [0x0040b11c]	import	USER32.dll!wsprintfA
+004027a4	00402770	CALL dword ptr [0x0040b048]	import	KERNEL32.dll!GetVolumeInformationA
+00402827	00402810	CALL dword ptr [0x0040b114]	import	USER32.dll!SetForegroundWindow
+0040289f	00402840	CALL EDI	ghidra	EXTERNAL:0000003e
+004028bb	00402840	CALL EDI	ghidra	EXTERNAL:0000003e
+004028dc	00402840	CALL dword ptr [0x0040b11c]	import	USER32.dll!wsprintfA
+0040290b	00402840	CALL dword ptr [0x0040b104]	import	SHELL32.dll!ShellExecuteExA
+00402974	00402950	JMP dword ptr [ECX*0x4 + 0x402cb8]	address-table	0040297b,004029c3,00402a0a,00402a51,00402ae0,00402b27,00402bb6,00402bfd,00402c42,00402b6f,00402a99,00402cad
+00402ca7	00402950	CALL dword ptr [0x0040b110]	import	USER32.dll!MessageBoxA
+00402dfb	00402d30	CALL dword ptr [0x0040b110]	import	USER32.dll!MessageBoxA
+00402e2a	00402e20	CALL dword ptr [0x0040b034]	import	KERNEL32.dll!LoadLibraryA
+00402e4c	00402e20	CALL dword ptr [0x0040b038]	import	KERNEL32.dll!GetProcAddress
+00402e6a	00402e20	CALL EAX	runtime-register	
+00402e6d	00402e20	CALL dword ptr [0x0040b03c]	import	KERNEL32.dll!FreeLibrary
+00402ede	00402e20	CALL dword ptr [0x0040b02c]	import	KERNEL32.dll!GetDiskFreeSpaceA
+00402f38	00402f20	CALL dword ptr [0x0040b01c]	import	KERNEL32.dll!GetModuleFileNameA
+00402fdb	00402f20	CALL dword ptr [0x0040b020]	import	KERNEL32.dll!GetWindowsDirectoryA
+0040302a	00402f20	CALL dword ptr [0x0040b11c]	import	USER32.dll!wsprintfA
+004030b3	00402f20	CALL dword ptr [0x0040b110]	import	USER32.dll!MessageBoxA
+004036b8	00403550	CALL EDI	ghidra	EXTERNAL:0000000a
+00403733	00403550	CALL dword ptr [0x0040b11c]	import	USER32.dll!wsprintfA
+0040375a	00403550	CALL EDI	ghidra	EXTERNAL:0000000a
+004037d3	00403550	CALL dword ptr [0x0040b144]	import	USER32.dll!GetDC
+004037e4	00403550	CALL EBX	ghidra	EXTERNAL:0000004b
+004037eb	00403550	CALL EBX	ghidra	EXTERNAL:0000004b
+004037f3	00403550	CALL dword ptr [0x0040b13c]	import	USER32.dll!ReleaseDC
+00403852	00403550	CALL dword ptr [0x0040b11c]	import	USER32.dll!wsprintfA
+004038e8	00403550	CALL dword ptr [0x0040b11c]	import	USER32.dll!wsprintfA
+0040392c	00403550	CALL dword ptr [0x0040b11c]	import	USER32.dll!wsprintfA
+00403949	00403550	CALL dword ptr [0x0040b110]	import	USER32.dll!MessageBoxA
+004039a1	00403970	CALL EDI	ghidra	EXTERNAL:00000006
+004039af	00403970	CALL EBX	ghidra	EXTERNAL:0000000b
+004039bb	00403970	CALL EDI	ghidra	EXTERNAL:00000006
+00403d1e	00403cf0	CALL dword ptr [0x0040b00c]	import	ADVAPI32.dll!RegOpenKeyA
+00403db8	00403cf0	CALL dword ptr [0x0040b008]	import	ADVAPI32.dll!RegDeleteKeyA
+00403df8	00403cf0	CALL dword ptr [0x0040b000]	import	ADVAPI32.dll!RegCloseKey
+00403e3b	00403e10	JMP EAX	runtime-register	
+00403e49	00403e44	JMP EAX	runtime-register	
+00403e50	00403e4b	JMP EAX	runtime-register	
+00403fca	00403f50	CALL dword ptr [0x0040da24]	runtime-slot	
+0040406e	00404004	JMP dword ptr [EBX + 0x18]	runtime-memory	
+0040418a	00404136	CALL dword ptr [EBX + ESI*0x4 + 0x8]	runtime-memory	
+0040441f	00404416	CALL EAX	ghidra	0040457f
+00404475	00404465	CALL dword ptr [0x0040b0e4]	import	KERNEL32.dll!GetCurrentProcess
+0040447c	00404465	CALL dword ptr [0x0040b0e0]	import	KERNEL32.dll!TerminateProcess
+004044b7	00404465	CALL EAX	runtime-register	
+004044f6	00404465	CALL dword ptr [0x0040b0dc]	import	KERNEL32.dll!ExitProcess
+0040450f	004044fe	CALL EAX	runtime-register	
+00404754	0040472e	CALL dword ptr [0x0040b0f0]	import	KERNEL32.dll!GetVersion
+004047a2	0040472e	CALL dword ptr [0x0040b0c4]	import	KERNEL32.dll!GetCommandLineA
+004047cd	0040472e	CALL dword ptr [0x0040b054]	import	KERNEL32.dll!GetStartupInfoA
+004047f0	0040472e	CALL dword ptr [0x0040b050]	import	KERNEL32.dll!GetModuleHandleA
+00404840	00404824	CALL dword ptr [0x0040c9c4]	ghidra	00404454
+00404866	00404849	CALL dword ptr [0x0040b0dc]	import	KERNEL32.dll!ExitProcess
+004048de	0040486d	CALL ECX	runtime-register	
+00405095	00405070	CALL EAX	runtime-register	
+004050f5	004050bc	CALL EAX	runtime-register	
+0040514b	00405112	CALL EAX	ghidra	004050bc
+004051d4	004051a6	CALL dword ptr [0x0040b0f4]	import	KERNEL32.dll!HeapAlloc
+00405203	004051dc	CALL dword ptr [0x0040b0f8]	import	KERNEL32.dll!HeapFree
+004052ba	0040520b	CALL dword ptr [0x0040b0f4]	import	KERNEL32.dll!HeapAlloc
+004052fb	0040520b	CALL dword ptr [0x0040b0fc]	import	KERNEL32.dll!HeapReAlloc
+0040534c	0040532b	CALL dword ptr [0x0040b0ec]	import	KERNEL32.dll!HeapSize
+004053a9	004053a4	CALL dword ptr [0x0040b050]	import	KERNEL32.dll!GetModuleHandleA
+004053b9	004053a4	CALL dword ptr [0x0040b038]	import	KERNEL32.dll!GetProcAddress
+004053c5	004053a4	CALL EAX	runtime-register	
+00405b4e	00405ae0	JMP dword ptr [EAX*0x4 + 0x406201]	address-table	00405c7f,00405b55,00405b70,00405bbc,00405bf3,00405bfb,00405c30,00405cc3
+00405e8a	00405ae0	CALL dword ptr [0x0040c9d8]	ghidra	00408998
+00405eab	00405ae0	CALL dword ptr [0x0040c9e4]	slot-writes	004053cd
+00405ec2	00405ae0	CALL dword ptr [0x0040c9dc]	slot-writes	00405427
+004063fd	004062ea	CALL EBX	runtime-register	
+0040640f	004062ea	CALL EBX	runtime-register	
+00406422	004062ea	CALL dword ptr [0x0040b0d4]	import	KERNEL32.dll!UnhandledExceptionFilter
+004065a2	0040657f	CALL dword ptr [0x0040b01c]	import	KERNEL32.dll!GetModuleFileNameA
+004067e7	004067cc	CALL EBP	ghidra	EXTERNAL:00000028
+004067fb	004067cc	CALL dword ptr [0x0040b0d0]	import	KERNEL32.dll!GetEnvironmentStrings
+00406827	004067cc	CALL EBP	ghidra	EXTERNAL:00000028
+0040685f	004067cc	CALL EDI	ghidra	EXTERNAL:0000002c
+00406881	004067cc	CALL EDI	ghidra	EXTERNAL:0000002c
+0040689a	004067cc	CALL dword ptr [0x0040b0cc]	import	KERNEL32.dll!FreeEnvironmentStringsW
+004068ad	004067cc	CALL dword ptr [0x0040b0d0]	import	KERNEL32.dll!GetEnvironmentStrings
+004068eb	004067cc	CALL dword ptr [0x0040b0e8]	import	KERNEL32.dll!FreeEnvironmentStringsA
+00406957	004068fe	CALL dword ptr [0x0040b054]	import	KERNEL32.dll!GetStartupInfoA
+004069fd	004068fe	CALL dword ptr [0x0040b0ac]	import	KERNEL32.dll!GetFileType
+00406a56	004068fe	CALL dword ptr [0x0040b0c0]	import	KERNEL32.dll!GetStdHandle
+00406a64	004068fe	CALL dword ptr [0x0040b0ac]	import	KERNEL32.dll!GetFileType
+00406a9b	004068fe	CALL dword ptr [0x0040b0b4]	import	KERNEL32.dll!SetHandleCount
+00406aba	00406aa9	CALL dword ptr [0x0040b0b0]	import	KERNEL32.dll!HeapCreate
+00406ad8	00406aa9	CALL dword ptr [0x0040b0a8]	import	KERNEL32.dll!HeapDestroy
+00406b37	00406af0	CALL dword ptr [EDI + ECX*0x4 + 0x4]	runtime-memory	
+00406b73	00406af0	CALL dword ptr [EDI + ECX*0x4 + 0x8]	runtime-memory	
+00406bf3	00406bc8	CALL EAX	runtime-register	
+00406c6e	00406c01	CALL dword ptr [0x0040b01c]	import	KERNEL32.dll!GetModuleFileNameA
+00406d44	00406c01	CALL dword ptr [0x0040b0c0]	import	KERNEL32.dll!GetStdHandle
+00406d4b	00406c01	CALL dword ptr [0x0040b09c]	import	KERNEL32.dll!WriteFile
+00406d8c	00406d54	CALL dword ptr [0x0040db68]	runtime-slot	
+00406d9f	00406d9a	CALL dword ptr [0x0040b0a4]	import	KERNEL32.dll!SetUnhandledExceptionFilter
+00406db1	00406dab	CALL dword ptr [0x0040b0a4]	import	KERNEL32.dll!SetUnhandledExceptionFilter
+00406dc4	00406db8	CALL dword ptr [0x0040b094]	import	KERNEL32.dll!IsBadReadPtr
+00406de0	00406dd4	CALL dword ptr [0x0040b090]	import	KERNEL32.dll!IsBadWritePtr
+00406df8	00406df0	CALL dword ptr [0x0040b098]	import	KERNEL32.dll!IsBadCodePtr
+00406ed5	00406ea0	JMP dword ptr [EDX*0x4 + 0x406fe8]	address-table	00406ff8,00407000,0040700c,00407020
+00406eed	00406ea0	JMP dword ptr [EAX*0x4 + 0x406f00]	address-table	00406f3c,00406f10,00406f60
+00406ef4	00406ea0	JMP dword ptr [ECX*0x4 + 0x406ff8]	address-table	0040700c,00406ff8,00407000,00407020
+00406efc	00406ea0	JMP dword ptr [ECX*0x4 + 0x406f7c]	address-table	00406fdf,00406fcc,00406fc4,00406fbc,00406fb4,00406fac,00406fa4,00406f9c
+00406f32	00406ea0	JMP dword ptr [EDX*0x4 + 0x406fe8]	address-table	00406ff8,00407000,0040700c,00407020
+00406f58	00406ea0	JMP dword ptr [EDX*0x4 + 0x406fe8]	address-table	00406ff8,00407000,0040700c,00407020
+00406f72	00406ea0	JMP dword ptr [EDX*0x4 + 0x406fe8]	address-table	00406ff8,00407000,0040700c,00407020
+00406fdf	00406ea0	JMP dword ptr [EDX*0x4 + 0x406fe8]	address-table	00406ff8,00407000,0040700c,00407020
+00407057	00406ea0	JMP dword ptr [EDX*0x4 + 0x407180]	address-table	00407190,00407198,004071a8,004071bc
+00407062	00406ea0	JMP dword ptr [ECX*0x4 + 0x407130]	address-table	00407177,0040715c,0040714c,0040713c,00407164,00407154,00407144,00407134
+0040707d	00406ea0	JMP dword ptr [EAX*0x4 + 0x407088]	address-table	00407098,004070b8,004070e0
+00407084	00406ea0	JMP dword ptr [ECX*0x4 + 0x407180]	address-table	00407190,00407198,004071a8,004071bc
+004070ae	00406ea0	JMP dword ptr [EDX*0x4 + 0x407180]	address-table	00407190,00407198,004071a8,004071bc
+004070d8	00406ea0	JMP dword ptr [EDX*0x4 + 0x407180]	address-table	00407190,00407198,004071a8,004071bc
+0040710a	00406ea0	JMP dword ptr [EDX*0x4 + 0x407180]	address-table	00407190,00407198,004071a8,004071bc
+00407177	00406ea0	JMP dword ptr [EDX*0x4 + 0x407180]	address-table	00407190,00407198,004071a8,004071bc
+004071f9	004071ec	CALL EAX	runtime-register	
+00407214	00407207	CALL dword ptr [0x0040b0f4]	import	KERNEL32.dll!HeapAlloc
+004074c7	00407270	CALL EDI	ghidra	EXTERNAL:00000022
+00407522	00407270	CALL EDI	ghidra	EXTERNAL:00000022
+00407534	00407270	CALL dword ptr [0x0040b0f8]	import	KERNEL32.dll!HeapFree
+004078cc	004078a4	CALL dword ptr [0x0040b0fc]	import	KERNEL32.dll!HeapReAlloc
+00407900	004078a4	CALL dword ptr [0x0040b0f4]	import	KERNEL32.dll!HeapAlloc
+0040791a	004078a4	CALL dword ptr [0x0040b088]	import	KERNEL32.dll!VirtualAlloc
+00407931	004078a4	CALL dword ptr [0x0040b0f8]	import	KERNEL32.dll!HeapFree
+004079a6	00407955	CALL dword ptr [0x0040b088]	import	KERNEL32.dll!VirtualAlloc
+00407d85	00407d50	JMP dword ptr [EDX*0x4 + 0x407e98]	address-table	00407ea8,00407eb0,00407ebc,00407ed0
+00407d9d	00407d50	JMP dword ptr [EAX*0x4 + 0x407db0]	address-table	00407dec,00407dc0,00407e10
+00407da4	00407d50	JMP dword ptr [ECX*0x4 + 0x407ea8]	address-table	00407ebc,00407ea8,00407eb0,00407ed0
+00407dac	00407d50	JMP dword ptr [ECX*0x4 + 0x407e2c]	address-table	00407e8f,00407e7c,00407e74,00407e6c,00407e64,00407e5c,00407e54,00407e4c
+00407de2	00407d50	JMP dword ptr [EDX*0x4 + 0x407e98]	address-table	00407ea8,00407eb0,00407ebc,00407ed0
+00407e08	00407d50	JMP dword ptr [EDX*0x4 + 0x407e98]	address-table	00407ea8,00407eb0,00407ebc,00407ed0
+00407e22	00407d50	JMP dword ptr [EDX*0x4 + 0x407e98]	address-table	00407ea8,00407eb0,00407ebc,00407ed0
+00407e8f	00407d50	JMP dword ptr [EDX*0x4 + 0x407e98]	address-table	00407ea8,00407eb0,00407ebc,00407ed0
+00407f07	00407d50	JMP dword ptr [EDX*0x4 + 0x408030]	address-table	00408040,00408048,00408058,0040806c
+00407f12	00407d50	JMP dword ptr [ECX*0x4 + 0x407fe0]	address-table	00408027,0040800c,00407ffc,00407fec,00408014,00408004,00407ff4,00407fe4
+00407f2d	00407d50	JMP dword ptr [EAX*0x4 + 0x407f38]	address-table	00407f48,00407f68,00407f90
+00407f34	00407d50	JMP dword ptr [ECX*0x4 + 0x408030]	address-table	00408040,00408048,00408058,0040806c
+00407f5e	00407d50	JMP dword ptr [EDX*0x4 + 0x408030]	address-table	00408040,00408048,00408058,0040806c
+00407f88	00407d50	JMP dword ptr [EDX*0x4 + 0x408030]	address-table	00408040,00408048,00408058,0040806c
+00407fba	00407d50	JMP dword ptr [EDX*0x4 + 0x408030]	address-table	00408040,00408048,00408058,0040806c
+00408027	00407d50	JMP dword ptr [EDX*0x4 + 0x408030]	address-table	00408040,00408048,00408058,0040806c
+004089e0	004089a1	CALL dword ptr [0x0040b07c]	import	KERNEL32.dll!GetStringTypeW
+004089fa	004089a1	CALL dword ptr [0x0040b08c]	import	KERNEL32.dll!GetStringTypeA
+00408a2e	004089a1	CALL dword ptr [0x0040b08c]	import	KERNEL32.dll!GetStringTypeA
+00408a66	004089a1	CALL dword ptr [0x0040b084]	import	KERNEL32.dll!MultiByteToWideChar
+00408abc	00408a9e	CALL dword ptr [0x0040b084]	import	KERNEL32.dll!MultiByteToWideChar
+00408ace	00408a9e	CALL dword ptr [0x0040b07c]	import	KERNEL32.dll!GetStringTypeW
+00408b4d	00408aea	JMP dword ptr [EAX*0x4 + 0x408f8b]	address-table	00408b54,00408ba3,00408bfa,00408c24,00408c7f,00408cf6,00408d2c,00408d76,00408d55,00408dda,00408dc4,00408d90
+0040900a	00408fbb	CALL dword ptr [0x0040b078]	import	KERNEL32.dll!SetFilePointer
+00409017	00408fbb	CALL dword ptr [0x0040b0bc]	import	KERNEL32.dll!GetLastError
+0040912d	00409055	CALL dword ptr [0x0040b09c]	import	KERNEL32.dll!WriteFile
+0040917a	00409055	CALL dword ptr [0x0040b0bc]	import	KERNEL32.dll!GetLastError
+00409192	00409055	CALL dword ptr [0x0040b09c]	import	KERNEL32.dll!WriteFile
+004091a7	00409055	CALL dword ptr [0x0040b0bc]	import	KERNEL32.dll!GetLastError
+0040936e	00409325	CALL dword ptr [0x0040b0c8]	import	KERNEL32.dll!WideCharToMultiByte
+004094ff	004094b7	CALL dword ptr [0x0040b080]	import	KERNEL32.dll!GetCPInfo
+0040966a	00409650	JMP dword ptr [0x0040b070]	import	KERNEL32.dll!GetOEMCP
+0040967f	00409650	JMP dword ptr [0x0040b074]	import	KERNEL32.dll!GetACP
+0040970a	004096f6	CALL dword ptr [0x0040b080]	import	KERNEL32.dll!GetCPInfo
+004098a9	00409897	CALL dword ptr [0x0040b034]	import	KERNEL32.dll!LoadLibraryA
+004098c1	00409897	CALL ESI	ghidra	EXTERNAL:00000008
+004098d2	00409897	CALL ESI	ghidra	EXTERNAL:00000008
+004098df	00409897	CALL ESI	ghidra	EXTERNAL:00000008
+004098ef	00409897	CALL EAX	runtime-register	
+00409901	00409897	CALL EAX	runtime-register	
+00409912	00409897	CALL dword ptr [0x0040dbb4]	runtime-slot	
+00409b1d	00409a1e	CALL ESI	runtime-register	
+00409b24	00409a1e	CALL ESI	runtime-register	
+00409bd2	00409b90	CALL dword ptr [0x0040b064]	import	KERNEL32.dll!LCMapStringW
+00409bee	00409b90	CALL dword ptr [0x0040b068]	import	KERNEL32.dll!LCMapStringA
+00409c37	00409b90	CALL dword ptr [0x0040b068]	import	KERNEL32.dll!LCMapStringA
+00409c6f	00409b90	CALL dword ptr [0x0040b084]	import	KERNEL32.dll!MultiByteToWideChar
+00409cc7	00409ca4	CALL dword ptr [0x0040b084]	import	KERNEL32.dll!MultiByteToWideChar
+00409cdd	00409ca4	CALL dword ptr [0x0040b064]	import	KERNEL32.dll!LCMapStringW
+00409d10	00409ca4	CALL dword ptr [0x0040b064]	import	KERNEL32.dll!LCMapStringW
+00409d78	00409d58	CALL dword ptr [0x0040b064]	import	KERNEL32.dll!LCMapStringW
+00409d9d	00409d58	CALL dword ptr [0x0040b0c8]	import	KERNEL32.dll!WideCharToMultiByte
+0040a569	0040a516	CALL dword ptr [0x0040b06c]	import	KERNEL32.dll!SetStdHandle
+0040a612	0040a5cd	CALL dword ptr [0x0040b0f4]	import	KERNEL32.dll!HeapAlloc
+0040a831	0040a805	CALL dword ptr [0x0040b05c]	import	KERNEL32.dll!FlushFileBuffers
+0040a83b	0040a805	CALL dword ptr [0x0040b0bc]	import	KERNEL32.dll!GetLastError
+0040a8c1	0040a85c	CALL dword ptr [0x0040b058]	import	KERNEL32.dll!CloseHandle
+0040a8cb	0040a85c	CALL dword ptr [0x0040b0bc]	import	KERNEL32.dll!GetLastError
+0040a940	0040a940	JMP dword ptr [0x0040b0d8]	import	KERNEL32.dll!RtlUnwind
+0040aa91	0040aa8d	CALL dword ptr [0x0040b060]	import	KERNEL32.dll!GetFileAttributesA
+0040aa9c	0040aa8d	CALL dword ptr [0x0040b0bc]	import	KERNEL32.dll!GetLastError

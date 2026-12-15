@@ -1,0 +1,91 @@
+{
+  "block": 526,
+  "path": "art\\ki\\nonlang\\kzidhm01.bin",
+  "directives": [],
+  "bytes": 1484,
+  "parsed": 1484,
+  "tail": 0,
+  "tailSha256": null,
+  "frames": [
+    {
+      "offset": 8,
+      "frame": 1,
+      "draw": [
+        {
+          "offset": 16,
+          "channel": 1,
+          "cast": 1,
+          "xywh": [
+            0,
+            0,
+            640,
+            480
+          ]
+        }
+      ]
+    },
+    {
+      "offset": 25,
+      "frame": 2,
+      "draw": [
+        {
+          "offset": 33,
+          "channel": 1,
+          "cast": 2,
+          "xywh": [
+            0,
+            0,
+            640,
+            480
+          ]
+        }
+      ]
+    }
+  ],
+  "paths": [
+    {
+      "offset": 46,
+      "label": "static",
+      "first": 1,
+      "last": 1
+    },
+    {
+      "offset": 64,
+      "label": "active",
+      "first": 2,
+      "last": 2
+    }
+  ],
+  "width": 640,
+  "height": 480,
+  "assets": [
+    {
+      "offset": 98,
+      "cast": 1,
+      "width": 28,
+      "height": 31,
+      "a": 0,
+      "pixelStart": 122,
+      "pixelCount": 427,
+      "runStart": 549,
+      "runBytes": 242,
+      "extra": 0,
+      "indexSha256": "539c802218257963edf3188d58a633f846ddba4cc298b5cd1fe7f475179190d1",
+      "coverageSha256": "257e2dd56d87cadfa1458de2d4f35686525fa79aee9aee89801c440305fba6b4"
+    },
+    {
+      "offset": 791,
+      "cast": 2,
+      "width": 28,
+      "height": 31,
+      "a": 0,
+      "pixelStart": 815,
+      "pixelCount": 427,
+      "runStart": 1242,
+      "runBytes": 242,
+      "extra": 0,
+      "indexSha256": "539c802218257963edf3188d58a633f846ddba4cc298b5cd1fe7f475179190d1",
+      "coverageSha256": "257e2dd56d87cadfa1458de2d4f35686525fa79aee9aee89801c440305fba6b4"
+    }
+  ]
+}

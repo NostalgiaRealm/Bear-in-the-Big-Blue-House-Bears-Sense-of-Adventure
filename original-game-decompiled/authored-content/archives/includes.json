@@ -1,0 +1,72 @@
+[
+  {
+    "sourceBlock": 2,
+    "offset": 144,
+    "bytes": 23,
+    "line": 5,
+    "comment": "Created: 10/9/99 12:34:21 PM",
+    "op": "@include",
+    "path": "hardcode.txt",
+    "block": 7
+  },
+  {
+    "sourceBlock": 2,
+    "offset": 167,
+    "bytes": 23,
+    "line": 6,
+    "comment": "",
+    "op": "@include",
+    "path": "director.txt",
+    "block": 6
+  },
+  {
+    "sourceBlock": 2,
+    "offset": 190,
+    "bytes": 20,
+    "line": 7,
+    "comment": "",
+    "op": "@include",
+    "path": "anims.txt",
+    "block": 4
+  },
+  {
+    "sourceBlock": 2,
+    "offset": 210,
+    "bytes": 22,
+    "line": 8,
+    "comment": "",
+    "op": "@include",
+    "path": "bitmaps.txt",
+    "block": 3
+  },
+  {
+    "sourceBlock": 2,
+    "offset": 232,
+    "bytes": 18,
+    "line": 9,
+    "comment": "",
+    "op": "@include",
+    "path": "sfx.txt",
+    "block": 0
+  },
+  {
+    "sourceBlock": 2,
+    "offset": 250,
+    "bytes": 17,
+    "line": 10,
+    "comment": "",
+    "op": "@include",
+    "path": "vo.txt",
+    "block": 8
+  },
+  {
+    "sourceBlock": 2,
+    "offset": 267,
+    "bytes": 21,
+    "line": 11,
+    "comment": "",
+    "op": "@include",
+    "path": "sprite.txt",
+    "block": 1
+  }
+]

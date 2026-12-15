@@ -1,0 +1,98 @@
+{
+  "block": 723,
+  "path": "art\\lr\\nonlang\\lvabjn01.bin",
+  "directives": [
+    {
+      "id": 6036871,
+      "fps": 8,
+      "companion": 8036872,
+      "comment": "lvabjn01 Clickables - radio"
+    }
+  ],
+  "bytes": 3630,
+  "parsed": 3630,
+  "tail": 0,
+  "tailSha256": null,
+  "frames": [
+    {
+      "offset": 8,
+      "frame": 1,
+      "draw": [
+        {
+          "offset": 16,
+          "channel": 1,
+          "cast": 1,
+          "xywh": [
+            0,
+            0,
+            640,
+            480
+          ]
+        }
+      ]
+    },
+    {
+      "offset": 25,
+      "frame": 2,
+      "draw": [
+        {
+          "offset": 33,
+          "channel": 1,
+          "cast": 2,
+          "xywh": [
+            0,
+            0,
+            640,
+            480
+          ]
+        }
+      ]
+    }
+  ],
+  "paths": [
+    {
+      "offset": 46,
+      "label": "static",
+      "first": 1,
+      "last": 1
+    },
+    {
+      "offset": 64,
+      "label": "active",
+      "first": 2,
+      "last": 2
+    }
+  ],
+  "width": 640,
+  "height": 480,
+  "assets": [
+    {
+      "offset": 98,
+      "cast": 1,
+      "width": 63,
+      "height": 26,
+      "a": 0,
+      "pixelStart": 122,
+      "pixelCount": 1638,
+      "runStart": 1760,
+      "runBytes": 104,
+      "extra": 0,
+      "indexSha256": "df8921a6db0dca352ba3fd3ab1949e3816ccafaeda77033e57d45a39c9cfa4c4",
+      "coverageSha256": "361f7cde3d161e6b19c79ef68bffe504807b820b50dae38252f977416ff870a2"
+    },
+    {
+      "offset": 1864,
+      "cast": 2,
+      "width": 63,
+      "height": 26,
+      "a": 0,
+      "pixelStart": 1888,
+      "pixelCount": 1638,
+      "runStart": 3526,
+      "runBytes": 104,
+      "extra": 0,
+      "indexSha256": "afec7f0e5c2b0e207ee5740c98f0db22188cc751f75efaffa6a3571b7e4aa0ed",
+      "coverageSha256": "361f7cde3d161e6b19c79ef68bffe504807b820b50dae38252f977416ff870a2"
+    }
+  ]
+}

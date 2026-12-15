@@ -1,0 +1,98 @@
+{
+  "block": 606,
+  "path": "art\\ki\\nonlang\\kaadih01.bin",
+  "directives": [
+    {
+      "id": 6018953,
+      "fps": 15,
+      "companion": 8018954,
+      "comment": "KAADIH01 Sight Mission - Bear handing sight story book"
+    }
+  ],
+  "bytes": 10652,
+  "parsed": 10652,
+  "tail": 0,
+  "tailSha256": null,
+  "frames": [
+    {
+      "offset": 8,
+      "frame": 1,
+      "draw": [
+        {
+          "offset": 16,
+          "channel": 1,
+          "cast": 1,
+          "xywh": [
+            0,
+            0,
+            640,
+            480
+          ]
+        }
+      ]
+    },
+    {
+      "offset": 25,
+      "frame": 2,
+      "draw": [
+        {
+          "offset": 33,
+          "channel": 1,
+          "cast": 2,
+          "xywh": [
+            0,
+            0,
+            640,
+            480
+          ]
+        }
+      ]
+    }
+  ],
+  "paths": [
+    {
+      "offset": 46,
+      "label": "static",
+      "first": 1,
+      "last": 1
+    },
+    {
+      "offset": 64,
+      "label": "animated",
+      "first": 2,
+      "last": 2
+    }
+  ],
+  "width": 640,
+  "height": 480,
+  "assets": [
+    {
+      "offset": 100,
+      "cast": 1,
+      "width": 80,
+      "height": 75,
+      "a": 0,
+      "pixelStart": 124,
+      "pixelCount": 4836,
+      "runStart": 4960,
+      "runBytes": 416,
+      "extra": 0,
+      "indexSha256": "7b7d60c1b4057b7e005458eafc519a4b0109bffbb042ce3efff867b44eeb1702",
+      "coverageSha256": "02e0e890bc1d39e3552f966c2e42cb6d180c144a8f6cf90db1d1e586ff8fe64c"
+    },
+    {
+      "offset": 5376,
+      "cast": 2,
+      "width": 80,
+      "height": 75,
+      "a": 0,
+      "pixelStart": 5400,
+      "pixelCount": 4836,
+      "runStart": 10236,
+      "runBytes": 416,
+      "extra": 0,
+      "indexSha256": "8e38deacc5c60a26ab5c15a178d80678a5b731e1addd9d73c74068bf69f66130",
+      "coverageSha256": "02e0e890bc1d39e3552f966c2e42cb6d180c144a8f6cf90db1d1e586ff8fe64c"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+/* BEAR.EXE 00479050 FUN_00479050 | reconstructed */
+
+void FUN_00479050(void)
+
+{
+  DAT_004d1c1c = FUN_00479780(FUN_00479070,FUN_00479150,0);
+  return;
+}
+

@@ -1,0 +1,6008 @@
+{
+  "block": 46,
+  "version": 1,
+  "classes": [
+    [
+      "BasicObject",
+      0
+    ],
+    [
+      "ObjectNameEntry",
+      0
+    ],
+    [
+      "ScreenTransitEntry",
+      0
+    ],
+    [
+      "TransitHelper",
+      0
+    ],
+    [
+      "BasicScreen",
+      0
+    ],
+    [
+      "TransitDoor",
+      1
+    ],
+    [
+      "TransitSOB",
+      0
+    ],
+    [
+      "RsrcLabelEntry",
+      0
+    ],
+    [
+      "SpriteResourceEntry",
+      1
+    ],
+    [
+      "UberSprite",
+      3
+    ],
+    [
+      "SerialObject",
+      0
+    ],
+    [
+      "KeyedObject",
+      0
+    ],
+    [
+      "mString",
+      0
+    ],
+    [
+      "GOB",
+      0
+    ],
+    [
+      "SOB",
+      0
+    ],
+    [
+      "CSOB",
+      0
+    ],
+    [
+      "TiledSOB",
+      0
+    ],
+    [
+      "Button",
+      0
+    ],
+    [
+      "Draggable",
+      0
+    ],
+    [
+      "TimerEntry",
+      0
+    ],
+    [
+      "Timer",
+      0
+    ],
+    [
+      "Shield",
+      0
+    ],
+    [
+      "Fader",
+      0
+    ],
+    [
+      "mPoint",
+      0
+    ],
+    [
+      "mRect",
+      0
+    ],
+    [
+      "frameRect",
+      0
+    ],
+    [
+      "Handler",
+      0
+    ],
+    [
+      "Entry",
+      0
+    ],
+    [
+      "DDatabase",
+      0
+    ],
+    [
+      "DResourceSound",
+      0
+    ],
+    [
+      "mStream",
+      0
+    ],
+    [
+      "SARStream",
+      0
+    ],
+    [
+      "DResourceData",
+      0
+    ],
+    [
+      "DResource",
+      0
+    ],
+    [
+      "Vertex",
+      0
+    ],
+    [
+      "DesignPolygon",
+      1
+    ],
+    [
+      "TextBox",
+      0
+    ],
+    [
+      "TextEntryBox",
+      0
+    ],
+    [
+      "SimpleDialog",
+      0
+    ],
+    [
+      "MultiDialog",
+      0
+    ],
+    [
+      "PopupMenu",
+      0
+    ],
+    [
+      "ListBox",
+      0
+    ],
+    [
+      "Curve",
+      0
+    ],
+    [
+      "DResourcePolygon",
+      0
+    ],
+    [
+      "Event",
+      0
+    ],
+    [
+      "CollideEvent",
+      0
+    ],
+    [
+      "NetworkEvent",
+      0
+    ],
+    [
+      "InterruptEvent",
+      0
+    ],
+    [
+      "PointEvent",
+      0
+    ],
+    [
+      "ClickEvent",
+      0
+    ],
+    [
+      "CurseEvent",
+      0
+    ],
+    [
+      "KeyEvent",
+      0
+    ],
+    [
+      "RectEvent",
+      0
+    ],
+    [
+      "PaintEvent",
+      0
+    ],
+    [
+      "ScrollEvent",
+      0
+    ],
+    [
+      "UserEvent",
+      0
+    ],
+    [
+      "UserClick",
+      0
+    ],
+    [
+      "UserCurse",
+      0
+    ],
+    [
+      "UserStop",
+      0
+    ],
+    [
+      "UserSelect",
+      0
+    ],
+    [
+      "UserTimer",
+      0
+    ],
+    [
+      "UserFrameTag",
+      0
+    ],
+    [
+      "UserCursorChange",
+      0
+    ],
+    [
+      "DResourceSpriteMovie",
+      0
+    ],
+    [
+      "DResourceDirAnimation",
+      0
+    ],
+    [
+      "DResourceBitmap",
+      0
+    ],
+    [
+      "DResourceMovie",
+      0
+    ],
+    [
+      "Path",
+      0
+    ],
+    [
+      "CollisionType",
+      0
+    ],
+    [
+      "CollisionManager",
+      0
+    ],
+    [
+      "DResourceRedirect",
+      0
+    ],
+    [
+      "DResourceText",
+      0
+    ],
+    [
+      "DResourceAnimation",
+      0
+    ],
+    [
+      "DResourceNumber",
+      0
+    ],
+    [
+      "TransImage",
+      0
+    ]
+  ],
+  "root": {
+    "at": 1389,
+    "kind": "BasicScreen",
+    "version": 0,
+    "id": 2,
+    "base": [
+      0,
+      0,
+      0
+    ],
+    "rect": [
+      0,
+      0,
+      640,
+      480
+    ],
+    "children": [
+      {
+        "at": 1418,
+        "kind": "DesignPolygon",
+        "version": 1,
+        "id": 49,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          268,
+          404,
+          210,
+          93
+        ],
+        "children": [
+          {
+            "at": 1450,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              178,
+              0,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              -196607,
+              -1,
+              65535
+            ],
+            "end": 1507,
+            "nativeRefs": [],
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 1507,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              175,
+              60,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              -196607,
+              131071,
+              0
+            ],
+            "end": 1565,
+            "nativeRefs": [],
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 1565,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              0,
+              61,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              -196607,
+              65535,
+              0
+            ],
+            "end": 1621,
+            "nativeRefs": [],
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 1621,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              28,
+              0,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              -262143,
+              65535,
+              0
+            ],
+            "end": 1677,
+            "nativeRefs": [],
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 1677,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              91,
+              32,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6007,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 1734,
+            "nativeRefs": [],
+            "asset": "info:10:uiCenterVertex.pcx"
+          }
+        ],
+        "resource": 0,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "polyheader": [
+          1,
+          43
+        ],
+        "magic": "YLOP",
+        "points": [
+          [
+            310,
+            418
+          ],
+          [
+            282,
+            479
+          ],
+          [
+            457,
+            478
+          ],
+          [
+            460,
+            418
+          ]
+        ],
+        "name": "VPathBox2",
+        "cursor": [
+          1,
+          0
+        ],
+        "end": 1815,
+        "nativeRefs": [
+          [
+            "0041ae00",
+            "0041ac20"
+          ]
+        ],
+        "asset": ""
+      },
+      {
+        "at": 1815,
+        "kind": "DesignPolygon",
+        "version": 1,
+        "id": 4,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          54,
+          150,
+          356,
+          183
+        ],
+        "children": [
+          {
+            "at": 1847,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              324,
+              0,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 1904,
+            "nativeRefs": [],
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 1904,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              324,
+              151,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 1963,
+            "nativeRefs": [],
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 1963,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              0,
+              151,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 2020,
+            "nativeRefs": [],
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 2020,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              0,
+              0,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 2075,
+            "nativeRefs": [],
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 2075,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              164,
+              77,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6007,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 2133,
+            "nativeRefs": [],
+            "asset": "info:10:uiCenterVertex.pcx"
+          }
+        ],
+        "resource": 0,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "polyheader": [
+          1,
+          43
+        ],
+        "magic": "YLOP",
+        "points": [
+          [
+            68,
+            164
+          ],
+          [
+            68,
+            315
+          ],
+          [
+            392,
+            315
+          ],
+          [
+            392,
+            164
+          ]
+        ],
+        "name": "VAllNames",
+        "cursor": [
+          1,
+          0
+        ],
+        "end": 2214,
+        "nativeRefs": [
+          [
+            "0041ad94",
+            "0041ac20"
+          ]
+        ],
+        "asset": ""
+      },
+      {
+        "at": 2214,
+        "kind": "DesignPolygon",
+        "version": 1,
+        "id": 6,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          53,
+          108,
+          356,
+          54
+        ],
+        "children": [
+          {
+            "at": 2244,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              324,
+              0,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 2301,
+            "nativeRefs": [],
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 2301,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              324,
+              22,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 2359,
+            "nativeRefs": [],
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 2359,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              0,
+              22,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 2415,
+            "nativeRefs": [],
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 2415,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              0,
+              0,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 2470,
+            "nativeRefs": [],
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 2470,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              164,
+              13,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6007,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 2528,
+            "nativeRefs": [],
+            "asset": "info:10:uiCenterVertex.pcx"
+          }
+        ],
+        "resource": 0,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "polyheader": [
+          1,
+          43
+        ],
+        "magic": "YLOP",
+        "points": [
+          [
+            67,
+            122
+          ],
+          [
+            67,
+            144
+          ],
+          [
+            391,
+            144
+          ],
+          [
+            391,
+            122
+          ]
+        ],
+        "name": "VNameBox",
+        "cursor": [
+          1,
+          0
+        ],
+        "end": 2608,
+        "nativeRefs": [
+          [
+            "0041ad88",
+            "0041ac20"
+          ]
+        ],
+        "asset": ""
+      },
+      {
+        "at": 2608,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 7,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          640,
+          480
+        ],
+        "children": [],
+        "resource": 4000987,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "NameBox",
+        "initial": "",
+        "entries": [],
+        "options": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 2685,
+        "nativeRefs": [
+          [
+            "0041ac86",
+            "0041ac20"
+          ]
+        ],
+        "asset": "cd:294:Art\\FS\\nonlang\\FSOMIW01.pcx"
+      },
+      {
+        "at": 2685,
+        "kind": "DesignPolygon",
+        "version": 1,
+        "id": 9,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          447,
+          248,
+          143,
+          252
+        ],
+        "children": [
+          {
+            "at": 2718,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              64,
+              0,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 2774,
+            "nativeRefs": [],
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 2774,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              111,
+              37,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 2831,
+            "nativeRefs": [],
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 2831,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              98,
+              131,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 2889,
+            "nativeRefs": [],
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 2889,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              58,
+              147,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 2947,
+            "nativeRefs": [],
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 2947,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              80,
+              156,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 3005,
+            "nativeRefs": [],
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 3005,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              72,
+              220,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              -196607,
+              65535,
+              0
+            ],
+            "end": 3063,
+            "nativeRefs": [],
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 3063,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              1,
+              217,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              -196607,
+              65535,
+              0
+            ],
+            "end": 3121,
+            "nativeRefs": [],
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 3121,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              0,
+              59,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 3177,
+            "nativeRefs": [],
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 3177,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              57,
+              112,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6007,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              458753,
+              262144,
+              0
+            ],
+            "end": 3234,
+            "nativeRefs": [],
+            "asset": "info:10:uiCenterVertex.pcx"
+          }
+        ],
+        "resource": 0,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "polyheader": [
+          1,
+          43
+        ],
+        "magic": "YLOP",
+        "points": [
+          [
+            461,
+            321
+          ],
+          [
+            462,
+            479
+          ],
+          [
+            533,
+            482
+          ],
+          [
+            541,
+            418
+          ],
+          [
+            519,
+            409
+          ],
+          [
+            559,
+            393
+          ],
+          [
+            572,
+            299
+          ],
+          [
+            525,
+            262
+          ]
+        ],
+        "name": "VPathBox",
+        "cursor": [
+          1,
+          0
+        ],
+        "end": 3346,
+        "nativeRefs": [
+          [
+            "0041adee",
+            "0041ac20"
+          ]
+        ],
+        "asset": ""
+      },
+      {
+        "at": 3346,
+        "kind": "DesignPolygon",
+        "version": 1,
+        "id": 11,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          350,
+          352,
+          66,
+          61
+        ],
+        "children": [
+          {
+            "at": 3377,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              34,
+              0,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 3433,
+            "nativeRefs": [],
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 3433,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              34,
+              29,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 3490,
+            "nativeRefs": [],
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 3490,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              0,
+              29,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 3546,
+            "nativeRefs": [],
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 3546,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              0,
+              0,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 3601,
+            "nativeRefs": [],
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 3601,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              19,
+              16,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6007,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 3658,
+            "nativeRefs": [],
+            "asset": "info:10:uiCenterVertex.pcx"
+          }
+        ],
+        "resource": 0,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "polyheader": [
+          1,
+          43
+        ],
+        "magic": "YLOP",
+        "points": [
+          [
+            364,
+            366
+          ],
+          [
+            364,
+            395
+          ],
+          [
+            398,
+            395
+          ],
+          [
+            398,
+            366
+          ]
+        ],
+        "name": "VDayBox",
+        "cursor": [
+          1,
+          0
+        ],
+        "end": 3737,
+        "nativeRefs": [
+          [
+            "0041adb8",
+            "0041ac20"
+          ]
+        ],
+        "asset": ""
+      },
+      {
+        "at": 3737,
+        "kind": "DesignPolygon",
+        "version": 1,
+        "id": 13,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          26,
+          418,
+          94,
+          73
+        ],
+        "children": [
+          {
+            "at": 3767,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              14,
+              0,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 3823,
+            "nativeRefs": [],
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 3823,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              59,
+              4,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 3880,
+            "nativeRefs": [],
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 3880,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              62,
+              31,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 3937,
+            "nativeRefs": [],
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 3937,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              17,
+              41,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 3994,
+            "nativeRefs": [],
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 3994,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              0,
+              23,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 4050,
+            "nativeRefs": [],
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 4050,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              33,
+              22,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6007,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 4107,
+            "nativeRefs": [],
+            "asset": "info:10:uiCenterVertex.pcx"
+          }
+        ],
+        "resource": 0,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "polyheader": [
+          1,
+          43
+        ],
+        "magic": "YLOP",
+        "points": [
+          [
+            40,
+            455
+          ],
+          [
+            57,
+            473
+          ],
+          [
+            102,
+            463
+          ],
+          [
+            99,
+            436
+          ],
+          [
+            54,
+            432
+          ]
+        ],
+        "name": "VExitArrow",
+        "cursor": [
+          1,
+          0
+        ],
+        "end": 4197,
+        "nativeRefs": [
+          [
+            "0041adca",
+            "0041ac20"
+          ]
+        ],
+        "asset": ""
+      },
+      {
+        "at": 4197,
+        "kind": "DesignPolygon",
+        "version": 1,
+        "id": 15,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          128,
+          351,
+          211,
+          58
+        ],
+        "children": [
+          {
+            "at": 4229,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              179,
+              0,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 4286,
+            "nativeRefs": [],
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 4286,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              179,
+              26,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 4344,
+            "nativeRefs": [],
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 4344,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              0,
+              26,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 4400,
+            "nativeRefs": [],
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 4400,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              0,
+              0,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 4455,
+            "nativeRefs": [],
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 4455,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              91,
+              15,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6007,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 4512,
+            "nativeRefs": [],
+            "asset": "info:10:uiCenterVertex.pcx"
+          }
+        ],
+        "resource": 0,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "polyheader": [
+          1,
+          43
+        ],
+        "magic": "YLOP",
+        "points": [
+          [
+            142,
+            365
+          ],
+          [
+            142,
+            391
+          ],
+          [
+            321,
+            391
+          ],
+          [
+            321,
+            365
+          ]
+        ],
+        "name": "VMonthBox",
+        "cursor": [
+          1,
+          0
+        ],
+        "end": 4593,
+        "nativeRefs": [
+          [
+            "0041ada6",
+            "0041ac20"
+          ]
+        ],
+        "asset": ""
+      },
+      {
+        "at": 4593,
+        "kind": "DesignPolygon",
+        "version": 1,
+        "id": 17,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          66,
+          364,
+          61,
+          67
+        ],
+        "children": [
+          {
+            "at": 4623,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              29,
+              0,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              -262143,
+              196607,
+              0
+            ],
+            "end": 4679,
+            "nativeRefs": [],
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 4679,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              29,
+              35,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              -196607,
+              -1,
+              65535
+            ],
+            "end": 4736,
+            "nativeRefs": [],
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 4736,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              0,
+              35,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              -196607,
+              -1,
+              65535
+            ],
+            "end": 4792,
+            "nativeRefs": [],
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 4792,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              0,
+              0,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              -196607,
+              -1,
+              65535
+            ],
+            "end": 4847,
+            "nativeRefs": [],
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 4847,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              16,
+              19,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6007,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              589825,
+              851968,
+              0
+            ],
+            "end": 4904,
+            "nativeRefs": [],
+            "asset": "info:10:uiCenterVertex.pcx"
+          }
+        ],
+        "resource": 0,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "polyheader": [
+          1,
+          43
+        ],
+        "magic": "YLOP",
+        "points": [
+          [
+            80,
+            378
+          ],
+          [
+            80,
+            413
+          ],
+          [
+            109,
+            413
+          ],
+          [
+            109,
+            378
+          ]
+        ],
+        "name": "PMonthDown",
+        "cursor": [
+          1,
+          0
+        ],
+        "end": 4986,
+        "nativeRefs": [
+          [
+            "0041ae6c",
+            "0041ac20"
+          ]
+        ],
+        "asset": ""
+      },
+      {
+        "at": 4986,
+        "kind": "DesignPolygon",
+        "version": 1,
+        "id": 19,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          68,
+          319,
+          61,
+          69
+        ],
+        "children": [
+          {
+            "at": 5016,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              29,
+              0,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              -196607,
+              131071,
+              0
+            ],
+            "end": 5072,
+            "nativeRefs": [],
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 5072,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              29,
+              37,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 5129,
+            "nativeRefs": [],
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 5129,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              0,
+              37,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              -262143,
+              65535,
+              0
+            ],
+            "end": 5185,
+            "nativeRefs": [],
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 5185,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              0,
+              0,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              -196607,
+              65535,
+              0
+            ],
+            "end": 5240,
+            "nativeRefs": [],
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 5240,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              16,
+              20,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6007,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 5297,
+            "nativeRefs": [],
+            "asset": "info:10:uiCenterVertex.pcx"
+          }
+        ],
+        "resource": 0,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "polyheader": [
+          1,
+          43
+        ],
+        "magic": "YLOP",
+        "points": [
+          [
+            82,
+            333
+          ],
+          [
+            82,
+            370
+          ],
+          [
+            111,
+            370
+          ],
+          [
+            111,
+            333
+          ]
+        ],
+        "name": "PMonthUp",
+        "cursor": [
+          1,
+          0
+        ],
+        "end": 5377,
+        "nativeRefs": [
+          [
+            "0041ae5a",
+            "0041ac20"
+          ]
+        ],
+        "asset": ""
+      },
+      {
+        "at": 5377,
+        "kind": "DesignPolygon",
+        "version": 1,
+        "id": 21,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          398,
+          359,
+          62,
+          65
+        ],
+        "children": [
+          {
+            "at": 5408,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              30,
+              0,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 5464,
+            "nativeRefs": [],
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 5464,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              30,
+              33,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              -196607,
+              65535,
+              0
+            ],
+            "end": 5521,
+            "nativeRefs": [],
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 5521,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              0,
+              33,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              -131071,
+              131071,
+              0
+            ],
+            "end": 5577,
+            "nativeRefs": [],
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 5577,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              0,
+              0,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              -65535,
+              196607,
+              0
+            ],
+            "end": 5632,
+            "nativeRefs": [],
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 5632,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              17,
+              18,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6007,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              393217,
+              589824,
+              0
+            ],
+            "end": 5689,
+            "nativeRefs": [],
+            "asset": "info:10:uiCenterVertex.pcx"
+          }
+        ],
+        "resource": 0,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "polyheader": [
+          1,
+          43
+        ],
+        "magic": "YLOP",
+        "points": [
+          [
+            412,
+            373
+          ],
+          [
+            412,
+            406
+          ],
+          [
+            442,
+            406
+          ],
+          [
+            442,
+            373
+          ]
+        ],
+        "name": "PDayDown",
+        "cursor": [
+          1,
+          0
+        ],
+        "end": 5769,
+        "nativeRefs": [
+          [
+            "0041ae48",
+            "0041ac20"
+          ]
+        ],
+        "asset": ""
+      },
+      {
+        "at": 5769,
+        "kind": "DesignPolygon",
+        "version": 1,
+        "id": 23,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          400,
+          314,
+          62,
+          68
+        ],
+        "children": [
+          {
+            "at": 5800,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              30,
+              0,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              -131071,
+              196607,
+              0
+            ],
+            "end": 5856,
+            "nativeRefs": [],
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 5856,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              30,
+              36,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 5913,
+            "nativeRefs": [],
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 5913,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              0,
+              36,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 5969,
+            "nativeRefs": [],
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 5969,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              0,
+              0,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              -196607,
+              65535,
+              0
+            ],
+            "end": 6024,
+            "nativeRefs": [],
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 6024,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              17,
+              20,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6007,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              393217,
+              655360,
+              0
+            ],
+            "end": 6081,
+            "nativeRefs": [],
+            "asset": "info:10:uiCenterVertex.pcx"
+          }
+        ],
+        "resource": 0,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "polyheader": [
+          1,
+          43
+        ],
+        "magic": "YLOP",
+        "points": [
+          [
+            414,
+            328
+          ],
+          [
+            414,
+            364
+          ],
+          [
+            444,
+            364
+          ],
+          [
+            444,
+            328
+          ]
+        ],
+        "name": "PDayUp",
+        "cursor": [
+          1,
+          0
+        ],
+        "end": 6159,
+        "nativeRefs": [
+          [
+            "0041ae36",
+            "0041ac20"
+          ]
+        ],
+        "asset": ""
+      },
+      {
+        "at": 6159,
+        "kind": "DesignPolygon",
+        "version": 1,
+        "id": 25,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          398,
+          231,
+          58,
+          66
+        ],
+        "children": [
+          {
+            "at": 6190,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              26,
+              0,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              -196607,
+              131071,
+              0
+            ],
+            "end": 6246,
+            "nativeRefs": [],
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 6246,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              26,
+              34,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              -196607,
+              131071,
+              0
+            ],
+            "end": 6303,
+            "nativeRefs": [],
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 6303,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              0,
+              34,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              -196607,
+              131071,
+              0
+            ],
+            "end": 6359,
+            "nativeRefs": [],
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 6359,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              0,
+              0,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              -196607,
+              65535,
+              0
+            ],
+            "end": 6414,
+            "nativeRefs": [],
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 6414,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              15,
+              19,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6007,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              393217,
+              720896,
+              0
+            ],
+            "end": 6471,
+            "nativeRefs": [],
+            "asset": "info:10:uiCenterVertex.pcx"
+          }
+        ],
+        "resource": 0,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "polyheader": [
+          1,
+          43
+        ],
+        "magic": "YLOP",
+        "points": [
+          [
+            412,
+            245
+          ],
+          [
+            412,
+            279
+          ],
+          [
+            438,
+            279
+          ],
+          [
+            438,
+            245
+          ]
+        ],
+        "name": "PNameDown",
+        "cursor": [
+          1,
+          0
+        ],
+        "end": 6552,
+        "nativeRefs": [
+          [
+            "0041ae24",
+            "0041ac20"
+          ]
+        ],
+        "asset": ""
+      },
+      {
+        "at": 6552,
+        "kind": "DesignPolygon",
+        "version": 1,
+        "id": 27,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          401,
+          148,
+          55,
+          68
+        ],
+        "children": [
+          {
+            "at": 6583,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              23,
+              0,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              -65535,
+              131071,
+              0
+            ],
+            "end": 6639,
+            "nativeRefs": [],
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 6639,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              23,
+              36,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 6696,
+            "nativeRefs": [],
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 6696,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              0,
+              36,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              -131071,
+              131071,
+              0
+            ],
+            "end": 6752,
+            "nativeRefs": [],
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 6752,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              0,
+              0,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              -196607,
+              65535,
+              0
+            ],
+            "end": 6807,
+            "nativeRefs": [],
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 6807,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              13,
+              20,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6007,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 6864,
+            "nativeRefs": [],
+            "asset": "info:10:uiCenterVertex.pcx"
+          }
+        ],
+        "resource": 0,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "polyheader": [
+          1,
+          43
+        ],
+        "magic": "YLOP",
+        "points": [
+          [
+            415,
+            162
+          ],
+          [
+            415,
+            198
+          ],
+          [
+            438,
+            198
+          ],
+          [
+            438,
+            162
+          ]
+        ],
+        "name": "PNameUp",
+        "cursor": [
+          1,
+          0
+        ],
+        "end": 6943,
+        "nativeRefs": [
+          [
+            "0041ae12",
+            "0041ac20"
+          ]
+        ],
+        "asset": ""
+      },
+      {
+        "at": 6943,
+        "kind": "DesignPolygon",
+        "version": 1,
+        "id": 29,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          524,
+          166,
+          131,
+          161
+        ],
+        "children": [
+          {
+            "at": 6976,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              70,
+              16,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 7033,
+            "nativeRefs": [],
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 7033,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              99,
+              25,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 7090,
+            "nativeRefs": [],
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 7090,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              94,
+              48,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 7147,
+            "nativeRefs": [],
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 7147,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              81,
+              129,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 7205,
+            "nativeRefs": [],
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 7205,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              17,
+              83,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 7262,
+            "nativeRefs": [],
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 7262,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              0,
+              33,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 7318,
+            "nativeRefs": [],
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 7318,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              27,
+              0,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 7374,
+            "nativeRefs": [],
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 7374,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              51,
+              66,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6007,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 7431,
+            "nativeRefs": [],
+            "asset": "info:10:uiCenterVertex.pcx"
+          }
+        ],
+        "resource": 0,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "polyheader": [
+          1,
+          43
+        ],
+        "magic": "YLOP",
+        "points": [
+          [
+            565,
+            180
+          ],
+          [
+            538,
+            213
+          ],
+          [
+            555,
+            263
+          ],
+          [
+            619,
+            309
+          ],
+          [
+            632,
+            228
+          ],
+          [
+            637,
+            205
+          ],
+          [
+            608,
+            196
+          ]
+        ],
+        "name": "VBearSignbox",
+        "cursor": [
+          1,
+          0
+        ],
+        "end": 7539,
+        "nativeRefs": [
+          [
+            "0041addc",
+            "0041ac20"
+          ]
+        ],
+        "asset": ""
+      },
+      {
+        "at": 7539,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 30,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          -1,
+          0,
+          100,
+          100
+        ],
+        "children": [],
+        "resource": 6100,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "Bear",
+        "initial": "",
+        "entries": [
+          {
+            "at": 7601,
+            "image": 0,
+            "sound": 3101023,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "GoodBye",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "0041ca85",
+                "0041c950"
+              ]
+            ],
+            "assets": {
+              "sound": "vo:131:FS\\FQDEBE01.wav"
+            }
+          },
+          {
+            "at": 7646,
+            "image": 0,
+            "sound": 3100002,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "VOage",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "0041c87d",
+                "0041c6e0"
+              ]
+            ],
+            "assets": {
+              "sound": "vo:132:FS\\FSDQBE01.wav"
+            }
+          },
+          {
+            "at": 7689,
+            "image": 0,
+            "sound": 3100003,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "VOclick",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "0041c8d3",
+                "0041c6e0"
+              ],
+              [
+                "0041ca15",
+                "0041c950"
+              ]
+            ],
+            "assets": {
+              "sound": "vo:130:FS\\FSDEBE02.wav"
+            }
+          },
+          {
+            "at": 7734,
+            "image": 0,
+            "sound": 3100001,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "VOhi",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "0041b5fc",
+                "0041b0b0"
+              ]
+            ],
+            "assets": {
+              "sound": "vo:129:FS\\FSDEBE01.wav"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 7787,
+        "nativeRefs": [
+          [
+            "00408442",
+            "00408430"
+          ],
+          [
+            "00408756",
+            "00408720"
+          ],
+          [
+            "00409425",
+            "00409380"
+          ],
+          [
+            "0040c221",
+            "0040c210"
+          ],
+          [
+            "0040c593",
+            "0040c580"
+          ],
+          [
+            "0040d89d",
+            "0040d840"
+          ],
+          [
+            "0040e9db",
+            "0040e940"
+          ],
+          [
+            "0040fb77",
+            "0040fb50"
+          ],
+          [
+            "004104e7",
+            "004104b0"
+          ],
+          [
+            "004128f2",
+            "004128e0"
+          ],
+          [
+            "004144f5",
+            "004144e0"
+          ],
+          [
+            "00416c40",
+            "00416c30"
+          ],
+          [
+            "00417270",
+            "00417260"
+          ],
+          [
+            "004176b2",
+            "004176a0"
+          ],
+          [
+            "004183ba",
+            "00418390"
+          ],
+          [
+            "00418e80",
+            "00418e70"
+          ],
+          [
+            "00419910",
+            "00419900"
+          ],
+          [
+            "00419b96",
+            "00419b70"
+          ],
+          [
+            "0041a200",
+            "0041a1f0"
+          ],
+          [
+            "0041ace0",
+            "0041ac20"
+          ],
+          [
+            "0041e502",
+            "0041e4f0"
+          ],
+          [
+            "0041f195",
+            "0041f160"
+          ],
+          [
+            "0041fd82",
+            "0041fd70"
+          ],
+          [
+            "004208c2",
+            "004208b0"
+          ],
+          [
+            "00421ba0",
+            "00421b90"
+          ],
+          [
+            "00422550",
+            "00422510"
+          ],
+          [
+            "00423f25",
+            "00423f10"
+          ],
+          [
+            "00424a14",
+            "004249c0"
+          ],
+          [
+            "00426f60",
+            "00426f50"
+          ],
+          [
+            "004271a2",
+            "00427190"
+          ],
+          [
+            "004278a2",
+            "00427890"
+          ],
+          [
+            "0042869f",
+            "00428650"
+          ],
+          [
+            "0042929b",
+            "00429280"
+          ],
+          [
+            "0042b116",
+            "0042b0f0"
+          ],
+          [
+            "0042cd39",
+            "0042cd10"
+          ],
+          [
+            "004354e0",
+            "004354d0"
+          ],
+          [
+            "004359d2",
+            "004359c0"
+          ],
+          [
+            "004363b0",
+            "004363a0"
+          ],
+          [
+            "00436720",
+            "00436710"
+          ],
+          [
+            "00436fa0",
+            "00436f90"
+          ],
+          [
+            "00437902",
+            "004378f0"
+          ],
+          [
+            "00437e87",
+            "00437e60"
+          ],
+          [
+            "00438f70",
+            "00438f60"
+          ],
+          [
+            "0045d57a",
+            "0045d550"
+          ],
+          [
+            "0045d901",
+            "0045d550"
+          ],
+          [
+            "0045da3d",
+            "0045d550"
+          ],
+          [
+            "0045db1b",
+            "0045d550"
+          ],
+          [
+            "0045dbf9",
+            "0045d550"
+          ],
+          [
+            "0045ec20",
+            "0045ec10"
+          ],
+          [
+            "0045f2de",
+            "0045f270"
+          ]
+        ],
+        "asset": "info:20:uberDefault.pcx"
+      },
+      {
+        "at": 7787,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 31,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          -79,
+          18,
+          0,
+          0
+        ],
+        "children": [],
+        "resource": 0,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "NamesList",
+        "initial": "",
+        "entries": [],
+        "options": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 7864,
+        "nativeRefs": [],
+        "asset": ""
+      },
+      {
+        "at": 7864,
+        "kind": "MultiDialog",
+        "version": 0,
+        "id": 0,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          234,
+          125,
+          0,
+          0
+        ],
+        "children": [
+          {
+            "at": 7892,
+            "kind": "TextBox",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              0,
+              0,
+              55,
+              16
+            ],
+            "children": [],
+            "end": 7919,
+            "nativeRefs": [],
+            "asset": ""
+          },
+          {
+            "at": 7919,
+            "kind": "TextEntryBox",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              55,
+              0,
+              150,
+              16
+            ],
+            "children": [],
+            "end": 7948,
+            "nativeRefs": [],
+            "asset": ""
+          }
+        ],
+        "settings": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          11796481,
+          458752,
+          0
+        ],
+        "end": 7976,
+        "nativeRefs": [],
+        "asset": ""
+      },
+      {
+        "at": 7976,
+        "kind": "MultiDialog",
+        "version": 0,
+        "id": 0,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          304,
+          228,
+          0,
+          0
+        ],
+        "children": [
+          {
+            "at": 8005,
+            "kind": "TextBox",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              0,
+              0,
+              55,
+              16
+            ],
+            "children": [],
+            "end": 8032,
+            "nativeRefs": [],
+            "asset": ""
+          },
+          {
+            "at": 8032,
+            "kind": "TextEntryBox",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              55,
+              0,
+              150,
+              16
+            ],
+            "children": [],
+            "end": 8061,
+            "nativeRefs": [],
+            "asset": ""
+          }
+        ],
+        "settings": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          9764865,
+          524288,
+          0
+        ],
+        "end": 8089,
+        "nativeRefs": [],
+        "asset": ""
+      },
+      {
+        "at": 8089,
+        "kind": "MultiDialog",
+        "version": 0,
+        "id": 0,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          145,
+          370,
+          0,
+          0
+        ],
+        "children": [
+          {
+            "at": 8118,
+            "kind": "TextBox",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              0,
+              0,
+              55,
+              16
+            ],
+            "children": [],
+            "end": 8145,
+            "nativeRefs": [],
+            "asset": ""
+          },
+          {
+            "at": 8145,
+            "kind": "TextEntryBox",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              55,
+              0,
+              150,
+              16
+            ],
+            "children": [],
+            "end": 8174,
+            "nativeRefs": [],
+            "asset": ""
+          }
+        ],
+        "settings": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          7995393,
+          655360,
+          0
+        ],
+        "end": 8202,
+        "nativeRefs": [],
+        "asset": ""
+      },
+      {
+        "at": 8202,
+        "kind": "MultiDialog",
+        "version": 0,
+        "id": 0,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          476,
+          182,
+          0,
+          0
+        ],
+        "children": [
+          {
+            "at": 8231,
+            "kind": "TextBox",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              0,
+              0,
+              55,
+              16
+            ],
+            "children": [],
+            "end": 8258,
+            "nativeRefs": [],
+            "asset": ""
+          },
+          {
+            "at": 8258,
+            "kind": "TextEntryBox",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              55,
+              0,
+              150,
+              16
+            ],
+            "children": [],
+            "end": 8287,
+            "nativeRefs": [],
+            "asset": ""
+          }
+        ],
+        "settings": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          9633793,
+          196608,
+          0
+        ],
+        "end": 8315,
+        "nativeRefs": [],
+        "asset": ""
+      },
+      {
+        "at": 8315,
+        "kind": "MultiDialog",
+        "version": 0,
+        "id": 0,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          516,
+          330,
+          0,
+          0
+        ],
+        "children": [
+          {
+            "at": 8344,
+            "kind": "TextBox",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              0,
+              0,
+              55,
+              16
+            ],
+            "children": [],
+            "end": 8371,
+            "nativeRefs": [],
+            "asset": ""
+          },
+          {
+            "at": 8371,
+            "kind": "TextEntryBox",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              55,
+              0,
+              150,
+              16
+            ],
+            "children": [],
+            "end": 8400,
+            "nativeRefs": [],
+            "asset": ""
+          }
+        ],
+        "settings": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          4194305,
+          589824,
+          0
+        ],
+        "end": 8428,
+        "nativeRefs": [],
+        "asset": ""
+      },
+      {
+        "at": 8428,
+        "kind": "MultiDialog",
+        "version": 0,
+        "id": 0,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          32,
+          331,
+          0,
+          0
+        ],
+        "children": [
+          {
+            "at": 8456,
+            "kind": "TextBox",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              0,
+              0,
+              55,
+              16
+            ],
+            "children": [],
+            "end": 8483,
+            "nativeRefs": [],
+            "asset": ""
+          },
+          {
+            "at": 8483,
+            "kind": "TextEntryBox",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              55,
+              0,
+              150,
+              16
+            ],
+            "children": [],
+            "end": 8512,
+            "nativeRefs": [],
+            "asset": ""
+          }
+        ],
+        "settings": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          851969,
+          524288,
+          0
+        ],
+        "end": 8540,
+        "nativeRefs": [],
+        "asset": ""
+      },
+      {
+        "at": 8540,
+        "kind": "MultiDialog",
+        "version": 0,
+        "id": 0,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          357,
+          365,
+          0,
+          0
+        ],
+        "children": [
+          {
+            "at": 8569,
+            "kind": "TextBox",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              0,
+              0,
+              55,
+              16
+            ],
+            "children": [],
+            "end": 8596,
+            "nativeRefs": [],
+            "asset": ""
+          },
+          {
+            "at": 8596,
+            "kind": "TextEntryBox",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              55,
+              0,
+              150,
+              16
+            ],
+            "children": [],
+            "end": 8625,
+            "nativeRefs": [],
+            "asset": ""
+          }
+        ],
+        "settings": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "end": 8653,
+        "nativeRefs": [],
+        "asset": ""
+      },
+      {
+        "at": 8653,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 32,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          640,
+          480
+        ],
+        "children": [],
+        "resource": 4000989,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "UDayBox",
+        "initial": "",
+        "entries": [],
+        "options": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 8730,
+        "nativeRefs": [
+          [
+            "0041acbc",
+            "0041ac20"
+          ]
+        ],
+        "asset": "cd:292:Art\\FS\\nonlang\\FSOMIW03.pcx"
+      },
+      {
+        "at": 8730,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 33,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          640,
+          480
+        ],
+        "children": [],
+        "resource": 4000992,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "UExitButton",
+        "initial": "",
+        "entries": [],
+        "options": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 8811,
+        "nativeRefs": [
+          [
+            "0041acce",
+            "0041ac20"
+          ]
+        ],
+        "asset": "cd:297:Art\\FS\\nonlang\\FSOMIY01.pcx"
+      },
+      {
+        "at": 8811,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 34,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          541,
+          2,
+          0,
+          0
+        ],
+        "children": [],
+        "resource": 0,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "NameTextBox",
+        "initial": "",
+        "entries": [
+          {
+            "at": 8880,
+            "image": 4000987,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "UNameTextBox",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [],
+            "assets": {
+              "image": "cd:294:Art\\FS\\nonlang\\FSOMIW01.pcx"
+            }
+          }
+        ],
+        "options": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 8941,
+        "nativeRefs": [],
+        "asset": ""
+      },
+      {
+        "at": 8941,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 35,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          640,
+          480
+        ],
+        "children": [],
+        "resource": 4000988,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "MonthsBox",
+        "initial": "",
+        "entries": [],
+        "options": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 9020,
+        "nativeRefs": [
+          [
+            "0041acaa",
+            "0041ac20"
+          ]
+        ],
+        "asset": "cd:295:Art\\FS\\nonlang\\FSOMIW02.pcx"
+      },
+      {
+        "at": 9020,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 36,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          640,
+          480
+        ],
+        "children": [],
+        "resource": 4000985,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "NamesUp",
+        "initial": "",
+        "entries": [],
+        "options": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 9097,
+        "nativeRefs": [
+          [
+            "0041ad16",
+            "0041ac20"
+          ]
+        ],
+        "asset": "cd:298:Art\\FS\\nonlang\\FSOMIV01.pcx"
+      },
+      {
+        "at": 9097,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 37,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          640,
+          480
+        ],
+        "children": [],
+        "resource": 4000986,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "NamesDown",
+        "initial": "",
+        "entries": [],
+        "options": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 9176,
+        "nativeRefs": [
+          [
+            "0041ad28",
+            "0041ac20"
+          ]
+        ],
+        "asset": "cd:293:Art\\FS\\nonlang\\FSOMIV02.pcx"
+      },
+      {
+        "at": 9176,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 38,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          640,
+          480
+        ],
+        "children": [],
+        "resource": 4001191,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "MonthDown",
+        "initial": "",
+        "entries": [],
+        "options": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 9255,
+        "nativeRefs": [
+          [
+            "0041ad70",
+            "0041ac20"
+          ]
+        ],
+        "asset": "cd:290:Art\\FS\\nonlang\\FSOMKQ01.pcx"
+      },
+      {
+        "at": 9255,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 39,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          640,
+          480
+        ],
+        "children": [],
+        "resource": 4000991,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "ForwardBox",
+        "initial": "",
+        "entries": [],
+        "options": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 9335,
+        "nativeRefs": [
+          [
+            "0041ac98",
+            "0041ac20"
+          ]
+        ],
+        "asset": "cd:285:Art\\FS\\eng\\FSOMIX01.pcx"
+      },
+      {
+        "at": 9335,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 40,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          640,
+          480
+        ],
+        "children": [],
+        "resource": 4001192,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "ScrollUp",
+        "initial": "",
+        "entries": [],
+        "options": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 9413,
+        "nativeRefs": [
+          [
+            "0041ad3a",
+            "0041ac20"
+          ]
+        ],
+        "asset": "cd:291:Art\\FS\\nonlang\\FSOMKQ02.pcx"
+      },
+      {
+        "at": 9413,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 41,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          640,
+          480
+        ],
+        "children": [],
+        "resource": 4000994,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "ScrollDown",
+        "initial": "",
+        "entries": [],
+        "options": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 9493,
+        "nativeRefs": [
+          [
+            "0041ad4c",
+            "0041ac20"
+          ]
+        ],
+        "asset": "cd:301:Art\\FS\\nonlang\\FSOMJA02.pcx"
+      },
+      {
+        "at": 9493,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 42,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          640,
+          480
+        ],
+        "children": [],
+        "resource": 4000993,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "MonthUp",
+        "initial": "",
+        "entries": [],
+        "options": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 9570,
+        "nativeRefs": [
+          [
+            "0041ad5e",
+            "0041ac20"
+          ]
+        ],
+        "asset": "cd:299:Art\\FS\\nonlang\\FSOMJA01.pcx"
+      },
+      {
+        "at": 9570,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 43,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          640,
+          480
+        ],
+        "children": [],
+        "resource": 7001107,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "MonthsText",
+        "initial": "",
+        "entries": [],
+        "options": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 9650,
+        "nativeRefs": [
+          [
+            "0041ac50",
+            "0041ac20"
+          ]
+        ],
+        "asset": "cd:283:Art\\FS\\eng\\FSOMIZ01.pcx"
+      },
+      {
+        "at": 9650,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 44,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          358,
+          364,
+          26,
+          28
+        ],
+        "children": [],
+        "resource": 7001108,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "DateText",
+        "initial": "",
+        "entries": [],
+        "options": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 9730,
+        "nativeRefs": [
+          [
+            "0041ac62",
+            "0041ac20"
+          ]
+        ],
+        "asset": "cd:289:Art\\FS\\nonlang\\FSOMJC01.pcx"
+      },
+      {
+        "at": 9730,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 45,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          375,
+          364,
+          26,
+          28
+        ],
+        "children": [],
+        "resource": 7001108,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "DateText2",
+        "initial": "",
+        "entries": [],
+        "options": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 9811,
+        "nativeRefs": [
+          [
+            "0041ac74",
+            "0041ac20"
+          ]
+        ],
+        "asset": "cd:289:Art\\FS\\nonlang\\FSOMJC01.pcx"
+      },
+      {
+        "at": 9811,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 46,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          70,
+          191,
+          0,
+          0
+        ],
+        "children": [],
+        "resource": 0,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "an2",
+        "initial": "",
+        "entries": [],
+        "options": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 9883,
+        "nativeRefs": [],
+        "asset": ""
+      },
+      {
+        "at": 9883,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 47,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          109,
+          -1,
+          100,
+          100
+        ],
+        "children": [],
+        "resource": 6100,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "DEFAULTF",
+        "initial": "",
+        "entries": [
+          {
+            "at": 9950,
+            "image": 0,
+            "sound": 1000233,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "MUSIC",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "00401cd2",
+                "00401c70"
+              ],
+              [
+                "00410899",
+                "00410830"
+              ],
+              [
+                "00411aff",
+                "00410a10"
+              ],
+              [
+                "00416dd2",
+                "00416d20"
+              ],
+              [
+                "0041996f",
+                "00419940"
+              ],
+              [
+                "004199a4",
+                "00419980"
+              ],
+              [
+                "0041b619",
+                "0041b0b0"
+              ],
+              [
+                "00421cb9",
+                "00421c50"
+              ],
+              [
+                "00422317",
+                "00421e20"
+              ],
+              [
+                "004253a7",
+                "00424ec0"
+              ],
+              [
+                "00425477",
+                "00424ec0"
+              ],
+              [
+                "0042b389",
+                "0042b320"
+              ],
+              [
+                "0042bf4e",
+                "0042b4f0"
+              ],
+              [
+                "00437f59",
+                "00437ef0"
+              ],
+              [
+                "0043812c",
+                "00438060"
+              ]
+            ],
+            "assets": {
+              "sound": "sfx:46:FS\\FSFXKZ03.wav"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 10004,
+        "nativeRefs": [
+          [
+            "0041ad04",
+            "0041ac20"
+          ]
+        ],
+        "asset": "info:20:uberDefault.pcx"
+      },
+      {
+        "at": 10004,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 48,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          216,
+          0,
+          100,
+          100
+        ],
+        "children": [],
+        "resource": 6100,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "SFX",
+        "initial": "",
+        "entries": [
+          {
+            "at": 10066,
+            "image": 0,
+            "sound": 1000234,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "BadKey",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "0041c4ba",
+                "0041c0f0"
+              ],
+              [
+                "0041c64d",
+                "0041c0f0"
+              ]
+            ],
+            "assets": {
+              "sound": "sfx:44:FS\\FSFXKZ04.wav"
+            }
+          },
+          {
+            "at": 10110,
+            "image": 0,
+            "sound": 1000157,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "EnterPress",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "0041c925",
+                "0041c6e0"
+              ]
+            ],
+            "assets": {
+              "sound": "sfx:148:ZZ\\ZOFXLB01.wav"
+            }
+          },
+          {
+            "at": 10158,
+            "image": 0,
+            "sound": 1000223,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "LetterTypes",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "0041b812",
+                "0041b6d0"
+              ],
+              [
+                "0041bae8",
+                "0041b980"
+              ],
+              [
+                "0041c4cf",
+                "0041c0f0"
+              ]
+            ],
+            "assets": {
+              "sound": "sfx:43:FS\\FSFXKZ01.wav"
+            }
+          },
+          {
+            "at": 10207,
+            "image": 0,
+            "sound": 1000156,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "UseArrows",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "nativeRefs": [
+              [
+                "0041cba9",
+                "0041c950"
+              ],
+              [
+                "0041cc2b",
+                "0041c950"
+              ],
+              [
+                "0041cf3f",
+                "0041cf20"
+              ],
+              [
+                "0041cf8f",
+                "0041cf70"
+              ],
+              [
+                "0041d014",
+                "0041cff0"
+              ],
+              [
+                "0041d0ff",
+                "0041d0e0"
+              ],
+              [
+                "0041d15f",
+                "0041d140"
+              ],
+              [
+                "0041d1e4",
+                "0041d1c0"
+              ]
+            ],
+            "assets": {
+              "sound": "sfx:45:FS\\FSFXKZ02.wav"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 10265,
+        "nativeRefs": [
+          [
+            "00408803",
+            "00408720"
+          ],
+          [
+            "004094d0",
+            "00409380"
+          ],
+          [
+            "0040c8b4",
+            "0040c580"
+          ],
+          [
+            "0040ea6f",
+            "0040e940"
+          ],
+          [
+            "0040ea87",
+            "0040e940"
+          ],
+          [
+            "0040fbda",
+            "0040fb50"
+          ],
+          [
+            "0041060d",
+            "004104b0"
+          ],
+          [
+            "00412c47",
+            "004128e0"
+          ],
+          [
+            "0041454f",
+            "004144e0"
+          ],
+          [
+            "0041841b",
+            "00418390"
+          ],
+          [
+            "00419bba",
+            "00419b70"
+          ],
+          [
+            "0041acf2",
+            "0041ac20"
+          ],
+          [
+            "0041f17e",
+            "0041f160"
+          ],
+          [
+            "0041fdfe",
+            "0041fd70"
+          ],
+          [
+            "00421c1a",
+            "00421b90"
+          ],
+          [
+            "0042265f",
+            "00422510"
+          ],
+          [
+            "00424a02",
+            "004249c0"
+          ],
+          [
+            "00427934",
+            "00427890"
+          ],
+          [
+            "004286cf",
+            "00428650"
+          ],
+          [
+            "0042b205",
+            "0042b0f0"
+          ],
+          [
+            "0042d1cf",
+            "0042cd10"
+          ],
+          [
+            "0042e2e8",
+            "0042e2e0"
+          ],
+          [
+            "004367e4",
+            "00436710"
+          ],
+          [
+            "00436fd0",
+            "00436f90"
+          ],
+          [
+            "00438536",
+            "00438510"
+          ],
+          [
+            "0043923a",
+            "00439200"
+          ],
+          [
+            "0045d593",
+            "0045d550"
+          ],
+          [
+            "0045f278",
+            "0045f270"
+          ],
+          [
+            "0045fef8",
+            "0045fe10"
+          ]
+        ],
+        "asset": "info:20:uberDefault.pcx"
+      }
+    ],
+    "background": 4000933,
+    "screenFields": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "names": [
+      [
+        "Bear",
+        30
+      ],
+      [
+        "DEFAULTF",
+        47
+      ],
+      [
+        "DateText",
+        44
+      ],
+      [
+        "DateText2",
+        45
+      ],
+      [
+        "ForwardBox",
+        39
+      ],
+      [
+        "MonthDown",
+        38
+      ],
+      [
+        "MonthUp",
+        42
+      ],
+      [
+        "MonthsBox",
+        35
+      ],
+      [
+        "MonthsText",
+        43
+      ],
+      [
+        "NameBox",
+        7
+      ],
+      [
+        "NameTextBox",
+        34
+      ],
+      [
+        "NamesDown",
+        37
+      ],
+      [
+        "NamesList",
+        31
+      ],
+      [
+        "NamesUp",
+        36
+      ],
+      [
+        "PDayDown",
+        21
+      ],
+      [
+        "PDayUp",
+        23
+      ],
+      [
+        "PMonthDown",
+        17
+      ],
+      [
+        "PMonthUp",
+        19
+      ],
+      [
+        "PNameDown",
+        25
+      ],
+      [
+        "PNameUp",
+        27
+      ],
+      [
+        "SFX",
+        48
+      ],
+      [
+        "ScrollDown",
+        41
+      ],
+      [
+        "ScrollUp",
+        40
+      ],
+      [
+        "UDayBox",
+        32
+      ],
+      [
+        "UExitButton",
+        33
+      ],
+      [
+        "VAllNames",
+        4
+      ],
+      [
+        "VBearSignbox",
+        29
+      ],
+      [
+        "VDayBox",
+        11
+      ],
+      [
+        "VExitArrow",
+        13
+      ],
+      [
+        "VMonthBox",
+        15
+      ],
+      [
+        "VNameBox",
+        6
+      ],
+      [
+        "VPathBox",
+        9
+      ],
+      [
+        "VPathBox2",
+        49
+      ],
+      [
+        "an2",
+        46
+      ]
+    ],
+    "end": 10838,
+    "nativeRefs": [
+      [
+        "0041a7ee",
+        "0041a7e0"
+      ],
+      [
+        "0041e100",
+        "0041e100"
+      ],
+      [
+        "0045fa85",
+        "0045f550"
+      ]
+    ],
+    "asset": "hd:35:Art\\FS\\eng\\FSBMXX01.pcx"
+  },
+  "remainingBytes": 2188
+}

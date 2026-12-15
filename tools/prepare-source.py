@@ -19,6 +19,29 @@ def verify(path, expected):
         raise SystemExit(f'Missing or incorrect file {path}. Check the CD edition.')
 
 
+# Only the published text recovery may already exist in a clean checkout.
+PUBLISHED = {'README.markdown', 'decompiled', 'authored-content', 'inventory', 'scripts', 'docs'}
+
+
+def check_destination(target):
+    if target.is_symlink() or (target.exists() and not target.is_dir()):
+        raise SystemExit(f'Expected a directory at {target}.')
+    if target.exists() and any(entry.name not in PUBLISHED for entry in target.iterdir()):
+        raise SystemExit(f'Refusing to overwrite local or prepared files in {target}. Use a fresh checkout.')
+
+
+def install_inputs(stage, target):
+    check_destination(target)
+    if not target.exists():
+        stage.rename(target)
+        return
+    entries = list(stage.iterdir())
+    if any(entry.name in PUBLISHED for entry in entries):
+        raise SystemExit('Build inputs conflict with the published decompilation.')
+    for entry in entries:
+        entry.rename(target / entry.name)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('disc', type=Path, help='CD ISO or directory containing the disc contents')
@@ -26,8 +49,7 @@ def main():
     disc = args.disc.resolve()
     os.chdir(Path(__file__).resolve().parents[1])
     target = Path('original-game-decompiled')
-    if target.exists() or target.is_symlink():
-        raise SystemExit(f'{target} already exists. Run npm run build or prepare a fresh checkout.')
+    check_destination(target)
     if not (disc.is_dir() or disc.is_file()):
         raise SystemExit('Pass the path to the CD ISO or the root of the extracted CD.')
 
@@ -76,7 +98,7 @@ def main():
         for dest, src in artwork.items():
             with dest.open('xb') as output, src.open('rb') as source:
                 shutil.copyfileobj(source, output)
-        stage.rename(target)
+        install_inputs(stage, target)
     print(f'Prepared {len(names)} CD files and verified the compact build metadata.')
 
 

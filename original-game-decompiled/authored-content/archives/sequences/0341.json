@@ -1,0 +1,389 @@
+{
+  "block": 341,
+  "path": "art\\be\\nonlang\\bcadba01.bin",
+  "directives": [
+    {
+      "id": 6011083,
+      "fps": 15,
+      "companion": 8011084,
+      "comment": "bcadba01 Sound Mission, Squeeze Cat Anim, Completion Activity"
+    }
+  ],
+  "bytes": 225634,
+  "parsed": 225634,
+  "tail": 0,
+  "tailSha256": null,
+  "frames": [
+    {
+      "offset": 8,
+      "frame": 1,
+      "draw": [
+        {
+          "offset": 16,
+          "channel": 7,
+          "cast": 1,
+          "xywh": [
+            4,
+            256,
+            190,
+            224
+          ]
+        }
+      ]
+    },
+    {
+      "offset": 28,
+      "frame": 2,
+      "draw": [
+        {
+          "offset": 36,
+          "channel": 7,
+          "cast": 1,
+          "xywh": [
+            4,
+            256,
+            190,
+            224
+          ]
+        }
+      ]
+    },
+    {
+      "offset": 48,
+      "frame": 3,
+      "draw": [
+        {
+          "offset": 56,
+          "channel": 7,
+          "cast": 1,
+          "xywh": [
+            4,
+            256,
+            190,
+            224
+          ]
+        }
+      ]
+    },
+    {
+      "offset": 68,
+      "frame": 4,
+      "draw": [
+        {
+          "offset": 76,
+          "channel": 7,
+          "cast": 1,
+          "xywh": [
+            4,
+            256,
+            190,
+            224
+          ]
+        }
+      ]
+    },
+    {
+      "offset": 88,
+      "frame": 5,
+      "draw": [
+        {
+          "offset": 96,
+          "channel": 7,
+          "cast": 3,
+          "xywh": [
+            4,
+            255,
+            190,
+            225
+          ]
+        }
+      ]
+    },
+    {
+      "offset": 108,
+      "frame": 6,
+      "draw": [
+        {
+          "offset": 116,
+          "channel": 7,
+          "cast": 5,
+          "xywh": [
+            4,
+            255,
+            190,
+            225
+          ]
+        }
+      ]
+    },
+    {
+      "offset": 128,
+      "frame": 7,
+      "draw": [
+        {
+          "offset": 136,
+          "channel": 7,
+          "cast": 7,
+          "xywh": [
+            4,
+            254,
+            190,
+            226
+          ]
+        }
+      ]
+    },
+    {
+      "offset": 148,
+      "frame": 8,
+      "draw": [
+        {
+          "offset": 156,
+          "channel": 7,
+          "cast": 7,
+          "xywh": [
+            4,
+            254,
+            190,
+            226
+          ]
+        }
+      ]
+    },
+    {
+      "offset": 168,
+      "frame": 9,
+      "draw": [
+        {
+          "offset": 176,
+          "channel": 7,
+          "cast": 6,
+          "xywh": [
+            4,
+            255,
+            190,
+            225
+          ]
+        }
+      ]
+    },
+    {
+      "offset": 188,
+      "frame": 10,
+      "draw": [
+        {
+          "offset": 196,
+          "channel": 7,
+          "cast": 4,
+          "xywh": [
+            4,
+            255,
+            190,
+            225
+          ]
+        }
+      ]
+    },
+    {
+      "offset": 208,
+      "frame": 11,
+      "draw": [
+        {
+          "offset": 216,
+          "channel": 7,
+          "cast": 6,
+          "xywh": [
+            4,
+            255,
+            190,
+            225
+          ]
+        }
+      ]
+    },
+    {
+      "offset": 228,
+      "frame": 12,
+      "draw": [
+        {
+          "offset": 236,
+          "channel": 7,
+          "cast": 7,
+          "xywh": [
+            4,
+            254,
+            190,
+            226
+          ]
+        }
+      ]
+    },
+    {
+      "offset": 248,
+      "frame": 13,
+      "draw": [
+        {
+          "offset": 256,
+          "channel": 7,
+          "cast": 7,
+          "xywh": [
+            4,
+            254,
+            190,
+            226
+          ]
+        }
+      ]
+    },
+    {
+      "offset": 268,
+      "frame": 14,
+      "draw": [
+        {
+          "offset": 276,
+          "channel": 7,
+          "cast": 5,
+          "xywh": [
+            4,
+            255,
+            190,
+            225
+          ]
+        }
+      ]
+    },
+    {
+      "offset": 288,
+      "frame": 15,
+      "draw": [
+        {
+          "offset": 296,
+          "channel": 7,
+          "cast": 2,
+          "xywh": [
+            4,
+            256,
+            190,
+            224
+          ]
+        }
+      ]
+    }
+  ],
+  "paths": [
+    {
+      "offset": 312,
+      "label": "path_1",
+      "first": 1,
+      "last": 1
+    },
+    {
+      "offset": 330,
+      "label": "path_2",
+      "first": 2,
+      "last": 15
+    }
+  ],
+  "width": 190,
+  "height": 226,
+  "assets": [
+    {
+      "offset": 364,
+      "cast": 1,
+      "width": 190,
+      "height": 224,
+      "a": 0,
+      "pixelStart": 388,
+      "pixelCount": 31326,
+      "runStart": 31714,
+      "runBytes": 1094,
+      "extra": 0,
+      "indexSha256": "4fdb7e859df4b46ff2c2363b90c01a31751cbbf34d58b324efbe3b07633bf2fd",
+      "coverageSha256": "14c54993dc34ee50a8e172ca60838ab595935e77b7ab86a4731889acd296b568"
+    },
+    {
+      "offset": 32808,
+      "cast": 2,
+      "width": 190,
+      "height": 224,
+      "a": 0,
+      "pixelStart": 32832,
+      "pixelCount": 31132,
+      "runStart": 63964,
+      "runBytes": 1096,
+      "extra": 0,
+      "indexSha256": "d24a8377fb244fe2af582ae2a6e2b9147496dd255da39983f5caa776c32724e0",
+      "coverageSha256": "3d808338fbedc89b464926ba6796dde34cf11ae61cf78fbd0a7edc86e3386fbd"
+    },
+    {
+      "offset": 65060,
+      "cast": 3,
+      "width": 190,
+      "height": 225,
+      "a": 0,
+      "pixelStart": 65084,
+      "pixelCount": 31055,
+      "runStart": 96139,
+      "runBytes": 1098,
+      "extra": 0,
+      "indexSha256": "42c882b66d64560ffc0331f0bb7b2c1b07977eab4d9ac02282f73c24429215a6",
+      "coverageSha256": "4308195ed2a9ae7dbc25e86f340e603a5dc79767034d29e804d8da565c946c04"
+    },
+    {
+      "offset": 97237,
+      "cast": 4,
+      "width": 190,
+      "height": 225,
+      "a": 0,
+      "pixelStart": 97261,
+      "pixelCount": 30937,
+      "runStart": 128198,
+      "runBytes": 1116,
+      "extra": 0,
+      "indexSha256": "9e56fd9d909f182f8f0142822cdc97f28cf2d1f60a80ba8046494f3ced6e7428",
+      "coverageSha256": "83fb00db066dda77bfedf070ef96048d5b6f5de8a5a92cdf031a9413f721ce3a"
+    },
+    {
+      "offset": 129314,
+      "cast": 5,
+      "width": 190,
+      "height": 225,
+      "a": 0,
+      "pixelStart": 129338,
+      "pixelCount": 31008,
+      "runStart": 160346,
+      "runBytes": 1112,
+      "extra": 0,
+      "indexSha256": "3ad5f5bb62683e8bf92255a02424e63515726d3369f61c3c7eea72e213446604",
+      "coverageSha256": "18f05886b26dec9b5558a31b185d88441b4cfb0361cd341359a01d91d9f4fca4"
+    },
+    {
+      "offset": 161458,
+      "cast": 6,
+      "width": 190,
+      "height": 225,
+      "a": 0,
+      "pixelStart": 161482,
+      "pixelCount": 30968,
+      "runStart": 192450,
+      "runBytes": 1130,
+      "extra": 0,
+      "indexSha256": "0e9a348f6db301c27f64f4aae6e012aa500ffe6d953299a4ec38c5deaa29c7df",
+      "coverageSha256": "bd2f40c2ac37bde373519ab7d8454f12a06a41c0bb554f30b9e66db2163de30c"
+    },
+    {
+      "offset": 193580,
+      "cast": 7,
+      "width": 190,
+      "height": 226,
+      "a": 0,
+      "pixelStart": 193604,
+      "pixelCount": 30906,
+      "runStart": 224510,
+      "runBytes": 1124,
+      "extra": 0,
+      "indexSha256": "c13570e9a32970fbdd7bc0b8f0c73e00ef70b8e77d47942354a65e59399d2790",
+      "coverageSha256": "bacd5478cbaacd99c26d6765293106ac86b510039f58344cab8955231367e9d2"
+    }
+  ]
+}

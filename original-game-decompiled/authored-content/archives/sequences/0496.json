@@ -1,0 +1,135 @@
+{
+  "block": 496,
+  "path": "art\\ki\\nonlang\\kbadax02.bin",
+  "directives": [
+    {
+      "id": 6038511,
+      "fps": 15,
+      "companion": 8038512,
+      "comment": "kbadAX02 Pie Finale, Pie Dough On Cutting Board"
+    }
+  ],
+  "bytes": 202693,
+  "parsed": 202693,
+  "tail": 0,
+  "tailSha256": null,
+  "frames": [
+    {
+      "offset": 8,
+      "frame": 1,
+      "draw": [
+        {
+          "offset": 16,
+          "channel": 4,
+          "cast": 1,
+          "xywh": [
+            198,
+            155,
+            328,
+            242
+          ]
+        }
+      ]
+    },
+    {
+      "offset": 29,
+      "frame": 2,
+      "draw": [
+        {
+          "offset": 37,
+          "channel": 4,
+          "cast": 2,
+          "xywh": [
+            198,
+            155,
+            328,
+            242
+          ]
+        }
+      ]
+    },
+    {
+      "offset": 50,
+      "frame": 3,
+      "draw": [
+        {
+          "offset": 58,
+          "channel": 4,
+          "cast": 3,
+          "xywh": [
+            198,
+            155,
+            328,
+            242
+          ]
+        }
+      ]
+    }
+  ],
+  "paths": [
+    {
+      "offset": 75,
+      "label": "path_1",
+      "first": 1,
+      "last": 1
+    },
+    {
+      "offset": 93,
+      "label": "path_2",
+      "first": 2,
+      "last": 2
+    },
+    {
+      "offset": 111,
+      "label": "path_3",
+      "first": 3,
+      "last": 3
+    }
+  ],
+  "width": 328,
+  "height": 242,
+  "assets": [
+    {
+      "offset": 145,
+      "cast": 1,
+      "width": 328,
+      "height": 242,
+      "a": 0,
+      "pixelStart": 169,
+      "pixelCount": 65624,
+      "runStart": 65793,
+      "runBytes": 1868,
+      "extra": 0,
+      "indexSha256": "59d0c10f88d5f2c055adefd4604740190d8fb131d929a47cb3de8ca2e29ab3db",
+      "coverageSha256": "635a71e99f56f5478656ce0e5b841131ff9a0a936677d8695ae6018cd3741e50"
+    },
+    {
+      "offset": 67661,
+      "cast": 2,
+      "width": 328,
+      "height": 242,
+      "a": 0,
+      "pixelStart": 67685,
+      "pixelCount": 65624,
+      "runStart": 133309,
+      "runBytes": 1868,
+      "extra": 0,
+      "indexSha256": "2654d44a79d30a37d645098db513e85596b5ae762ff7b056a48327a15f8ac72d",
+      "coverageSha256": "635a71e99f56f5478656ce0e5b841131ff9a0a936677d8695ae6018cd3741e50"
+    },
+    {
+      "offset": 135177,
+      "cast": 3,
+      "width": 328,
+      "height": 242,
+      "a": 0,
+      "pixelStart": 135201,
+      "pixelCount": 65624,
+      "runStart": 200825,
+      "runBytes": 1868,
+      "extra": 0,
+      "indexSha256": "a678c24c981c4acb9ccc06fbb96cf54497813f9dcd73e2a2ccb37230074422d2",
+      "coverageSha256": "635a71e99f56f5478656ce0e5b841131ff9a0a936677d8695ae6018cd3741e50"
+    }
+  ]
+}

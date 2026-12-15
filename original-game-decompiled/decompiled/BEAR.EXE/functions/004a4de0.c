@@ -1,0 +1,19 @@
+/* BEAR.EXE 004a4de0 FUN_004a4de0 | reconstructed */
+
+int FUN_004a4de0(void)
+
+{
+  DWORD DVar1;
+  uint uVar2;
+  int iVar3;
+  uint local_104 [65];
+  
+  iVar3 = 0;
+  DVar1 = GetCurrentDirectoryA(0x104,(LPSTR)local_104);
+  if ((DVar1 != 0) && ((char)(local_104[0] >> 8) == ':')) {
+    uVar2 = FUN_0049e370(local_104[0] & 0xff);
+    iVar3 = uVar2 - 0x40;
+  }
+  return iVar3;
+}
+

@@ -1,0 +1,237 @@
+{
+  "AUTORUN.EXE": {
+    "address_taken_refs": 217,
+    "base": "00400000",
+    "byte_roles": {
+      "VC20XC00-and-align": 11,
+      "alignment": 2103,
+      "defined-data": 463,
+      "instructions": 57779,
+      "switch-selector-bytes": 312
+    },
+    "classes": {
+      "address-table": 37,
+      "ghidra": 46,
+      "import": 190,
+      "runtime-memory": 65,
+      "runtime-register": 21,
+      "runtime-slot": 3,
+      "slot-writes": 2
+    },
+    "decompiled": 568,
+    "entry": "00408231",
+    "executable_bytes": 60668,
+    "exports": 0,
+    "failures": [],
+    "functions": 568,
+    "ghidra": "12.1.4",
+    "imports": 104,
+    "indirect_sites": 364,
+    "instructions": 20175,
+    "language": "x86:LE:32:default",
+    "manual": [],
+    "paths": [
+      "AUTORUN.EXE"
+    ],
+    "registry_entries": 0,
+    "resource_leaves": 3,
+    "sha256": "f5799f3efa7a69bbe4929fb96739fbd3ae2f6af9489916656164906c6b485244",
+    "smacker_game_calls": 0
+  },
+  "BEAR.EXE": {
+    "address_taken_refs": 12359,
+    "base": "00400000",
+    "byte_roles": {
+      "VC20XC00-and-align": 13,
+      "alignment": 28096,
+      "defined-data": 7834,
+      "instructions": 682782
+    },
+    "classes": {
+      "address-table": 142,
+      "generated-blit": 6,
+      "ghidra": 135,
+      "import": 474,
+      "registry": 5,
+      "runtime-memory": 5055,
+      "runtime-register": 220,
+      "runtime-slot": 3,
+      "slot-writes": 2,
+      "smacker": 21
+    },
+    "decompiled": 5345,
+    "entry": "0049d6e0",
+    "executable_bytes": 718725,
+    "exports": 0,
+    "failures": [],
+    "functions": 5345,
+    "ghidra": "12.1.4",
+    "imports": 189,
+    "indirect_sites": 6063,
+    "instructions": 193658,
+    "language": "x86:LE:32:default",
+    "manual": [
+      "0049f829"
+    ],
+    "paths": [
+      "SUPPORT/W32/BEAR/BEAR.EXE"
+    ],
+    "registry_entries": 157,
+    "resource_leaves": 9,
+    "sha256": "28e294b9cd3c98188f96a7d96b6a64e82f2b72c4e596769665ddd100d06bba9a",
+    "smacker_game_calls": 21
+  },
+  "KADETECT.DLL": {
+    "address_taken_refs": 148,
+    "base": "10000000",
+    "byte_roles": {
+      "VC20XC00-and-align": 8,
+      "alignment": 579,
+      "defined-data": 260,
+      "instructions": 27439
+    },
+    "classes": {
+      "address-table": 33,
+      "ghidra": 28,
+      "import": 92,
+      "runtime-memory": 8,
+      "runtime-register": 16,
+      "runtime-slot": 2
+    },
+    "decompiled": 290,
+    "entry": "10002af4",
+    "executable_bytes": 28286,
+    "exports": 1,
+    "failures": [],
+    "functions": 290,
+    "ghidra": "12.1.4",
+    "imports": 56,
+    "indirect_sites": 179,
+    "instructions": 10001,
+    "language": "x86:LE:32:default",
+    "manual": [],
+    "paths": [
+      "SUPPORT/KADETECT.DLL"
+    ],
+    "registry_entries": 0,
+    "resource_leaves": 1,
+    "sha256": "01cd34117029cf2a211b69b278cd6cdde5e97af9231fa06d64583f3f70a760f4",
+    "smacker_game_calls": 0
+  },
+  "KAHELP.EXE": {
+    "address_taken_refs": 38,
+    "base": "00400000",
+    "byte_roles": {
+      "VC20XC00-and-align": 17,
+      "alignment": 978,
+      "defined-data": 291,
+      "instructions": 23055
+    },
+    "classes": {
+      "address-table": 19,
+      "ghidra": 33,
+      "import": 71,
+      "runtime-memory": 4,
+      "runtime-register": 16,
+      "runtime-slot": 3
+    },
+    "decompiled": 179,
+    "entry": "00403810",
+    "executable_bytes": 24341,
+    "exports": 0,
+    "failures": [],
+    "functions": 179,
+    "ghidra": "12.1.4",
+    "imports": 52,
+    "indirect_sites": 146,
+    "instructions": 8140,
+    "language": "x86:LE:32:default",
+    "manual": [],
+    "paths": [
+      "KAHELP.EXE",
+      "WEBSITE.EXE"
+    ],
+    "registry_entries": 0,
+    "resource_leaves": 0,
+    "sha256": "06b10333c7ced3c3ce9a6157cad2dce016fa8861a7f88c8a966a1bfb1d7d1f08",
+    "smacker_game_calls": 0
+  },
+  "KAMENU.EXE": {
+    "address_taken_refs": 71,
+    "base": "00400000",
+    "byte_roles": {
+      "VC20XC00-and-align": 11,
+      "alignment": 669,
+      "defined-data": 427,
+      "instructions": 38690
+    },
+    "classes": {
+      "address-table": 36,
+      "ghidra": 43,
+      "import": 121,
+      "runtime-memory": 4,
+      "runtime-register": 18,
+      "runtime-slot": 3,
+      "slot-writes": 2
+    },
+    "decompiled": 283,
+    "entry": "0040472e",
+    "executable_bytes": 39797,
+    "exports": 0,
+    "failures": [],
+    "functions": 283,
+    "ghidra": "12.1.4",
+    "imports": 80,
+    "indirect_sites": 227,
+    "instructions": 13582,
+    "language": "x86:LE:32:default",
+    "manual": [],
+    "paths": [
+      "SUPPORT/W32/BEAR/KAMENU.EXE",
+      "SUPPORT/W32/BEAR/LCHBEAR.EXE"
+    ],
+    "registry_entries": 0,
+    "resource_leaves": 3,
+    "sha256": "d17261bdf101e8c65237e7a761bf1a6ba02b63af34160f5658e26e645b9e829d",
+    "smacker_game_calls": 0
+  },
+  "SMACKW32.DLL": {
+    "address_taken_refs": 380,
+    "base": "10000000",
+    "byte_roles": {
+      "Smacker-notice": 111,
+      "alignment": 2393,
+      "defined-data": 211,
+      "instructions": 67479
+    },
+    "classes": {
+      "address-table": 18,
+      "codec-writes": 2,
+      "ghidra": 135,
+      "import": 224,
+      "runtime-memory": 43,
+      "runtime-register": 45,
+      "runtime-slot": 66,
+      "slot-writes": 70
+    },
+    "decompiled": 482,
+    "entry": "1000c080",
+    "executable_bytes": 70194,
+    "exports": 61,
+    "failures": [],
+    "functions": 482,
+    "ghidra": "12.1.4",
+    "imports": 114,
+    "indirect_sites": 603,
+    "instructions": 21213,
+    "language": "x86:LE:32:default",
+    "manual": [],
+    "paths": [
+      "SUPPORT/W32/BEAR/SMACKW32.DLL"
+    ],
+    "registry_entries": 0,
+    "resource_leaves": 4,
+    "sha256": "7fc857b190bb3ab777db4b75922c3e8bcdfb6f1eb15e43fe4c58c597fbef9506",
+    "smacker_game_calls": 0
+  }
+}

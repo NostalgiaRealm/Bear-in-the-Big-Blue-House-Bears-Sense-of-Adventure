@@ -1,0 +1,11 @@
+/* BEAR.EXE 00401200 FUN_00401200 | reconstructed */
+
+void __cdecl FUN_00401200(void *param_1)
+
+{
+  if (param_1 != (void *)0x0) {
+    FUN_004738ac(param_1,(uint *)s_D__work_storm_h_sapi_h_004c5310,0x2a7);
+  }
+  return;
+}
+

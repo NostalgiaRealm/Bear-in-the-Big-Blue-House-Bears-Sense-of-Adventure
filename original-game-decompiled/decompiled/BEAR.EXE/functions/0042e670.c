@@ -1,0 +1,95 @@
+/* BEAR.EXE 0042e670 FUN_0042e670 | reconstructed */
+
+void __fastcall FUN_0042e670(int param_1)
+
+{
+  undefined4 *unaff_FS_OFFSET;
+  undefined4 uStack_24;
+  undefined4 uStack_c;
+  code *pcStack_8;
+  undefined4 uStack_4;
+  
+  uStack_4 = 0xffffffff;
+  pcStack_8 = FUN_004acb38;
+  uStack_c = *unaff_FS_OFFSET;
+  *unaff_FS_OFFSET = &uStack_c;
+  uStack_24 = 0;
+  (**(code **)(**(int **)(param_1 + 0xe80) + 0x134))();
+  *(undefined1 *)(param_1 + 0x89) = 0;
+  *(undefined1 *)(param_1 + 0x88) = 0;
+  *(undefined1 *)(param_1 + 0x8f) = 1;
+  *(undefined4 *)(param_1 + 0xa8) = 0;
+  (**(code **)(**(int **)(param_1 + 0xe28) + 0xa0))();
+  (**(code **)(**(int **)(param_1 + 0xe2c) + 0xa0))();
+  (**(code **)(**(int **)(param_1 + 0xe30) + 0xa0))();
+  *(char **)(param_1 + 0xac) = s_LJABDC01_004c94a8;
+  *(char **)(param_1 + 0xb0) = s_LJABDC02_004c949c;
+  *(char **)(param_1 + 0xb4) = s_LJABDC03_004c9490;
+  *(char **)(param_1 + 0xb8) = s_LJABDC04_004c9484;
+  *(char **)(param_1 + 0xbc) = s_LJABDC05_004c9478;
+  *(char **)(param_1 + 0xc0) = s_LJABDC10_004c946c;
+  *(char **)(param_1 + 0xc4) = s_LJABDC06_004c9460;
+  *(char **)(param_1 + 200) = s_LJABDC07_004c9454;
+  *(char **)(param_1 + 0xcc) = s_LJABDC08_004c9448;
+  *(char **)(param_1 + 0xd0) = s_LJABDC09_004c943c;
+  *(char **)(param_1 + 0xd4) = s_LJABDG01_004c9430;
+  *(char **)(param_1 + 0xd8) = s_LJABDG02_004c9424;
+  *(char **)(param_1 + 0xdc) = s_LJABDG06_004c9418;
+  *(char **)(param_1 + 0xe0) = s_LJABDG08_004c940c;
+  *(char **)(param_1 + 0xe4) = s_LJABDJ01_004c9400;
+  *(char **)(param_1 + 0xe8) = s_LJABDJ02_004c93f4;
+  *(char **)(param_1 + 0xec) = s_LJABDJ05_004c93e8;
+  *(char **)(param_1 + 0xf0) = s_LJABDJ06_004c93dc;
+  *(char **)(param_1 + 0xf4) = s_LJABDJ09_004c93d0;
+  *(char **)(param_1 + 0xf8) = s_LJABDJ10_004c93c4;
+  *(char **)(param_1 + 0xfc) = s_LJABDG09_004c93b8;
+  *(char **)(param_1 + 0x100) = s_LJABDD01_004c93ac;
+  *(char **)(param_1 + 0x104) = s_LJABDD02_004c93a0;
+  *(char **)(param_1 + 0x108) = s_LJABDD03_004c9394;
+  *(char **)(param_1 + 0x10c) = s_LJABDD04_004c9388;
+  *(char **)(param_1 + 0x110) = s_LJABDD05_004c937c;
+  *(char **)(param_1 + 0x114) = s_LJABDD10_004c9370;
+  *(char **)(param_1 + 0x118) = s_LJABDD06_004c9364;
+  *(char **)(param_1 + 0x11c) = s_LJABDD07_004c9358;
+  *(char **)(param_1 + 0x120) = s_LJABDD08_004c934c;
+  *(char **)(param_1 + 0x124) = s_LJABDD09_004c9340;
+  *(char **)(param_1 + 0x128) = s_LJABDH01_004c9334;
+  *(char **)(param_1 + 300) = s_LJABDH02_004c9328;
+  *(char **)(param_1 + 0x130) = s_LJABDH06_004c931c;
+  *(char **)(param_1 + 0x134) = s_LJABDH08_004c9310;
+  *(char **)(param_1 + 0x138) = s_LJABDK01_004c9304;
+  *(char **)(param_1 + 0x13c) = s_LJABDK02_004c92f8;
+  *(char **)(param_1 + 0x140) = s_LJABDK05_004c92ec;
+  *(char **)(param_1 + 0x144) = s_LJABDK06_004c92e0;
+  *(char **)(param_1 + 0x148) = s_LJABDK09_004c92d4;
+  *(char **)(param_1 + 0x14c) = s_LJABDK10_004c92c8;
+  *(char **)(param_1 + 0x150) = s_LJABDH09_004c92bc;
+  *(char **)(param_1 + 0x154) = s_LJABDE01_004c92b0;
+  *(char **)(param_1 + 0x158) = s_LJABDE02_004c92a4;
+  *(char **)(param_1 + 0x15c) = s_LJABDE03_004c9298;
+  *(char **)(param_1 + 0x160) = s_LJABDE04_004c928c;
+  *(char **)(param_1 + 0x164) = s_LJABDE05_004c9280;
+  *(char **)(param_1 + 0x168) = s_LJABDE10_004c9274;
+  *(char **)(param_1 + 0x16c) = s_LJABDE06_004c9268;
+  *(char **)(param_1 + 0x170) = s_LJABDE07_004c925c;
+  *(char **)(param_1 + 0x174) = s_LJABDE08_004c9250;
+  *(char **)(param_1 + 0x178) = s_LJABDE09_004c9244;
+  *(char **)(param_1 + 0x17c) = s_LJABDI01_004c9238;
+  *(char **)(param_1 + 0x180) = s_LJABDI02_004c922c;
+  *(char **)(param_1 + 0x184) = s_LJABDI06_004c9220;
+  *(char **)(param_1 + 0x188) = s_LJABDI08_004c9214;
+  *(char **)(param_1 + 0x18c) = s_LJABDL01_004c9208;
+  *(char **)(param_1 + 400) = s_LJABDL02_004c91fc;
+  *(char **)(param_1 + 0x194) = s_LJABDL05_004c91f0;
+  *(char **)(param_1 + 0x198) = s_LJABDL06_004c91e4;
+  *(char **)(param_1 + 0x19c) = s_LJABDL09_004c91d8;
+  *(char **)(param_1 + 0x1a0) = s_LJABDL10_004c91cc;
+  *(char **)(param_1 + 0x1a4) = s_LJABDI09_004c91c0;
+  pcStack_8 = (code *)0x0;
+  (**(code **)(**(int **)(param_1 + 0xe28) + 0x78))(&stack0xffffffe4);
+  (**(code **)(**(int **)(param_1 + 0xe2c) + 0x78))(&stack0xffffffe0);
+  (**(code **)(**(int **)(param_1 + 0xe30) + 0x78))(&uStack_24);
+  *unaff_FS_OFFSET = &PTR_FUN_004b1000;
+  return;
+}
+

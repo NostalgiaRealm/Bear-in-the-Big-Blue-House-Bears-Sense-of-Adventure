@@ -1,0 +1,209 @@
+{
+  "block": 1123,
+  "path": "art\\th\\nonlang\\teadat01.bin",
+  "directives": [
+    {
+      "id": 6037177,
+      "fps": 15,
+      "companion": 8037178,
+      "comment": "TEADAT01 Bathroom Master Feel Your Way Into - Cabinet Doors Open"
+    }
+  ],
+  "bytes": 70120,
+  "parsed": 70120,
+  "tail": 0,
+  "tailSha256": null,
+  "frames": [
+    {
+      "offset": 8,
+      "frame": 1,
+      "draw": [
+        {
+          "offset": 16,
+          "channel": 2,
+          "cast": 1,
+          "xywh": [
+            433,
+            251,
+            99,
+            113
+          ]
+        }
+      ]
+    },
+    {
+      "offset": 27,
+      "frame": 2,
+      "draw": [
+        {
+          "offset": 35,
+          "channel": 2,
+          "cast": 2,
+          "xywh": [
+            433,
+            251,
+            99,
+            113
+          ]
+        }
+      ]
+    },
+    {
+      "offset": 46,
+      "frame": 3,
+      "draw": [
+        {
+          "offset": 54,
+          "channel": 2,
+          "cast": 3,
+          "xywh": [
+            433,
+            251,
+            99,
+            113
+          ]
+        }
+      ]
+    },
+    {
+      "offset": 65,
+      "frame": 4,
+      "draw": [
+        {
+          "offset": 73,
+          "channel": 2,
+          "cast": 4,
+          "xywh": [
+            433,
+            251,
+            99,
+            113
+          ]
+        }
+      ]
+    },
+    {
+      "offset": 84,
+      "frame": 5,
+      "draw": [
+        {
+          "offset": 92,
+          "channel": 2,
+          "cast": 6,
+          "xywh": [
+            433,
+            251,
+            99,
+            113
+          ]
+        }
+      ]
+    },
+    {
+      "offset": 103,
+      "frame": 6,
+      "draw": [
+        {
+          "offset": 111,
+          "channel": 2,
+          "cast": 6,
+          "xywh": [
+            433,
+            251,
+            99,
+            113
+          ]
+        }
+      ]
+    }
+  ],
+  "paths": [],
+  "width": 99,
+  "height": 113,
+  "assets": [
+    {
+      "offset": 142,
+      "cast": 1,
+      "width": 99,
+      "height": 113,
+      "a": 0,
+      "pixelStart": 166,
+      "pixelCount": 11187,
+      "runStart": 11353,
+      "runBytes": 452,
+      "extra": 0,
+      "indexSha256": "4d0409085cd5f063a9325b066e1e355e3caf4ae2146f411cd49bc24c117225fe",
+      "coverageSha256": "7aab1751f6bf2c6b93be14f70a31b9fe7cc0399bbab823c01a3631efacc15d0e"
+    },
+    {
+      "offset": 11805,
+      "cast": 2,
+      "width": 99,
+      "height": 113,
+      "a": 0,
+      "pixelStart": 11829,
+      "pixelCount": 11187,
+      "runStart": 23016,
+      "runBytes": 452,
+      "extra": 0,
+      "indexSha256": "f7b3201446c6c07e934a1fef7a4a9d64a4b84e94adb82c77b67e1fa5168e9502",
+      "coverageSha256": "7aab1751f6bf2c6b93be14f70a31b9fe7cc0399bbab823c01a3631efacc15d0e"
+    },
+    {
+      "offset": 23468,
+      "cast": 3,
+      "width": 99,
+      "height": 113,
+      "a": 0,
+      "pixelStart": 23492,
+      "pixelCount": 11187,
+      "runStart": 34679,
+      "runBytes": 452,
+      "extra": 0,
+      "indexSha256": "b066a396ed7c73563dc4841cb848026644339a4fbf383b2d624a9d14e9ee7c76",
+      "coverageSha256": "7aab1751f6bf2c6b93be14f70a31b9fe7cc0399bbab823c01a3631efacc15d0e"
+    },
+    {
+      "offset": 35131,
+      "cast": 4,
+      "width": 99,
+      "height": 113,
+      "a": 0,
+      "pixelStart": 35155,
+      "pixelCount": 11187,
+      "runStart": 46342,
+      "runBytes": 452,
+      "extra": 0,
+      "indexSha256": "96bcb2a4fbe0c12c92ebbcbf863cf8ea232755ba38d5f6f41d00b100035bc784",
+      "coverageSha256": "7aab1751f6bf2c6b93be14f70a31b9fe7cc0399bbab823c01a3631efacc15d0e"
+    },
+    {
+      "offset": 46794,
+      "cast": 5,
+      "width": 99,
+      "height": 113,
+      "a": 0,
+      "pixelStart": 46818,
+      "pixelCount": 11187,
+      "runStart": 58005,
+      "runBytes": 452,
+      "extra": 0,
+      "indexSha256": "42727963748ca22e2d319aee305a3baafb0f199febf70539c64dabc933f11875",
+      "coverageSha256": "7aab1751f6bf2c6b93be14f70a31b9fe7cc0399bbab823c01a3631efacc15d0e"
+    },
+    {
+      "offset": 58457,
+      "cast": 6,
+      "width": 99,
+      "height": 113,
+      "a": 0,
+      "pixelStart": 58481,
+      "pixelCount": 11187,
+      "runStart": 69668,
+      "runBytes": 452,
+      "extra": 0,
+      "indexSha256": "e80ba375cceae743dec90ddbcdd1987097fd3734a9e05df85a47c2a073ed8197",
+      "coverageSha256": "7aab1751f6bf2c6b93be14f70a31b9fe7cc0399bbab823c01a3631efacc15d0e"
+    }
+  ]
+}

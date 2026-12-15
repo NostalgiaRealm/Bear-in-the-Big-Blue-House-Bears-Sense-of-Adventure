@@ -1,0 +1,116 @@
+{
+  "block": 1007,
+  "path": "art\\mh\\nonlang\\maabik09.bin",
+  "directives": [
+    {
+      "id": 6020482,
+      "fps": 15,
+      "companion": 8020483,
+      "comment": "MAABIK09 Sight Mission - Redecorate - Purple Squiggley section #3"
+    }
+  ],
+  "bytes": 204290,
+  "parsed": 185448,
+  "tail": 18842,
+  "tailSha256": "7f388ac9b39740094cda6e90fb1074bb839049c06c3d6cf266593b9a0b532285",
+  "frames": [
+    {
+      "offset": 8,
+      "frame": 1,
+      "draw": [
+        {
+          "offset": 16,
+          "channel": 16,
+          "cast": 1,
+          "xywh": [
+            417,
+            0,
+            223,
+            223
+          ]
+        }
+      ]
+    },
+    {
+      "offset": 27,
+      "frame": 2,
+      "draw": [
+        {
+          "offset": 35,
+          "channel": 16,
+          "cast": 2,
+          "xywh": [
+            412,
+            0,
+            228,
+            322
+          ]
+        }
+      ]
+    },
+    {
+      "offset": 46,
+      "frame": 3,
+      "draw": [
+        {
+          "offset": 54,
+          "channel": 16,
+          "cast": 3,
+          "xywh": [
+            400,
+            0,
+            240,
+            382
+          ]
+        }
+      ]
+    }
+  ],
+  "paths": [],
+  "width": 240,
+  "height": 223,
+  "assets": [
+    {
+      "offset": 85,
+      "cast": 1,
+      "width": 223,
+      "height": 223,
+      "a": 0,
+      "pixelStart": 109,
+      "pixelCount": 34432,
+      "runStart": 34541,
+      "runBytes": 1486,
+      "extra": 0,
+      "indexSha256": "016dd6d322b78813be9e1e203d929163fa17f57997a2ed7773cfc90ff3e60daa",
+      "coverageSha256": "9771c03e9143b053cda2471f103880a05917d9aa6278987eb001aa2d8c1598be"
+    },
+    {
+      "offset": 36027,
+      "cast": 2,
+      "width": 228,
+      "height": 322,
+      "a": 0,
+      "pixelStart": 36051,
+      "pixelCount": 60210,
+      "runStart": 96261,
+      "runBytes": 1964,
+      "extra": 0,
+      "indexSha256": "9eb905b88696bf2e0b7dec83de404e2a1f7119e6ba11ce1cd78c65e65fc4e1ce",
+      "coverageSha256": "23837e3fb458ee50855c78a2e62f315be67faefe9a4c61349af2b3289ccfe673"
+    },
+    {
+      "offset": 98225,
+      "cast": 3,
+      "width": 240,
+      "height": 382,
+      "a": 0,
+      "pixelStart": 98249,
+      "pixelCount": 84913,
+      "runStart": 183162,
+      "runBytes": 2286,
+      "extra": 0,
+      "indexSha256": "62a67a7bcba5ad13e4910ca46d2bdcba27f2291725c4d06f087b2ba546214f74",
+      "coverageSha256": "7ce8d6f5d3889a834608183827f4679c248332321e80d851d6cf01411bbbbc91"
+    }
+  ]
+}

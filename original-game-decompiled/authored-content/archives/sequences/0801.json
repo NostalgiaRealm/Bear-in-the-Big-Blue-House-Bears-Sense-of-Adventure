@@ -1,0 +1,116 @@
+{
+  "block": 801,
+  "path": "art\\lr\\nonlang\\ljabda01.bin",
+  "directives": [
+    {
+      "id": 6013688,
+      "fps": 8,
+      "companion": 8013689,
+      "comment": "ljabda01 Touching Stories - Animation of Cool Drink, Selection Item"
+    }
+  ],
+  "bytes": 45618,
+  "parsed": 44778,
+  "tail": 840,
+  "tailSha256": "16d0edc8b7ad7705b23a14058f366ff1c0dfa16a0ad14f741924c308754cf8d1",
+  "frames": [
+    {
+      "offset": 8,
+      "frame": 1,
+      "draw": [
+        {
+          "offset": 16,
+          "channel": 5,
+          "cast": 1,
+          "xywh": [
+            228,
+            37,
+            141,
+            190
+          ]
+        }
+      ]
+    },
+    {
+      "offset": 28,
+      "frame": 2,
+      "draw": [
+        {
+          "offset": 36,
+          "channel": 5,
+          "cast": 2,
+          "xywh": [
+            227,
+            37,
+            144,
+            190
+          ]
+        }
+      ]
+    },
+    {
+      "offset": 48,
+      "frame": 3,
+      "draw": [
+        {
+          "offset": 56,
+          "channel": 5,
+          "cast": 3,
+          "xywh": [
+            229,
+            36,
+            140,
+            191
+          ]
+        }
+      ]
+    }
+  ],
+  "paths": [],
+  "width": 142,
+  "height": 191,
+  "assets": [
+    {
+      "offset": 88,
+      "cast": 1,
+      "width": 141,
+      "height": 190,
+      "a": 0,
+      "pixelStart": 112,
+      "pixelCount": 13568,
+      "runStart": 13680,
+      "runBytes": 1180,
+      "extra": 0,
+      "indexSha256": "db07e64e48a77174a25c81fb37967fc046056e34cde8cfbfa2f8b6f2969ab618",
+      "coverageSha256": "da56b5855b992959694356acd993028ab7ab791e47732b45fbb6137d69cf7bc0"
+    },
+    {
+      "offset": 14860,
+      "cast": 2,
+      "width": 144,
+      "height": 190,
+      "a": 0,
+      "pixelStart": 14884,
+      "pixelCount": 13680,
+      "runStart": 28564,
+      "runBytes": 1204,
+      "extra": 0,
+      "indexSha256": "1eb71fb17355f8b50cb7f145c35f97c0bb4e0c53c147afb63442fcef71875fd5",
+      "coverageSha256": "f41b55abe34aed4ee628cc8e7e85515882fb91bb2e04b71894bf01b23da134a4"
+    },
+    {
+      "offset": 29768,
+      "cast": 3,
+      "width": 140,
+      "height": 191,
+      "a": 0,
+      "pixelStart": 29792,
+      "pixelCount": 13798,
+      "runStart": 43590,
+      "runBytes": 1188,
+      "extra": 0,
+      "indexSha256": "b41a8486cb3f64ee2727453284d51c7dce08b776dcd0e71564d589c4220e8041",
+      "coverageSha256": "9f0e335d47487f4e625aa1903b05e4070a2980d9a7024c83c6b797c9e77dba4c"
+    }
+  ]
+}

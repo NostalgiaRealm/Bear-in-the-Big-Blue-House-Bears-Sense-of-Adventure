@@ -1,0 +1,240 @@
+{
+  "block": 446,
+  "path": "art\\ki\\eng\\kdadag01.bin",
+  "directives": [
+    {
+      "id": 6000225,
+      "fps": 8,
+      "companion": 8000226,
+      "comment": "KDADAG01 Kitchen Taste Mission Crumbs Potato Chips Animation"
+    }
+  ],
+  "bytes": 167195,
+  "parsed": 18526,
+  "tail": 148669,
+  "tailSha256": "8d134929cc86b7bceed93256dd72dd03e87b441724cf83ad2a4774707d381fba",
+  "frames": [
+    {
+      "offset": 8,
+      "frame": 1,
+      "draw": [
+        {
+          "offset": 16,
+          "channel": 2,
+          "cast": 1,
+          "xywh": [
+            400,
+            416,
+            18,
+            30
+          ]
+        }
+      ]
+    },
+    {
+      "offset": 27,
+      "frame": 2,
+      "draw": [
+        {
+          "offset": 35,
+          "channel": 2,
+          "cast": 2,
+          "xywh": [
+            378,
+            416,
+            40,
+            46
+          ]
+        }
+      ]
+    },
+    {
+      "offset": 46,
+      "frame": 3,
+      "draw": [
+        {
+          "offset": 54,
+          "channel": 2,
+          "cast": 3,
+          "xywh": [
+            368,
+            416,
+            50,
+            34
+          ]
+        }
+      ]
+    },
+    {
+      "offset": 65,
+      "frame": 4,
+      "draw": [
+        {
+          "offset": 73,
+          "channel": 2,
+          "cast": 4,
+          "xywh": [
+            347,
+            416,
+            72,
+            41
+          ]
+        }
+      ]
+    },
+    {
+      "offset": 84,
+      "frame": 5,
+      "draw": [
+        {
+          "offset": 92,
+          "channel": 2,
+          "cast": 5,
+          "xywh": [
+            328,
+            418,
+            91,
+            43
+          ]
+        }
+      ]
+    },
+    {
+      "offset": 103,
+      "frame": 6,
+      "draw": [
+        {
+          "offset": 111,
+          "channel": 2,
+          "cast": 6,
+          "xywh": [
+            309,
+            419,
+            110,
+            44
+          ]
+        }
+      ]
+    },
+    {
+      "offset": 122,
+      "frame": 7,
+      "draw": [
+        {
+          "offset": 130,
+          "channel": 2,
+          "cast": 7,
+          "xywh": [
+            289,
+            421,
+            130,
+            44
+          ]
+        }
+      ]
+    }
+  ],
+  "paths": [],
+  "width": 129,
+  "height": 30,
+  "assets": [
+    {
+      "offset": 162,
+      "cast": 1,
+      "width": 18,
+      "height": 30,
+      "a": 0,
+      "pixelStart": 186,
+      "pixelCount": 410,
+      "runStart": 596,
+      "runBytes": 166,
+      "extra": 0,
+      "indexSha256": "86eb2756c6a6ce739d8bdc91d00138e9757d48a90331d398642b69950f5569bf",
+      "coverageSha256": "ff6b66fcb3f976dfa3fd5092e876a88d5161d8f638a5e39d704bb4b0ff9a6e9c"
+    },
+    {
+      "offset": 762,
+      "cast": 2,
+      "width": 40,
+      "height": 46,
+      "a": 0,
+      "pixelStart": 786,
+      "pixelCount": 1085,
+      "runStart": 1871,
+      "runBytes": 242,
+      "extra": 0,
+      "indexSha256": "44f4031ead9e3f55be731744f5f6c0d497d9f471097ba3c584bca47b385812f4",
+      "coverageSha256": "461311e70a02bc3addb26da9d6b97487fa7023dd25d3ade86165761e57af8555"
+    },
+    {
+      "offset": 2113,
+      "cast": 3,
+      "width": 50,
+      "height": 34,
+      "a": 0,
+      "pixelStart": 2137,
+      "pixelCount": 1430,
+      "runStart": 3567,
+      "runBytes": 192,
+      "extra": 0,
+      "indexSha256": "6d32d5ebf56fa0e55af339217597e604fa5817309c25cfa5eac533f8db9f583f",
+      "coverageSha256": "940e5f57a003be5a837d70dce19eb70cc9f89cc61a7b2193ea7f5b6f2e134e5e"
+    },
+    {
+      "offset": 3759,
+      "cast": 4,
+      "width": 70,
+      "height": 39,
+      "a": 0,
+      "pixelStart": 3783,
+      "pixelCount": 2190,
+      "runStart": 5973,
+      "runBytes": 228,
+      "extra": 0,
+      "indexSha256": "334f3cb9a3f06b1d215e722e5db74e8ba098f15784e14815f85916e4984fef59",
+      "coverageSha256": "fda874c6a34da5a3befea0b701cd297a82f72f0d680d930937eba739db127eaa"
+    },
+    {
+      "offset": 6201,
+      "cast": 5,
+      "width": 89,
+      "height": 41,
+      "a": 0,
+      "pixelStart": 6225,
+      "pixelCount": 3103,
+      "runStart": 9328,
+      "runBytes": 242,
+      "extra": 0,
+      "indexSha256": "b23b15bda8082302925067f611bdfae169d388e14337029db2a8e1eadcb4599d",
+      "coverageSha256": "52d2b5c43ebf03ff9b363c2c21a62da56a6cbc94d23037845ce99ed5561d3cdf"
+    },
+    {
+      "offset": 9570,
+      "cast": 6,
+      "width": 108,
+      "height": 42,
+      "a": 0,
+      "pixelStart": 9594,
+      "pixelCount": 3856,
+      "runStart": 13450,
+      "runBytes": 242,
+      "extra": 0,
+      "indexSha256": "ccbaf7376cb6a177719737f31017b6bf30d3e85941af84cf0592a026216283f9",
+      "coverageSha256": "cd06b46785ba54c49d2dce04ad65ce0a63cb8fe9391ef61427cc9f349f50e842"
+    },
+    {
+      "offset": 13692,
+      "cast": 7,
+      "width": 128,
+      "height": 42,
+      "a": 0,
+      "pixelStart": 13716,
+      "pixelCount": 4568,
+      "runStart": 18284,
+      "runBytes": 242,
+      "extra": 0,
+      "indexSha256": "4e5426889d442d405494c1d8262f8fb9e6aa4e2bbaaf8911f43e8d5ae4c1a793",
+      "coverageSha256": "36d4230e9f4e596f65b1f7f6fa3a64d3da123187b7552b974aed43d30897b47f"
+    }
+  ]
+}

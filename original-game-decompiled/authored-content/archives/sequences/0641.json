@@ -1,0 +1,209 @@
+{
+  "block": 641,
+  "path": "art\\lr\\nonlang\\ljabdl05.bin",
+  "directives": [
+    {
+      "id": 6032764,
+      "fps": 8,
+      "companion": 8032765,
+      "comment": "ljabdl05 Touching Stories - Swim Story - Bird with an itch"
+    }
+  ],
+  "bytes": 103184,
+  "parsed": 103184,
+  "tail": 0,
+  "tailSha256": null,
+  "frames": [
+    {
+      "offset": 8,
+      "frame": 1,
+      "draw": [
+        {
+          "offset": 16,
+          "channel": 1,
+          "cast": 1,
+          "xywh": [
+            261,
+            248,
+            161,
+            184
+          ]
+        }
+      ]
+    },
+    {
+      "offset": 29,
+      "frame": 2,
+      "draw": [
+        {
+          "offset": 37,
+          "channel": 1,
+          "cast": 2,
+          "xywh": [
+            260,
+            247,
+            165,
+            186
+          ]
+        }
+      ]
+    },
+    {
+      "offset": 50,
+      "frame": 3,
+      "draw": [
+        {
+          "offset": 58,
+          "channel": 1,
+          "cast": 3,
+          "xywh": [
+            260,
+            249,
+            164,
+            183
+          ]
+        }
+      ]
+    },
+    {
+      "offset": 71,
+      "frame": 4,
+      "draw": [
+        {
+          "offset": 79,
+          "channel": 1,
+          "cast": 4,
+          "xywh": [
+            260,
+            258,
+            165,
+            174
+          ]
+        }
+      ]
+    },
+    {
+      "offset": 92,
+      "frame": 5,
+      "draw": [
+        {
+          "offset": 100,
+          "channel": 1,
+          "cast": 5,
+          "xywh": [
+            261,
+            256,
+            163,
+            177
+          ]
+        }
+      ]
+    },
+    {
+      "offset": 113,
+      "frame": 6,
+      "draw": [
+        {
+          "offset": 121,
+          "channel": 1,
+          "cast": 6,
+          "xywh": [
+            259,
+            257,
+            165,
+            175
+          ]
+        }
+      ]
+    }
+  ],
+  "paths": [],
+  "width": 163,
+  "height": 185,
+  "assets": [
+    {
+      "offset": 154,
+      "cast": 1,
+      "width": 161,
+      "height": 184,
+      "a": 0,
+      "pixelStart": 178,
+      "pixelCount": 16028,
+      "runStart": 16206,
+      "runBytes": 1168,
+      "extra": 0,
+      "indexSha256": "fd95258345d84c5fe32b9291fb89a45057ed575fa91ef1f3494e981127eba55d",
+      "coverageSha256": "3755359e0f63792524f24feaecfe866529c3aacc4c8aae8f50f57de2a48bf4d9"
+    },
+    {
+      "offset": 17374,
+      "cast": 2,
+      "width": 165,
+      "height": 186,
+      "a": 0,
+      "pixelStart": 17398,
+      "pixelCount": 16074,
+      "runStart": 33472,
+      "runBytes": 1208,
+      "extra": 0,
+      "indexSha256": "5dff117b455061433d6a7c0421b28159833062f95f32f78a28c12acb456290ab",
+      "coverageSha256": "fdd6d79c9245ba5a07bf2d371d6036690719869caa1d3f760855f7cd30df6bec"
+    },
+    {
+      "offset": 34680,
+      "cast": 3,
+      "width": 164,
+      "height": 183,
+      "a": 0,
+      "pixelStart": 34704,
+      "pixelCount": 15965,
+      "runStart": 50669,
+      "runBytes": 1162,
+      "extra": 0,
+      "indexSha256": "174a42413cacf1f6f118a76e57a2e1530737ad6078adca8fa2b5e934a2184d09",
+      "coverageSha256": "a0c40dd62e7f3f43e7817bb88a936f25b36b997104c5166e8c6c8f5eaf96eaa5"
+    },
+    {
+      "offset": 51831,
+      "cast": 4,
+      "width": 165,
+      "height": 174,
+      "a": 0,
+      "pixelStart": 51855,
+      "pixelCount": 16096,
+      "runStart": 67951,
+      "runBytes": 1066,
+      "extra": 0,
+      "indexSha256": "8254f70323bd3a4e19638240a7c2c75c5acaef20e83b44ef8949f9d081783eb2",
+      "coverageSha256": "7e3ad285d906561c13dac7b014fd11cf2907958a173a674f56b038dfd3115db7"
+    },
+    {
+      "offset": 69017,
+      "cast": 5,
+      "width": 163,
+      "height": 177,
+      "a": 0,
+      "pixelStart": 69041,
+      "pixelCount": 15794,
+      "runStart": 84835,
+      "runBytes": 1100,
+      "extra": 0,
+      "indexSha256": "666018f1ae093cd8b2da53b64b2baffd09aea102f34c886b40b11f75f01ffc83",
+      "coverageSha256": "ef7b235a3941c832f60116c0c3b538225c0662bd6fc5c9fcc2791f4a39d5a045"
+    },
+    {
+      "offset": 85935,
+      "cast": 6,
+      "width": 165,
+      "height": 175,
+      "a": 0,
+      "pixelStart": 85959,
+      "pixelCount": 16135,
+      "runStart": 102094,
+      "runBytes": 1090,
+      "extra": 0,
+      "indexSha256": "47a5509701a0d3099de65a1d9150671d15fa10b94987d1b1ecdeb90fa2375a9b",
+      "coverageSha256": "91f63b253b28e5be18dd4d73798c40b44a3e46441539b6ee4d47c3c491962777"
+    }
+  ]
+}

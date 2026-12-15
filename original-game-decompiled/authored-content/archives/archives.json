@@ -1,0 +1,116 @@
+[
+  {
+    "archive": "cd",
+    "file": "../disc/BEAR/cd.sar",
+    "size": 565892773,
+    "sha256": "95263f38cb304b23811bcc13736b1ac022c7a36a317669ce1e5dbb42751ba612",
+    "sectors": 4096,
+    "hashTable": {
+      "offset": 565838581,
+      "slots": 2048
+    },
+    "blockTable": {
+      "offset": 565871349,
+      "count": 1339
+    },
+    "listfileBlock": 1338,
+    "listed": 1338,
+    "decodedBytes": 613116049,
+    "types": {
+      "smk": 283,
+      "pcx": 774,
+      "bin": 281,
+      "(listfile)": 1
+    }
+  },
+  {
+    "archive": "vo",
+    "file": "../disc/BEAR/vo.sar",
+    "size": 38325364,
+    "sha256": "ff5525f30656954f3b7cb871d64773cf4c1515b7a610c76475aeddb33cddbb44",
+    "sectors": 4096,
+    "hashTable": {
+      "offset": 38298628,
+      "slots": 1024
+    },
+    "blockTable": {
+      "offset": 38315012,
+      "count": 647
+    },
+    "listfileBlock": 646,
+    "listed": 646,
+    "decodedBytes": 141714894,
+    "types": {
+      "wav": 646,
+      "(listfile)": 1
+    }
+  },
+  {
+    "archive": "hd",
+    "file": "../disc/SUPPORT/CMN/Bear/hd.sar",
+    "size": 36388791,
+    "sha256": "8d6f89a93979b6d59f233b20119d652061674edd752b72bbc1fabaa30aa6b066",
+    "sectors": 4096,
+    "hashTable": {
+      "offset": 36381191,
+      "slots": 256
+    },
+    "blockTable": {
+      "offset": 36385287,
+      "count": 219
+    },
+    "listfileBlock": 218,
+    "listed": 218,
+    "decodedBytes": 57355911,
+    "types": {
+      "pcx": 218,
+      "(listfile)": 1
+    }
+  },
+  {
+    "archive": "info",
+    "file": "../disc/SUPPORT/CMN/Bear/info.sar",
+    "size": 285354,
+    "sha256": "28f76ff4d119097974ed24812c7754923cf2bb16c3f5c7cee52c54efdb936d02",
+    "sectors": 4096,
+    "hashTable": {
+      "offset": 281658,
+      "slots": 128
+    },
+    "blockTable": {
+      "offset": 283706,
+      "count": 103
+    },
+    "listfileBlock": 102,
+    "listed": 102,
+    "decodedBytes": 890345,
+    "types": {
+      "txt": 10,
+      "pcx": 14,
+      "map": 78,
+      "(listfile)": 1
+    }
+  },
+  {
+    "archive": "sfx",
+    "file": "../disc/SUPPORT/CMN/Bear/sfx.sar",
+    "size": 7061302,
+    "sha256": "f82ec3bdf823ee772d8b9560adc7d0984d2fabd483c07f9f6a91d4612591daf7",
+    "sectors": 4096,
+    "hashTable": {
+      "offset": 7054726,
+      "slots": 256
+    },
+    "blockTable": {
+      "offset": 7058822,
+      "count": 155
+    },
+    "listfileBlock": 154,
+    "listed": 154,
+    "decodedBytes": 25593625,
+    "types": {
+      "wav": 154,
+      "(listfile)": 1
+    }
+  }
+]

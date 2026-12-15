@@ -1,0 +1,116 @@
+{
+  "block": 363,
+  "path": "art\\be\\nonlang\\bcaagj06.bin",
+  "directives": [
+    {
+      "id": 6038102,
+      "fps": 8,
+      "companion": 8038103,
+      "comment": "bcaagj06 Sound Mission - Otter Says - Musical Note #5"
+    }
+  ],
+  "bytes": 11857,
+  "parsed": 11857,
+  "tail": 0,
+  "tailSha256": null,
+  "frames": [
+    {
+      "offset": 8,
+      "frame": 1,
+      "draw": [
+        {
+          "offset": 16,
+          "channel": 1,
+          "cast": 2,
+          "xywh": [
+            505,
+            22,
+            80,
+            100
+          ]
+        }
+      ]
+    },
+    {
+      "offset": 26,
+      "frame": 2,
+      "draw": [
+        {
+          "offset": 34,
+          "channel": 1,
+          "cast": 1,
+          "xywh": [
+            505,
+            23,
+            79,
+            99
+          ]
+        }
+      ]
+    },
+    {
+      "offset": 44,
+      "frame": 3,
+      "draw": [
+        {
+          "offset": 52,
+          "channel": 1,
+          "cast": 3,
+          "xywh": [
+            505,
+            22,
+            79,
+            100
+          ]
+        }
+      ]
+    }
+  ],
+  "paths": [],
+  "width": 80,
+  "height": 100,
+  "assets": [
+    {
+      "offset": 82,
+      "cast": 1,
+      "width": 80,
+      "height": 100,
+      "a": 0,
+      "pixelStart": 106,
+      "pixelCount": 3293,
+      "runStart": 3399,
+      "runBytes": 582,
+      "extra": 0,
+      "indexSha256": "410feca6b0854e23edb2282a684d148fc0f8f32c5bd825594e575b46bf3b7186",
+      "coverageSha256": "c0bf1d60f6d2a68d650e13fe9360f2acae26e8c613eb316dff97854979721ea0"
+    },
+    {
+      "offset": 3981,
+      "cast": 2,
+      "width": 79,
+      "height": 99,
+      "a": 0,
+      "pixelStart": 4005,
+      "pixelCount": 3309,
+      "runStart": 7314,
+      "runBytes": 592,
+      "extra": 0,
+      "indexSha256": "2ee3a89e6529d27537377de6be53fb4090042c8fc44bdce177f4834ac2e0a962",
+      "coverageSha256": "e65706812fb7d9ef57dcdff4167f86b0d9ab0d40fc862280837bb753d3321a7a"
+    },
+    {
+      "offset": 7906,
+      "cast": 3,
+      "width": 79,
+      "height": 100,
+      "a": 0,
+      "pixelStart": 7930,
+      "pixelCount": 3351,
+      "runStart": 11281,
+      "runBytes": 576,
+      "extra": 0,
+      "indexSha256": "6835b7f884dc70f931b27f2d1d5a334b497bd2be85e2c7e0a527a57b8dda3e72",
+      "coverageSha256": "cae3107f89dfc68ec530b26b2125f055ab18718274181f73f29f165269fec4dc"
+    }
+  ]
+}

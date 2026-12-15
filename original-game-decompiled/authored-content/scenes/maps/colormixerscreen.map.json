@@ -1,0 +1,4116 @@
+{
+  "block": 100,
+  "version": 1,
+  "classes": [
+    [
+      "BasicObject",
+      0
+    ],
+    [
+      "ObjectNameEntry",
+      0
+    ],
+    [
+      "ScreenTransitEntry",
+      0
+    ],
+    [
+      "TransitHelper",
+      0
+    ],
+    [
+      "BasicScreen",
+      0
+    ],
+    [
+      "TransitDoor",
+      1
+    ],
+    [
+      "TransitSOB",
+      0
+    ],
+    [
+      "RsrcLabelEntry",
+      0
+    ],
+    [
+      "SpriteResourceEntry",
+      0
+    ],
+    [
+      "UberSprite",
+      2
+    ],
+    [
+      "SerialObject",
+      0
+    ],
+    [
+      "KeyedObject",
+      0
+    ],
+    [
+      "mString",
+      0
+    ],
+    [
+      "GOB",
+      0
+    ],
+    [
+      "SOB",
+      0
+    ],
+    [
+      "CSOB",
+      0
+    ],
+    [
+      "TiledSOB",
+      0
+    ],
+    [
+      "Button",
+      0
+    ],
+    [
+      "Draggable",
+      0
+    ],
+    [
+      "TimerEntry",
+      0
+    ],
+    [
+      "Timer",
+      0
+    ],
+    [
+      "Shield",
+      0
+    ],
+    [
+      "Fader",
+      0
+    ],
+    [
+      "mPoint",
+      0
+    ],
+    [
+      "mRect",
+      0
+    ],
+    [
+      "frameRect",
+      0
+    ],
+    [
+      "Handler",
+      0
+    ],
+    [
+      "Entry",
+      0
+    ],
+    [
+      "DDatabase",
+      0
+    ],
+    [
+      "DResourceSound",
+      0
+    ],
+    [
+      "mStream",
+      0
+    ],
+    [
+      "SARStream",
+      0
+    ],
+    [
+      "DResourceData",
+      0
+    ],
+    [
+      "DResource",
+      0
+    ],
+    [
+      "Vertex",
+      0
+    ],
+    [
+      "DesignPolygon",
+      1
+    ],
+    [
+      "TextBox",
+      0
+    ],
+    [
+      "TextEntryBox",
+      0
+    ],
+    [
+      "SimpleDialog",
+      0
+    ],
+    [
+      "MultiDialog",
+      0
+    ],
+    [
+      "PopupMenu",
+      0
+    ],
+    [
+      "ListBox",
+      0
+    ],
+    [
+      "Curve",
+      0
+    ],
+    [
+      "DResourcePolygon",
+      0
+    ],
+    [
+      "Event",
+      0
+    ],
+    [
+      "CollideEvent",
+      0
+    ],
+    [
+      "NetworkEvent",
+      0
+    ],
+    [
+      "InterruptEvent",
+      0
+    ],
+    [
+      "PointEvent",
+      0
+    ],
+    [
+      "ClickEvent",
+      0
+    ],
+    [
+      "CurseEvent",
+      0
+    ],
+    [
+      "KeyEvent",
+      0
+    ],
+    [
+      "RectEvent",
+      0
+    ],
+    [
+      "PaintEvent",
+      0
+    ],
+    [
+      "ScrollEvent",
+      0
+    ],
+    [
+      "UserEvent",
+      0
+    ],
+    [
+      "UserClick",
+      0
+    ],
+    [
+      "UserCurse",
+      0
+    ],
+    [
+      "UserStop",
+      0
+    ],
+    [
+      "UserSelect",
+      0
+    ],
+    [
+      "UserTimer",
+      0
+    ],
+    [
+      "UserFrameTag",
+      0
+    ],
+    [
+      "DResourceSpriteMovie",
+      0
+    ],
+    [
+      "DResourceDirAnimation",
+      0
+    ],
+    [
+      "DResourceBitmap",
+      0
+    ],
+    [
+      "DResourceMovie",
+      0
+    ],
+    [
+      "Path",
+      0
+    ],
+    [
+      "CollisionType",
+      0
+    ],
+    [
+      "CollisionManager",
+      0
+    ],
+    [
+      "DResourceRedirect",
+      0
+    ],
+    [
+      "DResourceText",
+      0
+    ],
+    [
+      "DResourceAnimation",
+      0
+    ],
+    [
+      "DResourceNumber",
+      0
+    ],
+    [
+      "TransImage",
+      0
+    ]
+  ],
+  "root": {
+    "at": 1365,
+    "kind": "BasicScreen",
+    "version": 0,
+    "id": 270,
+    "base": [
+      0,
+      0,
+      0
+    ],
+    "rect": [
+      0,
+      0,
+      640,
+      480
+    ],
+    "children": [
+      {
+        "at": 1394,
+        "kind": "UberSprite",
+        "version": 2,
+        "id": 271,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          640,
+          480
+        ],
+        "children": [],
+        "resource": 4000809,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "PaintBrush",
+        "initial": "",
+        "entries": [
+          {
+            "at": 1463,
+            "image": 4000809,
+            "sound": 0,
+            "overImage": 7000097,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "PaintBrush",
+            "tags": [],
+            "extra": [],
+            "nativeRefs": [
+              [
+                "004278d2",
+                "00427890"
+              ],
+              [
+                "00427b54",
+                "00427a50"
+              ]
+            ],
+            "assets": {
+              "image": "cd:864:Art\\LR\\nonlang\\LAIDGU01.pcx",
+              "overImage": "hd:199:Art\\ZZ\\nonlang\\ZORGXX01.pcx"
+            }
+          }
+        ],
+        "options": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 1520,
+        "nativeRefs": [
+          [
+            "004278d2",
+            "00427890"
+          ],
+          [
+            "00427b54",
+            "00427a50"
+          ]
+        ],
+        "asset": "cd:864:Art\\LR\\nonlang\\LAIDGU01.pcx"
+      },
+      {
+        "at": 1520,
+        "kind": "DesignPolygon",
+        "version": 1,
+        "id": 273,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          326,
+          200,
+          133,
+          129
+        ],
+        "children": [
+          {
+            "at": 1553,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              101,
+              0,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 1609,
+            "nativeRefs": [],
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 1609,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              100,
+              97,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 1666,
+            "nativeRefs": [],
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 1666,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              7,
+              94,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 1723,
+            "nativeRefs": [],
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 1723,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              0,
+              5,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 1779,
+            "nativeRefs": [],
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 1779,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              52,
+              50,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6007,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 1836,
+            "nativeRefs": [],
+            "asset": "info:10:uiCenterVertex.pcx"
+          }
+        ],
+        "resource": 0,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "polyheader": [
+          1,
+          43
+        ],
+        "magic": "YLOP",
+        "points": [
+          [
+            340,
+            219
+          ],
+          [
+            347,
+            308
+          ],
+          [
+            440,
+            311
+          ],
+          [
+            441,
+            214
+          ]
+        ],
+        "name": "YellowPaintPoly",
+        "cursor": [
+          1,
+          0
+        ],
+        "end": 1923,
+        "nativeRefs": [
+          [
+            "004279fc",
+            "00427890"
+          ]
+        ],
+        "asset": ""
+      },
+      {
+        "at": 1923,
+        "kind": "DesignPolygon",
+        "version": 1,
+        "id": 275,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          297,
+          86,
+          136,
+          118
+        ],
+        "children": [
+          {
+            "at": 1954,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              98,
+              0,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 2010,
+            "nativeRefs": [],
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 2010,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              104,
+              86,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 2067,
+            "nativeRefs": [],
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 2067,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              7,
+              86,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 2124,
+            "nativeRefs": [],
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 2124,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              0,
+              3,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 2180,
+            "nativeRefs": [],
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 2180,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              54,
+              45,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6007,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 2237,
+            "nativeRefs": [],
+            "asset": "info:10:uiCenterVertex.pcx"
+          }
+        ],
+        "resource": 0,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "polyheader": [
+          1,
+          43
+        ],
+        "magic": "YLOP",
+        "points": [
+          [
+            311,
+            103
+          ],
+          [
+            318,
+            186
+          ],
+          [
+            415,
+            186
+          ],
+          [
+            409,
+            100
+          ]
+        ],
+        "name": "RedPaintPoly",
+        "cursor": [
+          1,
+          0
+        ],
+        "end": 2321,
+        "nativeRefs": [
+          [
+            "004279a4",
+            "00427890"
+          ]
+        ],
+        "asset": ""
+      },
+      {
+        "at": 2321,
+        "kind": "DesignPolygon",
+        "version": 1,
+        "id": 277,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          192,
+          29,
+          128,
+          119
+        ],
+        "children": [
+          {
+            "at": 2352,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              93,
+              1,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 2409,
+            "nativeRefs": [],
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 2409,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              96,
+              87,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 2466,
+            "nativeRefs": [],
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 2466,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              0,
+              86,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 2522,
+            "nativeRefs": [],
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 2522,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              0,
+              0,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 2577,
+            "nativeRefs": [],
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 2577,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              50,
+              45,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6007,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 2634,
+            "nativeRefs": [],
+            "asset": "info:10:uiCenterVertex.pcx"
+          }
+        ],
+        "resource": 0,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "polyheader": [
+          1,
+          43
+        ],
+        "magic": "YLOP",
+        "points": [
+          [
+            206,
+            43
+          ],
+          [
+            206,
+            129
+          ],
+          [
+            302,
+            130
+          ],
+          [
+            299,
+            44
+          ]
+        ],
+        "name": "BluePaintPoly",
+        "cursor": [
+          1,
+          0
+        ],
+        "end": 2719,
+        "nativeRefs": [
+          [
+            "004279d0",
+            "00427890"
+          ]
+        ],
+        "asset": ""
+      },
+      {
+        "at": 2719,
+        "kind": "DesignPolygon",
+        "version": 1,
+        "id": 279,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          58,
+          127,
+          272,
+          265
+        ],
+        "children": [
+          {
+            "at": 2750,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              66,
+              1,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 2807,
+            "nativeRefs": [],
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 2807,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              126,
+              0,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 2863,
+            "nativeRefs": [],
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 2863,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              207,
+              75,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 2921,
+            "nativeRefs": [],
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 2921,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              240,
+              175,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 2980,
+            "nativeRefs": [],
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 2980,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              186,
+              233,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 3039,
+            "nativeRefs": [],
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 3039,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              56,
+              222,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 3097,
+            "nativeRefs": [],
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 3097,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              0,
+              122,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 3153,
+            "nativeRefs": [],
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 3153,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              20,
+              42,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 3210,
+            "nativeRefs": [],
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 3210,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              122,
+              118,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6007,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 3267,
+            "nativeRefs": [],
+            "asset": "info:10:uiCenterVertex.pcx"
+          }
+        ],
+        "resource": 0,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "polyheader": [
+          1,
+          43
+        ],
+        "magic": "YLOP",
+        "points": [
+          [
+            92,
+            183
+          ],
+          [
+            72,
+            263
+          ],
+          [
+            128,
+            363
+          ],
+          [
+            258,
+            374
+          ],
+          [
+            312,
+            316
+          ],
+          [
+            279,
+            216
+          ],
+          [
+            198,
+            141
+          ],
+          [
+            138,
+            142
+          ]
+        ],
+        "name": "Dish",
+        "cursor": [
+          1,
+          0
+        ],
+        "end": 3375,
+        "nativeRefs": [
+          [
+            "0042794c",
+            "00427890"
+          ]
+        ],
+        "asset": ""
+      },
+      {
+        "at": 3375,
+        "kind": "UberSprite",
+        "version": 2,
+        "id": 281,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          100,
+          100
+        ],
+        "children": [],
+        "resource": 6100,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "Bear",
+        "initial": "",
+        "entries": [
+          {
+            "at": 3436,
+            "image": 0,
+            "sound": 3100330,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "ChooseAColor",
+            "tags": [],
+            "extra": [],
+            "nativeRefs": [
+              [
+                "004280cd",
+                "00428030"
+              ]
+            ],
+            "assets": {
+              "sound": "vo:260:LR\\LADHBE01.wav"
+            }
+          },
+          {
+            "at": 3485,
+            "image": 0,
+            "sound": 3100333,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Green",
+            "tags": [],
+            "extra": [],
+            "nativeRefs": [
+              [
+                "0041ffde",
+                "0041fea0"
+              ],
+              [
+                "0042018e",
+                "00420160"
+              ],
+              [
+                "00427ad8",
+                "00427a50"
+              ],
+              [
+                "00427ae6",
+                "00427a50"
+              ],
+              [
+                "00427e45",
+                "00427d00"
+              ],
+              [
+                "0042a679",
+                "0042a670"
+              ],
+              [
+                "0045c9a3",
+                "0045c930"
+              ],
+              [
+                "0045cd8c",
+                "0045cd10"
+              ],
+              [
+                "0045cf80",
+                "0045cd10"
+              ],
+              [
+                "0045d85d",
+                "0045d550"
+              ],
+              [
+                "0045d86b",
+                "0045d550"
+              ],
+              [
+                "0045d9ee",
+                "0045d550"
+              ],
+              [
+                "0045dacc",
+                "0045d550"
+              ],
+              [
+                "0045dbaa",
+                "0045d550"
+              ],
+              [
+                "004c562c",
+                ""
+              ]
+            ],
+            "assets": {
+              "sound": "vo:308:LR\\LADBBE03.wav"
+            }
+          },
+          {
+            "at": 3527,
+            "image": 0,
+            "sound": 3100329,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Intro",
+            "tags": [],
+            "extra": [],
+            "nativeRefs": [
+              [
+                "0041a25c",
+                "0041a230"
+              ],
+              [
+                "00427b6f",
+                "00427a50"
+              ],
+              [
+                "00439004",
+                "00438fa0"
+              ],
+              [
+                "0045cc34",
+                "0045cb10"
+              ],
+              [
+                "0045de81",
+                "0045dc90"
+              ]
+            ],
+            "assets": {
+              "sound": "vo:259:LR\\LADEBE01.wav"
+            }
+          },
+          {
+            "at": 3569,
+            "image": 0,
+            "sound": 3100322,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Orange",
+            "tags": [],
+            "extra": [],
+            "nativeRefs": [
+              [
+                "00427af8",
+                "00427a50"
+              ],
+              [
+                "00427b06",
+                "00427a50"
+              ],
+              [
+                "00427de2",
+                "00427d00"
+              ],
+              [
+                "00427e17",
+                "00427d00"
+              ],
+              [
+                "00427e9c",
+                "00427d00"
+              ],
+              [
+                "0042a68d",
+                "0042a670"
+              ],
+              [
+                "0045c9bc",
+                "0045c930"
+              ],
+              [
+                "0045cdae",
+                "0045cd10"
+              ],
+              [
+                "0045cf79",
+                "0045cd10"
+              ],
+              [
+                "0045d0f6",
+                "0045cd10"
+              ],
+              [
+                "0045d88d",
+                "0045d550"
+              ],
+              [
+                "0045d89b",
+                "0045d550"
+              ],
+              [
+                "004c5630",
+                ""
+              ]
+            ],
+            "assets": {
+              "sound": "?:?:?"
+            }
+          },
+          {
+            "at": 3612,
+            "image": 0,
+            "sound": 3100334,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Purple",
+            "tags": [],
+            "extra": [],
+            "nativeRefs": [
+              [
+                "00427b18",
+                "00427a50"
+              ],
+              [
+                "00427b26",
+                "00427a50"
+              ],
+              [
+                "00427e39",
+                "00427d00"
+              ],
+              [
+                "0042a6a1",
+                "0042a670"
+              ],
+              [
+                "0045c9d4",
+                "0045c930"
+              ],
+              [
+                "0045cd66",
+                "0045cd10"
+              ],
+              [
+                "0045cf87",
+                "0045cd10"
+              ],
+              [
+                "0045d8c1",
+                "0045d550"
+              ],
+              [
+                "0045d8cf",
+                "0045d550"
+              ],
+              [
+                "004c5634",
+                ""
+              ]
+            ],
+            "assets": {
+              "sound": "vo:256:LR\\LADBBE04.wav"
+            }
+          },
+          {
+            "at": 3655,
+            "image": 0,
+            "sound": 3100336,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "RightColor",
+            "tags": [],
+            "extra": [],
+            "nativeRefs": [
+              [
+                "00427ef8",
+                "00427eb0"
+              ]
+            ],
+            "assets": {
+              "sound": "vo:258:LR\\LADBBE06.wav"
+            }
+          },
+          {
+            "at": 3702,
+            "image": 0,
+            "sound": 3100335,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "WrongColor",
+            "tags": [],
+            "extra": [],
+            "nativeRefs": [
+              [
+                "00427f13",
+                "00427eb0"
+              ]
+            ],
+            "assets": {
+              "sound": "vo:257:LR\\LADBBE05.wav"
+            }
+          },
+          {
+            "at": 3749,
+            "image": 0,
+            "sound": 3100331,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "YouNeedTwo",
+            "tags": [],
+            "extra": [],
+            "nativeRefs": [
+              [
+                "00427cc9",
+                "00427c90"
+              ],
+              [
+                "00427d93",
+                "00427d00"
+              ]
+            ],
+            "assets": {
+              "sound": "vo:327:LR\\LADBBE01.wav"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "end": 3806,
+        "nativeRefs": [
+          [
+            "00408442",
+            "00408430"
+          ],
+          [
+            "00408756",
+            "00408720"
+          ],
+          [
+            "00409425",
+            "00409380"
+          ],
+          [
+            "0040c221",
+            "0040c210"
+          ],
+          [
+            "0040c593",
+            "0040c580"
+          ],
+          [
+            "0040d89d",
+            "0040d840"
+          ],
+          [
+            "0040e9db",
+            "0040e940"
+          ],
+          [
+            "0040fb77",
+            "0040fb50"
+          ],
+          [
+            "004104e7",
+            "004104b0"
+          ],
+          [
+            "004128f2",
+            "004128e0"
+          ],
+          [
+            "004144f5",
+            "004144e0"
+          ],
+          [
+            "00416c40",
+            "00416c30"
+          ],
+          [
+            "00417270",
+            "00417260"
+          ],
+          [
+            "004176b2",
+            "004176a0"
+          ],
+          [
+            "004183ba",
+            "00418390"
+          ],
+          [
+            "00418e80",
+            "00418e70"
+          ],
+          [
+            "00419910",
+            "00419900"
+          ],
+          [
+            "00419b96",
+            "00419b70"
+          ],
+          [
+            "0041a200",
+            "0041a1f0"
+          ],
+          [
+            "0041ace0",
+            "0041ac20"
+          ],
+          [
+            "0041e502",
+            "0041e4f0"
+          ],
+          [
+            "0041f195",
+            "0041f160"
+          ],
+          [
+            "0041fd82",
+            "0041fd70"
+          ],
+          [
+            "004208c2",
+            "004208b0"
+          ],
+          [
+            "00421ba0",
+            "00421b90"
+          ],
+          [
+            "00422550",
+            "00422510"
+          ],
+          [
+            "00423f25",
+            "00423f10"
+          ],
+          [
+            "00424a14",
+            "004249c0"
+          ],
+          [
+            "00426f60",
+            "00426f50"
+          ],
+          [
+            "004271a2",
+            "00427190"
+          ],
+          [
+            "004278a2",
+            "00427890"
+          ],
+          [
+            "0042869f",
+            "00428650"
+          ],
+          [
+            "0042929b",
+            "00429280"
+          ],
+          [
+            "0042b116",
+            "0042b0f0"
+          ],
+          [
+            "0042cd39",
+            "0042cd10"
+          ],
+          [
+            "004354e0",
+            "004354d0"
+          ],
+          [
+            "004359d2",
+            "004359c0"
+          ],
+          [
+            "004363b0",
+            "004363a0"
+          ],
+          [
+            "00436720",
+            "00436710"
+          ],
+          [
+            "00436fa0",
+            "00436f90"
+          ],
+          [
+            "00437902",
+            "004378f0"
+          ],
+          [
+            "00437e87",
+            "00437e60"
+          ],
+          [
+            "00438f70",
+            "00438f60"
+          ],
+          [
+            "0045d57a",
+            "0045d550"
+          ],
+          [
+            "0045d901",
+            "0045d550"
+          ],
+          [
+            "0045da3d",
+            "0045d550"
+          ],
+          [
+            "0045db1b",
+            "0045d550"
+          ],
+          [
+            "0045dbf9",
+            "0045d550"
+          ],
+          [
+            "0045ec20",
+            "0045ec10"
+          ],
+          [
+            "0045f2de",
+            "0045f270"
+          ]
+        ],
+        "asset": "info:20:uberDefault.pcx"
+      },
+      {
+        "at": 3806,
+        "kind": "UberSprite",
+        "version": 2,
+        "id": 282,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          100,
+          100
+        ],
+        "children": [],
+        "resource": 6100,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "MixingDish",
+        "initial": "",
+        "entries": [
+          {
+            "at": 3873,
+            "image": 4000818,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Blue",
+            "tags": [],
+            "extra": [],
+            "nativeRefs": [
+              [
+                "0041fff1",
+                "0041fea0"
+              ],
+              [
+                "0042019d",
+                "00420160"
+              ],
+              [
+                "00427f61",
+                "00427f20"
+              ],
+              [
+                "00428181",
+                "00428030"
+              ],
+              [
+                "00438734",
+                "00438590"
+              ],
+              [
+                "0045dc13",
+                "0045d550"
+              ],
+              [
+                "0045dc1b",
+                "0045d550"
+              ]
+            ],
+            "assets": {
+              "image": "cd:756:Art\\LR\\nonlang\\LAOMGV02.pcx"
+            }
+          },
+          {
+            "at": 3914,
+            "image": 0,
+            "sound": 1000008,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Disappear",
+            "tags": [],
+            "extra": [],
+            "nativeRefs": [],
+            "assets": {
+              "sound": "?:?:?"
+            }
+          },
+          {
+            "at": 3960,
+            "image": 4000821,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Green",
+            "tags": [],
+            "extra": [],
+            "nativeRefs": [
+              [
+                "0041ffde",
+                "0041fea0"
+              ],
+              [
+                "0042018e",
+                "00420160"
+              ],
+              [
+                "00427ad8",
+                "00427a50"
+              ],
+              [
+                "00427ae6",
+                "00427a50"
+              ],
+              [
+                "00427e45",
+                "00427d00"
+              ],
+              [
+                "0042a679",
+                "0042a670"
+              ],
+              [
+                "0045c9a3",
+                "0045c930"
+              ],
+              [
+                "0045cd8c",
+                "0045cd10"
+              ],
+              [
+                "0045cf80",
+                "0045cd10"
+              ],
+              [
+                "0045d85d",
+                "0045d550"
+              ],
+              [
+                "0045d86b",
+                "0045d550"
+              ],
+              [
+                "0045d9ee",
+                "0045d550"
+              ],
+              [
+                "0045dacc",
+                "0045d550"
+              ],
+              [
+                "0045dbaa",
+                "0045d550"
+              ],
+              [
+                "004c562c",
+                ""
+              ]
+            ],
+            "assets": {
+              "image": "cd:759:Art\\LR\\nonlang\\LAOMGV05.pcx"
+            }
+          },
+          {
+            "at": 4002,
+            "image": 4000822,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Orange",
+            "tags": [],
+            "extra": [],
+            "nativeRefs": [
+              [
+                "00427af8",
+                "00427a50"
+              ],
+              [
+                "00427b06",
+                "00427a50"
+              ],
+              [
+                "00427de2",
+                "00427d00"
+              ],
+              [
+                "00427e17",
+                "00427d00"
+              ],
+              [
+                "00427e9c",
+                "00427d00"
+              ],
+              [
+                "0042a68d",
+                "0042a670"
+              ],
+              [
+                "0045c9bc",
+                "0045c930"
+              ],
+              [
+                "0045cdae",
+                "0045cd10"
+              ],
+              [
+                "0045cf79",
+                "0045cd10"
+              ],
+              [
+                "0045d0f6",
+                "0045cd10"
+              ],
+              [
+                "0045d88d",
+                "0045d550"
+              ],
+              [
+                "0045d89b",
+                "0045d550"
+              ],
+              [
+                "004c5630",
+                ""
+              ]
+            ],
+            "assets": {
+              "image": "cd:760:Art\\LR\\nonlang\\LAOMGV06.pcx"
+            }
+          },
+          {
+            "at": 4045,
+            "image": 4000820,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Purple",
+            "tags": [],
+            "extra": [],
+            "nativeRefs": [
+              [
+                "00427b18",
+                "00427a50"
+              ],
+              [
+                "00427b26",
+                "00427a50"
+              ],
+              [
+                "00427e39",
+                "00427d00"
+              ],
+              [
+                "0042a6a1",
+                "0042a670"
+              ],
+              [
+                "0045c9d4",
+                "0045c930"
+              ],
+              [
+                "0045cd66",
+                "0045cd10"
+              ],
+              [
+                "0045cf87",
+                "0045cd10"
+              ],
+              [
+                "0045d8c1",
+                "0045d550"
+              ],
+              [
+                "0045d8cf",
+                "0045d550"
+              ],
+              [
+                "004c5634",
+                ""
+              ]
+            ],
+            "assets": {
+              "image": "cd:758:Art\\LR\\nonlang\\LAOMGV04.pcx"
+            }
+          },
+          {
+            "at": 4088,
+            "image": 4000817,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Red",
+            "tags": [],
+            "extra": [],
+            "nativeRefs": [
+              [
+                "0041ffcb",
+                "0041fea0"
+              ],
+              [
+                "0042017c",
+                "00420160"
+              ],
+              [
+                "00427dca",
+                "00427d00"
+              ],
+              [
+                "00427e27",
+                "00427d00"
+              ],
+              [
+                "00427f3a",
+                "00427f20"
+              ],
+              [
+                "0042815d",
+                "00428030"
+              ]
+            ],
+            "assets": {
+              "image": "cd:755:Art\\LR\\nonlang\\LAOMGV01.pcx"
+            }
+          },
+          {
+            "at": 4128,
+            "image": 4000819,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Yellow",
+            "tags": [],
+            "extra": [],
+            "nativeRefs": [
+              [
+                "00427db0",
+                "00427d00"
+              ],
+              [
+                "00427e05",
+                "00427d00"
+              ],
+              [
+                "00427f88",
+                "00427f20"
+              ],
+              [
+                "0042816f",
+                "00428030"
+              ]
+            ],
+            "assets": {
+              "image": "cd:757:Art\\LR\\nonlang\\LAOMGV03.pcx"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "end": 4181,
+        "nativeRefs": [
+          [
+            "00427903",
+            "00427890"
+          ]
+        ],
+        "asset": "info:20:uberDefault.pcx"
+      },
+      {
+        "at": 4181,
+        "kind": "UberSprite",
+        "version": 2,
+        "id": 283,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          3,
+          1,
+          100,
+          100
+        ],
+        "children": [],
+        "resource": 6100,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "MixingAnim",
+        "initial": "",
+        "entries": [
+          {
+            "at": 4250,
+            "image": 6019157,
+            "sound": 1000232,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Green",
+            "tags": [],
+            "extra": [],
+            "nativeRefs": [
+              [
+                "0041ffde",
+                "0041fea0"
+              ],
+              [
+                "0042018e",
+                "00420160"
+              ],
+              [
+                "00427ad8",
+                "00427a50"
+              ],
+              [
+                "00427ae6",
+                "00427a50"
+              ],
+              [
+                "00427e45",
+                "00427d00"
+              ],
+              [
+                "0042a679",
+                "0042a670"
+              ],
+              [
+                "0045c9a3",
+                "0045c930"
+              ],
+              [
+                "0045cd8c",
+                "0045cd10"
+              ],
+              [
+                "0045cf80",
+                "0045cd10"
+              ],
+              [
+                "0045d85d",
+                "0045d550"
+              ],
+              [
+                "0045d86b",
+                "0045d550"
+              ],
+              [
+                "0045d9ee",
+                "0045d550"
+              ],
+              [
+                "0045dacc",
+                "0045d550"
+              ],
+              [
+                "0045dbaa",
+                "0045d550"
+              ],
+              [
+                "004c562c",
+                ""
+              ]
+            ],
+            "assets": {
+              "image": "cd:853:Art\\LR\\nonlang\\LAADGV02.bin",
+              "sound": "sfx:94:LR\\LAFXLJ02.wav"
+            }
+          },
+          {
+            "at": 4292,
+            "image": 6019259,
+            "sound": 1000232,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Orange",
+            "tags": [],
+            "extra": [],
+            "nativeRefs": [
+              [
+                "00427af8",
+                "00427a50"
+              ],
+              [
+                "00427b06",
+                "00427a50"
+              ],
+              [
+                "00427de2",
+                "00427d00"
+              ],
+              [
+                "00427e17",
+                "00427d00"
+              ],
+              [
+                "00427e9c",
+                "00427d00"
+              ],
+              [
+                "0042a68d",
+                "0042a670"
+              ],
+              [
+                "0045c9bc",
+                "0045c930"
+              ],
+              [
+                "0045cdae",
+                "0045cd10"
+              ],
+              [
+                "0045cf79",
+                "0045cd10"
+              ],
+              [
+                "0045d0f6",
+                "0045cd10"
+              ],
+              [
+                "0045d88d",
+                "0045d550"
+              ],
+              [
+                "0045d89b",
+                "0045d550"
+              ],
+              [
+                "004c5630",
+                ""
+              ]
+            ],
+            "assets": {
+              "image": "cd:850:Art\\LR\\nonlang\\LAADGV03.bin",
+              "sound": "sfx:94:LR\\LAFXLJ02.wav"
+            }
+          },
+          {
+            "at": 4335,
+            "image": 6019055,
+            "sound": 1000232,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Purple",
+            "tags": [],
+            "extra": [],
+            "nativeRefs": [
+              [
+                "00427b18",
+                "00427a50"
+              ],
+              [
+                "00427b26",
+                "00427a50"
+              ],
+              [
+                "00427e39",
+                "00427d00"
+              ],
+              [
+                "0042a6a1",
+                "0042a670"
+              ],
+              [
+                "0045c9d4",
+                "0045c930"
+              ],
+              [
+                "0045cd66",
+                "0045cd10"
+              ],
+              [
+                "0045cf87",
+                "0045cd10"
+              ],
+              [
+                "0045d8c1",
+                "0045d550"
+              ],
+              [
+                "0045d8cf",
+                "0045d550"
+              ],
+              [
+                "004c5634",
+                ""
+              ]
+            ],
+            "assets": {
+              "image": "cd:865:Art\\LR\\nonlang\\LAADGV01.bin",
+              "sound": "sfx:94:LR\\LAFXLJ02.wav"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "end": 4388,
+        "nativeRefs": [
+          [
+            "0042791c",
+            "00427890"
+          ]
+        ],
+        "asset": "info:20:uberDefault.pcx"
+      },
+      {
+        "at": 4388,
+        "kind": "UberSprite",
+        "version": 2,
+        "id": 284,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          13,
+          640,
+          480
+        ],
+        "children": [],
+        "resource": 5000148,
+        "fields": [
+          117,
+          0,
+          0,
+          0
+        ],
+        "name": "Tutter",
+        "initial": "",
+        "entries": [
+          {
+            "at": 4454,
+            "image": 5000148,
+            "sound": 1000171,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "ThankYou",
+            "tags": [],
+            "extra": [],
+            "nativeRefs": [
+              [
+                "0042830d",
+                "00428030"
+              ]
+            ],
+            "assets": {
+              "image": "cd:161:movies\\LR\\eng\\LATBTU01.smk",
+              "sound": "sfx:141:ZZ\\ZOFXLG04.wav"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "end": 4509,
+        "nativeRefs": [
+          [
+            "0040c6fe",
+            "0040c580"
+          ],
+          [
+            "0040fb90",
+            "0040fb50"
+          ],
+          [
+            "00412953",
+            "004128e0"
+          ],
+          [
+            "00414020",
+            "00414010"
+          ],
+          [
+            "004172b8",
+            "00417260"
+          ],
+          [
+            "0041fd99",
+            "0041fd70"
+          ],
+          [
+            "004278b9",
+            "00427890"
+          ],
+          [
+            "0042874a",
+            "00428650"
+          ],
+          [
+            "00438518",
+            "00438510"
+          ],
+          [
+            "00438c78",
+            "00438c70"
+          ],
+          [
+            "00438f87",
+            "00438f60"
+          ],
+          [
+            "0043920a",
+            "00439200"
+          ],
+          [
+            "0045d563",
+            "0045d550"
+          ],
+          [
+            "0045d955",
+            "0045d550"
+          ]
+        ],
+        "asset": "cd:161:movies\\LR\\eng\\LATBTU01.smk"
+      },
+      {
+        "at": 4509,
+        "kind": "UberSprite",
+        "version": 2,
+        "id": 285,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          100,
+          100
+        ],
+        "children": [],
+        "resource": 6100,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "Cursor",
+        "initial": "",
+        "entries": [
+          {
+            "at": 4572,
+            "image": 4000815,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Blue",
+            "tags": [],
+            "extra": [],
+            "nativeRefs": [
+              [
+                "0041fff1",
+                "0041fea0"
+              ],
+              [
+                "0042019d",
+                "00420160"
+              ],
+              [
+                "00427f61",
+                "00427f20"
+              ],
+              [
+                "00428181",
+                "00428030"
+              ],
+              [
+                "00438734",
+                "00438590"
+              ],
+              [
+                "0045dc13",
+                "0045d550"
+              ],
+              [
+                "0045dc1b",
+                "0045d550"
+              ]
+            ],
+            "assets": {
+              "image": "cd:855:Art\\LR\\nonlang\\LAOMGU02.pcx"
+            }
+          },
+          {
+            "at": 4613,
+            "image": 4000810,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Empty",
+            "tags": [],
+            "extra": [],
+            "nativeRefs": [
+              [
+                "0040679b",
+                "00406730"
+              ],
+              [
+                "00411666",
+                "00410a10"
+              ],
+              [
+                "0041883b",
+                "00418790"
+              ],
+              [
+                "00418a48",
+                "00418790"
+              ],
+              [
+                "004190f9",
+                "00419000"
+              ],
+              [
+                "00427a2c",
+                "00427890"
+              ],
+              [
+                "00427d2e",
+                "00427d00"
+              ],
+              [
+                "00427d4b",
+                "00427d00"
+              ],
+              [
+                "00427d72",
+                "00427d00"
+              ],
+              [
+                "00427e4f",
+                "00427d00"
+              ],
+              [
+                "00427e79",
+                "00427d00"
+              ],
+              [
+                "00428120",
+                "00428030"
+              ],
+              [
+                "00428139",
+                "00428030"
+              ],
+              [
+                "00428223",
+                "00428030"
+              ]
+            ],
+            "assets": {
+              "image": "cd:849:Art\\LR\\nonlang\\LAIDGU02.pcx"
+            }
+          },
+          {
+            "at": 4655,
+            "image": 4000814,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Red",
+            "tags": [],
+            "extra": [],
+            "nativeRefs": [
+              [
+                "0041ffcb",
+                "0041fea0"
+              ],
+              [
+                "0042017c",
+                "00420160"
+              ],
+              [
+                "00427dca",
+                "00427d00"
+              ],
+              [
+                "00427e27",
+                "00427d00"
+              ],
+              [
+                "00427f3a",
+                "00427f20"
+              ],
+              [
+                "0042815d",
+                "00428030"
+              ]
+            ],
+            "assets": {
+              "image": "cd:854:Art\\LR\\nonlang\\LAOMGU01.pcx"
+            }
+          },
+          {
+            "at": 4695,
+            "image": 4000816,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Yellow",
+            "tags": [],
+            "extra": [],
+            "nativeRefs": [
+              [
+                "00427db0",
+                "00427d00"
+              ],
+              [
+                "00427e05",
+                "00427d00"
+              ],
+              [
+                "00427f88",
+                "00427f20"
+              ],
+              [
+                "0042816f",
+                "00428030"
+              ]
+            ],
+            "assets": {
+              "image": "cd:856:Art\\LR\\nonlang\\LAOMGU03.pcx"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "end": 4748,
+        "nativeRefs": [
+          [
+            "00408f9a",
+            "00408dd0"
+          ],
+          [
+            "0040ef03",
+            "0040ee90"
+          ],
+          [
+            "0040f556",
+            "0040efd0"
+          ],
+          [
+            "00418826",
+            "00418790"
+          ],
+          [
+            "0041f5f2",
+            "0041f4c0"
+          ],
+          [
+            "004278ea",
+            "00427890"
+          ],
+          [
+            "0042d5c5",
+            "0042d490"
+          ],
+          [
+            "0042d98a",
+            "0042d490"
+          ],
+          [
+            "0042dc7b",
+            "0042d490"
+          ],
+          [
+            "00436b86",
+            "00436ae0"
+          ]
+        ],
+        "asset": "info:20:uberDefault.pcx"
+      },
+      {
+        "at": 4748,
+        "kind": "DesignPolygon",
+        "version": 1,
+        "id": 287,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          65,
+          135,
+          257,
+          254
+        ],
+        "children": [
+          {
+            "at": 4780,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              63,
+              0,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 4836,
+            "nativeRefs": [],
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 4836,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              118,
+              5,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 4893,
+            "nativeRefs": [],
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 4893,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              194,
+              64,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 4951,
+            "nativeRefs": [],
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 4951,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              225,
+              168,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 5010,
+            "nativeRefs": [],
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 5010,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              176,
+              222,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 5069,
+            "nativeRefs": [],
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 5069,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              54,
+              207,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 5127,
+            "nativeRefs": [],
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 5127,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              0,
+              115,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 5183,
+            "nativeRefs": [],
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 5183,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              23,
+              40,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 5240,
+            "nativeRefs": [],
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 5240,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              114,
+              113,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6007,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 5297,
+            "nativeRefs": [],
+            "asset": "info:10:uiCenterVertex.pcx"
+          }
+        ],
+        "resource": 0,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "polyheader": [
+          1,
+          43
+        ],
+        "magic": "YLOP",
+        "points": [
+          [
+            102,
+            189
+          ],
+          [
+            79,
+            264
+          ],
+          [
+            133,
+            356
+          ],
+          [
+            255,
+            371
+          ],
+          [
+            304,
+            317
+          ],
+          [
+            273,
+            213
+          ],
+          [
+            197,
+            154
+          ],
+          [
+            142,
+            149
+          ]
+        ],
+        "name": "DishClickablePoly",
+        "cursor": [
+          1,
+          7000097
+        ],
+        "end": 5418,
+        "nativeRefs": [
+          [
+            "00427978",
+            "00427890"
+          ]
+        ],
+        "asset": ""
+      },
+      {
+        "at": 5418,
+        "kind": "UberSprite",
+        "version": 2,
+        "id": 288,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          100,
+          100
+        ],
+        "children": [],
+        "resource": 6100,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "Sfx",
+        "initial": "",
+        "entries": [
+          {
+            "at": 5478,
+            "image": 0,
+            "sound": 1000168,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Pop",
+            "tags": [],
+            "extra": [],
+            "nativeRefs": [
+              [
+                "004093f9",
+                "00409380"
+              ],
+              [
+                "0040da23",
+                "0040da20"
+              ],
+              [
+                "004178a8",
+                "004176a0"
+              ],
+              [
+                "0041e73a",
+                "0041e4f0"
+              ],
+              [
+                "00420ac1",
+                "004208b0"
+              ],
+              [
+                "004280f6",
+                "00428030"
+              ],
+              [
+                "00429523",
+                "00429280"
+              ],
+              [
+                "0045e388",
+                "0045e1e0"
+              ],
+              [
+                "0045e4f2",
+                "0045e1e0"
+              ]
+            ],
+            "assets": {
+              "sound": "sfx:138:ZZ\\ZOFXLG01.wav"
+            }
+          },
+          {
+            "at": 5518,
+            "image": 0,
+            "sound": 1000170,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Right",
+            "tags": [],
+            "extra": [],
+            "nativeRefs": [
+              [
+                "00408f08",
+                "00408dd0"
+              ],
+              [
+                "0040d94d",
+                "0040d840"
+              ],
+              [
+                "0040eeec",
+                "0040ee90"
+              ],
+              [
+                "004188db",
+                "00418790"
+              ],
+              [
+                "0041f949",
+                "0041f4c0"
+              ],
+              [
+                "00420325",
+                "00420260"
+              ],
+              [
+                "00422efc",
+                "00422ca0"
+              ],
+              [
+                "00427ed3",
+                "00427eb0"
+              ],
+              [
+                "00436c4a",
+                "00436ae0"
+              ],
+              [
+                "004374e3",
+                "00437340"
+              ]
+            ],
+            "assets": {
+              "sound": "sfx:140:ZZ\\ZOFXLG03.wav"
+            }
+          },
+          {
+            "at": 5560,
+            "image": 0,
+            "sound": 1000010,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Squirt",
+            "tags": [],
+            "extra": [],
+            "nativeRefs": [
+              [
+                "00427d1b",
+                "00427d00"
+              ]
+            ],
+            "assets": {
+              "sound": "sfx:100:LR\\LAFXLJ01.wav"
+            }
+          },
+          {
+            "at": 5603,
+            "image": 0,
+            "sound": 1000226,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Vanish",
+            "tags": [],
+            "extra": [],
+            "nativeRefs": [
+              [
+                "00428206",
+                "00428030"
+              ]
+            ],
+            "assets": {
+              "sound": "sfx:93:LR\\LAFXLJ03.wav"
+            }
+          },
+          {
+            "at": 5646,
+            "image": 0,
+            "sound": 1000169,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Wrong",
+            "tags": [],
+            "extra": [],
+            "nativeRefs": [
+              [
+                "00408e24",
+                "00408dd0"
+              ],
+              [
+                "00408e57",
+                "00408dd0"
+              ],
+              [
+                "00408e8a",
+                "00408dd0"
+              ],
+              [
+                "0040d9a7",
+                "0040d840"
+              ],
+              [
+                "0040f746",
+                "0040efd0"
+              ],
+              [
+                "00418984",
+                "00418790"
+              ],
+              [
+                "004189e7",
+                "00418790"
+              ],
+              [
+                "0041f700",
+                "0041f4c0"
+              ],
+              [
+                "0041f7c3",
+                "0041f4c0"
+              ],
+              [
+                "0041f886",
+                "0041f4c0"
+              ],
+              [
+                "00422dc8",
+                "00422ca0"
+              ],
+              [
+                "0042d572",
+                "0042d490"
+              ],
+              [
+                "0042d939",
+                "0042d490"
+              ],
+              [
+                "0042df93",
+                "0042d490"
+              ],
+              [
+                "00436b6f",
+                "00436ae0"
+              ],
+              [
+                "00437412",
+                "00437340"
+              ]
+            ],
+            "assets": {
+              "sound": "sfx:139:ZZ\\ZOFXLG02.wav"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "end": 5698,
+        "nativeRefs": [
+          [
+            "00408803",
+            "00408720"
+          ],
+          [
+            "004094d0",
+            "00409380"
+          ],
+          [
+            "0040c8b4",
+            "0040c580"
+          ],
+          [
+            "0040ea6f",
+            "0040e940"
+          ],
+          [
+            "0040ea87",
+            "0040e940"
+          ],
+          [
+            "0040fbda",
+            "0040fb50"
+          ],
+          [
+            "0041060d",
+            "004104b0"
+          ],
+          [
+            "00412c47",
+            "004128e0"
+          ],
+          [
+            "0041454f",
+            "004144e0"
+          ],
+          [
+            "0041841b",
+            "00418390"
+          ],
+          [
+            "00419bba",
+            "00419b70"
+          ],
+          [
+            "0041acf2",
+            "0041ac20"
+          ],
+          [
+            "0041f17e",
+            "0041f160"
+          ],
+          [
+            "0041fdfe",
+            "0041fd70"
+          ],
+          [
+            "00421c1a",
+            "00421b90"
+          ],
+          [
+            "0042265f",
+            "00422510"
+          ],
+          [
+            "00424a02",
+            "004249c0"
+          ],
+          [
+            "00427934",
+            "00427890"
+          ],
+          [
+            "004286cf",
+            "00428650"
+          ],
+          [
+            "0042b205",
+            "0042b0f0"
+          ],
+          [
+            "0042d1cf",
+            "0042cd10"
+          ],
+          [
+            "0042e2e8",
+            "0042e2e0"
+          ],
+          [
+            "004367e4",
+            "00436710"
+          ],
+          [
+            "00436fd0",
+            "00436f90"
+          ],
+          [
+            "00438536",
+            "00438510"
+          ],
+          [
+            "0043923a",
+            "00439200"
+          ],
+          [
+            "0045d593",
+            "0045d550"
+          ],
+          [
+            "0045f278",
+            "0045f270"
+          ],
+          [
+            "0045fef8",
+            "0045fe10"
+          ]
+        ],
+        "asset": "info:20:uberDefault.pcx"
+      },
+      {
+        "at": 5698,
+        "kind": "UberSprite",
+        "version": 2,
+        "id": 289,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          100,
+          100
+        ],
+        "children": [],
+        "resource": 6100,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "DEFAULT",
+        "initial": "",
+        "entries": [
+          {
+            "at": 5762,
+            "image": 0,
+            "sound": 1000222,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              1,
+              0,
+              0
+            ],
+            "label": "MUSIC",
+            "tags": [],
+            "extra": [],
+            "nativeRefs": [
+              [
+                "00401cd2",
+                "00401c70"
+              ],
+              [
+                "00410899",
+                "00410830"
+              ],
+              [
+                "00411aff",
+                "00410a10"
+              ],
+              [
+                "00416dd2",
+                "00416d20"
+              ],
+              [
+                "0041996f",
+                "00419940"
+              ],
+              [
+                "004199a4",
+                "00419980"
+              ],
+              [
+                "0041b619",
+                "0041b0b0"
+              ],
+              [
+                "00421cb9",
+                "00421c50"
+              ],
+              [
+                "00422317",
+                "00421e20"
+              ],
+              [
+                "004253a7",
+                "00424ec0"
+              ],
+              [
+                "00425477",
+                "00424ec0"
+              ],
+              [
+                "0042b389",
+                "0042b320"
+              ],
+              [
+                "0042bf4e",
+                "0042b4f0"
+              ],
+              [
+                "00437f59",
+                "00437ef0"
+              ],
+              [
+                "0043812c",
+                "00438060"
+              ]
+            ],
+            "assets": {
+              "sound": "sfx:142:ZZ\\ZOFXKY01.wav"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "end": 5814,
+        "nativeRefs": [
+          [
+            "00401cac",
+            "00401c70"
+          ]
+        ],
+        "asset": "info:20:uberDefault.pcx"
+      }
+    ],
+    "background": 4000929,
+    "screenFields": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "names": [
+      [
+        "Bear",
+        281
+      ],
+      [
+        "BluePaintPoly",
+        277
+      ],
+      [
+        "Cursor",
+        285
+      ],
+      [
+        "DEFAULT",
+        289
+      ],
+      [
+        "Dish",
+        279
+      ],
+      [
+        "DishClickablePoly",
+        287
+      ],
+      [
+        "MixingAnim",
+        283
+      ],
+      [
+        "MixingDish",
+        282
+      ],
+      [
+        "PaintBrush",
+        271
+      ],
+      [
+        "RedPaintPoly",
+        275
+      ],
+      [
+        "Sfx",
+        288
+      ],
+      [
+        "Tutter",
+        284
+      ],
+      [
+        "YellowPaintPoly",
+        273
+      ]
+    ],
+    "end": 6057,
+    "nativeRefs": [
+      [
+        "00428540",
+        "00428540"
+      ],
+      [
+        "004299d3",
+        "004299c0"
+      ],
+      [
+        "00429cd2",
+        "00429a00"
+      ]
+    ],
+    "asset": "hd:74:Art\\LR\\nonlang\\LABCXX01.pcx"
+  },
+  "remainingBytes": 141
+}
