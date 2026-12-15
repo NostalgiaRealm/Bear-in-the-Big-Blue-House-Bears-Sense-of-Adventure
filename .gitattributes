@@ -1,0 +1,7 @@
+* text=auto eol=lf
+
+# Keep the original byte streams, including their Windows line endings.
+original-game/** binary
+large-files/*.part-* binary
+original-game-decompiled/** -text
+tools/source-inputs/** -text

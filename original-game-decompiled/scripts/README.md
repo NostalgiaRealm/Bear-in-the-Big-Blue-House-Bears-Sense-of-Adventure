@@ -1,6 +1,6 @@
 # Recovery tools
 
-[check-export.py](check-export.py) checks this text collection offline. The other scripts are the analysis tools for an independent Linux workspace containing a complete extraction of the matching CD. The browser build has a separate preparation process. Do not run these recovery scripts in the browser build’s input directory.
+[check-export.py](check-export.py) checks this text collection offline. The other scripts are the analysis tools for an independent Linux workspace containing a complete extraction of the matching CD. The [browser build](../../README.md#build-from-main) uses the 15 selected files included on `main`. Reproducing the entire native analysis also needs the launch and setup utilities from the full CD. Do not run these recovery scripts in the browser build’s input directory.
 
 ## Reconstruct the analysis layout
 

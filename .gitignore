@@ -1,5 +1,5 @@
 # The local checkout may also be a larger private research tree.
-# Add only reviewed source files and compact build metadata.
+# Add only reviewed source, game inputs and compact build metadata.
 /*
 !/.gitignore
 !/AGENTS.md
@@ -83,3 +83,15 @@
 !/original-game-decompiled/scripts/
 !/original-game-decompiled/docs/
 !/tools/package-decompilation.mjs
+!/.gitattributes
+!/tools/restore_game.py
+
+# The build copies only these curated inputs into the ignored working tree.
+!/original-game/
+/original-game/*
+!/original-game/disc/
+!/original-game/disc/**
+!/large-files/
+/large-files/*
+!/large-files/SHA256SUMS
+!/large-files/*.part-*

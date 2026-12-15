@@ -35,30 +35,44 @@ The desktop app and each browser profile keep separate saves. For offline browse
 
 Browse the [decompilation guide](original-game-decompiled/README.markdown), [native code](original-game-decompiled/decompiled/) and [authored programs](original-game-decompiled/authored-content/). The listings cover the Stucco engine, Smacker decoder and launch utilities. The scene and archive indexes trace activities including Tutter’s Cheese Maze.
 
-The C listings are reconstructed pseudocode. The port translates the original machine code from CD to WebAssembly. You can read the listings without a CD.
+The C listings are reconstructed pseudocode. The browser build translates the original machine code included on `main` to WebAssembly. The standalone decompilation archive contains text only.
 
 The v1.0.0 downloads include `Bears-Sense-of-Adventure-1.0.0-original-game-decompiled.tar.gz`, a matching `.sha256` checksum and a per-file manifest. The manifest identifies the source commit added after the original release tag.
 
-## Build from your own CD
+## Build from main
 
-The source repository contains the browser player, Windows compatibility code, static recompiler, compact build indexes and desktop packaging tools. To build, supply an ISO or extracted directory from the English 1999 CD. Keep the CD’s original filenames and directory structure. For a compressed disc archive, extract the ISO first.
+**The `main` branch includes all 15 game files needed to build and play.** Use a fresh checkout of `main`. The v1.0.0 source tag predates these inputs. The browser build needs no CD, ISO, Git LFS or 7-Zip.
 
-Use Bash, Node.js 24, npm, Python 3.11 or later and 7-Zip for ISO extraction. These commands were tested on Linux with Node.js 24.13.1. Start in the repository root.
+Use Bash, Node.js 24, npm and Python 3.11 or later. Start at the repository root on Linux. The package managers install the build dependencies.
 
 ```bash
 python3 -m venv work/venv
 work/venv/bin/python -m pip install capstone==5.0.7
 export PYTHON="$PWD/work/venv/bin/python"
 npm ci
-python3 tools/prepare-source.py "/path/to/disc.iso"
 npm run build
 npm run check
 npm start
 ```
 
-Open the loopback address printed by the server. It provides byte ranges and the isolation headers needed by the game worker. Run the preparation step just once per checkout. To verify the v1.0.0 build, run `sha256sum -c docs/release.sha256`.
+Open the loopback address printed by the server. It provides byte ranges and the isolation headers needed by the game worker. To compare the generated runtime with the v1.0.0 reference, run `sha256sum -c docs/release.sha256`.
 
 The build translates `BEAR.EXE` and its own `SMACKW32.DLL` into WebAssembly. A worker runs the original game loop. The host provides graphics, input, sound, printing and file access. The focused gameplay test follows Tutter through the Cheese Maze to the Cheese Chamber, then checks repeated returns to the hall. It does not cover every mission from start to finish.
+
+### How the game files are prepared
+
+The first build runs [preparation](tools/prepare-source.py) automatically. It copies 14 files from [original-game/disc](original-game/disc/) and rejoins the 12 parts of `BEAR/cd.sar` in [large-files](large-files/). The parts are at most 48 MiB each and have [SHA-256 checksums](large-files/SHA256SUMS). Preparation verifies the 15 files under `original-game-decompiled/disc/`, creates the installed layout and supplies the compact analysis indexes. The checked-in originals stay unchanged.
+
+### Optional manual preparation
+
+Before the first build, run `python3 tools/prepare-source.py` to prepare the included files yourself. To use your own English 1999 CD, run one of these alternatives in a fresh checkout.
+
+```bash
+python3 tools/prepare-source.py "/path/to/disc.iso"
+python3 tools/prepare-source.py "/path/to/extracted-cd"
+```
+
+Only the ISO option needs 7-Zip. Keep the original filenames and directory structure if using an extracted CD. Continue with `npm run build` after preparation.
 
 ## Build downloads
 

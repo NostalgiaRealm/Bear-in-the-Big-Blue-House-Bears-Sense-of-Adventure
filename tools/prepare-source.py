@@ -1,4 +1,4 @@
-"""Populate a clean checkout with verified files from the English 1999 CD."""
+"""Prepare the included game files or an optional English 1999 CD."""
 from pathlib import Path
 import argparse
 import hashlib
@@ -6,7 +6,10 @@ import json
 import os
 import shutil
 import subprocess
+import sys
 import tempfile
+
+from restore_game import restore
 
 
 def digest(path):
@@ -44,13 +47,16 @@ def install_inputs(stage, target):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('disc', type=Path, help='CD ISO or directory containing the disc contents')
+    parser.add_argument('disc', nargs='?', type=Path, help='Optional CD ISO or extracted directory')
     args = parser.parse_args()
-    disc = args.disc.resolve()
+    disc = args.disc.resolve() if args.disc else None
     os.chdir(Path(__file__).resolve().parents[1])
     target = Path('original-game-decompiled')
+    if disc is None and (target / 'manifest.json').is_file():
+        subprocess.run([sys.executable, 'tools/verify-inputs.py'], check=True)
+        return
     check_destination(target)
-    if not (disc.is_dir() or disc.is_file()):
+    if disc is not None and not (disc.is_dir() or disc.is_file()):
         raise SystemExit('Pass the path to the CD ISO or the root of the extracted CD.')
 
     # Include the same installed-file hashes as the full research build.
@@ -64,7 +70,9 @@ def main():
         stage = Path(tmp) / 'inputs'
         cd = stage / 'disc'
         cd.mkdir(parents=True)
-        if disc.is_dir():
+        if disc is None:
+            restore(cd, names, 'BEAR/cd.sar')
+        elif disc.is_dir():
             for name in names:
                 verify(disc / name, inputs['disc/' + name])
                 (cd / name).parent.mkdir(exist_ok=True, parents=True)

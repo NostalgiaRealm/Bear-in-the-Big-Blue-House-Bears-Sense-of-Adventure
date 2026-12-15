@@ -2,7 +2,7 @@
 
 This text collection documents the 1999 Knowledge Adventure game, GoldVer 1.0. It contains reconstructed C-like pseudocode and annotated x86 instructions for six distinct native programs. The authored data describes the objects, transitions, animations and resource choices used by the Stucco engine. The [coverage report](docs/COVERAGE.md) explains what remains uncertain.
 
-The C listings are reconstructions with inferred types, names and control flow. They serve as a reading aid. The [browser build](../README.md) translates the original instructions from your copy of the game. Reading and checking these listings requires no disc. Disc images, programs, extracted media, save files, Ghidra databases and Wine logs are excluded.
+The C listings are reconstructions with inferred types, names and control flow. They serve as a reading aid. The [browser build](../README.md#build-from-main) translates the original instructions supplied separately on `main` in `original-game/` and `large-files/`. You can build the port and check the listings without a CD. The standalone decompilation is text only. It excludes game binaries, media, saves, Ghidra databases and Wine logs.
 
 ## Where to start
 

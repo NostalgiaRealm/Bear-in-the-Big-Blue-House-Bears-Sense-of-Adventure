@@ -12,7 +12,7 @@ def digest(path):
 
 root = Path('original-game-decompiled')
 if not (root / 'manifest.json').is_file():
-    raise SystemExit('Prepare the original CD first with python3 tools/prepare-source.py /path/to/disc.iso')
+    raise SystemExit('Prepare the game first with python3 tools/prepare-source.py')
 spec = json.loads(Path('tools/inputs.json').read_text())
 compact = json.loads(Path('tools/source-inputs.json').read_text())
 manifest = json.loads((root / 'manifest.json').read_text())
