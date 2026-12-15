@@ -54,6 +54,9 @@
 /docs/*
 !/docs/reuse.md
 !/docs/release.sha256
+!/docs/releases/
+/docs/releases/*
+!/docs/releases/1.0.1.md
 !/tools/package-web.py
 !/electron-builder.json
 !/electron/
@@ -71,6 +74,8 @@
 !/tools/native/runtime.sha256
 !/tools/serve-release.py
 !/tools/browser-zip.py
+!/tools/browser-launcher.go
+!/tools/checks/launcher.py
 
 # Track only reviewed recovery text. Local disc, installed files, analysis and
 # generated build inputs remain ignored alongside the published material.
@@ -95,3 +100,10 @@
 /large-files/*
 !/large-files/SHA256SUMS
 !/large-files/*.part-*
+
+# Reproducible, disposable progression test only. All other research is local.
+!/tools/parity/
+/tools/parity/*
+!/tools/parity/player.mjs
+!/tools/parity/normal.txt
+!/tools/parity/progression.mjs

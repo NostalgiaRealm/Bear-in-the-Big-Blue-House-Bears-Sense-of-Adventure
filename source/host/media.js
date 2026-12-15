@@ -28,12 +28,29 @@ export function installMedia(h,platform){
     const voice=h.directSound.speech();
     return voice?'speech'+voice.output:'';
   };
+  // The original accepts clicks while a control describes itself. Consuming
+  // those clicks as skips makes the second press of Play Again impossible.
+  // Keep the keyboard and gamepad skip paths available for the same lines.
+  function controlCue(item){
+    if(item.startsWith('movie')){
+      const id=read(movie.p+4);
+      return id===5000394||id===5000395; // toolbar Yes and No rollovers
+    }
+    const id=h.directSound.speech()?.cue?.resource;
+    switch(h.scene){
+      case 'QuitScreen': return id>=3101018&&id<=3101022; // 0045f550
+      case 'FeelYourWayScreen': return id>=3100261&&id<=3100266; // overSound
+      case 'StoryBookScreen': // 00460040, event 6
+        return [3100484,3100491,3100498,3100505,3100512].includes(id);
+      default: return false;
+    }
+  }
   h.cutscene={
     pump(){
       const next=current();
       if(next===shown)return;
       shown=next;
-      h.cutsceneChanged(shown?{skippable:true,kind:shown.startsWith('speech')?'speech':shown}:null);
+      h.cutsceneChanged(shown?{skippable:true,interactive:controlCue(shown),kind:shown.startsWith('speech')?'speech':shown}:null);
     },
     skip(source){
       if(!shown||shown!==current())return;

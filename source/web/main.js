@@ -132,7 +132,8 @@ const held=new CutsceneSkipInput(token=>{
 });
 function skipEdge(source,kind,on,repeat=false){
   skipKind=kind;
-  return held.update(source,on,Atomics.load(ctrl,C.skip),repeat);
+  const slot=source==='pointer'?C.pointerSkip:C.skip;
+  return held.update(source,on,Atomics.load(ctrl,slot),repeat);
 }
 const isMaze=()=>/^MouseMazeScreen$/i.test(state.scene);
 function ready(){return state.running&&!document.querySelector('dialog[open]');}

@@ -6,6 +6,12 @@ import { assertGameRuntime, createGameProtocolHandler } from './game-protocol.mj
 import { APP_NAME, GAME_SCHEME, GAME_ORIGIN, RENDERER_PREFERENCES, gamePaths,
   isGameNavigation } from './runtime.mjs';
 
+// Wine/DXVK repeatedly crashes Chromium's GPU process during startup.
+// Select software rendering before Chromium starts, just as in Imagine That.
+const wine = process.platform === 'win32' &&
+  process.env.WINELOADER && process.env.WINECONFIGDIR;
+if (wine) app.commandLine.appendSwitch('disable-gpu');
+
 // The game worker and local guest files share this version-independent origin.
 protocol.registerSchemesAsPrivileged([{ scheme: GAME_SCHEME, privileges: {
   standard: true, secure: true, supportFetchAPI: true, stream: true, corsEnabled: true,
@@ -32,6 +38,18 @@ function createWindow(paths) {
   });
   window.webContents.on('will-attach-webview', event => event.preventDefault());
   window.webContents.setWindowOpenHandler(() => ({ action: 'deny' }));
+  if (wine) {
+    // The Windows surface may still show its solid background after load.
+    // Ask for another paint without sending input or reloading a guest.
+    const view = window.webContents;
+    view.once('did-finish-load', () => {
+      for (const delay of [1000, 2500, 5000, 10000, 15000]) {
+        setTimeout(() => {
+          if (!view.isDestroyed()) view.invalidate();
+        }, delay).unref();
+      }
+    });
+  }
   window.loadURL(GAME_ORIGIN + '/').catch(error => {
     dialog.showErrorBox(APP_NAME, 'Could not load the game.\n' + error.message);
     window.destroy();

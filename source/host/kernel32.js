@@ -969,7 +969,15 @@ export function installKernel32(m, host) {
   });
   m.api(K + 'FindNextFileA', 2, (h, pData) => {
     const f = handles.get(h);
-    if (!f || f.k >= f.list.length) { setErr(18); return 0; }
+    if (f?.type !== 'find') { setErr(18); return 0; }
+    if (f.k >= f.list.length) {
+      // BEAR 0047bbc0 enumerates guests to exhaustion without FindClose.
+      // No entry remains. Repeated reads still return ERROR_NO_MORE_FILES
+      // and the host's idempotent FindClose still succeeds.
+      handles.delete(h);
+      setErr(18);
+      return 0;
+    }
     fillFind(pData, f.list[f.k++]);
     return 1;
   });

@@ -175,6 +175,7 @@ async function start(init) {
     cutsceneChanged(scene) {
       const current=scene && scene.skippable!==false ? ++token : 0;
       Atomics.store(ctrl,C.skip,current);
+      Atomics.store(ctrl,C.pointerSkip,scene?.interactive?0:current);
       post({t:'cutscene',scene,token:current});
     },
     cutsceneResult:result=>post({t:'skipResult',result}),

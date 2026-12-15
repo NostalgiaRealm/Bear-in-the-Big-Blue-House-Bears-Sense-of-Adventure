@@ -1,23 +1,21 @@
 # Bear in the Big Blue House – Bear’s Sense of Adventure
 
-[Play online](https://games.nostalgiarealm.com/bearssenseofadventure/) · [GitHub downloads](https://github.com/NostalgiaRealm/Bear-in-the-Big-Blue-House-Bears-Sense-of-Adventure/releases/tag/v1.0.0) · [GitLab downloads](https://gitlab.com/Nostalgia_Realm/Bear-in-the-Big-Blue-House-Bears-Sense-of-Adventure/-/releases/v1.0.0)
+[Play online](https://games.nostalgiarealm.com/bearssenseofadventure/) · [GitHub downloads](https://github.com/NostalgiaRealm/Bear-in-the-Big-Blue-House-Bears-Sense-of-Adventure/releases/tag/v1.0.1) · [GitLab downloads](https://gitlab.com/Nostalgia_Realm/Bear-in-the-Big-Blue-House-Bears-Sense-of-Adventure/-/releases/v1.0.1)
 
 Explore the Big Blue House with Bear, Ojo, Tutter, Treelo, Pip and Pop. Follow five adventures about the senses, collect items around the house and help Bear bake a berry pie. This port runs the English 1999 Knowledge Adventure game on desktop and in a browser, including touchscreens.
 
-## Download version 1.0.0
+## Download version 1.0.1
 
-Choose one package from either release page above.
+Choose one package from either release page above. See the [changes and test results](docs/releases/1.0.1.md).
 
 | Platform | Download and start |
 | --- | --- |
 | Windows 64-bit | Run the `win-x64.exe` installer, or extract the entire `win-x64.zip` and open `bearssenseofadventure.exe`. |
 | Linux 64-bit | Make the `linux-x86_64.AppImage` executable and run it. If FUSE is unavailable, extract `linux-x64.tar.gz` and run `./AppRun` in the extracted folder. |
 | macOS | Choose `mac-arm64.zip` for Apple silicon or `mac-x64.zip` for Intel. Extract the application and move it to Applications. |
-| Offline browser | Extract `Bears-Sense-of-Adventure-1.0.0-browser.zip`. In that folder, run `python3 serve.py` or `py -3 serve.py` on Windows with Python 3.9 or later. Open the address it prints and leave the server running while you play. |
+| Offline browser | Extract all of `Bears-Sense-of-Adventure-1.0.1-browser.zip` and open the `Play-` launcher for your platform. Keep it running while you play. It opens your browser at `http://127.0.0.1:19770/` and works offline. |
 
-**Windows installer revision 3** fixes the false “already running” warning under Wine for fresh installations, reinstalls and upgrades from the first 1.0.0 installer. Download the EXE again if you have the original. Setup checks the executable in the selected folder and lets you retry after closing a running game. The portable ZIP is unchanged.
-
-Both Windows editions passed sign-in, Tutter’s Cheese Maze and a saved-guest restart under Wine 11.23 Staging. Native Windows gameplay remains unverified.
+Setup keeps the installer fix from 1.0.0 revision 3. It checks the destination executable and offers Retry if that copy is running. A separate portable copy can stay open during installation.
 
 The Windows downloads are unsigned. The Mac apps carry ad hoc signatures without Apple notarization. Both systems may show a warning.
 
@@ -35,13 +33,13 @@ The desktop app and each browser profile keep separate saves. For offline browse
 
 Browse the [decompilation guide](original-game-decompiled/README.markdown), [native code](original-game-decompiled/decompiled/) and [authored programs](original-game-decompiled/authored-content/). The listings cover the Stucco engine, Smacker decoder and launch utilities. The scene and archive indexes trace activities including Tutter’s Cheese Maze.
 
-The C listings are reconstructed pseudocode. The browser build translates the original machine code included on `main` to WebAssembly. The standalone decompilation archive contains text only.
+The C listings are reconstructed pseudocode. The browser build translates the original machine code included on `main` to WebAssembly. The 1.0.1 source archives on both release pages include the reviewed listings, build tools and original game inputs.
 
 The v1.0.0 downloads include `Bears-Sense-of-Adventure-1.0.0-original-game-decompiled.tar.gz`, a matching `.sha256` checksum and a per-file manifest. The manifest identifies the source commit added after the original release tag.
 
 ## Build from main
 
-**The `main` branch includes all 15 game files needed to build and play.** Use a fresh checkout of `main`. The v1.0.0 source tag predates these inputs. The browser build needs no CD, ISO, Git LFS or 7-Zip.
+**Both `v1.0.1` and the `main` branch include all 15 game files needed to build and play.** For the exact release, use a fresh checkout of `v1.0.1`. The v1.0.0 source tag predates these inputs. The browser build needs no CD, ISO, Git LFS or 7-Zip.
 
 Use Bash, Node.js 24, npm and Python 3.11 or later. Start at the repository root on Linux. The package managers install the build dependencies.
 
@@ -55,9 +53,9 @@ npm run check
 npm start
 ```
 
-Open the loopback address printed by the server. It provides byte ranges and the isolation headers needed by the game worker. To compare the generated runtime with the v1.0.0 reference, run `sha256sum -c docs/release.sha256`.
+Open the loopback address printed by the server. It provides byte ranges and the isolation headers needed by the game worker. To compare the generated runtime with the v1.0.1 reference, run `sha256sum -c docs/release.sha256`.
 
-The build translates `BEAR.EXE` and its own `SMACKW32.DLL` into WebAssembly. A worker runs the original game loop. The host provides graphics, input, sound, printing and file access. The focused gameplay test follows Tutter through the Cheese Maze to the Cheese Chamber, then checks repeated returns to the hall. It does not cover every mission from start to finish.
+The build translates `BEAR.EXE` and its own `SMACKW32.DLL` into WebAssembly. A worker runs the original game loop. The host provides graphics, input, sound, printing and file access. The focused gameplay test follows Tutter through the Cheese Maze to the Cheese Chamber, then checks repeated returns to the hall. For all five missions, the picnic, Luna, the song, credits, repeated sign-ins and final exit, run `node tools/parity/progression.mjs`. It replays player input with a virtual clock and writes screenshots and a disposable guest under `work/parity/`.
 
 ### How the game files are prepared
 
@@ -76,8 +74,8 @@ Only the ISO option needs 7-Zip. Keep the original filenames and directory struc
 
 ## Build downloads
 
-After the browser build, run `python3 tools/package-web.py` to stage the 27 game files. Run `python3 tools/browser-zip.py` for the offline browser ZIP in `work/release/`.
+After the browser build, run `python3 tools/package-web.py` to stage the 27 game files. With Go 1.24 or newer installed, run `python3 tools/browser-zip.py` for the offline browser ZIP in `work/release/`.
 
-The desktop build uses Linux x86-64, 7-Zip, ImageMagick 7 and Wine. Run `npm run native:build` for all six desktop packages in `native-builds/1.0.0/`. To build one platform, use `npm run native:build -- --linux`, `--win` or `--mac`. The build verifies the [runtime hashes](tools/native/runtime.sha256), generates the application icons from the disc executable and checks the packaged files. The Mac build fetches a verified copy of rcodesign 0.29.0.
+The desktop build uses Linux x86-64, 7-Zip, ImageMagick 7 and Wine. Run `npm run native:build` for all six desktop packages in `native-builds/1.0.1/`. To build one platform, use `npm run native:build -- --linux`, `--win` or `--mac`. The build verifies the [runtime hashes](tools/native/runtime.sha256), generates the application icons from the disc executable and checks the packaged files. The Mac build fetches a verified copy of rcodesign 0.29.0.
 
 [Development and tests](AGENTS.md) · [Sources and credits](docs/reuse.md)

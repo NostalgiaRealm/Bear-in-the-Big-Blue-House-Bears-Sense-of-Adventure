@@ -62,6 +62,27 @@ try {
     }
     throw Error('Timed out waiting for '+scene+' '+JSON.stringify(s));
   }
+  // Observe the actual Web Audio output in parallel with its existing connection.
+  // Never capture microphone, desktop sound, or audio from another program.
+  await page.evaluate(()=>{
+    window.__outputPeak=0;
+    const native=AudioNode.prototype.connect;
+    AudioNode.prototype.connect=function(destination,...args){
+      const result=native.call(this,destination,...args);
+      if(destination===this.context.destination){
+        const meter=this.context.createAnalyser();
+        native.call(this,meter);
+        const pcm=new Float32Array(meter.fftSize);
+        setInterval(()=>{
+          meter.getFloatTimeDomainData(pcm);
+          let p=0;
+          for(const v of pcm)p=Math.max(p,Math.abs(v));
+          window.__outputPeak=Math.max(window.__outputPeak,p);
+        },50);
+      }
+      return result;
+    };
+  });
   await page.locator('#play').click();
   await settle('SignInScreen');
   await page.keyboard.type('Test',{delay:80});
@@ -84,7 +105,12 @@ try {
   const moved=await settle('MouseMazeScreen');
   assert.ok(moved.frames>maze.frames);
   assert.deepEqual(errors,[]);
-  console.log('PASS', await page.evaluate(()=>({origin:location.origin,saves:bear.files().length,audio:bear.audio()})));
+  const check=await page.evaluate(()=>({origin:location.origin,saves:bear.files().length,
+    audio:bear.audio(),peak:window.__outputPeak}));
+  assert.ok(check.saves>0 && check.audio.submits>0 && check.audio.time>0);
+  assert.equal(check.audio.context,'running');
+  assert.ok(check.peak>0.001 && !check.audio.muted, 'No sound at the game output');
+  console.log('PASS',check);
 }finally{
   await browser?.close();
   app.kill();
