@@ -1,0 +1,50 @@
+{
+  "$schema": "https://raw.githubusercontent.com/electron-userland/electron-builder/master/packages/app-builder-lib/scheme.json",
+  "appId": "com.nostalgiarealm.bearssenseofadventure",
+  "productName": "Bear's Sense of Adventure",
+  "directories": {
+    "output": "native-builds/${version}",
+    "buildResources": "desktop"
+  },
+  "artifactName": "Bears-Sense-of-Adventure-${version}-${os}-${arch}.${ext}",
+  "asar": true,
+  "npmRebuild": false,
+  "afterPack": "tools/native/after-pack.mjs",
+  "files": ["electron/**/*", "desktop/icons/icon.png", "package.json", "!node_modules/**"],
+  "extraResources": [
+    { "from": "work/release/runtime", "to": "game/bearssenseofadventure", "filter": ["**/*", "!serve.py", "!runtime.sha256"] }
+  ],
+  "linux": {
+    "target": ["AppImage", "tar.gz"],
+    "executableName": "bearssenseofadventure",
+    "extraFiles": [{ "from": "tools/native/AppRun", "to": "AppRun" }],
+    "icon": "desktop/icons/linux",
+    "category": "Game",
+    "desktop": { "entry": { "Categories": "Game;AdventureGame;", "StartupWMClass": "bearssenseofadventure" } }
+  },
+  "win": {
+    "target": ["nsis", "zip"],
+    "executableName": "bearssenseofadventure",
+    "signExecutable": false,
+    "icon": "desktop/icons/windows.ico"
+  },
+  "nsis": {
+    "oneClick": false,
+    "perMachine": false,
+    "allowToChangeInstallationDirectory": true,
+    "createDesktopShortcut": true,
+    "createStartMenuShortcut": true,
+    "shortcutName": "Bear's Sense of Adventure"
+  },
+  "appImage": {
+    "executableArgs": []
+  },
+  "mac": {
+    "target": ["zip"],
+    "icon": "desktop/icons/macos.icns",
+    "category": "public.app-category.games",
+    "identity": null,
+    "notarize": false,
+    "hardenedRuntime": true
+  }
+}

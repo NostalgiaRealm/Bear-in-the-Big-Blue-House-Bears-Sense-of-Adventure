@@ -1,1 +1,24 @@
-{"name":"bear-sense","private":true,"type":"module","scripts":{"build":"bash tools/build.sh","start":"node tools/serve.mjs","check":"node tools/check.mjs"},"devDependencies":{"esbuild":"0.25.12","playwright":"1.58.2"}}
+{
+  "name": "bear-sense",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "bash tools/build.sh",
+    "start": "node tools/serve.mjs",
+    "check": "node tools/check.mjs",
+    "desktop": "electron .",
+    "native:build": "node tools/native/build.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.12",
+    "playwright": "1.58.2",
+    "electron": "45.3.2",
+    "electron-builder": "26.18.0"
+  },
+  "version": "1.0.0",
+  "author": "NostalgiaRealm",
+  "license": "UNLICENSED",
+  "main": "electron/main.mjs",
+  "desktopName": "bearssenseofadventure.desktop",
+  "description": "Play the English 1999 edition of Bear\u2019s Sense of Adventure in a browser or on desktop."
+}

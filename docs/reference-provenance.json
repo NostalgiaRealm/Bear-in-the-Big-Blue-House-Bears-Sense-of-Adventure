@@ -1,0 +1,57 @@
+{
+  "Barbie Paardrijclub": {
+    "commit": "99a40a79de4986781a8aab04643cc41c4d8e6399",
+    "sha256": {
+      "tools/recomp/build.py": "d4e1695772ef60c24df711dbb36ec271cacb1a211d4296032b2a35e58e3dd565",
+      "tools/recomp/lift.py": "1ca03f8ccd2fb8ececd13d1c1d3ae13631998a989b242a1633d9eb8bfe99d40f",
+      "tools/recomp/native_fpu.py": "4f493b0e6a6fd95f24901bf1d0b50a67243c5d8239bf71bdb699d0dec4eea4d8",
+      "tools/recomp/native_simd.py": "ae2720a7e85a65091870e944c85770ca78d42ee98009bc4b8167d10f28ef61e5",
+      "tools/recomp/recompile.py": "8278967c8a30b76092c2a5bc2ae35e5af5e00c7b0b7a05b148722bbe4ac24e95",
+      "tools/recomp/replacements.py": "438255976bb39208723d8d279abe806c7c16858b50a0f8a457bf00f3b7e55417",
+      "tools/recomp/wasmgen.py": "70d183a25393daeb63983c5d412cb26ee953d0f37648f1f6906689d408116e9e",
+      "source/host/machine.js": "0bbd066656ca1c22c4e3dece521d52fcdfa1c4d095db669fecb4b4ef63ae23c9",
+      "source/host/kernel32.js": "53df08d581d8f6ac17d9a70ef6a8b7cacb70ff76c647b3c34cffc1a1a6e7d5ab",
+      "source/host/runtime.js": "8644d2581cd0a3197ee10d15f330e7879147aa53d92b0cb6796553272b80b904",
+      "source/host/directdraw.js": "67c257c23ccae6b5bbef2e6e1102081d1ff2a34afeedf09c4d6f0923da85134c",
+      "source/host/audio.js": "70126c7aed739a3c1fda5800d5f58b421ac05125942d3ed353fce96ee07d0b57",
+      "source/host/gdi32.js": "36c387d6354cf9f27c589f34078ab4fade54a049ad5a8f099bfdc48486878fa8",
+      "source/host/user32.js": "a11f0cf45955c441a6e6c75ef563c1dc67077311a243d61e8df81dc084e9b51a",
+      "source/host/winmm.js": "13ecda6c5170b7724f991f65a00117256e5f76d47d4167eecbf8c5c3fd7047b3",
+      "source/host/vfs.js": "3f226a8b7ae31069b9e4ca16b33ea0917ce2fd4b7a55027f223f225c9107890b",
+      "source/host/eh.js": "8a9f0059e1b9d29cf74e2792857f85e372bc351dfbc87e1cbe5c89c5d8105604",
+      "docs/recompiler.md": "6f66e8354b6cbd327fedab7a76a72680349327f08b71b96c0f2399579ccf69a0"
+    }
+  },
+  "A2 Racer 4": {
+    "commit": "485faa80247a12c9240960d479381810f0bb0ee3",
+    "sha256": {
+      "docs/recompiler.md": "afc8fc55924e6a7af8e25f5bb698633a575ab36b5b65b29b25d6c2a0429a05f6",
+      "tools/recomp/build.py": "9c5205989e7026571826250d708bfde2ca9b10d25e0a49a182ba5647be36c094"
+    }
+  },
+  "Maisy's Playhouse (1999)": {
+    "commit": "585ce02a009a3cab69a84c90110051d9878db4cd",
+    "sha256": {
+      "source/web/worker.js": "6295dbc9564bac11a2b71388f0aad5aa0d61736241ea60a541007ca2119333a9",
+      "source/web/main.js": "492782dd2f9342429e630e6cc24654b84c37d7152be23aa7fe506e5b717bfd16",
+      "source/host/vfs.js": "3e00212b881842dd3f1ffaaa771ae484306f4a321452d7b2c7c2b751355c0f04"
+    }
+  },
+  "Alex on the Farm": {
+    "commit": "5596be9532943307d6336c8f19e4a37a5e4d2c0e",
+    "sha256": {
+      "source/web/skip-input.js": "34b324f8a97ecc0488fd0fd4d63ddef2bd88a8721dceb4f2c6ba06c196dca93f",
+      "tools/checks/mobile-layout.mjs": "ffa55ed535f10ec38f14308dfffd386ff6753c4e5dad29ccf7e7416c42202257",
+      "tools/checks/performance/thread-throttle.c": "9335ebd6f6f50565963d06b740249c8be5a33d4f9e91ac2026384ae1704a076b",
+      "tools/checks/performance/worker-throttle.mjs": "37e50a5659af139687f2bce12b619042811b59031f69494d6fe2f5258b6fd2fa",
+      "tools/checks/performance/skip-load.mjs": "6cb690317eab6f4fe4574030e2fad59e132296907fd45bc995873bcb5bce311a",
+      "tools/checks/performance/android.mjs": "9258fce89bc5ad6b87d0ecb1319b3b27fcc4bfa88159c553322552c2ecff947f"
+    }
+  },
+  "RedCat Spookkasteel/RCSPOOK_MAIN": {
+    "commit": "526ed5b09abb0928dc897195c326e5e9057debc9",
+    "sha256": {
+      "source/host/skip.js": "10803810500cae2faf622ce1ed39103c0b5bc26267875ac0c2753c4f9d0e091d"
+    }
+  }
+}
