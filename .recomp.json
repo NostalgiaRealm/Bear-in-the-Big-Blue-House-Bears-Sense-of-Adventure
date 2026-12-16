@@ -1,0 +1,20 @@
+{
+  "$schema": "https://recomp.fyi/schema/v1.json",
+  "game": "Bear in the Big Blue House: Bear's Sense of Adventure",
+  "wikidata": "Q63183223",
+  "system": "PC (Windows)",
+  "type": "recomp",
+  "original": {
+    "revision": "1.0.0.1",
+    "sha1": "f29cf20e2825f5af5dbeff3501374e46e3eba53c",
+    "files": [
+      { "name": "SMACKW32.DLL", "sha1": "6f7da7e86e55f8efaf4ca555477fc0843977680c" }
+    ]
+  },
+  "status": "released",
+  "targets": ["Browser", "Windows", "Linux", "macOS"],
+  "approach": "BEAR.EXE and its Smacker decoder (SMACKW32.DLL) statically recompiled from x86 to WebAssembly at build time; graphics, input, sound, printing and files supplied by a browser worker host; Electron for the desktop builds",
+  "maintainers": [{ "name": "NostalgiaRealm", "link": "https://github.com/NostalgiaRealm" }],
+  "mirrors": ["https://gitlab.com/Nostalgia_Realm/Bear-in-the-Big-Blue-House-Bears-Sense-of-Adventure"],
+  "notes": "The English 1999 Windows CD from Knowledge Adventure; revision is the file and product version of its BEAR.EXE. sha1 is that of BEAR.EXE, the program the recompiler is bound to; files lists the Smacker library compiled with it. The whole game plays: the original and the port both completed the five missions from new guests, earned the five books and played the ending, and all five optional games were exercised in both. Gameplay of the Windows and macOS desktop builds on real systems is not yet verified. The repository also holds a decompilation of the original modules (Ghidra output, not rebuildable source)."
+}
