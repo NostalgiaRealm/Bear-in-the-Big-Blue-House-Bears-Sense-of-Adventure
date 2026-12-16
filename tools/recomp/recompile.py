@@ -36,6 +36,7 @@ from capstone.x86 import (
 )
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from corrections import correct_blocks
 from wasmgen import *  # noqa: E402,F403
 import wasmgen as W  # noqa: E402
 
@@ -776,6 +777,7 @@ class Recompiler:
             if nx not in insns:
                 # Falls into code we have not seen: cannot happen with a complete walk.
                 raise Unsupported('fallthrough gap at %08x in %08x' % (a, addr))
+        correct_blocks(fn, insns)
         for b in fn.blocks.values():
             for s in b.succs:
                 if s not in fn.blocks:

@@ -6,6 +6,8 @@ src=base/'original-game-decompiled/archives'
 rows=json.loads((src/'members.json').read_text())
 defs=json.loads((src/'resources.json').read_text())
 lookup={(r.get('archive'),r.get('block')):r['id'] for r in defs.values()}
+# The corrected Treelo catalog entry refers to the CL spelling on the CD.
+lookup[('sfx', 40)] = 1000159
 sounds={}; movies=[]
 for row in rows:
     a,i=row['archive'],row['block']; id=lookup.get((a,i))

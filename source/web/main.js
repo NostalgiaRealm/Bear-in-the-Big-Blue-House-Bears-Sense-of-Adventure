@@ -1,4 +1,5 @@
 // Adapted from Maisy's Playhouse 585ce02a. All scene state belongs to BEAR.
+import {listFiles,loadGuests,persist} from './guests.js';
 import {createSoundSink} from './sound.js';
 import {CutsceneSkipInput} from './skip-input.js';
 import {C,count,stride,width as W,height as H,move,down,up,keydown,keyup,cancel,command,skip} from './shared.js';
@@ -14,25 +15,16 @@ const rgba=new Uint32Array(image.data.buffer), palette=new Uint32Array(256);
 const state={running:false,ready:false,scene:'',cutscene:null,token:0,log:[],events:[],skips:[],heap:null,reads:null};
 const metrics={frames:0,inputs:0,dropped:0,presents:0,changed:0,colors:0,samples:[],recording:false};
 const stage={x:0,y:0,w:W,h:H};
-const namespace='bear.sense.1999.', savePrefix=namespace+'save.';
+const namespace='bear.sense.1999.';
 let ctrl,ring,pixels,colors,worker,lastFrame=-1,lastPalette=-1,dirty=true;
 let touch=navigator.maxTouchPoints>0, muted=false, active=null, preview=null, hintTimer;
 let stagePx={},lastToken=0,nameFocus=false;
-function listFiles() {
-  try {return Object.keys(localStorage).filter(k=>k.startsWith(savePrefix)).map(k=>[k.slice(savePrefix.length),localStorage.getItem(k)]);}
-  catch {return [];}
+function settings(){
+  try{
+    const rows=JSON.parse(localStorage.getItem(namespace+'settings'));
+    return Array.isArray(rows)?rows.filter(row=>Array.isArray(row)&&row.length===2):[];
+  }catch{return [];}
 }
-function persist(path,data) {
-  try {
-    if(data===null) localStorage.removeItem(savePrefix+path);
-    else {
-      let str='';
-      for(let i=0;i<data.length;i+=16384) str+=String.fromCharCode(...data.subarray(i,i+16384));
-      localStorage.setItem(savePrefix+path,btoa(str));
-    }
-  } catch {hint('Could not save your guest. Allow site storage.',6000);}
-}
-function settings(){try{return JSON.parse(localStorage.getItem(namespace+'settings'))||[];}catch{return [];}}
 function hint(s,time=2800){
   clearTimeout(hintTimer); $('hint').textContent=s; $('hint').hidden=false;
   hintTimer=setTimeout(()=>$('hint').hidden=true,time);
@@ -102,9 +94,13 @@ function draw(t){
   ctx.drawImage(src,stagePx.x,stagePx.y,stagePx.w,stagePx.h);
   lastFrame=f;lastPalette=pal;dirty=false;
 }
+// 004064a0 opens the bottom strip only on a MasterScreen. In the
+// activities those same pixels are ordinary controls (e.g. walk back).
+const rooms=new Set(['KitchenScreen','EntryHallScreen','OtterPondScreen','AtticScreen',
+  'BedroomScreen','UpstairsHallScreen','LivingRoomScreen','BathroomScreen','BalconyScreen']);
 function syncControls(){
   $('keyboard').hidden=!(state.running&&touch&&/SignInScreen/i.test(state.scene));
-  $('toolbar').hidden=!(state.running&&touch&&!/SignIn|MouseMaze|CheeseChamber|MazeMaster|Movie|LunaScreen/i.test(state.scene));
+  $('toolbar').hidden=!(state.running&&touch&&rooms.has(state.scene));
   $('tips').hidden=!state.running;
   $('volume').setAttribute('aria-pressed',String(muted));
   $('volume').ariaLabel=muted?'Unmute':'Mute';
@@ -162,7 +158,7 @@ screen.onpointerdown=e=>{
   const owned=skipEdge('pointer',2,true);
   // Opening the IME is a browser gesture. No click leaks through a skipped greeting.
   if(nameTap)showKeyboard();
-  active={id:e.pointerId,owned,finger,button:e.button,x:p.x,y:p.y,started:performance.now()};
+  active={id:e.pointerId,owned,finger,button:e.button,x:p.x,y:p.y,started:e.timeStamp};
   screen.setPointerCapture(e.pointerId);
   if(owned)return;
   if(!nameTap)screen.focus({preventScroll:true});
@@ -170,7 +166,7 @@ screen.onpointerdown=e=>{
   if(finger&&isMaze()&&!(p.x<60&&p.y<53)){
     active.aim=true;
     active.confirm=preview&&Math.hypot(preview.x-p.x,preview.y-p.y)*stage.w/W<38;
-  } else if(finger&&p.y>=465&& !$('toolbar').hidden) active.edge=true;
+  } else if(finger&&p.y>470&&rooms.has(state.scene)) active.edge=true;
   else push(down,p.x,p.y,e.button);
 };
 screen.onpointermove=e=>{
@@ -188,7 +184,10 @@ function release(e,aborted=false){
   const p=locate(e.clientX,e.clientY);
   if(aborted||!p.inside){push(cancel);preview=null;return;}
   if(a.aim) {
-    if(a.confirm&&performance.now()-a.started<500&&isMaze()){
+    // Delivery can lag behind a real press or release during rotation.
+    // Compare the input timestamps so a hold can only preview an arrow.
+    const duration=e.timeStamp-a.started;
+    if(a.confirm&&duration>=0&&duration<500&&isMaze()){
       push(down,p.x,p.y,0);push(up,p.x,p.y,0);preview=null;
     } else preview=p;
   }else if(!a.edge)push(up,p.x,p.y,a.button);
@@ -245,12 +244,17 @@ function pause(value){
   if(!ctrl)return;
   if(value)unfocus();
   Atomics.store(ctrl,C.paused,+value);Atomics.notify(ctrl,C.paused);
-  if(value)sound.pause();else if(state.running)sound.resume();
+  // Play unlocks Web Audio before the worker finishes loading.
+  if(value)sound.pause();
+  else if(worker&&Atomics.load(ctrl,C.start))sound.resume();
+}
+function syncPause(){
+  pause(document.hidden||$('guide').open||$('preview').open);
 }
 function overlay(el){
   if(el.open)return;
   pause(true);el.showModal();
-  el.addEventListener('close',()=>{pause(document.hidden);screen.focus({preventScroll:true});},{once:true});
+  el.addEventListener('close',()=>{syncPause();screen.focus({preventScroll:true});},{once:true});
 }
 $('keyboard').onclick=showKeyboard;
 $('toolbar').onclick=()=>{push(move,320,479);screen.focus({preventScroll:true});};
@@ -262,7 +266,7 @@ $('fullscreen').onclick=async()=>{
   catch{hint('Fullscreen is unavailable in this browser.');}
 };
 $('print').onclick=()=>window.print();
-document.addEventListener('visibilitychange',()=>pause(document.hidden||$('guide').open||$('preview').open));
+document.addEventListener('visibilitychange',syncPause);
 document.addEventListener('fullscreenchange',syncControls);
 for(const event of ['resize','orientationchange','pageshow']) addEventListener(event,layout);
 visualViewport?.addEventListener('resize',layout);
@@ -371,7 +375,7 @@ function receive({data:m}) {
     case 'settings':
       try{localStorage.setItem(namespace+'settings',JSON.stringify(m.entries));}
       catch{hint('Unable to store settings.');}break;
-    case 'persist':persist(m.path,m.data);note({t:m.t,path:m.path,bytes:m.data?.byteLength||0});break;
+    case 'persist':if(persist(m.path,m.data,hint))note({t:m.t,path:m.path,bytes:m.data?.byteLength||0});break;
     case 'log':
       state.log.push(String(m.s));if(state.log.length>256)state.log.shift();
       if(query.has('log')) console.log('[BEAR]',m.s);break;
@@ -393,7 +397,8 @@ async function menuArtwork(id,prefix) {
   await Promise.all(['1','2','3'].map(async n=>{
     const bmp=new Image();
     bmp.src=new URL('./source/web/'+prefix+'00'+n+'.BMP',document.baseURI);
-    await bmp.decode();
+    // Slow or unavailable launcher art must not hide an active control.
+    try{await bmp.decode();}catch{return;}
     const c=document.createElement('canvas');
     c.width=bmp.width;c.height=bmp.height;
     const g=c.getContext('2d');
@@ -402,6 +407,7 @@ async function menuArtwork(id,prefix) {
     for(let i=0;i<p.length;i+=4) if(p[i]===255&&p[i+1]===0&&p[i+2]===255)p[i+3]=0;
     g.putImageData(im,0,0);
     button.style.setProperty('--image'+n,'url('+c.toDataURL()+')');
+    if(n==='1')button.classList.add('painted');
   }));
 }
 function init(){
@@ -418,7 +424,7 @@ function init(){
   worker.onmessage=receive;
   worker.onerror=e=>finish({t:'crash',message:e.message||'Unable to start the game worker'});
   worker.postMessage({base:new URL('.',location.href).href,options:{measure:query.has('measure'),traceFiles:query.has('traceFiles')},
-    ctrl:ctrl.buffer,ring:ring.buffer,pixels:pixels.buffer,palette:colors.buffer,saved:listFiles(),settings:settings()});
+    ctrl:ctrl.buffer,ring:ring.buffer,pixels:pixels.buffer,palette:colors.buffer,saved:loadGuests(hint),settings:settings()});
   $('play').onclick=()=>{
     sound.resume();status('Opening the Big Blue House…');
     $('play').disabled=true;

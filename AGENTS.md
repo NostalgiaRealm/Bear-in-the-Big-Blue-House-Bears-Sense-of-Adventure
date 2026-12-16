@@ -20,6 +20,42 @@ Record the tested build and a feature-by-feature matrix in [docs/functional-pari
 
 Test all five three-item missions and their rewards, all rooms, hotspots and storybooks, and every minigame including Kitchen Concentration, Touching Stories, Follow Bear’s Nose, Noisy Toys and Tutter’s Cheese Maze. Include guest management with disposable profiles, the map, basket, hints, printing, replay, Luna’s exit, song, credits and return.
 
+## Fix original and port bugs
+
+In every game, fix every bug you find, including defects inherited from the original, even when the corrected behavior differs from the native game. Cover visual glitches, audio and video errors, synchronization, input, gameplay, saves, crashes, deadlocks, softlocks and blocked progression. Preserve intended mechanics and keep the original files unchanged. Record the original symptom, reproduction steps and corrected outcome in the parity report. Test against the corrected outcome, add a regression check and replay the affected path through the next milestone. Never mark a reproduced original bug as a pass. Keep unresolved defects open.
+
+For each issue, record the affected version, scene, actions, observed native behavior, intended behavior, cause, fix and post-fix evidence. Correct the port even when the exact original exhibits the same fault. Preserve the source media and unmodified decompilation as references. Keep deliberate mechanics, art direction, difficulty and valid loss states intact.
+
+- Check graphics, animation, cameras, audio cues, missing or desynchronized media, collision, controls, menus, saves and state transitions. Investigate reported and newly discovered problems even outside the first test route.
+- Exercise interrupted dialogue and cutscenes, repeated actions, wrong-order choices, transitions, cancel and retry, lost focus, loading and restoring progress. Check for deadlocks where work stops and softlocks where the game still responds but progression becomes impossible.
+- Repair the cause and verify normal progression without debug jumps. Where possible, recover an affected save without erasing progress or granting unearned rewards. Retest the original failing sequence, adjacent branches, save/reload and the path through completion.
+- Mark a verified correction as an intentional fix in the matrix. Keep the original result visible as evidence and use the corrected result as the acceptance criterion. Never undo a fix just to match the original. Record any remaining blocker with its specific impact and continue other fixes.
+
+Review mission progress, alternate items, every minigame, guest management, rewards, audio, exit and restart. Compare checkpoint timing with what the player actually earned. Preserve intentional save points. Use disposable profiles and isolated output directories.
+
+Keep website guests compatible with every earlier public build. Use the same HTTPS origin and game route, the localStorage prefix `bear.sense.1999.save.` followed by the original DOS path and the key `bear.sense.1999.settings`. Preserve the binary guest format and filename spelling. For each new release add the prior version to the upgrade test, including a direct upgrade and the chain of earlier builds. Create guests by playing the archived builds in disposable browser profiles. Reopen each profile with the new files, continue the mission, earn and save new progress, restart and verify the decoded guest. Never use personal profiles or copy a real player's data.
+
+Bear uses a 640 × 480 indexed DirectDraw surface, palette animation, sprites, Smacker movies and Canvas 2D. Keep its original 2D display and controls. Do not add a 3D settings menu or bind F9 here.
+
+Only for real-time 3D gameplay, use one in-game cogwheel menu for all added gameplay and graphics settings. F9 toggles cogwheel visibility once per press. Activating the cogwheel opens settings. Keep touch and controller access, remove hidden hit areas, avoid conflicts and persist choices. Include Auto/native and preset resolution, a 20-stop scale slider from 0.25× through 5× in 0.25× steps including 0.75×, and independent MSAA Off, 2×, 4× and 8×. Scale both internal dimensions relative to 1× and downsample above native. Verify actual buffers, hardware limits, resizing, fullscreen, portrait rotation and HUD alignment without losing progress.
+
+### Checking website upgrades
+
+Keep a separate extracted browser directory for each published tag. The [website test](tools/checks/website-upgrade.mjs) needs Git with the release tags, OpenSSL, Chrome and the installed Node dependencies. Supply the directories containing `index.html`, oldest first, and the staged candidate last. Stage the candidate in a clean build directory with `python3 tools/package-web.py`. That command replaces `work/release/runtime`, so preserve archived builds separately.
+
+```bash
+node tools/checks/website-upgrade.mjs \
+  "$WEB_100" "$WEB_101" "$WEB_102" work/release/runtime
+```
+
+The test checks every input file against the tag's runtime manifest or the current `tools/native/runtime.sha256`. It serves files on a free loopback port and maps the website hostname to that port only inside its own Chrome processes. Chrome trusts a one-use certificate in those processes. The test never changes the system resolver, trust store or live site. It uses a fresh persistent profile per route under `work/parity/website-upgrade-*/`. See `summary.json` there for hashes, inputs, screenshots, saved state and errors. The test covers direct and chained upgrades, a second guest and an interrupted Sight reward. Set `UPGRADE_CASE` to a case such as `reward` to isolate a failure. Run all cases before a release.
+
+## Finish and publish each update
+
+For every implementation in this game, finish the relevant fixes, checks and retests first. Leave work in progress local. After validation, automatically commit the finished changes, push the same release commit to GitHub and GitLab, publish a new unused version with the usual browser and desktop builds, and update the website. No separate reminder or approval is needed. A narrower instruction for a particular task takes precedence.
+
+Keep all earlier releases, annotated tags, player data and the existing website route intact. Use a single reviewed source tree for the build, commit and annotated tag. Check the original inputs, decompilation, adapted tests and release documentation. Keep private evidence, credentials, disposable profiles and local paths out of public packages. Verify every download and generated source archive while signed out. Recheck actual play on the public site and record the working rollback target. If a check fails, repair it and retest before continuing. Never publish unfinished work.
+
 ## Published decompilation
 
 The [recovery guide](original-game-decompiled/README.markdown) indexes the reviewed text listings under `original-game-decompiled/`. Preparation creates local working files beside the published directories. Preserve the published listings and any local research. Use a fresh checkout to try alternate inputs.
@@ -42,9 +78,9 @@ Keep the original inputs in `original-game/disc/` and `large-files/` unchanged. 
 
 | Area | Entry points |
 | --- | --- |
-| Recompiler | [Compiler](tools/recomp/build.py) links the executable and decoder. Find native addresses by WebAssembly function number in the generated `tools/recomp/out/addresses.tsv`. Coverage is in `tools/recomp/out/report.json`. |
+| Recompiler | [Compiler](tools/recomp/build.py) links the executable and decoder. [Corrections](tools/recomp/corrections.py) apply to the pinned translation before control flow analysis or at specific instructions during emission. Find native addresses by WebAssembly function number in the generated `tools/recomp/out/addresses.tsv`. Coverage is in `tools/recomp/out/report.json`. |
 | Windows services | [Host](source/host/runtime.js) binds the game to devices, DOS paths, DirectDraw and DirectSound. Keep gameplay decisions in the translated code. |
-| Browser | [Launcher](index.html), [player](source/web/main.js), [worker](source/web/worker.js), [files](source/web/files.js) and [sound](source/web/sound.js). Rebundle JavaScript with `node tools/bundle.mjs`. |
+| Browser | [Launcher](index.html), [player](source/web/main.js), [worker](source/web/worker.js), [files](source/web/files.js), [guest storage](source/web/guests.js) and [sound](source/web/sound.js). Rebundle JavaScript with `node tools/bundle.mjs`. |
 | Data | [Packager](tools/pack.mjs) copies files and writes the virtual drive catalog. [Read-ahead](tools/layout/prefetch.py) groups byte ranges from the original archives. The game can request further ranges at runtime. |
 | Desktop | [Electron main process](electron/main.mjs), [local protocol](electron/game-protocol.mjs) and [packager](tools/native/build.mjs). Preserve the application ID and origin for existing saves. |
 
@@ -57,17 +93,34 @@ npm run check
 node tools/checks/directdraw.mjs
 node tools/checks/printer.mjs
 node tools/checks/sound-control.mjs
+node tools/parity/progression.mjs
+node tools/parity/guest-regress.mjs
+node tools/parity/activity-regress.mjs
+node tools/parity/movie-regress.mjs
+node tools/parity/wav-regress.mjs
+node tools/parity/wav-regress.mjs --stalls --startup-stalls
 ```
+
+After starting a local server, use its loopback URL and a local Chrome executable on Linux. Run these sequentially.
+
+```bash
+export URL=http://127.0.0.1:18933/
+node tools/checks/guest-storage.mjs
+node tools/checks/startup-audio.mjs
+node tools/checks/touch-back.mjs
+```
+
+The guest tests exercise interrupted rewards, legacy basket recovery, damaged guests and stale writes. The activity tests cover the telephone reply, indicator lights, scent directions and the return fade. The touch test checks bottom-edge Back, a 680 ms hold with delayed press delivery and a 75 ms confirmation with delayed release in the maze. Compare input timestamps and the resulting walk count. Media tests compare frame timing, skips, final PCM and music loop boundaries. Retain the five-mission run through exit after any change to the translation.
 
 The virtual-clock route writes `evidence/route.json`. It enters the cheese chamber and samples heap use on six returns to the hall. With the local server running, set `URL` to its actual address and use `node tools/checks/sound-web.mjs` to test natural playback and skipping. Set `CHROME` to the Chrome executable if necessary. To compare two complete builds on Linux run `bash tools/checks/repeat-build.sh`.
 
-See the [release guide](docs/releases/1.0.2.md) for publication destinations, commands and test scope. Preserve existing tags and published assets. Keep the decompilation and original inputs in both tagged source trees. Exclude local evidence, temporary profiles and private paths.
+See the [release guide](docs/releases/1.0.3.md) for publication destinations, commands and test scope. Preserve existing tags and published assets. Keep the decompilation and original inputs in both tagged source trees. Exclude local evidence, temporary profiles and private paths.
 
 For releases, compare the stage produced by `python3 tools/package-web.py` with `tools/native/runtime.sha256`. Review any changed hashes before updating that list. Check `node tools/native/verify-package.mjs --source`, build the packages as described in the README, and run `python3 tools/native/verify-archives.py`. For a packaged Linux test, run `node tools/native/check-linux.mjs /path/to/AppRun` on an isolated display. The harness uses a disposable profile, verifies range access and isolation, signs in, enters the maze and checks frame updates.
 
 ### Local parity suite
 
-In the research checkout see [the comparison matrix and reproduction commands](docs/functional-parity.md), [Wine reference](docs/parity-retail.md), [rooms and print tests](docs/parity-rooms.md) and [activity tests](docs/parity-games.md). The progression driver, route and assertions in `tools/parity/` are public. The other tools in that directory, private research docs, disposable saves and raw evidence are local and excluded by the existing Git allowlist. The suite needs the original installed reference and test assets described in those files.
+The [public feature matrix](docs/releases/1.0.3-parity.md) describes the comparisons and their limitations. In the research checkout see [the comparison matrix and reproduction commands](docs/functional-parity.md), [Wine reference](docs/parity-retail.md), [rooms and print tests](docs/parity-rooms.md) and [activity tests](docs/parity-games.md). The progression driver, route, assertions and four `*-regress.mjs` scripts in `tools/parity/` use public inputs. The other tools in that directory, private research docs, disposable saves and raw evidence are local and excluded by the existing Git allowlist. The suite needs the original installed reference and test assets described in those files.
 
 Start `PORT=18933 node tools/serve.mjs` on a free loopback port. In a separate shell run `bash tools/parity/port.sh` to exercise the local Wasm routes, browser and isolated desktop copy. For a check of retained evidence use `python3 tools/parity/audit.py`. See the linked report for additional Wine, Android, activity, repeated-play and performance commands. Never point the harness at a personal profile. Keep the printer directed to the disposable Wine file device and mock the browser print command. Preserve the issued releases while checking local fixes.
 

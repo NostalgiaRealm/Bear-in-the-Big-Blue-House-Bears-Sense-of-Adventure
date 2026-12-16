@@ -1,4 +1,5 @@
 """Lifts one x86 function to a wasm function body. See recompile.py for the model."""
+from corrections import SITES, before_instruction
 from capstone.x86 import X86_OP_IMM, X86_OP_MEM, X86_OP_REG, X86_REG_ECX, X86_REG_CX, X86_REG_CL, X86_REG_CH, X86_REG_EDX, X86_REG_DX, X86_REG_DL, X86_REG_DH, X86_REG_FS, X86_REG_ESP, X86_REG_EBP, X86_REG_EAX
 
 from wasmgen import *  # noqa: F403
@@ -1920,7 +1921,11 @@ class FnLifter:
             if i.addr in getattr(self.rec,'trace_insn_set',set()):
                 for li,gi in G_OF_LOCAL.items():c.get(li);c.gset(gi)
                 c.i32(i.addr);c.get(L_ESP);c.get(L_EAX);c.get(L_ECX);c.get(L_EDX);c.call(self.ctx.trace_imp)
+            if i.addr in SITES:
+                before_instruction(c, i.addr)
             self.insn(i, lives[k], b, k)
+            if i.addr == 0x4073e4:  # end the optional basket append
+                c.end()
             # Track the flag representation in mode A.
             if i.mn == 'call':
                 self.kind = 'none'

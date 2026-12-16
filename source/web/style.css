@@ -22,6 +22,10 @@ button:focus-visible {outline:3px solid #ffc651;outline-offset:1px}
   background:transparent center/100% 100% no-repeat;
   padding:0;
 }
+#start button:not(.painted)::before {
+  content:attr(aria-label);background:#193151;color:white;font-weight:bold;
+  padding:.25em .6em;border-radius:.5em;font-size:min(3vw,4vh,24px)
+}
 #play {top:.83333%}
 #help {top:23.9583%}
 #start button {background-image:var(--image1)}

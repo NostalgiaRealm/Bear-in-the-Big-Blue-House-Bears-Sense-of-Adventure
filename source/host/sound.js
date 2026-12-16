@@ -94,6 +94,8 @@ export function installSound(host) {
     // initial lead inside that block even on the few 44.1 kHz streams.
     b.lead=Math.min(280,16000*1000/(b.frequency*b.fmt.align));
     b.refill=b.lead*0.68;
+    b.pendingSoundLead=b.cue.stream && b.cue.archive==='sfx' &&
+      b.cue.dataBytes>=b.size && b.size>=65536 && b.frequency*b.fmt.align<=44100;
     stats.plays++;
     emit('dsound-play',b,{size:b.size,format:b.fmt,loop:b.loop,volume:b.volume,pan:b.pan});
     pump(b);
@@ -104,6 +106,19 @@ export function installSound(host) {
     if(!b.playing||b.primary||b.waitingForHead||b.drained)return;
     const now=host.nowMs();
     playFrame(b,now);
+    // During fullscreen changes the worker can miss several polls. Only
+    // extend long SFX streams (including the nonlooping sign-in music)
+    // after Storm's initial reads have all completed.
+    // 0048c256 enters state 2 on Play. 0048c316 and 0048bef1 hold one
+    // reference per outstanding request in addition to the owner's one.
+    if(b.pendingSoundLead && b.sent && get(b.cue.stream+0x18)===2 &&
+       get(b.cue.stream+0x3c)===1){
+      // 28,224 bytes at most. Keep more than two 16 KiB blocks available
+      // for Storm to refill, without moving the native playback cursor.
+      b.lead=640;
+      b.refill=500;
+      b.pendingSoundLead=false;
+    }
     if(!b.playing||b.queued-now>b.refill)return;
     const {align,channels,bits}=b.fmt;
     const elapsed=Math.max(0,Math.floor((now-b.started)*b.frequency/1000));

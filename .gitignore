@@ -58,6 +58,8 @@
 /docs/releases/*
 !/docs/releases/1.0.1.md
 !/docs/releases/1.0.2.md
+!/docs/releases/1.0.3.md
+!/docs/releases/1.0.3-parity.md
 !/tools/package-web.py
 !/electron-builder.json
 !/electron/
@@ -102,9 +104,18 @@
 !/large-files/SHA256SUMS
 !/large-files/*.part-*
 
-# Reproducible, disposable progression test only. All other research is local.
+# Disposable regression tests with no private fixtures. Other research stays local.
 !/tools/parity/
 /tools/parity/*
 !/tools/parity/player.mjs
 !/tools/parity/normal.txt
 !/tools/parity/progression.mjs
+!/tools/checks/guest-storage.mjs
+!/tools/checks/website-upgrade.mjs
+!/tools/checks/startup-audio.mjs
+!/tools/parity/activity-regress.mjs
+!/tools/parity/guest-regress.mjs
+!/tools/parity/decode-guest.mjs
+!/tools/parity/movie-regress.mjs
+!/tools/parity/wav-regress.mjs
+!/tools/checks/touch-back.mjs

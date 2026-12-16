@@ -16,9 +16,16 @@ let browser;
 try {
   let port;
   for (let i=0;i<200 && !port;i++) {
-    if (app.exitCode!==null) throw Error('Exited before loading the game.');
-    try { port = Number(readFileSync(profile + '/DevToolsActivePort','utf8').split('\n')[0]); }
-    catch { await wait(100); }
+    if (app.exitCode!==null || app.signalCode) throw Error('Exited before loading the game.');
+    // Chrome creates this file before writing both lines. Even a successful
+    // read may return no bytes or a partial port on a busy machine.
+    try {
+      const first=/^([1-9]\d{0,4})\r?\n/.exec(readFileSync(profile + '/DevToolsActivePort','utf8'));
+      if (first && Number(first[1])<=65535) port=Number(first[1]);
+    } catch (error) {
+      if (error.code!=='ENOENT') throw error;
+    }
+    if (!port) await wait(100);
   }
   assert.ok(port, 'Missing local debugging port');
   browser = await chromium.connectOverCDP('http://127.0.0.1:'+port);
@@ -83,7 +90,26 @@ try {
       return result;
     };
   });
-  await page.locator('#play').click();
+  // Check the rendered artwork and the actual hit target. This also
+  // supports earlier packages that predate the painted class.
+  let play;
+  for (let i=0; i<150; i++) {
+    play=await page.evaluate(()=>{
+      const button=document.getElementById('play');
+      const rect=button.getBoundingClientRect();
+      const x=rect.left+rect.width/2,y=rect.top+rect.height/2;
+      return {x,y,target:document.elementFromPoint(x,y)?.id,
+        painted:getComputedStyle(button).backgroundImage.startsWith('url('),
+        visible:!document.hidden, enabled:!button.disabled};
+    });
+    if (play.visible&&play.enabled&&play.painted&&play.target==='play') break;
+    await wait(100);
+  }
+  console.log('Launcher',play);
+  assert.ok(play.visible&&play.enabled&&play.painted);
+  assert.equal(play.target,'play');
+  await page.mouse.click(play.x,play.y,{delay:75});
+  await page.waitForFunction(()=>bear.state.running||window.__crash);
   await settle('SignInScreen');
   await page.keyboard.type('Test',{delay:80});
   await page.keyboard.press('Enter');
