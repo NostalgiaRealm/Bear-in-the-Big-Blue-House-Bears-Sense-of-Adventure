@@ -1,5 +1,13 @@
 # Bear in the Big Blue House – Bear’s Sense of Adventure
 
+**Full functional parity testing has been run on the English CD, with the corrections retested for version 1.0.3. The port is not 100% checked.** The results are recorded per feature, without one overall pass count.
+
+- **Tested:** new guests completed all five missions and the ending in both the original and the port. 74 scenes and all five activities were reached in both.
+- **Found and fixed:** a reward that could be lost for good and block the game, an invisible berry entry in saves, cut-off or missing speech and sound, a wrong distance hint in Follow Bear's Nose, clipped music loops and movie endings, touch controls and guests lost through a second tab.
+- **Still open:** three unused maps were only checked in the code, and not every random combination was played. Native Windows and macOS, physical phones and real printers are untested.
+
+See [the full comparison](docs/releases/1.0.3-parity.md).
+
 [Play online](https://games.nostalgiarealm.com/bearssenseofadventure/) · [GitHub downloads](https://github.com/NostalgiaRealm/Bear-in-the-Big-Blue-House-Bears-Sense-of-Adventure/releases/tag/v1.0.3) · [GitLab downloads](https://gitlab.com/Nostalgia_Realm/Bear-in-the-Big-Blue-House-Bears-Sense-of-Adventure/-/releases/v1.0.3)
 
 Explore the Big Blue House with Bear, Ojo, Tutter, Treelo, Pip and Pop. Follow five adventures about the senses, collect items around the house and help Bear bake a berry pie. This port runs the English 1999 Knowledge Adventure game on desktop and in a browser, including touchscreens.
