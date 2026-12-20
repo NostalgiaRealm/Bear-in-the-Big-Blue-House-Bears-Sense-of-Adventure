@@ -1,6 +1,6 @@
 # Bear in the Big Blue House – Bear’s Sense of Adventure
 
-**Full functional parity testing has been run on the English CD, with the corrections retested for version 1.0.3. The port is not 100% checked.** The results are recorded per feature, without one overall pass count.
+Tested on the English CD: the original and the port were compared feature by feature, and the corrections were retested for version 1.0.3. Not every random combination was played; the port is not 100% checked.
 
 - **Tested:** new guests completed all five missions and the ending in both the original and the port. 74 scenes and all five activities were reached in both.
 - **Found and fixed:** a reward that could be lost for good and block the game, an invisible berry entry in saves, cut-off or missing speech and sound, a wrong distance hint in Follow Bear's Nose, clipped music loops and movie endings, touch controls and guests lost through a second tab.

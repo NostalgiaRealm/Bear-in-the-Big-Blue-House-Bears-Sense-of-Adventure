@@ -12,13 +12,17 @@ Suspend the entire provider immediately on HTTP 403 or 429, a connection refusal
 
 Keep the provider idle for at least 24 hours after suspension and longer if required by the site. No automatic restart or polling. When access is permitted again, make one manual check. Resume slowly only after a normal response, keeping completed files. If the check fails, renew the suspension and report it.
 
-## Full functional parity testing
+## Testing scope
 
-Full functional parity testing is required. Derive a checklist from the original program, authored content, manuals and actual play. Compare the running port with the original for every reachable feature, menu, mode, level, activity, interaction and meaningful branch. Cover progression from a fresh start through every available ending or completion loop, including wrong actions, failure, retry, rewards, persistence, reload, replay and exit. Exercise supported inputs, graphics, dialogue, sound, timing, media, printing and other available features. Check every edition and all regional differences. Reuse shared tests where equivalent behavior is demonstrated and record the coverage per edition.
+[The shared testing rule](/home/rick/Documents/Work/Ports/preferences/functional-parity.md) (Rick, 2026-12-20) sets the scope and overrides older parity requirements, including `docs/request.txt`. Full functional parity testing is no longer required or offered by default. Run it only when Rick asks.
 
-Record the tested build and a feature-by-feature matrix in [docs/functional-parity.md](docs/functional-parity.md), linking any machine-readable results, reproducible tests and evidence. Show the original behavior, observed port result, status, fixes and retests. Separate runtime comparisons from static inferences, diagnostic jumps and untested cases. Fix discrepancies and rerun affected tests and progression paths. Keep intentional adaptations explicit. Report missing evidence and unresolved blockers honestly. Completion requires verified coverage, including normal progression. Limit only performance benchmarks to representative scenes. Retain the heap checks through the ending and across repeated play. Do not use a separate final critic.
+* **Shared layers:** the checks under [Tests and release](#tests-and-release).
+* **Played through:** a new guest completes the first three-item mission with real input, including one wrong item and a hint, earns its reward, plays Tutter’s Cheese Maze once, exits through Luna, relaunches and returns with the reward, basket and settings kept.
+* **Smoke-loaded:** each room, storybook and minigame opens, renders, plays sound and takes input: Kitchen Concentration, Touching Stories, Follow Bear’s Nose, Noisy Toys, Tutter’s Cheese Maze, the map and printing.
+* **Configurations:** Playwright Chromium, Firefox and WebKit; Android Chrome with touch, both orientations and resize; each desktop package to a visible first screen, Windows in a fresh Wine prefix; fullscreen and resize.
+* **Website releases:** the upgrade from the previous release with one returning profile and one open tab, plus the request-limit test. Heap headroom and the slow-CPU check in Tutter’s Cheese Maze.
 
-Test all five three-item missions and their rewards, all rooms, hotspots and storybooks, and every minigame including Kitchen Concentration, Touching Stories, Follow Bear’s Nose, Noisy Toys and Tutter’s Cheese Maze. Include guest management with disposable profiles, the map, basket, hints, printing, replay, Luna’s exit, song, credits and return.
+Record differences you notice in [docs/functional-parity.md](docs/functional-parity.md). Keep its earlier results as evidence; untested rows are not open work. README and release notes state plainly what was tested and never claim full parity.
 
 ## Fix original and port bugs
 
@@ -28,12 +32,12 @@ For each issue, record the affected version, scene, actions, observed native beh
 
 - Check graphics, animation, cameras, audio cues, missing or desynchronized media, collision, controls, menus, saves and state transitions. Investigate reported and newly discovered problems even outside the first test route.
 - Exercise interrupted dialogue and cutscenes, repeated actions, wrong-order choices, transitions, cancel and retry, lost focus, loading and restoring progress. Check for deadlocks where work stops and softlocks where the game still responds but progression becomes impossible.
-- Repair the cause and verify normal progression without debug jumps. Where possible, recover an affected save without erasing progress or granting unearned rewards. Retest the original failing sequence, adjacent branches, save/reload and the path through completion.
+- Repair the cause and verify normal progression without debug jumps. Where possible, recover an affected save without erasing progress or granting unearned rewards. Retest the original failing sequence, adjacent branches and save/reload through the next milestone.
 - Mark a verified correction as an intentional fix in the matrix. Keep the original result visible as evidence and use the corrected result as the acceptance criterion. Never undo a fix just to match the original. Record any remaining blocker with its specific impact and continue other fixes.
 
-Review mission progress, alternate items, every minigame, guest management, rewards, audio, exit and restart. Compare checkpoint timing with what the player actually earned. Preserve intentional save points. Use disposable profiles and isolated output directories.
+Review mission progress, alternate items, minigames, guest management, rewards, audio, exit and restart. Compare checkpoint timing with what the player actually earned. Preserve intentional save points. Use disposable profiles and isolated output directories.
 
-Keep website guests compatible with every earlier public build. Use the same HTTPS origin and game route, the localStorage prefix `bear.sense.1999.save.` followed by the original DOS path and the key `bear.sense.1999.settings`. Preserve the binary guest format and filename spelling. For each new release add the prior version to the upgrade test, including a direct upgrade and the chain of earlier builds. Create guests by playing the archived builds in disposable browser profiles. Reopen each profile with the new files, continue the mission, earn and save new progress, restart and verify the decoded guest. Never use personal profiles or copy a real player's data.
+Keep website guests compatible with every earlier public build. Use the same HTTPS origin and game route, the localStorage prefix `bear.sense.1999.save.` followed by the original DOS path and the key `bear.sense.1999.settings`. Preserve the binary guest format and filename spelling. For each website release test the direct upgrade from the previous release; chains of older builds are optional. Create guests by playing the archived builds in disposable browser profiles. Reopen each profile with the new files, continue the mission, earn and save new progress, restart and verify the decoded guest. Never use personal profiles or copy a real player's data.
 
 Bear uses a 640 × 480 indexed DirectDraw surface, palette animation, sprites, Smacker movies and Canvas 2D. Keep its original 2D display and controls. Do not add a 3D settings menu or bind F9 here.
 
@@ -48,7 +52,7 @@ node tools/checks/website-upgrade.mjs \
   "$WEB_100" "$WEB_101" "$WEB_102" work/release/runtime
 ```
 
-The test checks every input file against the tag's runtime manifest or the current `tools/native/runtime.sha256`. It serves files on a free loopback port and maps the website hostname to that port only inside its own Chrome processes. Chrome trusts a one-use certificate in those processes. The test never changes the system resolver, trust store or live site. It uses a fresh persistent profile per route under `work/parity/website-upgrade-*/`. See `summary.json` there for hashes, inputs, screenshots, saved state and errors. The test covers direct and chained upgrades, a second guest and an interrupted Sight reward. Set `UPGRADE_CASE` to a case such as `reward` to isolate a failure. Run all cases before a release.
+The test checks every input file against the tag's runtime manifest or the current `tools/native/runtime.sha256`. It serves files on a free loopback port and maps the website hostname to that port only inside its own Chrome processes. Chrome trusts a one-use certificate in those processes. The test never changes the system resolver, trust store or live site. It uses a fresh persistent profile per route under `work/parity/website-upgrade-*/`. See `summary.json` there for hashes, inputs, screenshots, saved state and errors. The test covers direct and chained upgrades, a second guest and an interrupted Sight reward. Set `UPGRADE_CASE` to a case such as `reward` to isolate a failure. Before a website release, pass only the previous release and the candidate.
 
 ## Finish and publish each update
 
@@ -68,7 +72,7 @@ On `main`, `npm run build` or `bash tools/build.sh` prepares missing local input
 
 [Preparation](tools/prepare-source.py) assembles the working copy in `original-game-decompiled/disc/`, verifies the files and creates the installed layout and compact indexes. For manual preparation, run `python3 tools/prepare-source.py`. The [optional CD workflow](README.md#optional-manual-preparation) takes a positional path to an ISO or extracted directory.
 
-The full local research tree can also build directly. If it is present, preserve it and consult `docs/research-local.md`, `docs/request.txt` and `original-game-decompiled/LLM_GUIDE.md` before further research. Those local documents describe the extended evidence and measurement procedures. Use Tutter’s Cheese Maze for performance benchmarks. Exercise all five missions, minigames and other features in the functional tests.
+The full local research tree can also build directly. If it is present, preserve it and consult `docs/research-local.md`, `docs/request.txt` and `original-game-decompiled/LLM_GUIDE.md` before further research. Those local documents describe the extended evidence and measurement procedures. Use Tutter’s Cheese Maze for performance benchmarks. Test the scope under [Testing scope](#testing-scope).
 
 The tracked [compact indexes](tools/source-inputs/) include native names and address ranges, decoder branch targets and call returns, archive locations and audio identifiers. [Input verification](tools/verify-inputs.py) checks either the full audit inputs or the compact indexes against their corresponding hashes. For the compact build, the final metadata records the digest of the original complete audit from the verified [manifest](tools/source-inputs/manifest.json). Translation still reads every instruction from the original executable and DLL.
 
