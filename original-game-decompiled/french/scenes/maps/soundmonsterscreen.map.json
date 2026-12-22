@@ -1,0 +1,4398 @@
+{
+  "block": 86,
+  "version": 1,
+  "classes": [
+    [
+      "BasicObject",
+      0
+    ],
+    [
+      "ObjectNameEntry",
+      0
+    ],
+    [
+      "ScreenTransitEntry",
+      0
+    ],
+    [
+      "TransitHelper",
+      0
+    ],
+    [
+      "BasicScreen",
+      0
+    ],
+    [
+      "TransitDoor",
+      1
+    ],
+    [
+      "TransitSOB",
+      0
+    ],
+    [
+      "RsrcLabelEntry",
+      0
+    ],
+    [
+      "SpriteResourceEntry",
+      1
+    ],
+    [
+      "UberSprite",
+      3
+    ],
+    [
+      "SerialObject",
+      0
+    ],
+    [
+      "KeyedObject",
+      0
+    ],
+    [
+      "mString",
+      0
+    ],
+    [
+      "GOB",
+      0
+    ],
+    [
+      "SOB",
+      0
+    ],
+    [
+      "CSOB",
+      0
+    ],
+    [
+      "TiledSOB",
+      0
+    ],
+    [
+      "Button",
+      0
+    ],
+    [
+      "Draggable",
+      0
+    ],
+    [
+      "TimerEntry",
+      0
+    ],
+    [
+      "Timer",
+      0
+    ],
+    [
+      "Shield",
+      0
+    ],
+    [
+      "Fader",
+      0
+    ],
+    [
+      "mPoint",
+      0
+    ],
+    [
+      "mRect",
+      0
+    ],
+    [
+      "frameRect",
+      0
+    ],
+    [
+      "Handler",
+      0
+    ],
+    [
+      "Entry",
+      0
+    ],
+    [
+      "DDatabase",
+      0
+    ],
+    [
+      "DResourceSound",
+      0
+    ],
+    [
+      "mStream",
+      0
+    ],
+    [
+      "SARStream",
+      0
+    ],
+    [
+      "DResourceData",
+      0
+    ],
+    [
+      "DResource",
+      0
+    ],
+    [
+      "Event",
+      0
+    ],
+    [
+      "CollideEvent",
+      0
+    ],
+    [
+      "NetworkEvent",
+      0
+    ],
+    [
+      "InterruptEvent",
+      0
+    ],
+    [
+      "PointEvent",
+      0
+    ],
+    [
+      "ClickEvent",
+      0
+    ],
+    [
+      "CurseEvent",
+      0
+    ],
+    [
+      "KeyEvent",
+      0
+    ],
+    [
+      "RectEvent",
+      0
+    ],
+    [
+      "PaintEvent",
+      0
+    ],
+    [
+      "ScrollEvent",
+      0
+    ],
+    [
+      "UserEvent",
+      0
+    ],
+    [
+      "UserClick",
+      0
+    ],
+    [
+      "UserCurse",
+      0
+    ],
+    [
+      "UserStop",
+      0
+    ],
+    [
+      "UserSelect",
+      0
+    ],
+    [
+      "UserTimer",
+      0
+    ],
+    [
+      "UserFrameTag",
+      0
+    ],
+    [
+      "UserCursorChange",
+      0
+    ],
+    [
+      "Vertex",
+      0
+    ],
+    [
+      "DesignPolygon",
+      1
+    ],
+    [
+      "TextBox",
+      0
+    ],
+    [
+      "TextEntryBox",
+      0
+    ],
+    [
+      "SimpleDialog",
+      0
+    ],
+    [
+      "MultiDialog",
+      0
+    ],
+    [
+      "PopupMenu",
+      0
+    ],
+    [
+      "ListBox",
+      0
+    ],
+    [
+      "Curve",
+      0
+    ],
+    [
+      "DResourcePolygon",
+      0
+    ],
+    [
+      "DResourceSpriteMovie",
+      0
+    ],
+    [
+      "DResourceDirAnimation",
+      0
+    ],
+    [
+      "DResourceBitmap",
+      0
+    ],
+    [
+      "DResourceMovie",
+      0
+    ],
+    [
+      "Path",
+      0
+    ],
+    [
+      "CollisionType",
+      0
+    ],
+    [
+      "CollisionManager",
+      0
+    ],
+    [
+      "DResourceRedirect",
+      0
+    ],
+    [
+      "DResourceText",
+      0
+    ],
+    [
+      "DResourceAnimation",
+      0
+    ],
+    [
+      "DResourceNumber",
+      0
+    ],
+    [
+      "TransImage",
+      0
+    ]
+  ],
+  "root": {
+    "at": 1389,
+    "kind": "BasicScreen",
+    "version": 0,
+    "id": 2,
+    "base": [
+      0,
+      0,
+      0
+    ],
+    "rect": [
+      0,
+      0,
+      640,
+      480
+    ],
+    "children": [
+      {
+        "at": 1418,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 3,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          100,
+          100
+        ],
+        "children": [],
+        "resource": 6100,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "PrintBack",
+        "initial": "",
+        "entries": [
+          {
+            "at": 1484,
+            "image": 4001258,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Back",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "hd:209:Art\\BE\\nonlang\\BHBCXX02.pcx"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 1537,
+        "asset": "info:19:uberDefault.pcx"
+      },
+      {
+        "at": 1537,
+        "kind": "DesignPolygon",
+        "version": 1,
+        "id": 5,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          208,
+          -10,
+          445,
+          502
+        ],
+        "children": [
+          {
+            "at": 1569,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              411,
+              0,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 1626,
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 1626,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              413,
+              242,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 1685,
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 1685,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              407,
+              462,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 1744,
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 1744,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              363,
+              470,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 1803,
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 1803,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              21,
+              468,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 1861,
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 1861,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              0,
+              369,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 1918,
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 1918,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              37,
+              121,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 1975,
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 1975,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              10,
+              1,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 2032,
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 2032,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              208,
+              237,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6007,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 2091,
+            "asset": "info:20:uiCenterVertex.pcx"
+          }
+        ],
+        "resource": 0,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "polyheader": [
+          1,
+          62
+        ],
+        "magic": "YLOP",
+        "points": [
+          [
+            232,
+            5
+          ],
+          [
+            259,
+            125
+          ],
+          [
+            222,
+            373
+          ],
+          [
+            243,
+            472
+          ],
+          [
+            585,
+            474
+          ],
+          [
+            629,
+            466
+          ],
+          [
+            635,
+            246
+          ],
+          [
+            633,
+            4
+          ]
+        ],
+        "name": "CursePoly",
+        "cursor": [
+          1,
+          0
+        ],
+        "end": 2204,
+        "asset": ""
+      },
+      {
+        "at": 2204,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 6,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          100,
+          100
+        ],
+        "children": [],
+        "resource": 6100,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "FeetPart",
+        "initial": "",
+        "entries": [
+          {
+            "at": 2269,
+            "image": 5000613,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Bee",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:227:movies\\BE\\nonlang\\BHTBCK01.smk"
+            }
+          },
+          {
+            "at": 2310,
+            "image": 5000616,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Car",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:230:movies\\BE\\nonlang\\BHTBCN01.smk"
+            }
+          },
+          {
+            "at": 2351,
+            "image": 5000612,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Cricket",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:226:movies\\BE\\nonlang\\BHTBCJ01.smk"
+            }
+          },
+          {
+            "at": 2396,
+            "image": 5000609,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Horse",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:223:movies\\BE\\nonlang\\BHTBCG01.smk"
+            }
+          },
+          {
+            "at": 2439,
+            "image": 5000618,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Marionette",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:232:movies\\BE\\nonlang\\BHTBCP01.smk"
+            }
+          },
+          {
+            "at": 2487,
+            "image": 5000615,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Plane",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:229:movies\\BE\\nonlang\\BHTBCM01.smk"
+            }
+          },
+          {
+            "at": 2530,
+            "image": 5000617,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Running",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:231:movies\\BE\\nonlang\\BHTBCO01.smk"
+            }
+          },
+          {
+            "at": 2575,
+            "image": 5000614,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Train",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:228:movies\\BE\\nonlang\\BHTBCL01.smk"
+            }
+          },
+          {
+            "at": 2618,
+            "image": 5000611,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Vacuum",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:225:movies\\BE\\nonlang\\BHTBCI01.smk"
+            }
+          }
+        ],
+        "options": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 2673,
+        "asset": "info:19:uberDefault.pcx"
+      },
+      {
+        "at": 2673,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 7,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          -11,
+          -13,
+          640,
+          480
+        ],
+        "children": [],
+        "resource": 7001237,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "ExitButton",
+        "initial": "",
+        "entries": [
+          {
+            "at": 2744,
+            "image": 7001237,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Arrow",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "hd:19:Art\\ZZ\\nonlang\\ZOUUXX04.pcx"
+            }
+          }
+        ],
+        "options": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 2798,
+        "asset": "hd:19:Art\\ZZ\\nonlang\\ZOUUXX04.pcx"
+      },
+      {
+        "at": 2798,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 8,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          100,
+          100
+        ],
+        "children": [],
+        "resource": 6100,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "ControlPanel",
+        "initial": "",
+        "entries": [
+          {
+            "at": 2867,
+            "image": 4000418,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Panel",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:1290:Art\\BE\\nonlang\\BHIDGE01.pcx"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 2921,
+        "asset": "info:19:uberDefault.pcx"
+      },
+      {
+        "at": 2921,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 9,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          100,
+          100
+        ],
+        "children": [],
+        "resource": 6100,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "Light",
+        "initial": "",
+        "entries": [
+          {
+            "at": 2983,
+            "image": 4000419,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "GreenLight",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "?:?:?"
+            }
+          },
+          {
+            "at": 3031,
+            "image": 4000420,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "RedLight",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "?:?:?"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 3088,
+        "asset": "info:19:uberDefault.pcx"
+      },
+      {
+        "at": 3088,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 10,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          573,
+          258,
+          68,
+          162
+        ],
+        "children": [],
+        "resource": 4000418,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "BatonButton",
+        "initial": "",
+        "entries": [
+          {
+            "at": 3161,
+            "image": 4000423,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Away",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:1293:Art\\BE\\nonlang\\BHRGXX01.pcx"
+            }
+          },
+          {
+            "at": 3203,
+            "image": 4000423,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Baton",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:1293:Art\\BE\\nonlang\\BHRGXX01.pcx"
+            }
+          }
+        ],
+        "options": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 3257,
+        "asset": "cd:1290:Art\\BE\\nonlang\\BHIDGE01.pcx"
+      },
+      {
+        "at": 3257,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 11,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          416,
+          282,
+          108,
+          53
+        ],
+        "children": [],
+        "resource": 4000426,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "BackBeatBtn",
+        "initial": "",
+        "entries": [
+          {
+            "at": 3329,
+            "image": 4000424,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "BBDn",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:1296:Art\\BE\\nonlang\\BHUDBB01.pcx"
+            }
+          },
+          {
+            "at": 3371,
+            "image": 4000426,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "BBUp",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:1298:Art\\BE\\nonlang\\BHUUBB01.pcx"
+            }
+          }
+        ],
+        "options": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 3424,
+        "asset": "cd:1298:Art\\BE\\nonlang\\BHUUBB01.pcx"
+      },
+      {
+        "at": 3424,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 12,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          310,
+          254,
+          98,
+          147
+        ],
+        "children": [],
+        "resource": 4000421,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "PlaySwitch",
+        "initial": "",
+        "entries": [
+          {
+            "at": 3496,
+            "image": 4000421,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "SwitchOff",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:1291:Art\\BE\\nonlang\\BHIDGG01.pcx"
+            }
+          },
+          {
+            "at": 3543,
+            "image": 4000422,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "SwitchOn",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:1292:Art\\BE\\nonlang\\BHIDGG02.pcx"
+            }
+          }
+        ],
+        "options": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 3600,
+        "asset": "cd:1291:Art\\BE\\nonlang\\BHIDGG01.pcx"
+      },
+      {
+        "at": 3600,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 13,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          385,
+          2,
+          100,
+          100
+        ],
+        "children": [],
+        "resource": 6100,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "TreeloHead",
+        "initial": "",
+        "entries": [
+          {
+            "at": 3670,
+            "image": 0,
+            "sound": 3100736,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech736",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:72:BE\\BHDETR02.wav"
+            }
+          },
+          {
+            "at": 3717,
+            "image": 0,
+            "sound": 3100737,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech737",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:73:BE\\BHDETR03.wav"
+            }
+          },
+          {
+            "at": 3764,
+            "image": 0,
+            "sound": 3100738,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech738",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:74:BE\\BHDETR04.wav"
+            }
+          },
+          {
+            "at": 3811,
+            "image": 0,
+            "sound": 3100739,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech739",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:75:BE\\BHDETR05.wav"
+            }
+          },
+          {
+            "at": 3858,
+            "image": 0,
+            "sound": 3100740,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech740",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:76:BE\\BHDETR06.wav"
+            }
+          },
+          {
+            "at": 3905,
+            "image": 0,
+            "sound": 3100741,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech741",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:77:BE\\BHDETR07.wav"
+            }
+          },
+          {
+            "at": 3952,
+            "image": 0,
+            "sound": 3100742,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech742",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:78:BE\\BHDETR08.wav"
+            }
+          },
+          {
+            "at": 3999,
+            "image": 0,
+            "sound": 3100743,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech743",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:79:BE\\BHDETR09.wav"
+            }
+          },
+          {
+            "at": 4046,
+            "image": 0,
+            "sound": 3100744,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech744",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:80:BE\\BHDETR10.wav"
+            }
+          },
+          {
+            "at": 4093,
+            "image": 0,
+            "sound": 3100745,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech745",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:81:BE\\BHDETR11.wav"
+            }
+          },
+          {
+            "at": 4140,
+            "image": 0,
+            "sound": 3100751,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech751",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:87:BE\\BHDETR17.wav"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 4198,
+        "asset": "info:19:uberDefault.pcx"
+      },
+      {
+        "at": 4198,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 14,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          390,
+          18,
+          100,
+          100
+        ],
+        "children": [],
+        "resource": 6100,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "TreeloTorso",
+        "initial": "",
+        "entries": [
+          {
+            "at": 4269,
+            "image": 0,
+            "sound": 3100743,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech743",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:79:BE\\BHDETR09.wav"
+            }
+          },
+          {
+            "at": 4316,
+            "image": 0,
+            "sound": 3100746,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech746",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:82:BE\\BHDETR12.wav"
+            }
+          },
+          {
+            "at": 4363,
+            "image": 0,
+            "sound": 3100747,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech747",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:83:BE\\BHDETR13.wav"
+            }
+          },
+          {
+            "at": 4410,
+            "image": 0,
+            "sound": 3100748,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech748",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:84:BE\\BHDETR14.wav"
+            }
+          },
+          {
+            "at": 4457,
+            "image": 0,
+            "sound": 3100749,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech749",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:85:BE\\BHDETR15.wav"
+            }
+          },
+          {
+            "at": 4504,
+            "image": 0,
+            "sound": 3100750,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech750",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:86:BE\\BHDETR16.wav"
+            }
+          },
+          {
+            "at": 4551,
+            "image": 0,
+            "sound": 3100751,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech751",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:87:BE\\BHDETR17.wav"
+            }
+          },
+          {
+            "at": 4598,
+            "image": 0,
+            "sound": 3100752,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech752",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:88:BE\\BHDETR18.wav"
+            }
+          },
+          {
+            "at": 4645,
+            "image": 0,
+            "sound": 3100753,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech753",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:89:BE\\BHDETR19.wav"
+            }
+          },
+          {
+            "at": 4692,
+            "image": 0,
+            "sound": 3100754,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech754",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:90:BE\\BHDETR20.wav"
+            }
+          },
+          {
+            "at": 4739,
+            "image": 0,
+            "sound": 3100755,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech755",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:91:BE\\BHDETR21.wav"
+            }
+          },
+          {
+            "at": 4786,
+            "image": 0,
+            "sound": 3100757,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech757",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:93:BE\\BHDETR23.wav"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 4844,
+        "asset": "info:19:uberDefault.pcx"
+      },
+      {
+        "at": 4844,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 15,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          400,
+          22,
+          100,
+          100
+        ],
+        "children": [],
+        "resource": 6100,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "TreeloFeet",
+        "initial": "",
+        "entries": [
+          {
+            "at": 4914,
+            "image": 0,
+            "sound": 3100756,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech756",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:92:BE\\BHDETR22.wav"
+            }
+          },
+          {
+            "at": 4961,
+            "image": 0,
+            "sound": 3100757,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech757",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:93:BE\\BHDETR23.wav"
+            }
+          },
+          {
+            "at": 5008,
+            "image": 0,
+            "sound": 3100758,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech758",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:94:BE\\BHDETR24.wav"
+            }
+          },
+          {
+            "at": 5055,
+            "image": 0,
+            "sound": 3100759,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech759",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:95:BE\\BHDETR25.wav"
+            }
+          },
+          {
+            "at": 5102,
+            "image": 0,
+            "sound": 3100760,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech760",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:96:BE\\BHDETR26.wav"
+            }
+          },
+          {
+            "at": 5149,
+            "image": 0,
+            "sound": 3100761,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech761",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:97:BE\\BHDETR27.wav"
+            }
+          },
+          {
+            "at": 5196,
+            "image": 0,
+            "sound": 3100762,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech762",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:98:BE\\BHDETR28.wav"
+            }
+          },
+          {
+            "at": 5243,
+            "image": 0,
+            "sound": 3100763,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech763",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:99:BE\\BHDETR29.wav"
+            }
+          },
+          {
+            "at": 5290,
+            "image": 0,
+            "sound": 3100764,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech764",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:100:BE\\BHDETR30.wav"
+            }
+          },
+          {
+            "at": 5337,
+            "image": 0,
+            "sound": 3100765,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech765",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:101:BE\\BHDETR31.wav"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 5395,
+        "asset": "info:19:uberDefault.pcx"
+      },
+      {
+        "at": 5395,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 16,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          504,
+          2,
+          100,
+          100
+        ],
+        "children": [],
+        "resource": 6100,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "BearHead",
+        "initial": "",
+        "entries": [
+          {
+            "at": 5463,
+            "image": 0,
+            "sound": 3100766,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech766",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:39:BE\\BHDEBE03.wav"
+            }
+          },
+          {
+            "at": 5510,
+            "image": 0,
+            "sound": 3100769,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech769",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:42:BE\\BHDEBE06.wav"
+            }
+          },
+          {
+            "at": 5557,
+            "image": 0,
+            "sound": 3100770,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech770",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:43:BE\\BHDEBE07.wav"
+            }
+          },
+          {
+            "at": 5604,
+            "image": 0,
+            "sound": 3100771,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech771",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:44:BE\\BHDEBE08.wav"
+            }
+          },
+          {
+            "at": 5651,
+            "image": 0,
+            "sound": 3100772,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech772",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:45:BE\\BHDEBE09.wav"
+            }
+          },
+          {
+            "at": 5698,
+            "image": 0,
+            "sound": 3100773,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech773",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:46:BE\\BHDEBE10.wav"
+            }
+          },
+          {
+            "at": 5745,
+            "image": 0,
+            "sound": 3100774,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech774",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:47:BE\\BHDEBE11.wav"
+            }
+          },
+          {
+            "at": 5792,
+            "image": 0,
+            "sound": 3100775,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech775",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:48:BE\\BHDEBE12.wav"
+            }
+          },
+          {
+            "at": 5839,
+            "image": 0,
+            "sound": 3100776,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech776",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:49:BE\\BHDEBE13.wav"
+            }
+          },
+          {
+            "at": 5886,
+            "image": 0,
+            "sound": 3100777,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech777",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:50:BE\\BHDEBE14.wav"
+            }
+          },
+          {
+            "at": 5933,
+            "image": 0,
+            "sound": 3100778,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech778",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:51:BE\\BHDEBE15.wav"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 5991,
+        "asset": "info:19:uberDefault.pcx"
+      },
+      {
+        "at": 5991,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 17,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          513,
+          10,
+          100,
+          100
+        ],
+        "children": [],
+        "resource": 6100,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "BearTorso",
+        "initial": "",
+        "entries": [
+          {
+            "at": 6060,
+            "image": 0,
+            "sound": 3100767,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech767",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:40:BE\\BHDEBE04.wav"
+            }
+          },
+          {
+            "at": 6107,
+            "image": 0,
+            "sound": 3100779,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech779",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:52:BE\\BHDEBE16.wav"
+            }
+          },
+          {
+            "at": 6154,
+            "image": 0,
+            "sound": 3100780,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech780",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:53:BE\\BHDEBE17.wav"
+            }
+          },
+          {
+            "at": 6201,
+            "image": 0,
+            "sound": 3100781,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech781",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:54:BE\\BHDEBE18.wav"
+            }
+          },
+          {
+            "at": 6248,
+            "image": 0,
+            "sound": 3100782,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech782",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:55:BE\\BHDEBE19.wav"
+            }
+          },
+          {
+            "at": 6295,
+            "image": 0,
+            "sound": 3100783,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech783",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:56:BE\\BHDEBE20.wav"
+            }
+          },
+          {
+            "at": 6342,
+            "image": 0,
+            "sound": 3100784,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech784",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:57:BE\\BHDEBE21.wav"
+            }
+          },
+          {
+            "at": 6389,
+            "image": 0,
+            "sound": 8100785,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech785",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "?:?:?"
+            }
+          },
+          {
+            "at": 6436,
+            "image": 0,
+            "sound": 3100786,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech786",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:59:BE\\BHDEBE23.wav"
+            }
+          },
+          {
+            "at": 6483,
+            "image": 0,
+            "sound": 3100787,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech787",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:60:BE\\BHDEBE24.wav"
+            }
+          },
+          {
+            "at": 6530,
+            "image": 0,
+            "sound": 3100788,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech788",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:61:BE\\BHDEBE25.wav"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 6588,
+        "asset": "info:19:uberDefault.pcx"
+      },
+      {
+        "at": 6588,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 18,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          521,
+          19,
+          100,
+          100
+        ],
+        "children": [],
+        "resource": 6100,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "BearFeet",
+        "initial": "",
+        "entries": [
+          {
+            "at": 6656,
+            "image": 0,
+            "sound": 3100768,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech768",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:41:BE\\BHDEBE05.wav"
+            }
+          },
+          {
+            "at": 6703,
+            "image": 0,
+            "sound": 3100789,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech789",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:62:BE\\BHDEBE26.wav"
+            }
+          },
+          {
+            "at": 6750,
+            "image": 0,
+            "sound": 3100790,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech790",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:63:BE\\BHDEBE27.wav"
+            }
+          },
+          {
+            "at": 6797,
+            "image": 0,
+            "sound": 3100791,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech791",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:64:BE\\BHDEBE28.wav"
+            }
+          },
+          {
+            "at": 6844,
+            "image": 0,
+            "sound": 3100792,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech792",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:65:BE\\BHDEBE29.wav"
+            }
+          },
+          {
+            "at": 6891,
+            "image": 0,
+            "sound": 3100793,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech793",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:66:BE\\BHDEBE30.wav"
+            }
+          },
+          {
+            "at": 6938,
+            "image": 0,
+            "sound": 3100794,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech794",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:67:BE\\BHDEBE31.wav"
+            }
+          },
+          {
+            "at": 6985,
+            "image": 0,
+            "sound": 3100795,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech795",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:68:BE\\BHDEBE32.wav"
+            }
+          },
+          {
+            "at": 7032,
+            "image": 0,
+            "sound": 3100796,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech796",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:69:BE\\BHDEBE33.wav"
+            }
+          },
+          {
+            "at": 7079,
+            "image": 0,
+            "sound": 3100797,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech797",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:70:BE\\BHDEBE34.wav"
+            }
+          },
+          {
+            "at": 7126,
+            "image": 0,
+            "sound": 3100798,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech798",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:71:BE\\BHDEBE35.wav"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 7184,
+        "asset": "info:19:uberDefault.pcx"
+      },
+      {
+        "at": 7184,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 19,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          274,
+          3,
+          100,
+          100
+        ],
+        "children": [],
+        "resource": 6100,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "BearCombo",
+        "initial": "",
+        "entries": [
+          {
+            "at": 7253,
+            "image": 0,
+            "sound": 3100722,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech722",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:23:BE\\BHDBBE02.wav"
+            }
+          },
+          {
+            "at": 7300,
+            "image": 0,
+            "sound": 3100723,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech723",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:24:BE\\BHDBBE03.wav"
+            }
+          },
+          {
+            "at": 7347,
+            "image": 0,
+            "sound": 3100724,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech724",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:25:BE\\BHDBBE04.wav"
+            }
+          },
+          {
+            "at": 7394,
+            "image": 0,
+            "sound": 3100725,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech725",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:26:BE\\BHDBBE05.wav"
+            }
+          },
+          {
+            "at": 7441,
+            "image": 0,
+            "sound": 3100726,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech726",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:27:BE\\BHDBBE06.wav"
+            }
+          },
+          {
+            "at": 7488,
+            "image": 0,
+            "sound": 3100727,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech727",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:28:BE\\BHDBBE07.wav"
+            }
+          },
+          {
+            "at": 7535,
+            "image": 0,
+            "sound": 3100728,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech728",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:29:BE\\BHDBBE08.wav"
+            }
+          },
+          {
+            "at": 7582,
+            "image": 0,
+            "sound": 3100729,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech729",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:30:BE\\BHDBBE09.wav"
+            }
+          },
+          {
+            "at": 7629,
+            "image": 0,
+            "sound": 3100730,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech730",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:31:BE\\BHDBBE10.wav"
+            }
+          },
+          {
+            "at": 7676,
+            "image": 0,
+            "sound": 3100731,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech731",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:32:BE\\BHDBBE11.wav"
+            }
+          },
+          {
+            "at": 7723,
+            "image": 0,
+            "sound": 3100732,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech732",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:33:BE\\BHDBBE12.wav"
+            }
+          },
+          {
+            "at": 7770,
+            "image": 0,
+            "sound": 3100733,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech733",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:34:BE\\BHDBBE13.wav"
+            }
+          },
+          {
+            "at": 7817,
+            "image": 0,
+            "sound": 3100734,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech734",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:35:BE\\BHDBBE14.wav"
+            }
+          },
+          {
+            "at": 7864,
+            "image": 0,
+            "sound": 3100735,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech735",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:36:BE\\BHDBBE15.wav"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 7922,
+        "asset": "info:19:uberDefault.pcx"
+      },
+      {
+        "at": 7922,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 20,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          141,
+          19,
+          100,
+          100
+        ],
+        "children": [],
+        "resource": 6100,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "Bear",
+        "initial": "",
+        "entries": [
+          {
+            "at": 7986,
+            "image": 0,
+            "sound": 3100716,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech716",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:37:BE\\BHDEBE01.wav"
+            }
+          },
+          {
+            "at": 8033,
+            "image": 0,
+            "sound": 3100717,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech717",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:38:BE\\BHDEBE02.wav"
+            }
+          },
+          {
+            "at": 8080,
+            "image": 0,
+            "sound": 3100718,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech718",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:102:BE\\BHDHBE01.wav"
+            }
+          },
+          {
+            "at": 8127,
+            "image": 0,
+            "sound": 3100720,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech720",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:104:BE\\BHDHBE03.wav"
+            }
+          },
+          {
+            "at": 8174,
+            "image": 0,
+            "sound": 3100766,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech766",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:39:BE\\BHDEBE03.wav"
+            }
+          },
+          {
+            "at": 8221,
+            "image": 0,
+            "sound": 3100767,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech767",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:40:BE\\BHDEBE04.wav"
+            }
+          },
+          {
+            "at": 8268,
+            "image": 0,
+            "sound": 3100768,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech768",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:41:BE\\BHDEBE05.wav"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 8326,
+        "asset": "info:19:uberDefault.pcx"
+      },
+      {
+        "at": 8326,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 21,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          416,
+          336,
+          108,
+          56
+        ],
+        "children": [],
+        "resource": 4000427,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "PrintButton",
+        "initial": "",
+        "entries": [
+          {
+            "at": 8398,
+            "image": 4000425,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "PrintButtonDn",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:1297:Art\\BE\\nonlang\\BHUDPR01.pcx"
+            }
+          },
+          {
+            "at": 8449,
+            "image": 4000427,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "PrintButtonUp",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:1299:Art\\BE\\nonlang\\BHUUPR01.pcx"
+            }
+          }
+        ],
+        "options": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 8511,
+        "asset": "cd:1299:Art\\BE\\nonlang\\BHUUPR01.pcx"
+      },
+      {
+        "at": 8511,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 22,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          -30,
+          100,
+          100
+        ],
+        "children": [],
+        "resource": 6100,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "TorsoPart",
+        "initial": "",
+        "entries": [
+          {
+            "at": 8578,
+            "image": 5000599,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Bass",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:213:movies\\BE\\nonlang\\BHTBBS01.smk"
+            }
+          },
+          {
+            "at": 8620,
+            "image": 5000600,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Drum",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:214:movies\\BE\\nonlang\\BHTBBT01.smk"
+            }
+          },
+          {
+            "at": 8662,
+            "image": 5000606,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Hands",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:220:movies\\BE\\nonlang\\BHTBCD01.smk"
+            }
+          },
+          {
+            "at": 8705,
+            "image": 5000602,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Monkey",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:216:movies\\BE\\nonlang\\BHTBBV01.smk"
+            }
+          },
+          {
+            "at": 8749,
+            "image": 5000603,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "MusicBox",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:217:movies\\BE\\nonlang\\BHTBCA01.smk"
+            }
+          },
+          {
+            "at": 8795,
+            "image": 5000607,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Radio",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:221:movies\\BE\\nonlang\\BHTBCE01.smk"
+            }
+          },
+          {
+            "at": 8838,
+            "image": 5000608,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Stereo",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:222:movies\\BE\\nonlang\\BHTBCF01.smk"
+            }
+          },
+          {
+            "at": 8882,
+            "image": 5000605,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Telephone",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:219:movies\\BE\\nonlang\\BHTBCC01.smk"
+            }
+          },
+          {
+            "at": 8929,
+            "image": 5000601,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Tuba",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:215:movies\\BE\\nonlang\\BHTBBU01.smk"
+            }
+          },
+          {
+            "at": 8971,
+            "image": 5000596,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Violin",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:210:movies\\BE\\nonlang\\BHTBBO01.smk"
+            }
+          },
+          {
+            "at": 9015,
+            "image": 5000610,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Wings",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:224:movies\\BE\\nonlang\\BHTBCH01.smk"
+            }
+          }
+        ],
+        "options": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 9069,
+        "asset": "info:19:uberDefault.pcx"
+      },
+      {
+        "at": 9069,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 23,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          -30,
+          100,
+          100
+        ],
+        "children": [],
+        "resource": 6100,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "HeadPart",
+        "initial": "",
+        "entries": [
+          {
+            "at": 9135,
+            "image": 5000591,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Bell",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:205:movies\\BE\\nonlang\\BHTBBJ01.smk"
+            }
+          },
+          {
+            "at": 9177,
+            "image": 5000604,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Blender",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:218:movies\\BE\\nonlang\\BHTBCB01.smk"
+            }
+          },
+          {
+            "at": 9222,
+            "image": 5000592,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Cow",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:206:movies\\BE\\nonlang\\BHTBBK01.smk"
+            }
+          },
+          {
+            "at": 9263,
+            "image": 5000594,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Duck",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:208:movies\\BE\\nonlang\\BHTBBM01.smk"
+            }
+          },
+          {
+            "at": 9305,
+            "image": 5000590,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Horn",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:204:movies\\BE\\nonlang\\BHTBBI01.smk"
+            }
+          },
+          {
+            "at": 9347,
+            "image": 5000593,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Pig",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:207:movies\\BE\\nonlang\\BHTBBL01.smk"
+            }
+          },
+          {
+            "at": 9388,
+            "image": 5000598,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Siren",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:212:movies\\BE\\nonlang\\BHTBBR01.smk"
+            }
+          },
+          {
+            "at": 9431,
+            "image": 5000597,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Trumpet",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:211:movies\\BE\\nonlang\\BHTBBP01.smk"
+            }
+          },
+          {
+            "at": 9476,
+            "image": 5000595,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Wolf",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:209:movies\\BE\\nonlang\\BHTBBN01.smk"
+            }
+          }
+        ],
+        "options": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 9529,
+        "asset": "info:19:uberDefault.pcx"
+      },
+      {
+        "at": 9529,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 24,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          381,
+          130,
+          100,
+          100
+        ],
+        "children": [],
+        "resource": 6100,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "BackBeat",
+        "initial": "",
+        "entries": [
+          {
+            "at": 9598,
+            "image": 0,
+            "sound": 1000145,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Music",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "sfx:147:BE\\BHFXXX02.wav"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 9652,
+        "asset": "info:19:uberDefault.pcx"
+      },
+      {
+        "at": 9652,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 25,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          640,
+          480
+        ],
+        "children": [],
+        "resource": 7001240,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "TreeloArm",
+        "initial": "0",
+        "entries": [
+          {
+            "at": 9721,
+            "image": 7001240,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Hand",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:1295:Art\\BE\\nonlang\\BHTBTR01.pcx"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 9774,
+        "asset": "cd:1295:Art\\BE\\nonlang\\BHTBTR01.pcx"
+      },
+      {
+        "at": 9774,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 26,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          112,
+          191,
+          100,
+          100
+        ],
+        "children": [],
+        "resource": 6100,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "SFX",
+        "initial": "",
+        "entries": [
+          {
+            "at": 9837,
+            "image": 0,
+            "sound": 1000217,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "SFX1",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "sfx:148:BE\\BHFXXX03.wav"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 9890,
+        "asset": "info:19:uberDefault.pcx"
+      }
+    ],
+    "background": 4000417,
+    "screenFields": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "names": [
+      [
+        "BackBeat",
+        24
+      ],
+      [
+        "BackBeatBtn",
+        11
+      ],
+      [
+        "BatonButton",
+        10
+      ],
+      [
+        "Bear",
+        20
+      ],
+      [
+        "BearCombo",
+        19
+      ],
+      [
+        "BearFeet",
+        18
+      ],
+      [
+        "BearHead",
+        16
+      ],
+      [
+        "BearTorso",
+        17
+      ],
+      [
+        "ControlPanel",
+        8
+      ],
+      [
+        "CursePoly",
+        5
+      ],
+      [
+        "ExitButton",
+        7
+      ],
+      [
+        "FeetPart",
+        6
+      ],
+      [
+        "HeadPart",
+        23
+      ],
+      [
+        "Light",
+        9
+      ],
+      [
+        "PlaySwitch",
+        12
+      ],
+      [
+        "PrintBack",
+        3
+      ],
+      [
+        "PrintButton",
+        21
+      ],
+      [
+        "SFX",
+        26
+      ],
+      [
+        "TorsoPart",
+        22
+      ],
+      [
+        "TreeloArm",
+        25
+      ],
+      [
+        "TreeloFeet",
+        15
+      ],
+      [
+        "TreeloHead",
+        13
+      ],
+      [
+        "TreeloTorso",
+        14
+      ]
+    ],
+    "end": 10298,
+    "asset": "hd:208:Art\\BE\\nonlang\\BHBCXX01.pcx"
+  },
+  "remainingBytes": 597,
+  "tailSha256": "0bfbab8c12643b8a07b3b242a7b06dc5793e87c35fa35f6f7e92d858c8848f0b"
+}

@@ -1,0 +1,116 @@
+{
+  "block": 764,
+  "path": "art\\lr\\nonlang\\ljabdg08.bin",
+  "directives": [
+    {
+      "id": 6023788,
+      "fps": 8,
+      "companion": 8023789,
+      "comment": "LJABDG08 Touching Stories, Flying Story - Fish Sleeping"
+    }
+  ],
+  "bytes": 43290,
+  "parsed": 43290,
+  "tail": 0,
+  "tailSha256": null,
+  "frames": [
+    {
+      "offset": 8,
+      "frame": 1,
+      "draw": [
+        {
+          "offset": 16,
+          "channel": 1,
+          "cast": 1,
+          "xywh": [
+            220,
+            289,
+            184,
+            128
+          ]
+        }
+      ]
+    },
+    {
+      "offset": 29,
+      "frame": 2,
+      "draw": [
+        {
+          "offset": 37,
+          "channel": 1,
+          "cast": 2,
+          "xywh": [
+            215,
+            289,
+            188,
+            129
+          ]
+        }
+      ]
+    },
+    {
+      "offset": 50,
+      "frame": 3,
+      "draw": [
+        {
+          "offset": 58,
+          "channel": 1,
+          "cast": 3,
+          "xywh": [
+            215,
+            289,
+            188,
+            129
+          ]
+        }
+      ]
+    }
+  ],
+  "paths": [],
+  "width": 189,
+  "height": 128,
+  "assets": [
+    {
+      "offset": 91,
+      "cast": 1,
+      "width": 184,
+      "height": 128,
+      "a": 0,
+      "pixelStart": 115,
+      "pixelCount": 13466,
+      "runStart": 13581,
+      "runBytes": 796,
+      "extra": 0,
+      "indexSha256": "99a36d9dd668de710b316eea7ccea92a54efacf16e90a703762291c5e9b6d3f9",
+      "coverageSha256": "f1fa46567626d0a293b3a0c196ff09fbd33df48e8919dc7896bac7cef2581c12"
+    },
+    {
+      "offset": 14377,
+      "cast": 2,
+      "width": 188,
+      "height": 129,
+      "a": 0,
+      "pixelStart": 14401,
+      "pixelCount": 13711,
+      "runStart": 28112,
+      "runBytes": 802,
+      "extra": 0,
+      "indexSha256": "47172a243b165ba5ec5faf107695681e8c14c7c71e923ccb5be7561000b53a2b",
+      "coverageSha256": "2c2120d3115de32bff01dfd285a5f0d0bd2027188a33813b41f57705dddbb016"
+    },
+    {
+      "offset": 28914,
+      "cast": 3,
+      "width": 188,
+      "height": 129,
+      "a": 0,
+      "pixelStart": 28938,
+      "pixelCount": 13546,
+      "runStart": 42484,
+      "runBytes": 806,
+      "extra": 0,
+      "indexSha256": "2e76a3e43b1c2c568ca8489b3ca5d608b377537cf9460ee81b4f0ad8f102bb27",
+      "coverageSha256": "0e2a19eb77fda5378e07d8f2e40b9696d8f47d654dfd8c7eb93854640433c701"
+    }
+  ]
+}

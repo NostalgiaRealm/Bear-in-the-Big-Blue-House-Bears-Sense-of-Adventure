@@ -1,0 +1,655 @@
+{
+  "block": 69,
+  "version": 1,
+  "classes": [
+    [
+      "BasicObject",
+      0
+    ],
+    [
+      "ObjectNameEntry",
+      0
+    ],
+    [
+      "ScreenTransitEntry",
+      0
+    ],
+    [
+      "TransitHelper",
+      0
+    ],
+    [
+      "BasicScreen",
+      0
+    ],
+    [
+      "TransitDoor",
+      1
+    ],
+    [
+      "TransitSOB",
+      0
+    ],
+    [
+      "RsrcLabelEntry",
+      0
+    ],
+    [
+      "SpriteResourceEntry",
+      0
+    ],
+    [
+      "UberSprite",
+      2
+    ],
+    [
+      "SerialObject",
+      0
+    ],
+    [
+      "KeyedObject",
+      0
+    ],
+    [
+      "mString",
+      0
+    ],
+    [
+      "GOB",
+      0
+    ],
+    [
+      "SOB",
+      0
+    ],
+    [
+      "CSOB",
+      0
+    ],
+    [
+      "TiledSOB",
+      0
+    ],
+    [
+      "Button",
+      0
+    ],
+    [
+      "Draggable",
+      0
+    ],
+    [
+      "TimerEntry",
+      0
+    ],
+    [
+      "Timer",
+      0
+    ],
+    [
+      "Shield",
+      0
+    ],
+    [
+      "Fader",
+      0
+    ],
+    [
+      "mPoint",
+      0
+    ],
+    [
+      "mRect",
+      0
+    ],
+    [
+      "frameRect",
+      0
+    ],
+    [
+      "Handler",
+      0
+    ],
+    [
+      "Entry",
+      0
+    ],
+    [
+      "DDatabase",
+      0
+    ],
+    [
+      "DResourceSound",
+      0
+    ],
+    [
+      "mStream",
+      0
+    ],
+    [
+      "SARStream",
+      0
+    ],
+    [
+      "DResourceData",
+      0
+    ],
+    [
+      "DResource",
+      0
+    ],
+    [
+      "Vertex",
+      0
+    ],
+    [
+      "DesignPolygon",
+      1
+    ],
+    [
+      "TextBox",
+      0
+    ],
+    [
+      "TextEntryBox",
+      0
+    ],
+    [
+      "SimpleDialog",
+      0
+    ],
+    [
+      "MultiDialog",
+      0
+    ],
+    [
+      "PopupMenu",
+      0
+    ],
+    [
+      "ListBox",
+      0
+    ],
+    [
+      "Curve",
+      0
+    ],
+    [
+      "DResourcePolygon",
+      0
+    ],
+    [
+      "Event",
+      0
+    ],
+    [
+      "CollideEvent",
+      0
+    ],
+    [
+      "NetworkEvent",
+      0
+    ],
+    [
+      "InterruptEvent",
+      0
+    ],
+    [
+      "PointEvent",
+      0
+    ],
+    [
+      "ClickEvent",
+      0
+    ],
+    [
+      "CurseEvent",
+      0
+    ],
+    [
+      "KeyEvent",
+      0
+    ],
+    [
+      "RectEvent",
+      0
+    ],
+    [
+      "PaintEvent",
+      0
+    ],
+    [
+      "ScrollEvent",
+      0
+    ],
+    [
+      "UserEvent",
+      0
+    ],
+    [
+      "UserClick",
+      0
+    ],
+    [
+      "UserCurse",
+      0
+    ],
+    [
+      "UserStop",
+      0
+    ],
+    [
+      "UserSelect",
+      0
+    ],
+    [
+      "UserTimer",
+      0
+    ],
+    [
+      "UserFrameTag",
+      0
+    ],
+    [
+      "DResourceSpriteMovie",
+      0
+    ],
+    [
+      "DResourceDirAnimation",
+      0
+    ],
+    [
+      "DResourceBitmap",
+      0
+    ],
+    [
+      "DResourceMovie",
+      0
+    ],
+    [
+      "Path",
+      0
+    ],
+    [
+      "CollisionType",
+      0
+    ],
+    [
+      "CollisionManager",
+      0
+    ],
+    [
+      "DResourceRedirect",
+      0
+    ],
+    [
+      "DResourceText",
+      0
+    ],
+    [
+      "DResourceAnimation",
+      0
+    ],
+    [
+      "DResourceNumber",
+      0
+    ],
+    [
+      "TransImage",
+      0
+    ]
+  ],
+  "root": {
+    "at": 1365,
+    "kind": "BasicScreen",
+    "version": 0,
+    "id": 9,
+    "base": [
+      0,
+      0,
+      0
+    ],
+    "rect": [
+      0,
+      0,
+      640,
+      480
+    ],
+    "children": [
+      {
+        "at": 1394,
+        "kind": "UberSprite",
+        "version": 2,
+        "id": 11,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          640,
+          480
+        ],
+        "children": [],
+        "resource": 5000486,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "Bear",
+        "initial": "",
+        "entries": [
+          {
+            "at": 1457,
+            "image": 5000486,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Enter",
+            "tags": [
+              [
+                724,
+                "Pull"
+              ]
+            ],
+            "extra": [],
+            "assets": {
+              "image": "cd:47:movies\\OP\\eng\\OKMEXX01.smk"
+            }
+          },
+          {
+            "at": 1511,
+            "image": 5000487,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Enter2",
+            "tags": [],
+            "extra": [],
+            "assets": {
+              "image": "cd:48:movies\\OP\\eng\\OKMEXX02.smk"
+            }
+          }
+        ],
+        "options": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 1564,
+        "asset": "cd:47:movies\\OP\\eng\\OKMEXX01.smk"
+      },
+      {
+        "at": 1564,
+        "kind": "UberSprite",
+        "version": 2,
+        "id": 10,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          640,
+          480
+        ],
+        "children": [],
+        "resource": 4000715,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "Rock",
+        "initial": "",
+        "entries": [],
+        "options": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 1637,
+        "asset": "cd:592:Art\\OP\\nonlang\\OKOMGL01.pcx"
+      },
+      {
+        "at": 1637,
+        "kind": "UberSprite",
+        "version": 2,
+        "id": 12,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          640,
+          480
+        ],
+        "children": [],
+        "resource": 4000707,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "Pie1",
+        "initial": "",
+        "entries": [],
+        "options": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 1710,
+        "asset": "cd:586:Art\\OP\\nonlang\\OKIDHT01.pcx"
+      },
+      {
+        "at": 1710,
+        "kind": "UberSprite",
+        "version": 2,
+        "id": 13,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          640,
+          480
+        ],
+        "children": [],
+        "resource": 4000708,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "Pie2",
+        "initial": "",
+        "entries": [],
+        "options": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 1783,
+        "asset": "cd:587:Art\\OP\\nonlang\\OKIDHT02.pcx"
+      },
+      {
+        "at": 1783,
+        "kind": "UberSprite",
+        "version": 2,
+        "id": 14,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          640,
+          480
+        ],
+        "children": [],
+        "resource": 6039959,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "Tutter",
+        "initial": "",
+        "entries": [
+          {
+            "at": 1848,
+            "image": 6039959,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Pull",
+            "tags": [],
+            "extra": [],
+            "assets": {
+              "image": "cd:584:Art\\OP\\nonlang\\OKADHV01.bin"
+            }
+          },
+          {
+            "at": 1889,
+            "image": 0,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "",
+            "tags": [],
+            "extra": [],
+            "assets": {}
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "end": 1936,
+        "asset": "cd:584:Art\\OP\\nonlang\\OKADHV01.bin"
+      },
+      {
+        "at": 1936,
+        "kind": "UberSprite",
+        "version": 2,
+        "id": 15,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          640,
+          480
+        ],
+        "children": [],
+        "resource": 4000714,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "NK1",
+        "initial": "",
+        "entries": [],
+        "options": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "end": 2008,
+        "asset": "cd:591:Art\\OP\\nonlang\\OKIDHV01.pcx"
+      }
+    ],
+    "background": 4000056,
+    "screenFields": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "names": [
+      [
+        "Bear",
+        11
+      ],
+      [
+        "NK1",
+        15
+      ],
+      [
+        "Pie1",
+        12
+      ],
+      [
+        "Pie2",
+        13
+      ],
+      [
+        "Rock",
+        10
+      ],
+      [
+        "Tutter",
+        14
+      ]
+    ],
+    "end": 2103,
+    "asset": "hd:94:Art\\OP\\nonlang\\OKBCXX01.pcx"
+  },
+  "remainingBytes": 14,
+  "tailSha256": "28d0ae008da90b52b581a7057b6a82cefef355187320f8dd18738e34e5684e27"
+}

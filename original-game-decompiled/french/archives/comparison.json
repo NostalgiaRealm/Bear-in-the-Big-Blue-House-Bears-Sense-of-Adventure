@@ -1,0 +1,133 @@
+{
+  "identical": {
+    "blocks": 1458,
+    "packedBytes": 93470503
+  },
+  "media": {
+    "waveChunkOrders": {
+      "fmt  data smpl bext Elmo umid minf regn ovwf": 640,
+      "fmt  data": 151,
+      "fmt  data smpl": 5,
+      "fmt  data LIST cue  LIST": 3,
+      "fmt  data LIST": 1
+    },
+    "wavePcmBytes": 166359430,
+    "moviePcmBytes": 127387160,
+    "movieDifferences": {
+      "width": 0,
+      "height": 0,
+      "frames": 2,
+      "usPerFrame": 2,
+      "indexSha256": 5,
+      "paletteSha256": 3,
+      "pcmSha256": 244
+    },
+    "changedSchedules": [
+      {
+        "path": "movies\\we\\eng\\wzmoxx02.smk",
+        "frenchBlock": 23,
+        "englishBlock": 201,
+        "frenchFrames": 45,
+        "englishFrames": 45,
+        "frenchUsPerFrame": 100000,
+        "englishUsPerFrame": 125000
+      },
+      {
+        "path": "movies\\fs\\eng\\frtexx01.smk",
+        "frenchBlock": 152,
+        "englishBlock": 68,
+        "frenchFrames": 1393,
+        "englishFrames": 53,
+        "frenchUsPerFrame": 41660,
+        "englishUsPerFrame": 1000000
+      },
+      {
+        "path": "movies\\fs\\eng\\fztexx01.smk",
+        "frenchBlock": 153,
+        "englishBlock": 69,
+        "frenchFrames": 100,
+        "englishFrames": 90,
+        "frenchUsPerFrame": 100000,
+        "englishUsPerFrame": 100000
+      }
+    ],
+    "maxMoviePcmDurationDifferenceUsCeiling": 992
+  },
+  "soundCorrections": [
+    {
+      "originalId": 1000159,
+      "correctedId": 1000159,
+      "path": "eh\\ezfxcl02.wav",
+      "archive": "sfx",
+      "block": 115,
+      "uses": [
+        {
+          "scene": "entryhallscreen.map",
+          "block": 42,
+          "object": "Treelo",
+          "objectId": 24,
+          "offset": 5938,
+          "label": "Incomplete",
+          "field": "sound",
+          "resourceId": 1000159,
+          "declaredPath": "EH\\EZFXLC02.wav",
+          "status": "missing member"
+        },
+        {
+          "scene": "entryhallscreen.map",
+          "block": 42,
+          "object": "Treelo",
+          "objectId": 24,
+          "offset": 5986,
+          "label": "JoinMe",
+          "field": "sound",
+          "resourceId": 1000159,
+          "declaredPath": "EH\\EZFXLC02.wav",
+          "status": "missing member"
+        }
+      ]
+    },
+    {
+      "originalId": 3100322,
+      "correctedId": 3100332,
+      "path": "lr\\ladbbe02.wav",
+      "archive": "vo",
+      "block": 256,
+      "uses": [
+        {
+          "scene": "colormixerscreen.map",
+          "block": 35,
+          "object": "Bear",
+          "objectId": 281,
+          "offset": 3569,
+          "label": "Orange",
+          "field": "sound",
+          "resourceId": 3100322,
+          "declaredPath": null,
+          "status": "undeclared ID"
+        }
+      ]
+    },
+    {
+      "originalId": 8100785,
+      "correctedId": 3100785,
+      "path": "be\\bhdebe22.wav",
+      "archive": "vo",
+      "block": 58,
+      "uses": [
+        {
+          "scene": "soundmonsterscreen.map",
+          "block": 86,
+          "object": "BearTorso",
+          "objectId": 17,
+          "offset": 6389,
+          "label": "Speech785",
+          "field": "sound",
+          "resourceId": 8100785,
+          "declaredPath": null,
+          "status": "undeclared ID"
+        }
+      ]
+    }
+  ]
+}

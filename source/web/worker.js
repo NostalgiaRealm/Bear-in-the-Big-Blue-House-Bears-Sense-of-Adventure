@@ -1,3 +1,5 @@
+import {Downloads,verified} from './downloads.js';
+import {address} from '../host/addresses.js';
 // Adapted from the Maisy's Playhouse worker (585ce02a). The game thread blocks
 // in the native pump. Only the shared ring can accept input during game.run().
 import {createGame} from '../host/runtime.js';
@@ -107,10 +109,10 @@ async function start(init) {
   if(measure){
     let lastX=-1,lastY=-1,updates=0,switches=0,walk=0,maze=0;
     init.options.trace=(a,sp,ax,cx)=>{
-      if(a===0x439200){lastX=-1;lastY=-1;maze=cx;}
-      if(a===0x43a6a0)switches++;
-      if(a===0x439ef0)walk++;
-      if(a===0x43a6d0 && game.m.u32[(game.m.u32[(sp+4)>>>2]+16)>>>2]===2)updates++;
+      if(a===address(0x439200)){lastX=-1;lastY=-1;maze=cx;}
+      if(a===address(0x43a6a0))switches++;
+      if(a===address(0x439ef0))walk++;
+      if(a===address(0x43a6d0) && game.m.u32[(game.m.u32[(sp+4)>>>2]+16)>>>2]===2)updates++;
     };
     samplePosition=()=>{
       if(!maze||game.host.scene!=='MouseMazeScreen')return;
@@ -214,17 +216,14 @@ async function start(init) {
       if (c && c.rgba) c.sent = true;
     },
   };
-  async function get(file) {
-    const r=await fetch(new URL('game/bear.'+file,init.base));
-    if(!r.ok) throw new Error('Missing bear.'+file+' (HTTP '+r.status+')');
-    return r;
-  }
+  const downloads=new Downloads(init.network,m=>post({t:'network',...m}));
+  const get=(file,decode)=>downloads.get(new URL('bear.'+file,init.game),async r=>
+    decode(await verified(r,__INTEGRITY__[file])));
   const [wasm,meta,codeMap,files]=await Promise.all([
-    get('wasm').then(async r=>r.headers.get('content-type')?.includes('application/wasm')?
-      WebAssembly.compileStreaming(r):WebAssembly.compile(await r.arrayBuffer())),
-    get('meta.json').then(r=>r.json()),
-    get('codemap.bin').then(async r=>new Uint8Array(await r.arrayBuffer())),
-    mount(init.base,init.saved,ms=>pausedTotal+=ms),
+    get('wasm',bytes=>WebAssembly.compile(bytes)),
+    get('meta.json',bytes=>JSON.parse(new TextDecoder().decode(bytes))),
+    get('codemap.bin',bytes=>new Uint8Array(bytes)),
+    mount(init.base,init.saved,ms=>pausedTotal+=ms,downloads,init.game),
   ]);
   game=await createGame({wasm,meta,codeMap,platform,files,options:init.options});
   self.game=game;

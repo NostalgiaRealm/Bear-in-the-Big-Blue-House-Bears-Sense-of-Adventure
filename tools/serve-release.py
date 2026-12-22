@@ -15,6 +15,11 @@ TYPES = {'.wasm': 'application/wasm', '.js': 'application/javascript', '.css': '
 class Files(BaseHTTPRequestHandler):
     protocol_version = 'HTTP/1.1'
 
+    def send_response(self, code, message=None):
+        super().send_response(code, message)
+        if code >= 400:
+            self.send_header('Cache-Control', 'no-store')
+
     def end_headers(self):
         for name, value in [('Opener', 'same-origin'), ('Embedder', 'require-corp'), ('Resource', 'same-origin')]:
             self.send_header('Cross-Origin-' + name + '-Policy', value)

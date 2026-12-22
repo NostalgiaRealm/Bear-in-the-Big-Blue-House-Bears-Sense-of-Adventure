@@ -1,0 +1,177 @@
+{
+  "block": 1083,
+  "path": "art\\ki\\nonlang\\kbadax01.bin",
+  "directives": [
+    {
+      "id": 6018138,
+      "fps": 15,
+      "companion": 8018139,
+      "comment": "kbadax01 Pie Maker Activity - Pie Dough flattening"
+    }
+  ],
+  "bytes": 130908,
+  "parsed": 130908,
+  "tail": 0,
+  "tailSha256": null,
+  "frames": [
+    {
+      "offset": 8,
+      "frame": 1,
+      "draw": [
+        {
+          "offset": 16,
+          "channel": 3,
+          "cast": 1,
+          "xywh": [
+            245,
+            179,
+            187,
+            138
+          ]
+        }
+      ]
+    },
+    {
+      "offset": 29,
+      "frame": 2,
+      "draw": [
+        {
+          "offset": 37,
+          "channel": 3,
+          "cast": 2,
+          "xywh": [
+            235,
+            189,
+            205,
+            135
+          ]
+        }
+      ]
+    },
+    {
+      "offset": 50,
+      "frame": 3,
+      "draw": [
+        {
+          "offset": 58,
+          "channel": 3,
+          "cast": 3,
+          "xywh": [
+            213,
+            201,
+            257,
+            139
+          ]
+        }
+      ]
+    },
+    {
+      "offset": 71,
+      "frame": 4,
+      "draw": [
+        {
+          "offset": 79,
+          "channel": 3,
+          "cast": 4,
+          "xywh": [
+            202,
+            160,
+            296,
+            213
+          ]
+        }
+      ]
+    },
+    {
+      "offset": 92,
+      "frame": 5,
+      "draw": []
+    }
+  ],
+  "paths": [
+    {
+      "offset": 104,
+      "label": "path_1",
+      "first": 1,
+      "last": 1
+    },
+    {
+      "offset": 122,
+      "label": "path_2",
+      "first": 2,
+      "last": 2
+    },
+    {
+      "offset": 140,
+      "label": "path_3",
+      "first": 3,
+      "last": 3
+    },
+    {
+      "offset": 158,
+      "label": "path_4",
+      "first": 4,
+      "last": 5
+    }
+  ],
+  "width": 230,
+  "height": 157,
+  "assets": [
+    {
+      "offset": 192,
+      "cast": 1,
+      "width": 187,
+      "height": 138,
+      "a": 0,
+      "pixelStart": 216,
+      "pixelCount": 20194,
+      "runStart": 20410,
+      "runBytes": 826,
+      "extra": 0,
+      "indexSha256": "086db295eeb70f7f92e777b091c43f87be39b8f7c493c70e4e452fbe1c760210",
+      "coverageSha256": "92adbdb780b837be862eb722d2c27b1d13ccc8271250c9e47fd2f1fc61bbf1f4"
+    },
+    {
+      "offset": 21236,
+      "cast": 2,
+      "width": 205,
+      "height": 135,
+      "a": 0,
+      "pixelStart": 21260,
+      "pixelCount": 23070,
+      "runStart": 44330,
+      "runBytes": 724,
+      "extra": 0,
+      "indexSha256": "e347bbf91777b177e9651acfbf0ad560be4dcb38c8aeaaab1e0d13a5f093d928",
+      "coverageSha256": "0e67cd84cdd8b9d4ba587f1f0227e09d53934e0f45cb50d465b04c69dc3bbc4f"
+    },
+    {
+      "offset": 45054,
+      "cast": 3,
+      "width": 257,
+      "height": 139,
+      "a": 0,
+      "pixelStart": 45078,
+      "pixelCount": 32176,
+      "runStart": 77254,
+      "runBytes": 854,
+      "extra": 0,
+      "indexSha256": "9a8bc8ad6b1ad8b69633fc29e571dbde4fbf28d5355964370a380ca40633c0c0",
+      "coverageSha256": "78d143f695572e52aaf296d8b117cf3500011abe7b377a5148321ef56e09ccf3"
+    },
+    {
+      "offset": 78108,
+      "cast": 4,
+      "width": 296,
+      "height": 213,
+      "a": 0,
+      "pixelStart": 78132,
+      "pixelCount": 51248,
+      "runStart": 129380,
+      "runBytes": 1528,
+      "extra": 0,
+      "indexSha256": "c161deab5636f7975307e86c4e0108d1141516b916bbeab9070b026a9639f5aa",
+      "coverageSha256": "800af3a5659da5345ecef1d792c231d67c8c4062ae93c80d33e288a63c0f560e"
+    }
+  ]
+}

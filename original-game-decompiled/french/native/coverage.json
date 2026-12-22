@@ -1,0 +1,45 @@
+{
+  "Tibere.exe": {
+    "address_taken_refs": 13417,
+    "base": "00400000",
+    "byte_roles": {
+      "VC20XC00-and-align": 9,
+      "alignment": 26091,
+      "defined-data": 7056,
+      "instructions": 660942
+    },
+    "classes": {
+      "address-table": 132,
+      "generated-blit": 6,
+      "ghidra": 129,
+      "import": 486,
+      "registry": 5,
+      "runtime-memory": 5198,
+      "runtime-register": 39,
+      "runtime-slot": 3,
+      "slot-writes": 2,
+      "smacker": 21
+    },
+    "decompiled": 5243,
+    "entry": "0049940d",
+    "executable_bytes": 694098,
+    "exports": 0,
+    "failures": [],
+    "functions": 5243,
+    "ghidra": "12.1.4",
+    "imports": 189,
+    "indirect_sites": 6021,
+    "instructions": 186093,
+    "language": "x86:LE:32:default",
+    "manual": [
+      "0049adf9"
+    ],
+    "paths": [
+      "SUPPORT/W32/Tibere/Tibere.exe"
+    ],
+    "registry_entries": 156,
+    "resource_leaves": 8,
+    "sha256": "7d830a4b1652d5e904cdfc3b423873d7152cb2432878c686d55807717779a0fe",
+    "smacker_game_calls": 21
+  }
+}

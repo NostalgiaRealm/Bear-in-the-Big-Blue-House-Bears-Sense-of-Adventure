@@ -1,0 +1,117 @@
+[
+  {
+    "archive": "cd",
+    "file": "Tibère/cd.sar",
+    "size": 603880217,
+    "sha256": "63e0e627480861513981a5e188e761570d7a59c765b76effec79eb0e89e66e30",
+    "sectors": 4096,
+    "hashTable": {
+      "offset": 603826009,
+      "slots": 2048
+    },
+    "blockTable": {
+      "offset": 603858777,
+      "count": 1340
+    },
+    "listfileBlock": 1339,
+    "listed": 1339,
+    "decodedBytes": 650976658,
+    "types": {
+      "smk": 283,
+      "pcx": 774,
+      "bin": 281,
+      "tmp": 1,
+      "(listfile)": 1
+    }
+  },
+  {
+    "archive": "vo",
+    "file": "Tibère/vo.sar",
+    "size": 38470693,
+    "sha256": "b513f5b0a66f6973a9a939d41ccca86a0314691e5ef296f25b57ef875d8a800e",
+    "sectors": 4096,
+    "hashTable": {
+      "offset": 38443957,
+      "slots": 1024
+    },
+    "blockTable": {
+      "offset": 38460341,
+      "count": 647
+    },
+    "listfileBlock": 646,
+    "listed": 646,
+    "decodedBytes": 141559646,
+    "types": {
+      "wav": 646,
+      "(listfile)": 1
+    }
+  },
+  {
+    "archive": "hd",
+    "file": "SUPPORT/CMN/Tibere/hd.sar",
+    "size": 36384037,
+    "sha256": "594bc6817397bc25ec207f4d58bd1520b59a56754df45abc3a17f0cc3ffe9733",
+    "sectors": 4096,
+    "hashTable": {
+      "offset": 36376437,
+      "slots": 256
+    },
+    "blockTable": {
+      "offset": 36380533,
+      "count": 219
+    },
+    "listfileBlock": 218,
+    "listed": 218,
+    "decodedBytes": 57353465,
+    "types": {
+      "pcx": 218,
+      "(listfile)": 1
+    }
+  },
+  {
+    "archive": "info",
+    "file": "SUPPORT/CMN/Tibere/info.sar",
+    "size": 285318,
+    "sha256": "5cbdc5d4891c27422679c63e68450d537367e15a8adbcb85d5cfb558b8dad78d",
+    "sectors": 4096,
+    "hashTable": {
+      "offset": 281622,
+      "slots": 128
+    },
+    "blockTable": {
+      "offset": 283670,
+      "count": 103
+    },
+    "listfileBlock": 102,
+    "listed": 102,
+    "decodedBytes": 890752,
+    "types": {
+      "txt": 10,
+      "pcx": 14,
+      "map": 78,
+      "(listfile)": 1
+    }
+  },
+  {
+    "archive": "sfx",
+    "file": "SUPPORT/CMN/Tibere/sfx.sar",
+    "size": 7061307,
+    "sha256": "394bd84c173b60a24e6c133af124523cc0fce2be4b0e3062860c375e37134998",
+    "sectors": 4096,
+    "hashTable": {
+      "offset": 7054731,
+      "slots": 256
+    },
+    "blockTable": {
+      "offset": 7058827,
+      "count": 155
+    },
+    "listfileBlock": 154,
+    "listed": 154,
+    "decodedBytes": 25593625,
+    "types": {
+      "wav": 154,
+      "(listfile)": 1
+    }
+  }
+]

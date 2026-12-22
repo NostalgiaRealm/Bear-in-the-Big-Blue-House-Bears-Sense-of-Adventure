@@ -1,0 +1,116 @@
+{
+  "block": 980,
+  "path": "art\\lr\\nonlang\\ljabdw02.bin",
+  "directives": [
+    {
+      "id": 6034013,
+      "fps": 8,
+      "companion": 8034014,
+      "comment": "ljabdw02 Touching Stories - Swim Story - Anchor, Story Element"
+    }
+  ],
+  "bytes": 19593,
+  "parsed": 19593,
+  "tail": 0,
+  "tailSha256": null,
+  "frames": [
+    {
+      "offset": 8,
+      "frame": 1,
+      "draw": [
+        {
+          "offset": 16,
+          "channel": 1,
+          "cast": 1,
+          "xywh": [
+            214,
+            305,
+            119,
+            128
+          ]
+        }
+      ]
+    },
+    {
+      "offset": 28,
+      "frame": 2,
+      "draw": [
+        {
+          "offset": 36,
+          "channel": 1,
+          "cast": 2,
+          "xywh": [
+            213,
+            305,
+            120,
+            127
+          ]
+        }
+      ]
+    },
+    {
+      "offset": 47,
+      "frame": 3,
+      "draw": [
+        {
+          "offset": 55,
+          "channel": 1,
+          "cast": 3,
+          "xywh": [
+            214,
+            304,
+            119,
+            128
+          ]
+        }
+      ]
+    }
+  ],
+  "paths": [],
+  "width": 120,
+  "height": 129,
+  "assets": [
+    {
+      "offset": 87,
+      "cast": 1,
+      "width": 119,
+      "height": 128,
+      "a": 0,
+      "pixelStart": 111,
+      "pixelCount": 5518,
+      "runStart": 5629,
+      "runBytes": 1060,
+      "extra": 0,
+      "indexSha256": "65f2bdfb119c50d73d4be741286fa639a455cec332bd75105590b64d989adc34",
+      "coverageSha256": "647e74fedece58b809f4ffc80a8bc5005efdcd199dc9a2f6243b5c604bdc0d65"
+    },
+    {
+      "offset": 6689,
+      "cast": 2,
+      "width": 120,
+      "height": 127,
+      "a": 0,
+      "pixelStart": 6713,
+      "pixelCount": 5378,
+      "runStart": 12091,
+      "runBytes": 1022,
+      "extra": 0,
+      "indexSha256": "a3cdd0b858db508f86d835f3ea47f3679ff0a61665fb19b7d674a0e8ab51793b",
+      "coverageSha256": "7d96a282bea4da4c70d21f729e66989c0911aef66bdb08780bc464a3effc2df8"
+    },
+    {
+      "offset": 13113,
+      "cast": 3,
+      "width": 119,
+      "height": 128,
+      "a": 0,
+      "pixelStart": 13137,
+      "pixelCount": 5440,
+      "runStart": 18577,
+      "runBytes": 1016,
+      "extra": 0,
+      "indexSha256": "0f1e3967445c4cd914670091952a466b77e8d7a38d4e774332391ba33b9fa95c",
+      "coverageSha256": "1b8476a159bcb895ab009424ecb249acd30184537502521eb8414ef2cf692aa5"
+    }
+  ]
+}

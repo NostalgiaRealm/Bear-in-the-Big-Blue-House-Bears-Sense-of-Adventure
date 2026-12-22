@@ -36,7 +36,7 @@ try{
     await barrier;
     await route.continue().catch(()=>{});
   });
-  await page.route('**/source/web/ND*.BMP',async route=>{
+  await page.route('**/game/menu.bin',async route=>{
     await barrier;
     await route.continue().catch(()=>{});
   });

@@ -7,14 +7,18 @@ const base=fileURLToPath(new URL('../',import.meta.url));
 const types={html:'text/html; charset=utf-8',js:'text/javascript',css:'text/css',json:'application/json',wasm:'application/wasm',png:'image/png',svg:'image/svg+xml',bmp:'image/bmp',ico:'image/x-icon'};
 const cache=new Map();
 const server=http.createServer((req,res)=>{
- const stop=(status)=>{res.writeHead(status);res.end()};
+ const stop=(status)=>{
+   if(status>=400)res.setHeader('Cache-Control','no-store');
+   if(status===416)res.setHeader('Content-Range','bytes */'+size);
+   res.writeHead(status);res.end();
+ };
  res.setHeader('Cross-Origin-Opener-Policy','same-origin');
  res.setHeader('Cross-Origin-Embedder-Policy','require-corp');
  res.setHeader('Cross-Origin-Resource-Policy','same-origin');
  let p;
  try{p=decodeURIComponent(new URL(req.url,'http://localhost').pathname);}catch{return stop(400)}
  if(p==='/')p='/index.html';
- if(!['GET','HEAD'].includes(req.method)||p.includes('..')||!/^\/(index\.html|game\/[\w.-]+|source\/(web|host)\/[\w.-]+)$/.test(p))return stop(404);
+ if(!['GET','HEAD'].includes(req.method)||p.includes('..')||!/^\/(index\.html|game\/(?:fr\/)?[\w.-]+|source\/(web|host)\/[\w.-]+)$/.test(p))return stop(404);
  const file=path.join(base,p.startsWith('/game/')?'public':'',p);
  const stat=fs.statSync(file,{throwIfNoEntry:false});
  if(!stat?.isFile())return stop(404);
@@ -33,7 +37,7 @@ const server=http.createServer((req,res)=>{
    start=+parts[1];if(parts[2])end=Math.min(+parts[2],end);
    if(start>end)return stop(416);
    res.statusCode=206;res.setHeader('Content-Range','bytes '+start+'-'+end+'/'+size);
- }else if(/\bbr\b/.test(req.headers['accept-encoding'])&&(['js','css','json','wasm','html','bmp'].includes(ext)||p.endsWith('codemap.bin'))){
+ }else if(/\bbr\b/.test(req.headers['accept-encoding'])&&(["js","css","json","wasm","html","bmp"].includes(ext)||p.endsWith("menu.bin")||p.endsWith('codemap.bin'))){
    if(cache.get(p)?.tag!==tag){
      const zipped=fs.statSync(file+'.br',{throwIfNoEntry:false});
      const data=zipped&&zipped.mtimeMs>=stat.mtimeMs?fs.readFileSync(file+'.br'):brotliCompressSync(fs.readFileSync(file),{params:{[constants.BROTLI_PARAM_QUALITY]:5}});

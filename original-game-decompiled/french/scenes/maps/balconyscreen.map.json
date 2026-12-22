@@ -1,0 +1,1528 @@
+{
+  "block": 26,
+  "version": 1,
+  "classes": [
+    [
+      "BasicObject",
+      0
+    ],
+    [
+      "ObjectNameEntry",
+      0
+    ],
+    [
+      "ScreenTransitEntry",
+      0
+    ],
+    [
+      "TransitHelper",
+      0
+    ],
+    [
+      "BasicScreen",
+      0
+    ],
+    [
+      "TransitDoor",
+      1
+    ],
+    [
+      "TransitSOB",
+      0
+    ],
+    [
+      "RsrcLabelEntry",
+      0
+    ],
+    [
+      "SpriteResourceEntry",
+      1
+    ],
+    [
+      "UberSprite",
+      3
+    ],
+    [
+      "SerialObject",
+      0
+    ],
+    [
+      "KeyedObject",
+      0
+    ],
+    [
+      "mString",
+      0
+    ],
+    [
+      "GOB",
+      0
+    ],
+    [
+      "SOB",
+      0
+    ],
+    [
+      "CSOB",
+      0
+    ],
+    [
+      "TiledSOB",
+      0
+    ],
+    [
+      "Button",
+      0
+    ],
+    [
+      "Draggable",
+      0
+    ],
+    [
+      "TimerEntry",
+      0
+    ],
+    [
+      "Timer",
+      0
+    ],
+    [
+      "Shield",
+      0
+    ],
+    [
+      "Fader",
+      0
+    ],
+    [
+      "mPoint",
+      0
+    ],
+    [
+      "mRect",
+      0
+    ],
+    [
+      "frameRect",
+      0
+    ],
+    [
+      "Handler",
+      0
+    ],
+    [
+      "Entry",
+      0
+    ],
+    [
+      "DDatabase",
+      0
+    ],
+    [
+      "DResourceSound",
+      0
+    ],
+    [
+      "mStream",
+      0
+    ],
+    [
+      "SARStream",
+      0
+    ],
+    [
+      "DResourceData",
+      0
+    ],
+    [
+      "DResource",
+      0
+    ],
+    [
+      "Event",
+      0
+    ],
+    [
+      "CollideEvent",
+      0
+    ],
+    [
+      "NetworkEvent",
+      0
+    ],
+    [
+      "InterruptEvent",
+      0
+    ],
+    [
+      "PointEvent",
+      0
+    ],
+    [
+      "ClickEvent",
+      0
+    ],
+    [
+      "CurseEvent",
+      0
+    ],
+    [
+      "KeyEvent",
+      0
+    ],
+    [
+      "RectEvent",
+      0
+    ],
+    [
+      "PaintEvent",
+      0
+    ],
+    [
+      "ScrollEvent",
+      0
+    ],
+    [
+      "UserEvent",
+      0
+    ],
+    [
+      "UserClick",
+      0
+    ],
+    [
+      "UserCurse",
+      0
+    ],
+    [
+      "UserStop",
+      0
+    ],
+    [
+      "UserSelect",
+      0
+    ],
+    [
+      "UserTimer",
+      0
+    ],
+    [
+      "UserFrameTag",
+      0
+    ],
+    [
+      "UserCursorChange",
+      0
+    ],
+    [
+      "Vertex",
+      0
+    ],
+    [
+      "DesignPolygon",
+      1
+    ],
+    [
+      "TextBox",
+      0
+    ],
+    [
+      "TextEntryBox",
+      0
+    ],
+    [
+      "SimpleDialog",
+      0
+    ],
+    [
+      "MultiDialog",
+      0
+    ],
+    [
+      "PopupMenu",
+      0
+    ],
+    [
+      "ListBox",
+      0
+    ],
+    [
+      "Curve",
+      0
+    ],
+    [
+      "DResourcePolygon",
+      0
+    ],
+    [
+      "DResourceSpriteMovie",
+      0
+    ],
+    [
+      "DResourceDirAnimation",
+      0
+    ],
+    [
+      "DResourceBitmap",
+      0
+    ],
+    [
+      "DResourceMovie",
+      0
+    ],
+    [
+      "Path",
+      0
+    ],
+    [
+      "CollisionType",
+      0
+    ],
+    [
+      "CollisionManager",
+      0
+    ],
+    [
+      "DResourceRedirect",
+      0
+    ],
+    [
+      "DResourceText",
+      0
+    ],
+    [
+      "DResourceAnimation",
+      0
+    ],
+    [
+      "DResourceNumber",
+      0
+    ],
+    [
+      "TransImage",
+      0
+    ]
+  ],
+  "root": {
+    "at": 1389,
+    "kind": "BasicScreen",
+    "version": 0,
+    "id": 2,
+    "base": [
+      0,
+      0,
+      0
+    ],
+    "rect": [
+      0,
+      0,
+      640,
+      480
+    ],
+    "children": [
+      {
+        "at": 1418,
+        "kind": "DesignPolygon",
+        "version": 1,
+        "id": 6,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          188,
+          -12,
+          425,
+          83
+        ],
+        "children": [
+          {
+            "at": 1449,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              393,
+              0,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 1506,
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 1506,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              393,
+              51,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 1564,
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 1564,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              0,
+              51,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 1620,
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 1620,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              0,
+              0,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 1675,
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 1675,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              198,
+              27,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6007,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 1733,
+            "asset": "info:20:uiCenterVertex.pcx"
+          }
+        ],
+        "resource": 0,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "polyheader": [
+          1,
+          62
+        ],
+        "magic": "YLOP",
+        "points": [
+          [
+            202,
+            2
+          ],
+          [
+            202,
+            53
+          ],
+          [
+            595,
+            53
+          ],
+          [
+            595,
+            2
+          ]
+        ],
+        "name": "CloudsPoly",
+        "cursor": [
+          1,
+          7000097
+        ],
+        "end": 1815,
+        "asset": ""
+      },
+      {
+        "at": 1815,
+        "kind": "DesignPolygon",
+        "version": 1,
+        "id": 8,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          66,
+          51,
+          148,
+          445
+        ],
+        "children": [
+          {
+            "at": 1846,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              116,
+              0,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 1902,
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 1902,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              116,
+              413,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 1960,
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 1960,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              0,
+              413,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 2017,
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 2017,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              2,
+              0,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 2073,
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 2073,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              60,
+              208,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6007,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 2131,
+            "asset": "info:20:uiCenterVertex.pcx"
+          }
+        ],
+        "resource": 0,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "polyheader": [
+          1,
+          62
+        ],
+        "magic": "YLOP",
+        "points": [
+          [
+            82,
+            65
+          ],
+          [
+            80,
+            478
+          ],
+          [
+            196,
+            478
+          ],
+          [
+            196,
+            65
+          ]
+        ],
+        "name": "GlassDoorPoly",
+        "cursor": [
+          1,
+          7000097
+        ],
+        "end": 2216,
+        "asset": ""
+      },
+      {
+        "at": 2216,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 9,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          640,
+          480
+        ],
+        "children": [],
+        "resource": 4000645,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "Applesauce",
+        "initial": "Rollover",
+        "entries": [
+          {
+            "at": 2293,
+            "image": 4000645,
+            "sound": 0,
+            "overImage": 7000096,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Rollover",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:1243:Art\\CY\\eng\\CBIDDW01.pcx",
+              "overImage": "hd:8:Art\\ZZ\\nonlang\\ZORCXX01.pcx"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          32,
+          27344,
+          0
+        ],
+        "end": 2350,
+        "asset": "cd:1243:Art\\CY\\eng\\CBIDDW01.pcx"
+      },
+      {
+        "at": 2350,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 10,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          640,
+          480
+        ],
+        "children": [],
+        "resource": 4000647,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "StrawberryJam",
+        "initial": "Rollover",
+        "entries": [
+          {
+            "at": 2430,
+            "image": 4000647,
+            "sound": 0,
+            "overImage": 7000096,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Rollover",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:1238:Art\\CY\\nonlang\\CBIDEY01.pcx",
+              "overImage": "hd:8:Art\\ZZ\\nonlang\\ZORCXX01.pcx"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          32,
+          27344,
+          0
+        ],
+        "end": 2487,
+        "asset": "cd:1238:Art\\CY\\nonlang\\CBIDEY01.pcx"
+      },
+      {
+        "at": 2487,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 11,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          640,
+          480
+        ],
+        "children": [],
+        "resource": 6035137,
+        "fields": [
+          57,
+          0,
+          57,
+          0
+        ],
+        "name": "CloudsAnim",
+        "initial": "Still",
+        "entries": [
+          {
+            "at": 2561,
+            "image": 6035137,
+            "sound": 1000187,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Still",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:1241:Art\\CY\\nonlang\\CVABKH01.bin",
+              "sound": "sfx:119:CY\\CVFXXX01.wav"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 2615,
+        "asset": "cd:1241:Art\\CY\\nonlang\\CVABKH01.bin"
+      },
+      {
+        "at": 2615,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 12,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          1,
+          1,
+          640,
+          480
+        ],
+        "children": [],
+        "resource": 4001023,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "DoorOverlay",
+        "initial": "",
+        "entries": [],
+        "options": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 2698,
+        "asset": "cd:1240:Art\\CY\\nonlang\\COOMXX01.pcx"
+      },
+      {
+        "at": 2698,
+        "kind": "TransitDoor",
+        "version": 1,
+        "id": 14,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          -15,
+          -14,
+          64,
+          512
+        ],
+        "children": [
+          {
+            "at": 2728,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              32,
+              0,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 2784,
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 2784,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              32,
+              480,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 2842,
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 2842,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              0,
+              480,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 2899,
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 2899,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              0,
+              0,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 2954,
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 2954,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              18,
+              242,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6007,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 3012,
+            "asset": "info:20:uiCenterVertex.pcx"
+          }
+        ],
+        "resource": 0,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "polyheader": [
+          1,
+          62
+        ],
+        "magic": "YLOP",
+        "points": [
+          [
+            -1,
+            0
+          ],
+          [
+            -1,
+            480
+          ],
+          [
+            31,
+            480
+          ],
+          [
+            31,
+            0
+          ]
+        ],
+        "name": "AtticDoor",
+        "cursor": [
+          1,
+          7000094
+        ],
+        "destination": "AtticScreen",
+        "end": 3108,
+        "asset": ""
+      },
+      {
+        "at": 3108,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 15,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          640,
+          480
+        ],
+        "children": [],
+        "resource": 4000643,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "Honey",
+        "initial": "Rollover",
+        "entries": [
+          {
+            "at": 3180,
+            "image": 4000643,
+            "sound": 0,
+            "overImage": 7000096,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Rollover",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:1236:Art\\CY\\nonlang\\CBIDDU01.pcx",
+              "overImage": "hd:8:Art\\ZZ\\nonlang\\ZORCXX01.pcx"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 3237,
+        "asset": "cd:1236:Art\\CY\\nonlang\\CBIDDU01.pcx"
+      },
+      {
+        "at": 3237,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 16,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          53,
+          8,
+          640,
+          480
+        ],
+        "children": [],
+        "resource": 5000320,
+        "fields": [
+          137,
+          0,
+          0,
+          0
+        ],
+        "name": "Bear",
+        "initial": "",
+        "entries": [
+          {
+            "at": 3302,
+            "image": 5000319,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Clouds",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:201:movies\\CY\\eng\\CVTEBE01.smk"
+            }
+          },
+          {
+            "at": 3346,
+            "image": 5000544,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Exit",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "?:?:?"
+            }
+          },
+          {
+            "at": 3388,
+            "image": 5000404,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Enter",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:199:movies\\CY\\nonlang\\CZTEBE01.smk"
+            }
+          },
+          {
+            "at": 3431,
+            "image": 5000321,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "GlassDoor",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:202:movies\\CY\\eng\\CVTEBE03.smk"
+            }
+          },
+          {
+            "at": 3478,
+            "image": 7001169,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Idle",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "hd:194:Art\\CY\\nonlang\\CZAFBE01.pcx"
+            }
+          },
+          {
+            "at": 3520,
+            "image": 5000320,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Tree",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "?:?:?"
+            }
+          }
+        ],
+        "options": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 3573,
+        "asset": "?:?:?"
+      },
+      {
+        "at": 3573,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 18,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          640,
+          480
+        ],
+        "children": [],
+        "resource": 6035341,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "GlassDoorAnim",
+        "initial": "Still",
+        "entries": [
+          {
+            "at": 3650,
+            "image": 6035341,
+            "sound": 1000188,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Still",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:1242:Art\\CY\\nonlang\\CVABKJ01.bin",
+              "sound": "sfx:120:CY\\CVFXXX02.wav"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 3704,
+        "asset": "cd:1242:Art\\CY\\nonlang\\CVABKJ01.bin"
+      }
+    ],
+    "background": 4000013,
+    "screenFields": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "names": [
+      [
+        "Applesauce",
+        9
+      ],
+      [
+        "AtticDoor",
+        14
+      ],
+      [
+        "Bear",
+        16
+      ],
+      [
+        "CloudsAnim",
+        11
+      ],
+      [
+        "CloudsPoly",
+        6
+      ],
+      [
+        "DoorOverlay",
+        12
+      ],
+      [
+        "GlassDoorAnim",
+        18
+      ],
+      [
+        "GlassDoorPoly",
+        8
+      ],
+      [
+        "Honey",
+        15
+      ],
+      [
+        "StrawberryJam",
+        10
+      ]
+    ],
+    "end": 3904,
+    "asset": "hd:193:Art\\CY\\nonlang\\COBMXX01.pcx"
+  },
+  "remainingBytes": 747,
+  "tailSha256": "879f0291f625e9ae6ae8da1824824780dab7eb448497502f8ad8b32b7a19703c"
+}

@@ -10,7 +10,9 @@ fi
 python3 tools/verify-inputs.py
 PYTHONDONTWRITEBYTECODE=1 "$py" tools/recomp/build.py
 python3 tools/verify-inputs.py --link-audit
+PYTHONDONTWRITEBYTECODE=1 "$py" tools/recomp/build.py --fr
 python3 tools/sound-index.py
 node tools/pack.mjs
+python3 tools/french.py
 python3 tools/layout/prefetch.py
 node tools/bundle.mjs

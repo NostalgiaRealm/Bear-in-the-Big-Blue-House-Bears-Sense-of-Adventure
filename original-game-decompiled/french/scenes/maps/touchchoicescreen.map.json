@@ -1,0 +1,1624 @@
+{
+  "block": 95,
+  "version": 1,
+  "classes": [
+    [
+      "BasicObject",
+      0
+    ],
+    [
+      "ObjectNameEntry",
+      0
+    ],
+    [
+      "ScreenTransitEntry",
+      0
+    ],
+    [
+      "TransitHelper",
+      0
+    ],
+    [
+      "BasicScreen",
+      0
+    ],
+    [
+      "TransitDoor",
+      1
+    ],
+    [
+      "TransitSOB",
+      0
+    ],
+    [
+      "RsrcLabelEntry",
+      0
+    ],
+    [
+      "SpriteResourceEntry",
+      1
+    ],
+    [
+      "UberSprite",
+      3
+    ],
+    [
+      "SerialObject",
+      0
+    ],
+    [
+      "KeyedObject",
+      0
+    ],
+    [
+      "mString",
+      0
+    ],
+    [
+      "GOB",
+      0
+    ],
+    [
+      "SOB",
+      0
+    ],
+    [
+      "CSOB",
+      0
+    ],
+    [
+      "TiledSOB",
+      0
+    ],
+    [
+      "Button",
+      0
+    ],
+    [
+      "Draggable",
+      0
+    ],
+    [
+      "TimerEntry",
+      0
+    ],
+    [
+      "Timer",
+      0
+    ],
+    [
+      "Shield",
+      0
+    ],
+    [
+      "Fader",
+      0
+    ],
+    [
+      "mPoint",
+      0
+    ],
+    [
+      "mRect",
+      0
+    ],
+    [
+      "frameRect",
+      0
+    ],
+    [
+      "Handler",
+      0
+    ],
+    [
+      "Entry",
+      0
+    ],
+    [
+      "DDatabase",
+      0
+    ],
+    [
+      "DResourceSound",
+      0
+    ],
+    [
+      "mStream",
+      0
+    ],
+    [
+      "SARStream",
+      0
+    ],
+    [
+      "DResourceData",
+      0
+    ],
+    [
+      "DResource",
+      0
+    ],
+    [
+      "Event",
+      0
+    ],
+    [
+      "CollideEvent",
+      0
+    ],
+    [
+      "NetworkEvent",
+      0
+    ],
+    [
+      "InterruptEvent",
+      0
+    ],
+    [
+      "PointEvent",
+      0
+    ],
+    [
+      "ClickEvent",
+      0
+    ],
+    [
+      "CurseEvent",
+      0
+    ],
+    [
+      "KeyEvent",
+      0
+    ],
+    [
+      "RectEvent",
+      0
+    ],
+    [
+      "PaintEvent",
+      0
+    ],
+    [
+      "ScrollEvent",
+      0
+    ],
+    [
+      "UserEvent",
+      0
+    ],
+    [
+      "UserClick",
+      0
+    ],
+    [
+      "UserCurse",
+      0
+    ],
+    [
+      "UserStop",
+      0
+    ],
+    [
+      "UserSelect",
+      0
+    ],
+    [
+      "UserTimer",
+      0
+    ],
+    [
+      "UserFrameTag",
+      0
+    ],
+    [
+      "UserCursorChange",
+      0
+    ],
+    [
+      "Vertex",
+      0
+    ],
+    [
+      "DesignPolygon",
+      1
+    ],
+    [
+      "TextBox",
+      0
+    ],
+    [
+      "TextEntryBox",
+      0
+    ],
+    [
+      "SimpleDialog",
+      0
+    ],
+    [
+      "MultiDialog",
+      0
+    ],
+    [
+      "PopupMenu",
+      0
+    ],
+    [
+      "ListBox",
+      0
+    ],
+    [
+      "Curve",
+      0
+    ],
+    [
+      "DResourcePolygon",
+      0
+    ],
+    [
+      "DResourceSpriteMovie",
+      0
+    ],
+    [
+      "DResourceDirAnimation",
+      0
+    ],
+    [
+      "DResourceBitmap",
+      0
+    ],
+    [
+      "DResourceMovie",
+      0
+    ],
+    [
+      "Path",
+      0
+    ],
+    [
+      "CollisionType",
+      0
+    ],
+    [
+      "CollisionManager",
+      0
+    ],
+    [
+      "DResourceRedirect",
+      0
+    ],
+    [
+      "DResourceText",
+      0
+    ],
+    [
+      "DResourceAnimation",
+      0
+    ],
+    [
+      "DResourceNumber",
+      0
+    ],
+    [
+      "TransImage",
+      0
+    ]
+  ],
+  "root": {
+    "at": 1389,
+    "kind": "BasicScreen",
+    "version": 0,
+    "id": 60,
+    "base": [
+      0,
+      0,
+      0
+    ],
+    "rect": [
+      0,
+      0,
+      640,
+      480
+    ],
+    "children": [
+      {
+        "at": 1418,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 61,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          100,
+          100
+        ],
+        "children": [],
+        "resource": 6100,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "BearAndOjo",
+        "initial": "",
+        "entries": [
+          {
+            "at": 1485,
+            "image": 7001011,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Idle1",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "hd:138:Art\\LR\\nonlang\\LEAFXX04.pcx"
+            }
+          },
+          {
+            "at": 1528,
+            "image": 7001012,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Idle2",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "hd:139:Art\\LR\\nonlang\\LEAFXX05.pcx"
+            }
+          },
+          {
+            "at": 1571,
+            "image": 7001010,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Idle3",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "hd:137:Art\\LR\\nonlang\\LEAFXX01.pcx"
+            }
+          },
+          {
+            "at": 1614,
+            "image": 5000120,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Introduction",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:66:movies\\LR\\eng\\LETEBE01.smk"
+            }
+          },
+          {
+            "at": 1664,
+            "image": 5000341,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "RequestDoormatItem",
+            "tags": [
+              [
+                300,
+                "NailFile"
+              ],
+              [
+                320,
+                "Sandpaper"
+              ],
+              [
+                345,
+                "DishPad"
+              ]
+            ],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:70:movies\\LR\\eng\\LETEXX01.smk"
+            }
+          },
+          {
+            "at": 1768,
+            "image": 5000340,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "RequestRoofItem",
+            "tags": [
+              [
+                120,
+                "Clay"
+              ],
+              [
+                150,
+                "Mud"
+              ],
+              [
+                175,
+                "Tar"
+              ]
+            ],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:74:movies\\LR\\eng\\LETEXX05.smk"
+            }
+          },
+          {
+            "at": 1855,
+            "image": 5000339,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "RequestWallItem",
+            "tags": [
+              [
+                400,
+                "Pennies"
+              ],
+              [
+                420,
+                "Shells"
+              ],
+              [
+                435,
+                "Sticks"
+              ]
+            ],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:73:movies\\LR\\eng\\LETEXX04.smk"
+            }
+          },
+          {
+            "at": 1951,
+            "image": 5000569,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "StoryBook",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:83:movies\\LR\\eng\\LETEEA01.smk"
+            }
+          },
+          {
+            "at": 1998,
+            "image": 5000428,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "TouchConclusion",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:72:movies\\LR\\eng\\LETEXX03.smk"
+            }
+          },
+          {
+            "at": 2051,
+            "image": 5000342,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "WhereAreTheItems",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:71:movies\\LR\\eng\\LETEXX02.smk"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 2116,
+        "asset": "info:19:uberDefault.pcx"
+      },
+      {
+        "at": 2116,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 62,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          487,
+          6,
+          118,
+          111
+        ],
+        "children": [],
+        "resource": 7000092,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "BearThoughtBackground3",
+        "initial": "Bubble",
+        "entries": [
+          {
+            "at": 2204,
+            "image": 7000092,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              1,
+              0,
+              0
+            ],
+            "label": "Bubble",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:304:Art\\ZZ\\nonlang\\ZOABAR03.pcx"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 2259,
+        "asset": "cd:304:Art\\ZZ\\nonlang\\ZOABAR03.pcx"
+      },
+      {
+        "at": 2259,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 63,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          352,
+          4,
+          112,
+          120
+        ],
+        "children": [],
+        "resource": 7000091,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "BearThoughtBackground2",
+        "initial": "Bubble",
+        "entries": [
+          {
+            "at": 2347,
+            "image": 7000091,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              1,
+              0,
+              0
+            ],
+            "label": "Bubble",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:303:Art\\ZZ\\nonlang\\ZOABAR02.pcx"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 2402,
+        "asset": "cd:303:Art\\ZZ\\nonlang\\ZOABAR02.pcx"
+      },
+      {
+        "at": 2402,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 64,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          210,
+          6,
+          116,
+          107
+        ],
+        "children": [],
+        "resource": 7000090,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "BearThoughtBackground1",
+        "initial": "Bubble",
+        "entries": [
+          {
+            "at": 2490,
+            "image": 7000090,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              1,
+              0,
+              0
+            ],
+            "label": "Bubble",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:302:Art\\ZZ\\nonlang\\ZOABAR01.pcx"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 2545,
+        "asset": "cd:302:Art\\ZZ\\nonlang\\ZOABAR01.pcx"
+      },
+      {
+        "at": 2545,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 65,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          370,
+          578,
+          107
+        ],
+        "children": [],
+        "resource": 4000211,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "CoffeeTable",
+        "initial": "WithItems",
+        "entries": [
+          {
+            "at": 2625,
+            "image": 4000211,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "WithItems",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:904:Art\\LR\\nonlang\\LEOMXX02.pcx"
+            }
+          },
+          {
+            "at": 2672,
+            "image": 4000823,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "WithoutItems",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:908:Art\\LR\\nonlang\\LEOMXX06.pcx"
+            }
+          }
+        ],
+        "options": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 2733,
+        "asset": "cd:904:Art\\LR\\nonlang\\LEOMXX02.pcx"
+      },
+      {
+        "at": 2733,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 66,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          373,
+          24,
+          70,
+          70
+        ],
+        "children": [],
+        "resource": 4000233,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "Shells",
+        "initial": "Item",
+        "entries": [
+          {
+            "at": 2803,
+            "image": 4000233,
+            "sound": 0,
+            "overImage": 7000097,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Item",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:839:Art\\LR\\nonlang\\LEIDBW01.pcx",
+              "overImage": "hd:9:Art\\ZZ\\nonlang\\ZORGXX01.pcx"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 2856,
+        "asset": "cd:839:Art\\LR\\nonlang\\LEIDBW01.pcx"
+      },
+      {
+        "at": 2856,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 67,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          640,
+          480
+        ],
+        "children": [],
+        "resource": 4000222,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "SnowbearsHouse",
+        "initial": "",
+        "entries": [],
+        "options": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 2940,
+        "asset": "cd:888:Art\\LR\\nonlang\\LEIDFL03.pcx"
+      },
+      {
+        "at": 2940,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 68,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          515,
+          23,
+          70,
+          70
+        ],
+        "children": [],
+        "resource": 4000235,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "Sticks",
+        "initial": "Item",
+        "entries": [
+          {
+            "at": 3010,
+            "image": 4000235,
+            "sound": 0,
+            "overImage": 7000097,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Item",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:842:Art\\LR\\nonlang\\LEIDBX01.pcx",
+              "overImage": "hd:9:Art\\ZZ\\nonlang\\ZORGXX01.pcx"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 3063,
+        "asset": "cd:842:Art\\LR\\nonlang\\LEIDBX01.pcx"
+      },
+      {
+        "at": 3063,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 69,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          513,
+          25,
+          70,
+          70
+        ],
+        "children": [],
+        "resource": 4000243,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "Tar",
+        "initial": "Item",
+        "entries": [
+          {
+            "at": 3130,
+            "image": 4000243,
+            "sound": 0,
+            "overImage": 7000097,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Item",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:858:Art\\LR\\nonlang\\LEIDCI01.pcx",
+              "overImage": "hd:9:Art\\ZZ\\nonlang\\ZORGXX01.pcx"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 3183,
+        "asset": "cd:858:Art\\LR\\nonlang\\LEIDCI01.pcx"
+      },
+      {
+        "at": 3183,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 70,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          373,
+          24,
+          70,
+          70
+        ],
+        "children": [],
+        "resource": 4000239,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "Mud",
+        "initial": "Item",
+        "entries": [
+          {
+            "at": 3250,
+            "image": 4000239,
+            "sound": 0,
+            "overImage": 7000097,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Item",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:848:Art\\LR\\nonlang\\LEIDCG01.pcx",
+              "overImage": "hd:9:Art\\ZZ\\nonlang\\ZORGXX01.pcx"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 3303,
+        "asset": "cd:848:Art\\LR\\nonlang\\LEIDCG01.pcx"
+      },
+      {
+        "at": 3303,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 71,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          517,
+          25,
+          70,
+          70
+        ],
+        "children": [],
+        "resource": 4000251,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "DishPad",
+        "initial": "Item",
+        "entries": [
+          {
+            "at": 3374,
+            "image": 4000251,
+            "sound": 0,
+            "overImage": 7000097,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Item",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:871:Art\\LR\\nonlang\\LEIDCN01.pcx",
+              "overImage": "hd:9:Art\\ZZ\\nonlang\\ZORGXX01.pcx"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 3427,
+        "asset": "cd:871:Art\\LR\\nonlang\\LEIDCN01.pcx"
+      },
+      {
+        "at": 3427,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 72,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          376,
+          21,
+          70,
+          70
+        ],
+        "children": [],
+        "resource": 4000245,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "Sandpaper",
+        "initial": "Item",
+        "entries": [
+          {
+            "at": 3500,
+            "image": 4000245,
+            "sound": 0,
+            "overImage": 7000097,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Item",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:863:Art\\LR\\nonlang\\LEIDCL01.pcx",
+              "overImage": "hd:9:Art\\ZZ\\nonlang\\ZORGXX01.pcx"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 3553,
+        "asset": "cd:863:Art\\LR\\nonlang\\LEIDCL01.pcx"
+      },
+      {
+        "at": 3553,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 73,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          235,
+          21,
+          70,
+          70
+        ],
+        "children": [],
+        "resource": 4000237,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "Pennies",
+        "initial": "Item",
+        "entries": [
+          {
+            "at": 3624,
+            "image": 4000237,
+            "sound": 0,
+            "overImage": 7000097,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Item",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:845:Art\\LR\\nonlang\\LEIDBY01.pcx",
+              "overImage": "hd:9:Art\\ZZ\\nonlang\\ZORGXX01.pcx"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 3677,
+        "asset": "cd:845:Art\\LR\\nonlang\\LEIDBY01.pcx"
+      },
+      {
+        "at": 3677,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 74,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          232,
+          23,
+          70,
+          70
+        ],
+        "children": [],
+        "resource": 4000241,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "Clay",
+        "initial": "Item",
+        "entries": [
+          {
+            "at": 3745,
+            "image": 4000241,
+            "sound": 0,
+            "overImage": 7000097,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Item",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:853:Art\\LR\\nonlang\\LEIDCH01.pcx",
+              "overImage": "hd:9:Art\\ZZ\\nonlang\\ZORGXX01.pcx"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 3798,
+        "asset": "cd:853:Art\\LR\\nonlang\\LEIDCH01.pcx"
+      },
+      {
+        "at": 3798,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 75,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          233,
+          22,
+          70,
+          70
+        ],
+        "children": [],
+        "resource": 4000248,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "NailFile",
+        "initial": "Item",
+        "entries": [
+          {
+            "at": 3870,
+            "image": 4000248,
+            "sound": 0,
+            "overImage": 7000097,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Item",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:867:Art\\LR\\nonlang\\LEIDCM01.pcx",
+              "overImage": "hd:9:Art\\ZZ\\nonlang\\ZORGXX01.pcx"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 3923,
+        "asset": "cd:867:Art\\LR\\nonlang\\LEIDCM01.pcx"
+      },
+      {
+        "at": 3923,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 76,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          2,
+          2,
+          640,
+          480
+        ],
+        "children": [],
+        "resource": 4000557,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "Roof",
+        "initial": "",
+        "entries": [
+          {
+            "at": 3988,
+            "image": 4000555,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Clay",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:856:Art\\LR\\nonlang\\LEIDCH04.pcx"
+            }
+          },
+          {
+            "at": 4030,
+            "image": 4000553,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Mud",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:851:Art\\LR\\nonlang\\LEIDCG04.pcx"
+            }
+          },
+          {
+            "at": 4071,
+            "image": 4000557,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Tar",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:861:Art\\LR\\nonlang\\LEIDCI04.pcx"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 4123,
+        "asset": "cd:861:Art\\LR\\nonlang\\LEIDCI04.pcx"
+      }
+    ],
+    "background": 4000047,
+    "screenFields": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "names": [
+      [
+        "BearAndOjo",
+        61
+      ],
+      [
+        "BearThoughtBackground1",
+        64
+      ],
+      [
+        "BearThoughtBackground2",
+        63
+      ],
+      [
+        "BearThoughtBackground3",
+        62
+      ],
+      [
+        "Clay",
+        74
+      ],
+      [
+        "CoffeeTable",
+        65
+      ],
+      [
+        "DishPad",
+        71
+      ],
+      [
+        "Mud",
+        70
+      ],
+      [
+        "NailFile",
+        75
+      ],
+      [
+        "Pennies",
+        73
+      ],
+      [
+        "Roof",
+        76
+      ],
+      [
+        "Sandpaper",
+        72
+      ],
+      [
+        "Shells",
+        66
+      ],
+      [
+        "SnowbearsHouse",
+        67
+      ],
+      [
+        "Sticks",
+        68
+      ],
+      [
+        "Tar",
+        69
+      ]
+    ],
+    "end": 4431,
+    "asset": "hd:128:Art\\LR\\nonlang\\LEBTXX01.pcx"
+  },
+  "remainingBytes": 940,
+  "tailSha256": "d92d0781abf120a2b5a5e4ac3f8d6f7d8f02563aef64abf59f7c550406ff30ea"
+}

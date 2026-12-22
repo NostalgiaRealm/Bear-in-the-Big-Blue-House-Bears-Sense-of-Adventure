@@ -23,7 +23,7 @@ def verify(path, expected):
 
 
 # Only the published text recovery may already exist in a clean checkout.
-PUBLISHED = {'README.markdown', 'decompiled', 'authored-content', 'inventory', 'scripts', 'docs'}
+PUBLISHED = {'README.markdown', 'decompiled', 'authored-content', 'inventory', 'scripts', 'docs', 'french'}
 
 
 def check_destination(target):

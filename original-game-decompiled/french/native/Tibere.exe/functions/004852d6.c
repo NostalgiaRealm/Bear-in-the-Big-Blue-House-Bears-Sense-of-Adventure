@@ -1,0 +1,23 @@
+/* Tibere.exe 004852d6 FUN_004852d6 | reconstructed */
+
+int * FUN_004852d6(int *param_1,int param_2,int *param_3)
+
+{
+  int *piVar1;
+  
+  *param_3 = 0;
+  piVar1 = (int *)param_1[2];
+  if ((int)piVar1 < 1) {
+    piVar1 = (int *)0x0;
+  }
+  while( true ) {
+    if ((int)piVar1 < 1) {
+      return (int *)0x0;
+    }
+    if (*piVar1 == param_2) break;
+    *param_3 = *param_3 + 1;
+    piVar1 = *(int **)(*param_1 + 4 + (int)piVar1);
+  }
+  return piVar1;
+}
+

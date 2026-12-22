@@ -1,0 +1,98 @@
+{
+  "block": 1084,
+  "path": "art\\ki\\nonlang\\kbadby01.bin",
+  "directives": [
+    {
+      "id": 6017424,
+      "fps": 15,
+      "companion": 8017425,
+      "comment": "kbadby01 Pie Maker Activity - Rolling pin attached to cursor"
+    }
+  ],
+  "bytes": 13458,
+  "parsed": 13458,
+  "tail": 0,
+  "tailSha256": null,
+  "frames": [
+    {
+      "offset": 8,
+      "frame": 1,
+      "draw": [
+        {
+          "offset": 16,
+          "channel": 1,
+          "cast": 1,
+          "xywh": [
+            0,
+            0,
+            640,
+            480
+          ]
+        }
+      ]
+    },
+    {
+      "offset": 25,
+      "frame": 2,
+      "draw": [
+        {
+          "offset": 33,
+          "channel": 1,
+          "cast": 2,
+          "xywh": [
+            0,
+            0,
+            640,
+            480
+          ]
+        }
+      ]
+    }
+  ],
+  "paths": [
+    {
+      "offset": 46,
+      "label": "Static",
+      "first": 1,
+      "last": 1
+    },
+    {
+      "offset": 64,
+      "label": "Active",
+      "first": 2,
+      "last": 2
+    }
+  ],
+  "width": 640,
+  "height": 480,
+  "assets": [
+    {
+      "offset": 98,
+      "cast": 1,
+      "width": 94,
+      "height": 82,
+      "a": 0,
+      "pixelStart": 122,
+      "pixelCount": 6196,
+      "runStart": 6318,
+      "runBytes": 460,
+      "extra": 0,
+      "indexSha256": "c8f2ced098e6ed31a542cd3d6c6cd7cbc13db1c1be6423fcf7e5b44dc1a17ead",
+      "coverageSha256": "27f481a9c2357db09b49a0b27a260c1ff2efbd38845640c21532140dc10d94fd"
+    },
+    {
+      "offset": 6778,
+      "cast": 2,
+      "width": 94,
+      "height": 82,
+      "a": 0,
+      "pixelStart": 6802,
+      "pixelCount": 6196,
+      "runStart": 12998,
+      "runBytes": 460,
+      "extra": 0,
+      "indexSha256": "b51cb6b0822bb1e062516564431d4667c7ff5feb90817b59267aa7f41e69a754",
+      "coverageSha256": "27f481a9c2357db09b49a0b27a260c1ff2efbd38845640c21532140dc10d94fd"
+    }
+  ]
+}

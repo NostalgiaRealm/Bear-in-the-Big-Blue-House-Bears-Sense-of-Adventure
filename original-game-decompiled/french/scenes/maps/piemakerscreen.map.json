@@ -1,0 +1,2929 @@
+{
+  "block": 73,
+  "version": 1,
+  "classes": [
+    [
+      "BasicObject",
+      0
+    ],
+    [
+      "ObjectNameEntry",
+      0
+    ],
+    [
+      "ScreenTransitEntry",
+      0
+    ],
+    [
+      "TransitHelper",
+      0
+    ],
+    [
+      "BasicScreen",
+      0
+    ],
+    [
+      "TransitDoor",
+      1
+    ],
+    [
+      "TransitSOB",
+      0
+    ],
+    [
+      "RsrcLabelEntry",
+      0
+    ],
+    [
+      "SpriteResourceEntry",
+      1
+    ],
+    [
+      "UberSprite",
+      3
+    ],
+    [
+      "SerialObject",
+      0
+    ],
+    [
+      "KeyedObject",
+      0
+    ],
+    [
+      "mString",
+      0
+    ],
+    [
+      "GOB",
+      0
+    ],
+    [
+      "SOB",
+      0
+    ],
+    [
+      "CSOB",
+      0
+    ],
+    [
+      "TiledSOB",
+      0
+    ],
+    [
+      "Button",
+      0
+    ],
+    [
+      "Draggable",
+      0
+    ],
+    [
+      "TimerEntry",
+      0
+    ],
+    [
+      "Timer",
+      0
+    ],
+    [
+      "Shield",
+      0
+    ],
+    [
+      "Fader",
+      0
+    ],
+    [
+      "mPoint",
+      0
+    ],
+    [
+      "mRect",
+      0
+    ],
+    [
+      "frameRect",
+      0
+    ],
+    [
+      "Handler",
+      0
+    ],
+    [
+      "Entry",
+      0
+    ],
+    [
+      "DDatabase",
+      0
+    ],
+    [
+      "DResourceSound",
+      0
+    ],
+    [
+      "mStream",
+      0
+    ],
+    [
+      "SARStream",
+      0
+    ],
+    [
+      "DResourceData",
+      0
+    ],
+    [
+      "DResource",
+      0
+    ],
+    [
+      "Vertex",
+      0
+    ],
+    [
+      "DesignPolygon",
+      1
+    ],
+    [
+      "TextBox",
+      0
+    ],
+    [
+      "TextEntryBox",
+      0
+    ],
+    [
+      "SimpleDialog",
+      0
+    ],
+    [
+      "MultiDialog",
+      0
+    ],
+    [
+      "PopupMenu",
+      0
+    ],
+    [
+      "ListBox",
+      0
+    ],
+    [
+      "Curve",
+      0
+    ],
+    [
+      "DResourcePolygon",
+      0
+    ],
+    [
+      "Event",
+      0
+    ],
+    [
+      "CollideEvent",
+      0
+    ],
+    [
+      "NetworkEvent",
+      0
+    ],
+    [
+      "InterruptEvent",
+      0
+    ],
+    [
+      "PointEvent",
+      0
+    ],
+    [
+      "ClickEvent",
+      0
+    ],
+    [
+      "CurseEvent",
+      0
+    ],
+    [
+      "KeyEvent",
+      0
+    ],
+    [
+      "RectEvent",
+      0
+    ],
+    [
+      "PaintEvent",
+      0
+    ],
+    [
+      "ScrollEvent",
+      0
+    ],
+    [
+      "UserEvent",
+      0
+    ],
+    [
+      "UserClick",
+      0
+    ],
+    [
+      "UserCurse",
+      0
+    ],
+    [
+      "UserStop",
+      0
+    ],
+    [
+      "UserSelect",
+      0
+    ],
+    [
+      "UserTimer",
+      0
+    ],
+    [
+      "UserFrameTag",
+      0
+    ],
+    [
+      "UserCursorChange",
+      0
+    ],
+    [
+      "DResourceSpriteMovie",
+      0
+    ],
+    [
+      "DResourceDirAnimation",
+      0
+    ],
+    [
+      "DResourceBitmap",
+      0
+    ],
+    [
+      "DResourceMovie",
+      0
+    ],
+    [
+      "Path",
+      0
+    ],
+    [
+      "CollisionType",
+      0
+    ],
+    [
+      "CollisionManager",
+      0
+    ],
+    [
+      "DResourceRedirect",
+      0
+    ],
+    [
+      "DResourceText",
+      0
+    ],
+    [
+      "DResourceAnimation",
+      0
+    ],
+    [
+      "DResourceNumber",
+      0
+    ],
+    [
+      "TransImage",
+      0
+    ]
+  ],
+  "root": {
+    "at": 1389,
+    "kind": "BasicScreen",
+    "version": 0,
+    "id": 2,
+    "base": [
+      0,
+      0,
+      0
+    ],
+    "rect": [
+      0,
+      0,
+      640,
+      480
+    ],
+    "children": [
+      {
+        "at": 1418,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 3,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          640,
+          480
+        ],
+        "children": [],
+        "resource": 4000686,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "MixingBowl",
+        "initial": "Empty",
+        "entries": [
+          {
+            "at": 1492,
+            "image": 4000686,
+            "sound": 0,
+            "overImage": 7000097,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Empty",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:1107:Art\\KI\\nonlang\\KBIDHP01.pcx",
+              "overImage": "hd:9:Art\\ZZ\\nonlang\\ZORGXX01.pcx"
+            }
+          },
+          {
+            "at": 1535,
+            "image": 6018036,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Pour",
+            "tags": [
+              [
+                -1,
+                "path_1"
+              ]
+            ],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:1090:Art\\KI\\nonlang\\KBADHW01.bin"
+            }
+          },
+          {
+            "at": 1591,
+            "image": 6018036,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Pour2",
+            "tags": [
+              [
+                -1,
+                "path_2"
+              ]
+            ],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:1090:Art\\KI\\nonlang\\KBADHW01.bin"
+            }
+          }
+        ],
+        "options": [
+          0,
+          0,
+          33,
+          27344,
+          0
+        ],
+        "end": 1659,
+        "asset": "cd:1107:Art\\KI\\nonlang\\KBIDHP01.pcx"
+      },
+      {
+        "at": 1659,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 4,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          640,
+          480
+        ],
+        "children": [],
+        "resource": 6017628,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "PieDish",
+        "initial": "PartOffScreen",
+        "entries": [
+          {
+            "at": 1738,
+            "image": 6017628,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "MovingToPlace",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:1086:Art\\KI\\nonlang\\KBADHL01.bin"
+            }
+          },
+          {
+            "at": 1789,
+            "image": 6017628,
+            "sound": 0,
+            "overImage": 7000097,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "PartOffScreen",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:1086:Art\\KI\\nonlang\\KBADHL01.bin",
+              "overImage": "hd:9:Art\\ZZ\\nonlang\\ZORGXX01.pcx"
+            }
+          }
+        ],
+        "options": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 1851,
+        "asset": "cd:1086:Art\\KI\\nonlang\\KBADHL01.bin"
+      },
+      {
+        "at": 1851,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 5,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          38,
+          102,
+          0,
+          0
+        ],
+        "children": [],
+        "resource": 0,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "Bear",
+        "initial": "",
+        "entries": [
+          {
+            "at": 1912,
+            "image": 0,
+            "sound": 3101113,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "AddThisTop",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:254:KI\\KKDEBE11.wav"
+            }
+          },
+          {
+            "at": 1960,
+            "image": 0,
+            "sound": 3100428,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "BerrySpiceMixed",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:251:KI\\KKDEBE08.wav"
+            }
+          },
+          {
+            "at": 2013,
+            "image": 0,
+            "sound": 3100429,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "CallTopping",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:252:KI\\KKDEBE09.wav"
+            }
+          },
+          {
+            "at": 2062,
+            "image": 0,
+            "sound": 1000177,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "FXCut",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "sfx:88:KI\\KBFXLK03.wav"
+            }
+          },
+          {
+            "at": 2105,
+            "image": 0,
+            "sound": 1000176,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "FXSquish",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "sfx:87:KI\\KBFXLK02.wav"
+            }
+          },
+          {
+            "at": 2151,
+            "image": 0,
+            "sound": 3100424,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "FirstThing",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:247:KI\\KKDEBE04.wav"
+            }
+          },
+          {
+            "at": 2199,
+            "image": 0,
+            "sound": 3100421,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "IntroVO",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:244:KI\\KKDEBE01.wav"
+            }
+          },
+          {
+            "at": 2244,
+            "image": 0,
+            "sound": 3100425,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "MixingBerries",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:248:KI\\KKDEBE05.wav"
+            }
+          },
+          {
+            "at": 2295,
+            "image": 0,
+            "sound": 3100423,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "PieCutter",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:246:KI\\KKDEBE03.wav"
+            }
+          },
+          {
+            "at": 2342,
+            "image": 0,
+            "sound": 3100422,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "RollingPin",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:245:KI\\KKDEBE02.wav"
+            }
+          },
+          {
+            "at": 2390,
+            "image": 0,
+            "sound": 3100430,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "WowGreat",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:253:KI\\KKDEBE10.wav"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 2447,
+        "asset": ""
+      },
+      {
+        "at": 2447,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 6,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          640,
+          480
+        ],
+        "children": [
+          {
+            "at": 2476,
+            "kind": "UberSprite",
+            "version": 3,
+            "id": 7,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              0,
+              0,
+              640,
+              480
+            ],
+            "children": [],
+            "resource": 4000797,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "name": "PieCrust",
+            "initial": "",
+            "entries": [],
+            "options": [
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            "end": 2554,
+            "asset": "cd:1110:Art\\KI\\nonlang\\KBIDHQ02.pcx"
+          }
+        ],
+        "resource": 6038511,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "Dough",
+        "initial": "Begin",
+        "entries": [
+          {
+            "at": 2594,
+            "image": 4000652,
+            "sound": 0,
+            "overImage": 7000097,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Begin",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:1092:Art\\KI\\nonlang\\KBIDAX01.pcx",
+              "overImage": "hd:9:Art\\ZZ\\nonlang\\ZORGXX01.pcx"
+            }
+          },
+          {
+            "at": 2637,
+            "image": 6038511,
+            "sound": 0,
+            "overImage": 7000097,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Cut",
+            "tags": [
+              [
+                -1,
+                "path_1"
+              ],
+              [
+                -1,
+                "path_2"
+              ],
+              [
+                -1,
+                "path_3"
+              ]
+            ],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:1082:Art\\KI\\nonlang\\KBADAX02.bin",
+              "overImage": "hd:9:Art\\ZZ\\nonlang\\ZORGXX01.pcx"
+            }
+          },
+          {
+            "at": 2720,
+            "image": 6038511,
+            "sound": 0,
+            "overImage": 7000097,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Cut1",
+            "tags": [
+              [
+                -1,
+                "path_1"
+              ]
+            ],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:1082:Art\\KI\\nonlang\\KBADAX02.bin",
+              "overImage": "hd:9:Art\\ZZ\\nonlang\\ZORGXX01.pcx"
+            }
+          },
+          {
+            "at": 2776,
+            "image": 6038511,
+            "sound": 0,
+            "overImage": 7000097,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Cut2",
+            "tags": [
+              [
+                -1,
+                "path_2"
+              ]
+            ],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:1082:Art\\KI\\nonlang\\KBADAX02.bin",
+              "overImage": "hd:9:Art\\ZZ\\nonlang\\ZORGXX01.pcx"
+            }
+          },
+          {
+            "at": 2832,
+            "image": 6038511,
+            "sound": 0,
+            "overImage": 7000097,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Cut3",
+            "tags": [
+              [
+                -1,
+                "path_3"
+              ]
+            ],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:1082:Art\\KI\\nonlang\\KBADAX02.bin",
+              "overImage": "hd:9:Art\\ZZ\\nonlang\\ZORGXX01.pcx"
+            }
+          },
+          {
+            "at": 2888,
+            "image": 4000655,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "CutOnCursor",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:1093:Art\\KI\\nonlang\\KBIDAX04.pcx"
+            }
+          },
+          {
+            "at": 2937,
+            "image": 0,
+            "sound": 1000177,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "FXCut",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "sfx:88:KI\\KBFXLK03.wav"
+            }
+          },
+          {
+            "at": 2980,
+            "image": 0,
+            "sound": 1000176,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "FXSquish",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "sfx:87:KI\\KBFXLK02.wav"
+            }
+          },
+          {
+            "at": 3026,
+            "image": 6018138,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Flat1",
+            "tags": [
+              [
+                -1,
+                "path_1"
+              ]
+            ],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:1083:Art\\KI\\nonlang\\KBADAX01.bin"
+            }
+          },
+          {
+            "at": 3083,
+            "image": 6018138,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Flat2",
+            "tags": [
+              [
+                -1,
+                "path_2"
+              ]
+            ],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:1083:Art\\KI\\nonlang\\KBADAX01.bin"
+            }
+          },
+          {
+            "at": 3140,
+            "image": 6018138,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Flat3",
+            "tags": [
+              [
+                -1,
+                "path_3"
+              ]
+            ],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:1083:Art\\KI\\nonlang\\KBADAX01.bin"
+            }
+          },
+          {
+            "at": 3197,
+            "image": 6018138,
+            "sound": 0,
+            "overImage": 7000097,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Flatten",
+            "tags": [
+              [
+                -1,
+                "Path_1"
+              ],
+              [
+                -1,
+                "Path_2"
+              ],
+              [
+                -1,
+                "Path_3"
+              ]
+            ],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:1083:Art\\KI\\nonlang\\KBADAX01.bin",
+              "overImage": "hd:9:Art\\ZZ\\nonlang\\ZORGXX01.pcx"
+            }
+          },
+          {
+            "at": 3284,
+            "image": 4001225,
+            "sound": 0,
+            "overImage": 7000097,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Mixture",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:1111:Art\\KI\\nonlang\\KBIDHW02.pcx",
+              "overImage": "hd:9:Art\\ZZ\\nonlang\\ZORGXX01.pcx"
+            }
+          },
+          {
+            "at": 3329,
+            "image": 4000656,
+            "sound": 0,
+            "overImage": 7000097,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "OnPlate",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:1094:Art\\KI\\nonlang\\KBIDAX05.pcx",
+              "overImage": "hd:9:Art\\ZZ\\nonlang\\ZORGXX01.pcx"
+            }
+          },
+          {
+            "at": 3374,
+            "image": 0,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {}
+          },
+          {
+            "at": 3412,
+            "image": 0,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {}
+          }
+        ],
+        "options": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 3461,
+        "asset": "cd:1082:Art\\KI\\nonlang\\KBADAX02.bin"
+      },
+      {
+        "at": 3461,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 8,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          640,
+          480
+        ],
+        "children": [],
+        "resource": 4000682,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "BlueBerries",
+        "initial": "OnTable",
+        "entries": [
+          {
+            "at": 3538,
+            "image": 4000683,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "OnCursor",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:1104:Art\\KI\\nonlang\\KBIDHN02.pcx"
+            }
+          },
+          {
+            "at": 3584,
+            "image": 4000682,
+            "sound": 0,
+            "overImage": 7000097,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "OnTable",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:1103:Art\\KI\\nonlang\\KBIDHN01.pcx",
+              "overImage": "hd:9:Art\\ZZ\\nonlang\\ZORGXX01.pcx"
+            }
+          }
+        ],
+        "options": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 3640,
+        "asset": "cd:1103:Art\\KI\\nonlang\\KBIDHN01.pcx"
+      },
+      {
+        "at": 3640,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 9,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          -3,
+          -1,
+          640,
+          480
+        ],
+        "children": [],
+        "resource": 4000680,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "GreenBerries",
+        "initial": "OnTable",
+        "entries": [
+          {
+            "at": 3720,
+            "image": 4000681,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "OnCursor",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:1102:Art\\KI\\nonlang\\KBIDHM02.pcx"
+            }
+          },
+          {
+            "at": 3766,
+            "image": 4000680,
+            "sound": 0,
+            "overImage": 7000097,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "OnTable",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:1101:Art\\KI\\nonlang\\KBIDHM01.pcx",
+              "overImage": "hd:9:Art\\ZZ\\nonlang\\ZORGXX01.pcx"
+            }
+          }
+        ],
+        "options": [
+          0,
+          0,
+          33,
+          27344,
+          0
+        ],
+        "end": 3822,
+        "asset": "cd:1101:Art\\KI\\nonlang\\KBIDHM01.pcx"
+      },
+      {
+        "at": 3822,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 10,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          -1,
+          0,
+          640,
+          480
+        ],
+        "children": [],
+        "resource": 4000684,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "RedBerries",
+        "initial": "OnTable",
+        "entries": [
+          {
+            "at": 3899,
+            "image": 4000685,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "OnCursor",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:1106:Art\\KI\\nonlang\\KBIDHO02.pcx"
+            }
+          },
+          {
+            "at": 3945,
+            "image": 4000684,
+            "sound": 0,
+            "overImage": 7000097,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "OnTable",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:1105:Art\\KI\\nonlang\\KBIDHO01.pcx",
+              "overImage": "hd:9:Art\\ZZ\\nonlang\\ZORGXX01.pcx"
+            }
+          }
+        ],
+        "options": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 4001,
+        "asset": "cd:1105:Art\\KI\\nonlang\\KBIDHO01.pcx"
+      },
+      {
+        "at": 4001,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 11,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          640,
+          480
+        ],
+        "children": [],
+        "resource": 4000662,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "MarshmallowCream",
+        "initial": "OnTable",
+        "entries": [
+          {
+            "at": 4083,
+            "image": 4000663,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "OnCursor",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:1178:Art\\KI\\eng\\KBIDDS03.pcx"
+            }
+          },
+          {
+            "at": 4129,
+            "image": 4000664,
+            "sound": 1000180,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "OnPie",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:1097:Art\\KI\\nonlang\\KBIDDS04.pcx",
+              "sound": "sfx:91:KI\\KBFXLK06.wav"
+            }
+          },
+          {
+            "at": 4172,
+            "image": 4000662,
+            "sound": 0,
+            "overImage": 7000097,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "OnTable",
+            "tags": [
+              [
+                0,
+                ""
+              ]
+            ],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:1177:Art\\KI\\eng\\KBIDDS02.pcx",
+              "overImage": "hd:9:Art\\ZZ\\nonlang\\ZORGXX01.pcx"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          33,
+          27344,
+          0
+        ],
+        "end": 4236,
+        "asset": "cd:1177:Art\\KI\\eng\\KBIDDS02.pcx"
+      },
+      {
+        "at": 4236,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 12,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          640,
+          480
+        ],
+        "children": [],
+        "resource": 4000659,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "Butterscotch",
+        "initial": "OnTable",
+        "entries": [
+          {
+            "at": 4314,
+            "image": 4000660,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "OnCursor",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:1176:Art\\KI\\eng\\KBIDDR03.pcx"
+            }
+          },
+          {
+            "at": 4360,
+            "image": 4000661,
+            "sound": 1000179,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "OnPie",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:1096:Art\\KI\\nonlang\\KBIDDR04.pcx",
+              "sound": "sfx:90:KI\\KBFXLK05.wav"
+            }
+          },
+          {
+            "at": 4403,
+            "image": 4000659,
+            "sound": 0,
+            "overImage": 7000097,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "OnTable",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:1175:Art\\KI\\eng\\KBIDDR02.pcx",
+              "overImage": "hd:9:Art\\ZZ\\nonlang\\ZORGXX01.pcx"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          33,
+          27344,
+          0
+        ],
+        "end": 4459,
+        "asset": "cd:1175:Art\\KI\\eng\\KBIDDR02.pcx"
+      },
+      {
+        "at": 4459,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 13,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          640,
+          480
+        ],
+        "children": [],
+        "resource": 4000665,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "ChocolateSyrup",
+        "initial": "OnTable",
+        "entries": [
+          {
+            "at": 4539,
+            "image": 4000666,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "OnCursor",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:1180:Art\\KI\\eng\\KBIDDT03.pcx"
+            }
+          },
+          {
+            "at": 4585,
+            "image": 4000667,
+            "sound": 1000180,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "OnPie",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:1098:Art\\KI\\nonlang\\KBIDDT04.pcx",
+              "sound": "sfx:91:KI\\KBFXLK06.wav"
+            }
+          },
+          {
+            "at": 4628,
+            "image": 4000665,
+            "sound": 0,
+            "overImage": 7000097,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "OnTable",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:1179:Art\\KI\\eng\\KBIDDT02.pcx",
+              "overImage": "hd:9:Art\\ZZ\\nonlang\\ZORGXX01.pcx"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 4684,
+        "asset": "cd:1179:Art\\KI\\eng\\KBIDDT02.pcx"
+      },
+      {
+        "at": 4684,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 14,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          -163,
+          368,
+          290,
+          160
+        ],
+        "children": [],
+        "resource": 4000796,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "PieCursor",
+        "initial": "",
+        "entries": [
+          {
+            "at": 4756,
+            "image": 4000796,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Crust",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:1109:Art\\KI\\nonlang\\KBIDHQ01.pcx"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 4810,
+        "asset": "cd:1109:Art\\KI\\nonlang\\KBIDHQ01.pcx"
+      },
+      {
+        "at": 4810,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 15,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          637,
+          474,
+          56,
+          177
+        ],
+        "children": [],
+        "resource": 4000800,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "PieCutter",
+        "initial": "",
+        "entries": [],
+        "options": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 4892,
+        "asset": "cd:1095:Art\\KI\\nonlang\\KBIDDF01.pcx"
+      },
+      {
+        "at": 4892,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 16,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          640,
+          480
+        ],
+        "children": [],
+        "resource": 4000670,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "StrawberryJam",
+        "initial": "OnTable",
+        "entries": [
+          {
+            "at": 4971,
+            "image": 4000671,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "OnCursor",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:1182:Art\\KI\\eng\\KBIDDV03.pcx"
+            }
+          },
+          {
+            "at": 5017,
+            "image": 4000670,
+            "sound": 0,
+            "overImage": 7000097,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "OnTable",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:1181:Art\\KI\\eng\\KBIDDV02.pcx",
+              "overImage": "hd:9:Art\\ZZ\\nonlang\\ZORGXX01.pcx"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 5073,
+        "asset": "cd:1181:Art\\KI\\eng\\KBIDDV02.pcx"
+      },
+      {
+        "at": 5073,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 17,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          640,
+          480
+        ],
+        "children": [],
+        "resource": 4000672,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "Applesauce",
+        "initial": "OnTable",
+        "entries": [
+          {
+            "at": 5149,
+            "image": 4000673,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "OnCursor",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:1184:Art\\KI\\eng\\KBIDDW03.pcx"
+            }
+          },
+          {
+            "at": 5195,
+            "image": 4000672,
+            "sound": 0,
+            "overImage": 7000097,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "OnTable",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:1183:Art\\KI\\eng\\KBIDDW02.pcx",
+              "overImage": "hd:9:Art\\ZZ\\nonlang\\ZORGXX01.pcx"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 5251,
+        "asset": "cd:1183:Art\\KI\\eng\\KBIDDW02.pcx"
+      },
+      {
+        "at": 5251,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 18,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          640,
+          480
+        ],
+        "children": [],
+        "resource": 4000668,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "Honey",
+        "initial": "OnTable",
+        "entries": [
+          {
+            "at": 5322,
+            "image": 4000669,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "OnCursor",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:1100:Art\\KI\\nonlang\\KBIDDU03.pcx"
+            }
+          },
+          {
+            "at": 5368,
+            "image": 4000668,
+            "sound": 0,
+            "overImage": 7000097,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "OnTable",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:1099:Art\\KI\\nonlang\\KBIDDU02.pcx",
+              "overImage": "hd:9:Art\\ZZ\\nonlang\\ZORGXX01.pcx"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 5424,
+        "asset": "cd:1099:Art\\KI\\nonlang\\KBIDDU02.pcx"
+      },
+      {
+        "at": 5424,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 19,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          640,
+          480
+        ],
+        "children": [],
+        "resource": 4000678,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "Cloves",
+        "initial": "OnTable",
+        "entries": [
+          {
+            "at": 5496,
+            "image": 4000679,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "OnCursor",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:1190:Art\\KI\\eng\\KBIDDZ03.pcx"
+            }
+          },
+          {
+            "at": 5542,
+            "image": 4000678,
+            "sound": 0,
+            "overImage": 7000097,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "OnTable",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:1189:Art\\KI\\eng\\KBIDDZ02.pcx",
+              "overImage": "hd:9:Art\\ZZ\\nonlang\\ZORGXX01.pcx"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 5598,
+        "asset": "cd:1189:Art\\KI\\eng\\KBIDDZ02.pcx"
+      },
+      {
+        "at": 5598,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 20,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          640,
+          480
+        ],
+        "children": [],
+        "resource": 4000676,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "Nutmeg",
+        "initial": "OnTable",
+        "entries": [
+          {
+            "at": 5670,
+            "image": 4000677,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "OnCursor",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:1188:Art\\KI\\eng\\KBIDDY03.pcx"
+            }
+          },
+          {
+            "at": 5716,
+            "image": 4000676,
+            "sound": 0,
+            "overImage": 7000097,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "OnTable",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:1187:Art\\KI\\eng\\KBIDDY02.pcx",
+              "overImage": "hd:9:Art\\ZZ\\nonlang\\ZORGXX01.pcx"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 5772,
+        "asset": "cd:1187:Art\\KI\\eng\\KBIDDY02.pcx"
+      },
+      {
+        "at": 5772,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 21,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          640,
+          480
+        ],
+        "children": [],
+        "resource": 4000674,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "Cinnamon",
+        "initial": "OnTable",
+        "entries": [
+          {
+            "at": 5846,
+            "image": 4000675,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "OnCursor",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:1186:Art\\KI\\eng\\KBIDDX03.pcx"
+            }
+          },
+          {
+            "at": 5892,
+            "image": 4000674,
+            "sound": 0,
+            "overImage": 7000097,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "OnTable",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:1185:Art\\KI\\eng\\KBIDDX02.pcx",
+              "overImage": "hd:9:Art\\ZZ\\nonlang\\ZORGXX01.pcx"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 5948,
+        "asset": "cd:1185:Art\\KI\\eng\\KBIDDX02.pcx"
+      },
+      {
+        "at": 5948,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 22,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          640,
+          480
+        ],
+        "children": [],
+        "resource": 6018239,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "RollingPin",
+        "initial": "OnTable",
+        "entries": [
+          {
+            "at": 6024,
+            "image": 6018239,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "OnCursor",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:1011:Art\\KI\\nonlang\\KBADBT01.bin"
+            }
+          },
+          {
+            "at": 6070,
+            "image": 4000689,
+            "sound": 0,
+            "overImage": 7000097,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "OnTable",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:1113:Art\\KI\\nonlang\\KBOMHL02.pcx",
+              "overImage": "hd:9:Art\\ZZ\\nonlang\\ZORGXX01.pcx"
+            }
+          }
+        ],
+        "options": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 6126,
+        "asset": "cd:1011:Art\\KI\\nonlang\\KBADBT01.bin"
+      },
+      {
+        "at": 6126,
+        "kind": "MultiDialog",
+        "version": 0,
+        "id": 0,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          493,
+          89,
+          0,
+          0
+        ],
+        "children": [],
+        "settings": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "end": 6182,
+        "asset": ""
+      },
+      {
+        "at": 6182,
+        "kind": "MultiDialog",
+        "version": 0,
+        "id": 0,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          432,
+          14,
+          0,
+          0
+        ],
+        "children": [],
+        "settings": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "end": 6238,
+        "asset": ""
+      },
+      {
+        "at": 6238,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 23,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          640,
+          480
+        ],
+        "children": [],
+        "resource": 4000687,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "PurpleGoop",
+        "initial": "",
+        "entries": [],
+        "options": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 6318,
+        "asset": "cd:1108:Art\\KI\\nonlang\\KBIDHP02.pcx"
+      },
+      {
+        "at": 6318,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 24,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          324,
+          -16,
+          100,
+          100
+        ],
+        "children": [],
+        "resource": 6100,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "SFX",
+        "initial": "",
+        "entries": [
+          {
+            "at": 6381,
+            "image": 0,
+            "sound": 1000178,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "FXBoing",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "sfx:89:KI\\KBFXLK04.wav"
+            }
+          },
+          {
+            "at": 6426,
+            "image": 0,
+            "sound": 1000177,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "FXChop",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "sfx:88:KI\\KBFXLK03.wav"
+            }
+          },
+          {
+            "at": 6470,
+            "image": 0,
+            "sound": 1000168,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "FXCursor",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "sfx:7:ZZ\\ZOFXLG01.wav"
+            }
+          },
+          {
+            "at": 6516,
+            "image": 0,
+            "sound": 1000179,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "FXMixAdd",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "sfx:90:KI\\KBFXLK05.wav"
+            }
+          },
+          {
+            "at": 6562,
+            "image": 0,
+            "sound": 1000181,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "FXPour",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "sfx:92:KI\\KBFXLK07.wav"
+            }
+          },
+          {
+            "at": 6606,
+            "image": 0,
+            "sound": 1000176,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "FXSquish",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "sfx:87:KI\\KBFXLK02.wav"
+            }
+          },
+          {
+            "at": 6652,
+            "image": 0,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {}
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 6701,
+        "asset": "info:19:uberDefault.pcx"
+      },
+      {
+        "at": 6701,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 25,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          253,
+          21,
+          100,
+          100
+        ],
+        "children": [],
+        "resource": 6100,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "Background",
+        "initial": "",
+        "entries": [
+          {
+            "at": 6771,
+            "image": 0,
+            "sound": 1000222,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              1,
+              0,
+              0
+            ],
+            "label": "Music",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "sfx:3:ZZ\\ZOFXKY01.wav"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 6825,
+        "asset": "info:19:uberDefault.pcx"
+      }
+    ],
+    "background": 4000932,
+    "screenFields": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "names": [
+      [
+        "Applesauce",
+        17
+      ],
+      [
+        "BackArrow",
+        26
+      ],
+      [
+        "Background",
+        25
+      ],
+      [
+        "Bear",
+        5
+      ],
+      [
+        "BlueBerries",
+        8
+      ],
+      [
+        "Butterscotch",
+        12
+      ],
+      [
+        "ChocolateSyrup",
+        13
+      ],
+      [
+        "Cinnamon",
+        21
+      ],
+      [
+        "Cloves",
+        19
+      ],
+      [
+        "Dough",
+        6
+      ],
+      [
+        "GreenBerries",
+        9
+      ],
+      [
+        "Honey",
+        18
+      ],
+      [
+        "MarshmallowCream",
+        11
+      ],
+      [
+        "MixingBowl",
+        3
+      ],
+      [
+        "Nutmeg",
+        20
+      ],
+      [
+        "PieCrust",
+        7
+      ],
+      [
+        "PieCursor",
+        14
+      ],
+      [
+        "PieCutter",
+        15
+      ],
+      [
+        "PieDish",
+        4
+      ],
+      [
+        "PurpleGoop",
+        23
+      ],
+      [
+        "RedBerries",
+        10
+      ],
+      [
+        "RollingPin",
+        22
+      ],
+      [
+        "SFX",
+        24
+      ],
+      [
+        "StrawberryJam",
+        16
+      ]
+    ],
+    "end": 7256,
+    "asset": "hd:159:Art\\KI\\nonlang\\KBBCXX01.pcx"
+  },
+  "remainingBytes": 0,
+  "tailSha256": null
+}

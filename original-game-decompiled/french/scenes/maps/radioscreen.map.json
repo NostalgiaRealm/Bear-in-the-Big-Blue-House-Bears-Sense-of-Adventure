@@ -1,0 +1,1069 @@
+{
+  "block": 76,
+  "version": 1,
+  "classes": [
+    [
+      "BasicObject",
+      0
+    ],
+    [
+      "ObjectNameEntry",
+      0
+    ],
+    [
+      "ScreenTransitEntry",
+      0
+    ],
+    [
+      "TransitHelper",
+      0
+    ],
+    [
+      "BasicScreen",
+      0
+    ],
+    [
+      "TransitDoor",
+      1
+    ],
+    [
+      "TransitSOB",
+      0
+    ],
+    [
+      "RsrcLabelEntry",
+      0
+    ],
+    [
+      "SpriteResourceEntry",
+      0
+    ],
+    [
+      "UberSprite",
+      2
+    ],
+    [
+      "SerialObject",
+      0
+    ],
+    [
+      "KeyedObject",
+      0
+    ],
+    [
+      "mString",
+      0
+    ],
+    [
+      "GOB",
+      0
+    ],
+    [
+      "SOB",
+      0
+    ],
+    [
+      "CSOB",
+      0
+    ],
+    [
+      "TiledSOB",
+      0
+    ],
+    [
+      "Button",
+      0
+    ],
+    [
+      "Draggable",
+      0
+    ],
+    [
+      "TimerEntry",
+      0
+    ],
+    [
+      "Timer",
+      0
+    ],
+    [
+      "Shield",
+      0
+    ],
+    [
+      "Fader",
+      0
+    ],
+    [
+      "mPoint",
+      0
+    ],
+    [
+      "mRect",
+      0
+    ],
+    [
+      "frameRect",
+      0
+    ],
+    [
+      "Handler",
+      0
+    ],
+    [
+      "Entry",
+      0
+    ],
+    [
+      "DDatabase",
+      0
+    ],
+    [
+      "DResourceSound",
+      0
+    ],
+    [
+      "mStream",
+      0
+    ],
+    [
+      "SARStream",
+      0
+    ],
+    [
+      "DResourceData",
+      0
+    ],
+    [
+      "DResource",
+      0
+    ],
+    [
+      "Vertex",
+      0
+    ],
+    [
+      "DesignPolygon",
+      1
+    ],
+    [
+      "TextBox",
+      0
+    ],
+    [
+      "TextEntryBox",
+      0
+    ],
+    [
+      "SimpleDialog",
+      0
+    ],
+    [
+      "MultiDialog",
+      0
+    ],
+    [
+      "PopupMenu",
+      0
+    ],
+    [
+      "ListBox",
+      0
+    ],
+    [
+      "Curve",
+      0
+    ],
+    [
+      "DResourcePolygon",
+      0
+    ],
+    [
+      "Event",
+      0
+    ],
+    [
+      "CollideEvent",
+      0
+    ],
+    [
+      "NetworkEvent",
+      0
+    ],
+    [
+      "InterruptEvent",
+      0
+    ],
+    [
+      "PointEvent",
+      0
+    ],
+    [
+      "ClickEvent",
+      0
+    ],
+    [
+      "CurseEvent",
+      0
+    ],
+    [
+      "KeyEvent",
+      0
+    ],
+    [
+      "RectEvent",
+      0
+    ],
+    [
+      "PaintEvent",
+      0
+    ],
+    [
+      "ScrollEvent",
+      0
+    ],
+    [
+      "UserEvent",
+      0
+    ],
+    [
+      "UserClick",
+      0
+    ],
+    [
+      "UserCurse",
+      0
+    ],
+    [
+      "UserStop",
+      0
+    ],
+    [
+      "UserSelect",
+      0
+    ],
+    [
+      "UserTimer",
+      0
+    ],
+    [
+      "UserFrameTag",
+      0
+    ],
+    [
+      "DResourceSpriteMovie",
+      0
+    ],
+    [
+      "DResourceDirAnimation",
+      0
+    ],
+    [
+      "DResourceBitmap",
+      0
+    ],
+    [
+      "DResourceMovie",
+      0
+    ],
+    [
+      "Path",
+      0
+    ],
+    [
+      "CollisionType",
+      0
+    ],
+    [
+      "CollisionManager",
+      0
+    ],
+    [
+      "DResourceRedirect",
+      0
+    ],
+    [
+      "DResourceText",
+      0
+    ],
+    [
+      "DResourceAnimation",
+      0
+    ],
+    [
+      "DResourceNumber",
+      0
+    ],
+    [
+      "TransImage",
+      0
+    ]
+  ],
+  "root": {
+    "at": 1365,
+    "kind": "BasicScreen",
+    "version": 0,
+    "id": 12,
+    "base": [
+      0,
+      0,
+      0
+    ],
+    "rect": [
+      0,
+      0,
+      640,
+      480
+    ],
+    "children": [
+      {
+        "at": 1394,
+        "kind": "UberSprite",
+        "version": 2,
+        "id": 20,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          640,
+          480
+        ],
+        "children": [],
+        "resource": 7001207,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "Nose",
+        "initial": "Still",
+        "entries": [
+          {
+            "at": 1462,
+            "image": 7001207,
+            "sound": 0,
+            "overImage": 7000097,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Still",
+            "tags": [],
+            "extra": [],
+            "assets": {
+              "image": "cd:994:Art\\LR\\nonlang\\LVADKW01.pcx",
+              "overImage": "hd:9:Art\\ZZ\\nonlang\\ZORGXX01.pcx"
+            }
+          }
+        ],
+        "options": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 1514,
+        "asset": "cd:994:Art\\LR\\nonlang\\LVADKW01.pcx"
+      },
+      {
+        "at": 1514,
+        "kind": "UberSprite",
+        "version": 2,
+        "id": 13,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          100,
+          100
+        ],
+        "children": [],
+        "resource": 6100,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "Songs",
+        "initial": "",
+        "entries": [
+          {
+            "at": 1576,
+            "image": 0,
+            "sound": 3100155,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Ears",
+            "tags": [],
+            "extra": [],
+            "assets": {
+              "sound": "vo:21:BE\\BCDOBE01.wav"
+            }
+          },
+          {
+            "at": 1617,
+            "image": 0,
+            "sound": 3100310,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Eyes",
+            "tags": [],
+            "extra": [],
+            "assets": {
+              "sound": "vo:141:KI\\KADOBE01.wav"
+            }
+          },
+          {
+            "at": 1658,
+            "image": 0,
+            "sound": 3100371,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Nose",
+            "tags": [],
+            "extra": [],
+            "assets": {
+              "sound": "vo:460:OP\\OBDOBE01.wav"
+            }
+          },
+          {
+            "at": 1699,
+            "image": 0,
+            "sound": 3100223,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Paw",
+            "tags": [],
+            "extra": [],
+            "assets": {
+              "sound": "vo:407:LR\\LEDOBE01.wav"
+            }
+          },
+          {
+            "at": 1739,
+            "image": 0,
+            "sound": 3100084,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Tongue",
+            "tags": [],
+            "extra": [],
+            "assets": {
+              "sound": "vo:175:KI\\KDDOBE01.wav"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "end": 1792,
+        "asset": "info:19:uberDefault.pcx"
+      },
+      {
+        "at": 1792,
+        "kind": "UberSprite",
+        "version": 2,
+        "id": 14,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          640,
+          480
+        ],
+        "children": [],
+        "resource": 7000311,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "BackArrow",
+        "initial": "Play",
+        "entries": [
+          {
+            "at": 1864,
+            "image": 7000311,
+            "sound": 0,
+            "overImage": 7000097,
+            "overSound": 0,
+            "flags": [
+              0,
+              1,
+              0,
+              0
+            ],
+            "label": "Play",
+            "tags": [],
+            "extra": [],
+            "assets": {
+              "image": "hd:16:Art\\ZZ\\nonlang\\ZOUUXX01.pcx",
+              "overImage": "hd:9:Art\\ZZ\\nonlang\\ZORGXX01.pcx"
+            }
+          }
+        ],
+        "options": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 1915,
+        "asset": "hd:16:Art\\ZZ\\nonlang\\ZOUUXX01.pcx"
+      },
+      {
+        "at": 1915,
+        "kind": "UberSprite",
+        "version": 2,
+        "id": 15,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          640,
+          480
+        ],
+        "children": [],
+        "resource": 4001209,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "Needle",
+        "initial": "",
+        "entries": [
+          {
+            "at": 1980,
+            "image": 4001211,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Ears",
+            "tags": [],
+            "extra": [],
+            "assets": {
+              "image": "cd:998:Art\\LR\\nonlang\\LVICKR03.pcx"
+            }
+          },
+          {
+            "at": 2021,
+            "image": 4001210,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Eyes",
+            "tags": [],
+            "extra": [],
+            "assets": {
+              "image": "cd:997:Art\\LR\\nonlang\\LVICKR02.pcx"
+            }
+          },
+          {
+            "at": 2062,
+            "image": 4001214,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Nose",
+            "tags": [],
+            "extra": [],
+            "assets": {
+              "image": "cd:1001:Art\\LR\\nonlang\\LVICKR06.pcx"
+            }
+          },
+          {
+            "at": 2103,
+            "image": 4001209,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Off",
+            "tags": [],
+            "extra": [],
+            "assets": {
+              "image": "cd:996:Art\\LR\\nonlang\\LVICKR01.pcx"
+            }
+          },
+          {
+            "at": 2143,
+            "image": 4001213,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Paw",
+            "tags": [],
+            "extra": [],
+            "assets": {
+              "image": "cd:1000:Art\\LR\\nonlang\\LVICKR05.pcx"
+            }
+          },
+          {
+            "at": 2183,
+            "image": 4001212,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Tongue",
+            "tags": [],
+            "extra": [],
+            "assets": {
+              "image": "cd:999:Art\\LR\\nonlang\\LVICKR04.pcx"
+            }
+          }
+        ],
+        "options": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 2236,
+        "asset": "cd:996:Art\\LR\\nonlang\\LVICKR01.pcx"
+      },
+      {
+        "at": 2236,
+        "kind": "UberSprite",
+        "version": 2,
+        "id": 16,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          640,
+          480
+        ],
+        "children": [],
+        "resource": 7001208,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "StopButton",
+        "initial": "Still",
+        "entries": [
+          {
+            "at": 2310,
+            "image": 7001208,
+            "sound": 0,
+            "overImage": 7000097,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Still",
+            "tags": [],
+            "extra": [],
+            "assets": {
+              "image": "cd:995:Art\\LR\\nonlang\\LVADKX01.pcx",
+              "overImage": "hd:9:Art\\ZZ\\nonlang\\ZORGXX01.pcx"
+            }
+          }
+        ],
+        "options": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 2362,
+        "asset": "cd:995:Art\\LR\\nonlang\\LVADKX01.pcx"
+      },
+      {
+        "at": 2362,
+        "kind": "UberSprite",
+        "version": 2,
+        "id": 17,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          640,
+          480
+        ],
+        "children": [],
+        "resource": 7001204,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "Ears",
+        "initial": "Still",
+        "entries": [
+          {
+            "at": 2430,
+            "image": 7001204,
+            "sound": 0,
+            "overImage": 7000097,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Still",
+            "tags": [],
+            "extra": [],
+            "assets": {
+              "image": "cd:991:Art\\LR\\nonlang\\LVADKT01.pcx",
+              "overImage": "hd:9:Art\\ZZ\\nonlang\\ZORGXX01.pcx"
+            }
+          }
+        ],
+        "options": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 2482,
+        "asset": "cd:991:Art\\LR\\nonlang\\LVADKT01.pcx"
+      },
+      {
+        "at": 2482,
+        "kind": "UberSprite",
+        "version": 2,
+        "id": 18,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          640,
+          480
+        ],
+        "children": [],
+        "resource": 7001205,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "Tongue",
+        "initial": "Still",
+        "entries": [
+          {
+            "at": 2552,
+            "image": 7001205,
+            "sound": 0,
+            "overImage": 7000097,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Still",
+            "tags": [],
+            "extra": [],
+            "assets": {
+              "image": "cd:992:Art\\LR\\nonlang\\LVADKU01.pcx",
+              "overImage": "hd:9:Art\\ZZ\\nonlang\\ZORGXX01.pcx"
+            }
+          },
+          {
+            "at": 2594,
+            "image": 0,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "",
+            "tags": [],
+            "extra": [],
+            "assets": {}
+          }
+        ],
+        "options": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 2641,
+        "asset": "cd:992:Art\\LR\\nonlang\\LVADKU01.pcx"
+      },
+      {
+        "at": 2641,
+        "kind": "UberSprite",
+        "version": 2,
+        "id": 19,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          640,
+          480
+        ],
+        "children": [],
+        "resource": 7001206,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "Paw",
+        "initial": "Still",
+        "entries": [
+          {
+            "at": 2708,
+            "image": 7001206,
+            "sound": 0,
+            "overImage": 7000097,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Still",
+            "tags": [],
+            "extra": [],
+            "assets": {
+              "image": "cd:993:Art\\LR\\nonlang\\LVADKV01.pcx",
+              "overImage": "hd:9:Art\\ZZ\\nonlang\\ZORGXX01.pcx"
+            }
+          }
+        ],
+        "options": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 2760,
+        "asset": "cd:993:Art\\LR\\nonlang\\LVADKV01.pcx"
+      },
+      {
+        "at": 2760,
+        "kind": "UberSprite",
+        "version": 2,
+        "id": 21,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          640,
+          480
+        ],
+        "children": [],
+        "resource": 7001203,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "Eyes",
+        "initial": "Still",
+        "entries": [
+          {
+            "at": 2828,
+            "image": 7001203,
+            "sound": 0,
+            "overImage": 7000097,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Still",
+            "tags": [],
+            "extra": [],
+            "assets": {
+              "image": "cd:990:Art\\LR\\nonlang\\LVADKS01.pcx",
+              "overImage": "hd:9:Art\\ZZ\\nonlang\\ZORGXX01.pcx"
+            }
+          }
+        ],
+        "options": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 2880,
+        "asset": "cd:990:Art\\LR\\nonlang\\LVADKS01.pcx"
+      }
+    ],
+    "background": 4001202,
+    "screenFields": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "names": [
+      [
+        "BackArrow",
+        14
+      ],
+      [
+        "Ears",
+        17
+      ],
+      [
+        "Eyes",
+        21
+      ],
+      [
+        "Needle",
+        15
+      ],
+      [
+        "Nose",
+        20
+      ],
+      [
+        "Paw",
+        19
+      ],
+      [
+        "Songs",
+        13
+      ],
+      [
+        "StopButton",
+        16
+      ],
+      [
+        "Tongue",
+        18
+      ]
+    ],
+    "end": 3025,
+    "asset": "hd:144:Art\\LR\\nonlang\\LOBCXX01.pcx"
+  },
+  "remainingBytes": 205,
+  "tailSha256": "a78b3a5b93a26fe553973dc0ecb0933efdf0ce8dc16b2f39572463ec2e66ec6c"
+}

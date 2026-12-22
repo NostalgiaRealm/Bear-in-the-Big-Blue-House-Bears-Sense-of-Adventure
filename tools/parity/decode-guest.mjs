@@ -3,7 +3,11 @@ import assert from 'node:assert/strict';
 // BEAR 004046f0 writes counted strings and arrays. After the last three
 // words an older, longer file may still have bytes outside the record.
 export function decode(data, name = 'Andy.sav') {
-  let pos = 0xd1e;
+  const types = data.readUInt32LE(4);
+  assert(types === 157 || types === 158);
+  let pos = 8;
+  for(let i=0;i<types;i++)pos += 8 + data.readUInt32LE(pos+4);
+  assert.equal(pos, types === 157 ? 0xd07 : 0xd1e);
   function word() {
     const n = data.readUInt32LE(pos);
     pos += 4;

@@ -57,6 +57,7 @@ const set=(target,k,v)=>target.evaluate(([k,v])=>localStorage.setItem(k,v),[k,v]
 const get=k=>page.evaluate(k=>localStorage.getItem(k),k);
 async function boot(){
   await page.reload();
+  if(await page.evaluate(()=>window.bear?.state.choosing)) await page.locator('#lang-en').click();
   await page.waitForFunction(()=>window.bear?.state.ready||window.__crash);
   return page.evaluate(()=>window.__crash?.message||'ready');
 }

@@ -1,0 +1,2161 @@
+{
+  "block": 74,
+  "version": 1,
+  "classes": [
+    [
+      "BasicObject",
+      0
+    ],
+    [
+      "ObjectNameEntry",
+      0
+    ],
+    [
+      "ScreenTransitEntry",
+      0
+    ],
+    [
+      "TransitHelper",
+      0
+    ],
+    [
+      "BasicScreen",
+      0
+    ],
+    [
+      "TransitDoor",
+      1
+    ],
+    [
+      "TransitSOB",
+      0
+    ],
+    [
+      "RsrcLabelEntry",
+      0
+    ],
+    [
+      "SpriteResourceEntry",
+      1
+    ],
+    [
+      "UberSprite",
+      3
+    ],
+    [
+      "SerialObject",
+      0
+    ],
+    [
+      "KeyedObject",
+      0
+    ],
+    [
+      "mString",
+      0
+    ],
+    [
+      "GOB",
+      0
+    ],
+    [
+      "SOB",
+      0
+    ],
+    [
+      "CSOB",
+      0
+    ],
+    [
+      "TiledSOB",
+      0
+    ],
+    [
+      "Button",
+      0
+    ],
+    [
+      "Draggable",
+      0
+    ],
+    [
+      "TimerEntry",
+      0
+    ],
+    [
+      "Timer",
+      0
+    ],
+    [
+      "Shield",
+      0
+    ],
+    [
+      "Fader",
+      0
+    ],
+    [
+      "mPoint",
+      0
+    ],
+    [
+      "mRect",
+      0
+    ],
+    [
+      "frameRect",
+      0
+    ],
+    [
+      "Handler",
+      0
+    ],
+    [
+      "Entry",
+      0
+    ],
+    [
+      "DDatabase",
+      0
+    ],
+    [
+      "DResourceSound",
+      0
+    ],
+    [
+      "mStream",
+      0
+    ],
+    [
+      "SARStream",
+      0
+    ],
+    [
+      "DResourceData",
+      0
+    ],
+    [
+      "DResource",
+      0
+    ],
+    [
+      "Vertex",
+      0
+    ],
+    [
+      "DesignPolygon",
+      1
+    ],
+    [
+      "TextBox",
+      0
+    ],
+    [
+      "TextEntryBox",
+      0
+    ],
+    [
+      "SimpleDialog",
+      0
+    ],
+    [
+      "MultiDialog",
+      0
+    ],
+    [
+      "PopupMenu",
+      0
+    ],
+    [
+      "ListBox",
+      0
+    ],
+    [
+      "Curve",
+      0
+    ],
+    [
+      "DResourcePolygon",
+      0
+    ],
+    [
+      "Event",
+      0
+    ],
+    [
+      "CollideEvent",
+      0
+    ],
+    [
+      "NetworkEvent",
+      0
+    ],
+    [
+      "InterruptEvent",
+      0
+    ],
+    [
+      "PointEvent",
+      0
+    ],
+    [
+      "ClickEvent",
+      0
+    ],
+    [
+      "CurseEvent",
+      0
+    ],
+    [
+      "KeyEvent",
+      0
+    ],
+    [
+      "RectEvent",
+      0
+    ],
+    [
+      "PaintEvent",
+      0
+    ],
+    [
+      "ScrollEvent",
+      0
+    ],
+    [
+      "UserEvent",
+      0
+    ],
+    [
+      "UserClick",
+      0
+    ],
+    [
+      "UserCurse",
+      0
+    ],
+    [
+      "UserStop",
+      0
+    ],
+    [
+      "UserSelect",
+      0
+    ],
+    [
+      "UserTimer",
+      0
+    ],
+    [
+      "UserFrameTag",
+      0
+    ],
+    [
+      "UserCursorChange",
+      0
+    ],
+    [
+      "DResourceSpriteMovie",
+      0
+    ],
+    [
+      "DResourceDirAnimation",
+      0
+    ],
+    [
+      "DResourceBitmap",
+      0
+    ],
+    [
+      "DResourceMovie",
+      0
+    ],
+    [
+      "Path",
+      0
+    ],
+    [
+      "CollisionType",
+      0
+    ],
+    [
+      "CollisionManager",
+      0
+    ],
+    [
+      "DResourceRedirect",
+      0
+    ],
+    [
+      "DResourceText",
+      0
+    ],
+    [
+      "DResourceAnimation",
+      0
+    ],
+    [
+      "DResourceNumber",
+      0
+    ],
+    [
+      "TransImage",
+      0
+    ]
+  ],
+  "root": {
+    "at": 1389,
+    "kind": "BasicScreen",
+    "version": 0,
+    "id": 2,
+    "base": [
+      0,
+      0,
+      0
+    ],
+    "rect": [
+      0,
+      0,
+      640,
+      480
+    ],
+    "children": [
+      {
+        "at": 1418,
+        "kind": "DesignPolygon",
+        "version": 1,
+        "id": 4,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          217,
+          112,
+          239,
+          200
+        ],
+        "children": [
+          {
+            "at": 1450,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              24,
+              56,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 1507,
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 1507,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              103,
+              0,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 1563,
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 1563,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              186,
+              41,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 1621,
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 1621,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              200,
+              69,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 1679,
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 1679,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              207,
+              98,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 1737,
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 1737,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              181,
+              139,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 1796,
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 1796,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              137,
+              168,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 1855,
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 1855,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              0,
+              89,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 1911,
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 1911,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              105,
+              86,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6007,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 1968,
+            "asset": "info:20:uiCenterVertex.pcx"
+          }
+        ],
+        "resource": 0,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "polyheader": [
+          1,
+          43
+        ],
+        "magic": "YLOP",
+        "points": [
+          [
+            231,
+            215
+          ],
+          [
+            368,
+            294
+          ],
+          [
+            412,
+            265
+          ],
+          [
+            438,
+            224
+          ],
+          [
+            431,
+            195
+          ],
+          [
+            417,
+            167
+          ],
+          [
+            334,
+            126
+          ],
+          [
+            255,
+            182
+          ]
+        ],
+        "name": "Tar",
+        "cursor": [
+          1,
+          0
+        ],
+        "end": 2075,
+        "asset": ""
+      },
+      {
+        "at": 2075,
+        "kind": "DesignPolygon",
+        "version": 1,
+        "id": 6,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          106,
+          206,
+          264,
+          208
+        ],
+        "children": [
+          {
+            "at": 2107,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              101,
+              0,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 2163,
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 2163,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              232,
+              88,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 2221,
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 2221,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              209,
+              134,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 2280,
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 2280,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              125,
+              152,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 2338,
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 2338,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              57,
+              176,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 2396,
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 2396,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              0,
+              168,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 2453,
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 2453,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              36,
+              25,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 2510,
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 2510,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              118,
+              90,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6007,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 2567,
+            "asset": "info:20:uiCenterVertex.pcx"
+          }
+        ],
+        "resource": 0,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "polyheader": [
+          1,
+          43
+        ],
+        "magic": "YLOP",
+        "points": [
+          [
+            156,
+            245
+          ],
+          [
+            120,
+            388
+          ],
+          [
+            177,
+            396
+          ],
+          [
+            245,
+            372
+          ],
+          [
+            329,
+            354
+          ],
+          [
+            352,
+            308
+          ],
+          [
+            221,
+            220
+          ]
+        ],
+        "name": "Mud",
+        "cursor": [
+          1,
+          0
+        ],
+        "end": 2666,
+        "asset": ""
+      },
+      {
+        "at": 2666,
+        "kind": "DesignPolygon",
+        "version": 1,
+        "id": 8,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          -10,
+          232,
+          174,
+          197
+        ],
+        "children": [
+          {
+            "at": 2698,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              142,
+              0,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 2755,
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 2755,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              105,
+              145,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 2813,
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 2813,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              0,
+              165,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 2870,
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 2870,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              0,
+              31,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 2926,
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 2926,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              73,
+              84,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6007,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 2983,
+            "asset": "info:20:uiCenterVertex.pcx"
+          }
+        ],
+        "resource": 0,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "polyheader": [
+          1,
+          43
+        ],
+        "magic": "YLOP",
+        "points": [
+          [
+            4,
+            277
+          ],
+          [
+            4,
+            411
+          ],
+          [
+            109,
+            391
+          ],
+          [
+            146,
+            246
+          ]
+        ],
+        "name": "Clay",
+        "cursor": [
+          1,
+          0
+        ],
+        "end": 3059,
+        "asset": ""
+      },
+      {
+        "at": 3059,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 9,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          100,
+          100
+        ],
+        "children": [],
+        "resource": 6100,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "Bear",
+        "initial": "",
+        "entries": [
+          {
+            "at": 3120,
+            "image": 0,
+            "sound": 3100254,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "FillThePail",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:464:OP\\OEDBBE01.wav"
+            }
+          },
+          {
+            "at": 3169,
+            "image": 0,
+            "sound": 3101122,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "FoundClay",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:474:OP\\OEDHBE05.wav"
+            }
+          },
+          {
+            "at": 3216,
+            "image": 0,
+            "sound": 3101123,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "FoundMud",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:475:OP\\OEDHBE06.wav"
+            }
+          },
+          {
+            "at": 3262,
+            "image": 0,
+            "sound": 3101121,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "FoundTar",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:473:OP\\OEDHBE04.wav"
+            }
+          },
+          {
+            "at": 3308,
+            "image": 0,
+            "sound": 3100251,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "NeedShovelForClay",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:470:OP\\OEDHBE01.wav"
+            }
+          },
+          {
+            "at": 3363,
+            "image": 0,
+            "sound": 3100252,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "NeedShovelForMud",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:471:OP\\OEDHBE02.wav"
+            }
+          },
+          {
+            "at": 3417,
+            "image": 0,
+            "sound": 3100253,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "NeedShovelForTar",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:472:OP\\OEDHBE03.wav"
+            }
+          },
+          {
+            "at": 3471,
+            "image": 0,
+            "sound": 3100255,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "ThePailIsFull",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:465:OP\\OEDBBE02.wav"
+            }
+          },
+          {
+            "at": 3522,
+            "image": 0,
+            "sound": 3100250,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "UseThePailAndShovel",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:469:OP\\OEDEBE01.wav"
+            }
+          },
+          {
+            "at": 3579,
+            "image": 0,
+            "sound": 3101067,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "WrongClay",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:468:OP\\OEDBBE05.wav"
+            }
+          },
+          {
+            "at": 3626,
+            "image": 0,
+            "sound": 3101065,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "WrongMud",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:467:OP\\OEDBBE04.wav"
+            }
+          },
+          {
+            "at": 3672,
+            "image": 0,
+            "sound": 3101066,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "WrongTar",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:466:OP\\OEDBBE03.wav"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 3729,
+        "asset": "info:19:uberDefault.pcx"
+      },
+      {
+        "at": 3729,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 10,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          640,
+          480
+        ],
+        "children": [],
+        "resource": 4000279,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "Pail",
+        "initial": "",
+        "entries": [
+          {
+            "at": 3792,
+            "image": 4000292,
+            "sound": 0,
+            "overImage": 7000097,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "FullOfClay",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:562:Art\\OP\\nonlang\\OEOMCI03.pcx",
+              "overImage": "hd:9:Art\\ZZ\\nonlang\\ZORGXX01.pcx"
+            }
+          },
+          {
+            "at": 3840,
+            "image": 4000286,
+            "sound": 0,
+            "overImage": 7000097,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "FullOfMud",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:556:Art\\OP\\nonlang\\OEOMCG03.pcx",
+              "overImage": "hd:9:Art\\ZZ\\nonlang\\ZORGXX01.pcx"
+            }
+          },
+          {
+            "at": 3887,
+            "image": 4000289,
+            "sound": 0,
+            "overImage": 7000097,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "FullOfTar",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:559:Art\\OP\\nonlang\\OEOMCH03.pcx",
+              "overImage": "hd:9:Art\\ZZ\\nonlang\\ZORGXX01.pcx"
+            }
+          },
+          {
+            "at": 3934,
+            "image": 4000290,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "OneThirdFullOfClay",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:560:Art\\OP\\nonlang\\OEOMCI01.pcx"
+            }
+          },
+          {
+            "at": 3990,
+            "image": 4000284,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "OneThirdFullOfMud",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:554:Art\\OP\\nonlang\\OEOMCG01.pcx"
+            }
+          },
+          {
+            "at": 4045,
+            "image": 4000287,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "OneThirdFullOfTar",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:557:Art\\OP\\nonlang\\OEOMCH01.pcx"
+            }
+          },
+          {
+            "at": 4100,
+            "image": 4000291,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "TwoThirdsFullOfClay",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:561:Art\\OP\\nonlang\\OEOMCI02.pcx"
+            }
+          },
+          {
+            "at": 4157,
+            "image": 4000285,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "TwoThirdsFullOfMud",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:555:Art\\OP\\nonlang\\OEOMCG02.pcx"
+            }
+          },
+          {
+            "at": 4213,
+            "image": 4000288,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "TwoThirdsFullOfTar",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:558:Art\\OP\\nonlang\\OEOMCH02.pcx"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 4280,
+        "asset": "cd:548:Art\\OP\\nonlang\\OEIDCK01.pcx"
+      },
+      {
+        "at": 4280,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 11,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          399,
+          -169,
+          214,
+          140
+        ],
+        "children": [],
+        "resource": 4000280,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "Shovel",
+        "initial": "",
+        "entries": [
+          {
+            "at": 4349,
+            "image": 4000280,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Empty",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:550:Art\\OP\\nonlang\\OEIDFK01.pcx"
+            }
+          },
+          {
+            "at": 4392,
+            "image": 4000281,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "WithClay",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:551:Art\\OP\\nonlang\\OEIDFK02.pcx"
+            }
+          },
+          {
+            "at": 4438,
+            "image": 4000283,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "WithMud",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:553:Art\\OP\\nonlang\\OEIDFK04.pcx"
+            }
+          },
+          {
+            "at": 4483,
+            "image": 4000282,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "WithTar",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:552:Art\\OP\\nonlang\\OEIDFK03.pcx"
+            }
+          }
+        ],
+        "options": [
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "end": 4539,
+        "asset": "cd:550:Art\\OP\\nonlang\\OEIDFK01.pcx"
+      },
+      {
+        "at": 4539,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 12,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          640,
+          480
+        ],
+        "children": [],
+        "resource": 5000129,
+        "fields": [
+          75,
+          0,
+          0,
+          0
+        ],
+        "name": "Ojo",
+        "initial": "",
+        "entries": [
+          {
+            "at": 4601,
+            "image": 5000129,
+            "sound": 1000171,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Thanks",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:39:movies\\OP\\eng\\OETBOJ01.smk",
+              "sound": "sfx:10:ZZ\\ZOFXLG04.wav"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 4656,
+        "asset": "cd:39:movies\\OP\\eng\\OETBOJ01.smk"
+      },
+      {
+        "at": 4656,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 13,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          100,
+          100
+        ],
+        "children": [],
+        "resource": 6100,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "SFX",
+        "initial": "",
+        "entries": [
+          {
+            "at": 4716,
+            "image": 0,
+            "sound": 1000168,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Cursor",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "sfx:7:ZZ\\ZOFXLG01.wav"
+            }
+          },
+          {
+            "at": 4760,
+            "image": 0,
+            "sound": 1000173,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "DropDirt",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "sfx:40:OP\\OEFXLH02.wav"
+            }
+          },
+          {
+            "at": 4806,
+            "image": 0,
+            "sound": 1000170,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Right",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "sfx:9:ZZ\\ZOFXLG03.wav"
+            }
+          },
+          {
+            "at": 4849,
+            "image": 0,
+            "sound": 1000169,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Wrong",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "sfx:8:ZZ\\ZOFXLG02.wav"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 4903,
+        "asset": "info:19:uberDefault.pcx"
+      },
+      {
+        "at": 4903,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 15,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          100,
+          100
+        ],
+        "children": [],
+        "resource": 6100,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "SFX2",
+        "initial": "",
+        "entries": [
+          {
+            "at": 4964,
+            "image": 0,
+            "sound": 1000172,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Dig",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "sfx:39:OP\\OEFXLH01.wav"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 5016,
+        "asset": "info:19:uberDefault.pcx"
+      }
+    ],
+    "background": 4000054,
+    "screenFields": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "names": [
+      [
+        "BackButton",
+        14
+      ],
+      [
+        "Bear",
+        9
+      ],
+      [
+        "Clay",
+        8
+      ],
+      [
+        "Mud",
+        6
+      ],
+      [
+        "Ojo",
+        12
+      ],
+      [
+        "Pail",
+        10
+      ],
+      [
+        "SFX",
+        13
+      ],
+      [
+        "SFX2",
+        15
+      ],
+      [
+        "Shovel",
+        11
+      ],
+      [
+        "Tar",
+        4
+      ]
+    ],
+    "end": 5162,
+    "asset": "hd:36:Art\\OP\\nonlang\\OEBCOJ01.pcx"
+  },
+  "remainingBytes": 0,
+  "tailSha256": null
+}

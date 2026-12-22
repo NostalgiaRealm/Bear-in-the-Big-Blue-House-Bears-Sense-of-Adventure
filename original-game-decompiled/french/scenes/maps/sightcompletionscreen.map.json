@@ -1,0 +1,4551 @@
+{
+  "block": 79,
+  "version": 1,
+  "classes": [
+    [
+      "BasicObject",
+      0
+    ],
+    [
+      "ObjectNameEntry",
+      0
+    ],
+    [
+      "ScreenTransitEntry",
+      0
+    ],
+    [
+      "TransitHelper",
+      0
+    ],
+    [
+      "BasicScreen",
+      0
+    ],
+    [
+      "TransitDoor",
+      1
+    ],
+    [
+      "TransitSOB",
+      0
+    ],
+    [
+      "RsrcLabelEntry",
+      0
+    ],
+    [
+      "SpriteResourceEntry",
+      0
+    ],
+    [
+      "UberSprite",
+      2
+    ],
+    [
+      "SerialObject",
+      0
+    ],
+    [
+      "KeyedObject",
+      0
+    ],
+    [
+      "mString",
+      0
+    ],
+    [
+      "GOB",
+      0
+    ],
+    [
+      "SOB",
+      0
+    ],
+    [
+      "CSOB",
+      0
+    ],
+    [
+      "TiledSOB",
+      0
+    ],
+    [
+      "Button",
+      0
+    ],
+    [
+      "Draggable",
+      0
+    ],
+    [
+      "TimerEntry",
+      0
+    ],
+    [
+      "Timer",
+      0
+    ],
+    [
+      "Shield",
+      0
+    ],
+    [
+      "Fader",
+      0
+    ],
+    [
+      "mPoint",
+      0
+    ],
+    [
+      "mRect",
+      0
+    ],
+    [
+      "frameRect",
+      0
+    ],
+    [
+      "Handler",
+      0
+    ],
+    [
+      "Entry",
+      0
+    ],
+    [
+      "DDatabase",
+      0
+    ],
+    [
+      "DResourceSound",
+      0
+    ],
+    [
+      "mStream",
+      0
+    ],
+    [
+      "SARStream",
+      0
+    ],
+    [
+      "DResourceData",
+      0
+    ],
+    [
+      "DResource",
+      0
+    ],
+    [
+      "Vertex",
+      0
+    ],
+    [
+      "DesignPolygon",
+      1
+    ],
+    [
+      "TextBox",
+      0
+    ],
+    [
+      "TextEntryBox",
+      0
+    ],
+    [
+      "SimpleDialog",
+      0
+    ],
+    [
+      "MultiDialog",
+      0
+    ],
+    [
+      "PopupMenu",
+      0
+    ],
+    [
+      "ListBox",
+      0
+    ],
+    [
+      "Curve",
+      0
+    ],
+    [
+      "DResourcePolygon",
+      0
+    ],
+    [
+      "Event",
+      0
+    ],
+    [
+      "CollideEvent",
+      0
+    ],
+    [
+      "NetworkEvent",
+      0
+    ],
+    [
+      "InterruptEvent",
+      0
+    ],
+    [
+      "PointEvent",
+      0
+    ],
+    [
+      "ClickEvent",
+      0
+    ],
+    [
+      "CurseEvent",
+      0
+    ],
+    [
+      "KeyEvent",
+      0
+    ],
+    [
+      "RectEvent",
+      0
+    ],
+    [
+      "PaintEvent",
+      0
+    ],
+    [
+      "ScrollEvent",
+      0
+    ],
+    [
+      "UserEvent",
+      0
+    ],
+    [
+      "UserClick",
+      0
+    ],
+    [
+      "UserCurse",
+      0
+    ],
+    [
+      "UserStop",
+      0
+    ],
+    [
+      "UserSelect",
+      0
+    ],
+    [
+      "UserTimer",
+      0
+    ],
+    [
+      "UserFrameTag",
+      0
+    ],
+    [
+      "DResourceSpriteMovie",
+      0
+    ],
+    [
+      "DResourceDirAnimation",
+      0
+    ],
+    [
+      "DResourceBitmap",
+      0
+    ],
+    [
+      "DResourceMovie",
+      0
+    ],
+    [
+      "Path",
+      0
+    ],
+    [
+      "CollisionType",
+      0
+    ],
+    [
+      "CollisionManager",
+      0
+    ],
+    [
+      "DResourceRedirect",
+      0
+    ],
+    [
+      "DResourceText",
+      0
+    ],
+    [
+      "DResourceAnimation",
+      0
+    ],
+    [
+      "DResourceNumber",
+      0
+    ],
+    [
+      "TransImage",
+      0
+    ]
+  ],
+  "root": {
+    "at": 1365,
+    "kind": "BasicScreen",
+    "version": 0,
+    "id": 2,
+    "base": [
+      0,
+      0,
+      0
+    ],
+    "rect": [
+      0,
+      0,
+      640,
+      480
+    ],
+    "children": [
+      {
+        "at": 1394,
+        "kind": "UberSprite",
+        "version": 2,
+        "id": 3,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          100,
+          100
+        ],
+        "children": [],
+        "resource": 6100,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "WallPaint1",
+        "initial": "",
+        "entries": [
+          {
+            "at": 1461,
+            "image": 6020890,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "GreenElegant",
+            "tags": [],
+            "extra": [],
+            "assets": {
+              "image": "cd:610:Art\\MH\\nonlang\\MAABIK13.bin"
+            }
+          },
+          {
+            "at": 1510,
+            "image": 6021808,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "GreenSolid",
+            "tags": [],
+            "extra": [],
+            "assets": {
+              "image": "cd:619:Art\\MH\\nonlang\\MAABIK22.bin"
+            }
+          },
+          {
+            "at": 1557,
+            "image": 6019972,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "GreenSquiggly",
+            "tags": [],
+            "extra": [],
+            "assets": {
+              "image": "cd:601:Art\\MH\\nonlang\\MAABIK04.bin"
+            }
+          },
+          {
+            "at": 1607,
+            "image": 6020584,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "OrangeElegant",
+            "tags": [],
+            "extra": [],
+            "assets": {
+              "image": "cd:607:Art\\MH\\nonlang\\MAABIK10.bin"
+            }
+          },
+          {
+            "at": 1657,
+            "image": 6021502,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "OrangeSolid",
+            "tags": [],
+            "extra": [],
+            "assets": {
+              "image": "cd:616:Art\\MH\\nonlang\\MAABIK19.bin"
+            }
+          },
+          {
+            "at": 1705,
+            "image": 6019666,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "OrangeSquiggly",
+            "tags": [],
+            "extra": [],
+            "assets": {
+              "image": "cd:598:Art\\MH\\nonlang\\MAABIK01.bin"
+            }
+          },
+          {
+            "at": 1756,
+            "image": 6021196,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "PurpleElegant",
+            "tags": [],
+            "extra": [],
+            "assets": {
+              "image": "cd:613:Art\\MH\\nonlang\\MAABIK16.bin"
+            }
+          },
+          {
+            "at": 1806,
+            "image": 6022114,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "PurpleSolid",
+            "tags": [],
+            "extra": [],
+            "assets": {
+              "image": "cd:622:Art\\MH\\nonlang\\MAABIK25.bin"
+            }
+          },
+          {
+            "at": 1854,
+            "image": 6020278,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "PurpleSquiggly",
+            "tags": [],
+            "extra": [],
+            "assets": {
+              "image": "cd:604:Art\\MH\\nonlang\\MAABIK07.bin"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "end": 1915,
+        "asset": "info:19:uberDefault.pcx"
+      },
+      {
+        "at": 1915,
+        "kind": "UberSprite",
+        "version": 2,
+        "id": 4,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          100,
+          100
+        ],
+        "children": [],
+        "resource": 6100,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "WallPaint2",
+        "initial": "",
+        "entries": [
+          {
+            "at": 1982,
+            "image": 6020992,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "GreenElegant",
+            "tags": [],
+            "extra": [],
+            "assets": {
+              "image": "cd:611:Art\\MH\\nonlang\\MAABIK14.bin"
+            }
+          },
+          {
+            "at": 2031,
+            "image": 6021910,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "GreenSolid",
+            "tags": [],
+            "extra": [],
+            "assets": {
+              "image": "cd:620:Art\\MH\\nonlang\\MAABIK23.bin"
+            }
+          },
+          {
+            "at": 2078,
+            "image": 6020074,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "GreenSquiggly",
+            "tags": [],
+            "extra": [],
+            "assets": {
+              "image": "cd:602:Art\\MH\\nonlang\\MAABIK05.bin"
+            }
+          },
+          {
+            "at": 2128,
+            "image": 6020686,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "OrangeElegant",
+            "tags": [],
+            "extra": [],
+            "assets": {
+              "image": "cd:608:Art\\MH\\nonlang\\MAABIK11.bin"
+            }
+          },
+          {
+            "at": 2178,
+            "image": 6021604,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "OrangeSolid",
+            "tags": [],
+            "extra": [],
+            "assets": {
+              "image": "cd:617:Art\\MH\\nonlang\\MAABIK20.bin"
+            }
+          },
+          {
+            "at": 2226,
+            "image": 6019768,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "OrangeSquiggly",
+            "tags": [],
+            "extra": [],
+            "assets": {
+              "image": "cd:599:Art\\MH\\nonlang\\MAABIK02.bin"
+            }
+          },
+          {
+            "at": 2277,
+            "image": 6021298,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "PurpleElegant",
+            "tags": [],
+            "extra": [],
+            "assets": {
+              "image": "cd:614:Art\\MH\\nonlang\\MAABIK17.bin"
+            }
+          },
+          {
+            "at": 2327,
+            "image": 6022216,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "PurpleSolid",
+            "tags": [],
+            "extra": [],
+            "assets": {
+              "image": "cd:623:Art\\MH\\nonlang\\MAABIK26.bin"
+            }
+          },
+          {
+            "at": 2375,
+            "image": 6020380,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "PurpleSquiggly",
+            "tags": [],
+            "extra": [],
+            "assets": {
+              "image": "cd:605:Art\\MH\\nonlang\\MAABIK08.bin"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "end": 2436,
+        "asset": "info:19:uberDefault.pcx"
+      },
+      {
+        "at": 2436,
+        "kind": "UberSprite",
+        "version": 2,
+        "id": 5,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          100,
+          100
+        ],
+        "children": [],
+        "resource": 6100,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "WallPaint3",
+        "initial": "",
+        "entries": [
+          {
+            "at": 2503,
+            "image": 6021094,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "GreenElegant",
+            "tags": [],
+            "extra": [],
+            "assets": {
+              "image": "cd:612:Art\\MH\\nonlang\\MAABIK15.bin"
+            }
+          },
+          {
+            "at": 2552,
+            "image": 6022012,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "GreenSolid",
+            "tags": [],
+            "extra": [],
+            "assets": {
+              "image": "cd:621:Art\\MH\\nonlang\\MAABIK24.bin"
+            }
+          },
+          {
+            "at": 2599,
+            "image": 6020176,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "GreenSquiggly",
+            "tags": [],
+            "extra": [],
+            "assets": {
+              "image": "cd:603:Art\\MH\\nonlang\\MAABIK06.bin"
+            }
+          },
+          {
+            "at": 2649,
+            "image": 6020788,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "OrangeElegant",
+            "tags": [],
+            "extra": [],
+            "assets": {
+              "image": "cd:609:Art\\MH\\nonlang\\MAABIK12.bin"
+            }
+          },
+          {
+            "at": 2699,
+            "image": 6021706,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "OrangeSolid",
+            "tags": [],
+            "extra": [],
+            "assets": {
+              "image": "cd:618:Art\\MH\\nonlang\\MAABIK21.bin"
+            }
+          },
+          {
+            "at": 2747,
+            "image": 6019870,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "OrangeSquiggly",
+            "tags": [],
+            "extra": [],
+            "assets": {
+              "image": "cd:600:Art\\MH\\nonlang\\MAABIK03.bin"
+            }
+          },
+          {
+            "at": 2798,
+            "image": 6021400,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "PurpleElegant",
+            "tags": [],
+            "extra": [],
+            "assets": {
+              "image": "cd:615:Art\\MH\\nonlang\\MAABIK18.bin"
+            }
+          },
+          {
+            "at": 2848,
+            "image": 6022318,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "PurpleSolid",
+            "tags": [],
+            "extra": [],
+            "assets": {
+              "image": "cd:624:Art\\MH\\nonlang\\MAABIK27.bin"
+            }
+          },
+          {
+            "at": 2896,
+            "image": 6020482,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "PurpleSquiggly",
+            "tags": [],
+            "extra": [],
+            "assets": {
+              "image": "cd:606:Art\\MH\\nonlang\\MAABIK09.bin"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "end": 2957,
+        "asset": "info:19:uberDefault.pcx"
+      },
+      {
+        "at": 2957,
+        "kind": "UberSprite",
+        "version": 2,
+        "id": 6,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          100,
+          100
+        ],
+        "children": [],
+        "resource": 6100,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "PictureOnFloor",
+        "initial": "",
+        "entries": [
+          {
+            "at": 3028,
+            "image": 4001135,
+            "sound": 0,
+            "overImage": 7000097,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "BearBlue",
+            "tags": [],
+            "extra": [],
+            "assets": {
+              "image": "cd:671:Art\\MH\\nonlang\\MAOMDO05.pcx",
+              "overImage": "hd:9:Art\\ZZ\\nonlang\\ZORGXX01.pcx"
+            }
+          },
+          {
+            "at": 3073,
+            "image": 4001136,
+            "sound": 0,
+            "overImage": 7000097,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "BearBrown",
+            "tags": [],
+            "extra": [],
+            "assets": {
+              "image": "cd:672:Art\\MH\\nonlang\\MAOMDO06.pcx",
+              "overImage": "hd:9:Art\\ZZ\\nonlang\\ZORGXX01.pcx"
+            }
+          },
+          {
+            "at": 3119,
+            "image": 4001137,
+            "sound": 0,
+            "overImage": 7000097,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "BearGold",
+            "tags": [],
+            "extra": [],
+            "assets": {
+              "image": "cd:673:Art\\MH\\nonlang\\MAOMDO07.pcx",
+              "overImage": "hd:9:Art\\ZZ\\nonlang\\ZORGXX01.pcx"
+            }
+          },
+          {
+            "at": 3164,
+            "image": 4001141,
+            "sound": 0,
+            "overImage": 7000097,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "CheeseBlue",
+            "tags": [],
+            "extra": [],
+            "assets": {
+              "image": "cd:685:Art\\MH\\nonlang\\MAOMDQ05.pcx",
+              "overImage": "hd:9:Art\\ZZ\\nonlang\\ZORGXX01.pcx"
+            }
+          },
+          {
+            "at": 3211,
+            "image": 4001142,
+            "sound": 0,
+            "overImage": 7000097,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "CheeseBrown",
+            "tags": [],
+            "extra": [],
+            "assets": {
+              "image": "cd:686:Art\\MH\\nonlang\\MAOMDQ06.pcx",
+              "overImage": "hd:9:Art\\ZZ\\nonlang\\ZORGXX01.pcx"
+            }
+          },
+          {
+            "at": 3259,
+            "image": 4001143,
+            "sound": 0,
+            "overImage": 7000097,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "CheeseGold",
+            "tags": [],
+            "extra": [],
+            "assets": {
+              "image": "cd:687:Art\\MH\\nonlang\\MAOMDQ07.pcx",
+              "overImage": "hd:9:Art\\ZZ\\nonlang\\ZORGXX01.pcx"
+            }
+          },
+          {
+            "at": 3306,
+            "image": 4001138,
+            "sound": 0,
+            "overImage": 7000097,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "TutterBlue",
+            "tags": [],
+            "extra": [],
+            "assets": {
+              "image": "cd:678:Art\\MH\\nonlang\\MAOMDP05.pcx",
+              "overImage": "hd:9:Art\\ZZ\\nonlang\\ZORGXX01.pcx"
+            }
+          },
+          {
+            "at": 3353,
+            "image": 4001139,
+            "sound": 0,
+            "overImage": 7000097,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "TutterBrown",
+            "tags": [],
+            "extra": [],
+            "assets": {
+              "image": "cd:679:Art\\MH\\nonlang\\MAOMDP06.pcx",
+              "overImage": "hd:9:Art\\ZZ\\nonlang\\ZORGXX01.pcx"
+            }
+          },
+          {
+            "at": 3401,
+            "image": 4001140,
+            "sound": 0,
+            "overImage": 7000097,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "TutterGold",
+            "tags": [],
+            "extra": [],
+            "assets": {
+              "image": "cd:680:Art\\MH\\nonlang\\MAOMDP07.pcx",
+              "overImage": "hd:9:Art\\ZZ\\nonlang\\ZORGXX01.pcx"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          7000097,
+          0
+        ],
+        "end": 3458,
+        "asset": "info:19:uberDefault.pcx"
+      },
+      {
+        "at": 3458,
+        "kind": "UberSprite",
+        "version": 2,
+        "id": 7,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          640,
+          480
+        ],
+        "children": [],
+        "resource": 4000931,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "LightFurniture",
+        "initial": "",
+        "entries": [
+          {
+            "at": 3531,
+            "image": 4000862,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Hook",
+            "tags": [],
+            "extra": [],
+            "assets": {
+              "image": "cd:657:Art\\MH\\nonlang\\MAIDIB01.pcx"
+            }
+          },
+          {
+            "at": 3572,
+            "image": 4000931,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Table",
+            "tags": [],
+            "extra": [],
+            "assets": {
+              "image": "cd:688:Art\\MH\\nonlang\\MAOMIL01.pcx"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "end": 3624,
+        "asset": "cd:688:Art\\MH\\nonlang\\MAOMIL01.pcx"
+      },
+      {
+        "at": 3624,
+        "kind": "UberSprite",
+        "version": 2,
+        "id": 8,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          640,
+          480
+        ],
+        "children": [],
+        "resource": 4001228,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "Stool",
+        "initial": "",
+        "entries": [],
+        "options": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "end": 3698,
+        "asset": "cd:645:Art\\MH\\nonlang\\MAICLO01.pcx"
+      },
+      {
+        "at": 3698,
+        "kind": "UberSprite",
+        "version": 2,
+        "id": 9,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          640,
+          480
+        ],
+        "children": [],
+        "resource": 4000874,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "LightOnStool",
+        "initial": "",
+        "entries": [
+          {
+            "at": 3769,
+            "image": 4000873,
+            "sound": 0,
+            "overImage": 7000097,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Chandelier",
+            "tags": [],
+            "extra": [],
+            "assets": {
+              "image": "cd:661:Art\\MH\\nonlang\\MAOMDI01.pcx",
+              "overImage": "hd:9:Art\\ZZ\\nonlang\\ZORGXX01.pcx"
+            }
+          },
+          {
+            "at": 3816,
+            "image": 4000874,
+            "sound": 0,
+            "overImage": 7000097,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "DiscoBall",
+            "tags": [],
+            "extra": [],
+            "assets": {
+              "image": "cd:662:Art\\MH\\nonlang\\MAOMDJ01.pcx",
+              "overImage": "hd:9:Art\\ZZ\\nonlang\\ZORGXX01.pcx"
+            }
+          },
+          {
+            "at": 3862,
+            "image": 4001160,
+            "sound": 0,
+            "overImage": 7000097,
+            "overSound": 0,
+            "flags": [
+              0,
+              128512,
+              61440,
+              0
+            ],
+            "label": "LavaLamp",
+            "tags": [],
+            "extra": [],
+            "assets": {
+              "image": "cd:659:Art\\MH\\nonlang\\MAIDIJ01.pcx",
+              "overImage": "hd:9:Art\\ZZ\\nonlang\\ZORGXX01.pcx"
+            }
+          },
+          {
+            "at": 3907,
+            "image": 4001160,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "NA",
+            "tags": [],
+            "extra": [],
+            "assets": {
+              "image": "cd:659:Art\\MH\\nonlang\\MAIDIJ01.pcx"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          7000097,
+          0
+        ],
+        "end": 3956,
+        "asset": "cd:662:Art\\MH\\nonlang\\MAOMDJ01.pcx"
+      },
+      {
+        "at": 3956,
+        "kind": "UberSprite",
+        "version": 2,
+        "id": 10,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          100,
+          100
+        ],
+        "children": [],
+        "resource": 6100,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "Background",
+        "initial": "",
+        "entries": [
+          {
+            "at": 4023,
+            "image": 4000867,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "ChandelierGreen",
+            "tags": [],
+            "extra": [],
+            "assets": {
+              "image": "hd:105:Art\\MH\\nonlang\\MABMXX04.pcx"
+            }
+          },
+          {
+            "at": 4075,
+            "image": 4000869,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "ChandelierOrange",
+            "tags": [],
+            "extra": [],
+            "assets": {
+              "image": "hd:107:Art\\MH\\nonlang\\MABMXX06.pcx"
+            }
+          },
+          {
+            "at": 4128,
+            "image": 4000868,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "ChandelierPurple",
+            "tags": [],
+            "extra": [],
+            "assets": {
+              "image": "hd:106:Art\\MH\\nonlang\\MABMXX05.pcx"
+            }
+          },
+          {
+            "at": 4181,
+            "image": 4000864,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "DiscoBallGreen",
+            "tags": [],
+            "extra": [],
+            "assets": {
+              "image": "hd:102:Art\\MH\\nonlang\\MABMXX01.pcx"
+            }
+          },
+          {
+            "at": 4232,
+            "image": 4000866,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "DiscoBallOrange",
+            "tags": [],
+            "extra": [],
+            "assets": {
+              "image": "hd:104:Art\\MH\\nonlang\\MABMXX03.pcx"
+            }
+          },
+          {
+            "at": 4284,
+            "image": 4000865,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "DiscoBallPurple",
+            "tags": [],
+            "extra": [],
+            "assets": {
+              "image": "hd:103:Art\\MH\\nonlang\\MABMXX02.pcx"
+            }
+          },
+          {
+            "at": 4336,
+            "image": 4000870,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "LavaLampGreen",
+            "tags": [],
+            "extra": [],
+            "assets": {
+              "image": "hd:108:Art\\MH\\nonlang\\MABMXX07.pcx"
+            }
+          },
+          {
+            "at": 4386,
+            "image": 4000872,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "LavaLampOrange",
+            "tags": [],
+            "extra": [],
+            "assets": {
+              "image": "hd:110:Art\\MH\\nonlang\\MABMXX09.pcx"
+            }
+          },
+          {
+            "at": 4437,
+            "image": 4000871,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "LavaLampPurple",
+            "tags": [],
+            "extra": [],
+            "assets": {
+              "image": "hd:109:Art\\MH\\nonlang\\MABMXX08.pcx"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "end": 4498,
+        "asset": "info:19:uberDefault.pcx"
+      },
+      {
+        "at": 4498,
+        "kind": "UberSprite",
+        "version": 2,
+        "id": 11,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          100,
+          100
+        ],
+        "children": [],
+        "resource": 6100,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "Bear",
+        "initial": "",
+        "entries": [
+          {
+            "at": 4559,
+            "image": 0,
+            "sound": 3100358,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Chandelier",
+            "tags": [],
+            "extra": [],
+            "assets": {
+              "sound": "vo:413:MH\\MADEBE03.wav"
+            }
+          },
+          {
+            "at": 4606,
+            "image": 0,
+            "sound": 3100356,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "DiscoBall",
+            "tags": [],
+            "extra": [],
+            "assets": {
+              "sound": "vo:411:MH\\MADEBE01.wav"
+            }
+          },
+          {
+            "at": 4652,
+            "image": 0,
+            "sound": 3100357,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "LavaLamp",
+            "tags": [],
+            "extra": [],
+            "assets": {
+              "sound": "vo:412:MH\\MADEBE02.wav"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "end": 4707,
+        "asset": "info:19:uberDefault.pcx"
+      },
+      {
+        "at": 4707,
+        "kind": "UberSprite",
+        "version": 2,
+        "id": 12,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          640,
+          480
+        ],
+        "children": [],
+        "resource": 4000876,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "PaintBucket",
+        "initial": "",
+        "entries": [
+          {
+            "at": 4777,
+            "image": 4000876,
+            "sound": 0,
+            "overImage": 7000097,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Green",
+            "tags": [],
+            "extra": [],
+            "assets": {
+              "image": "cd:665:Art\\MH\\nonlang\\MAOMDM01.pcx",
+              "overImage": "hd:9:Art\\ZZ\\nonlang\\ZORGXX01.pcx"
+            }
+          },
+          {
+            "at": 4819,
+            "image": 4000876,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "GreenUnclickable",
+            "tags": [],
+            "extra": [],
+            "assets": {
+              "image": "cd:665:Art\\MH\\nonlang\\MAOMDM01.pcx"
+            }
+          },
+          {
+            "at": 4872,
+            "image": 4000877,
+            "sound": 0,
+            "overImage": 7000097,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Orange",
+            "tags": [],
+            "extra": [],
+            "assets": {
+              "image": "cd:666:Art\\MH\\nonlang\\MAOMDN01.pcx",
+              "overImage": "hd:9:Art\\ZZ\\nonlang\\ZORGXX01.pcx"
+            }
+          },
+          {
+            "at": 4915,
+            "image": 4000877,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "OrangeUnclickable",
+            "tags": [],
+            "extra": [],
+            "assets": {
+              "image": "cd:666:Art\\MH\\nonlang\\MAOMDN01.pcx"
+            }
+          },
+          {
+            "at": 4969,
+            "image": 4000875,
+            "sound": 0,
+            "overImage": 7000097,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Purple",
+            "tags": [],
+            "extra": [],
+            "assets": {
+              "image": "cd:664:Art\\MH\\nonlang\\MAOMDL01.pcx",
+              "overImage": "hd:9:Art\\ZZ\\nonlang\\ZORGXX01.pcx"
+            }
+          },
+          {
+            "at": 5012,
+            "image": 4000875,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "PurpleUnclickable",
+            "tags": [],
+            "extra": [],
+            "assets": {
+              "image": "cd:664:Art\\MH\\nonlang\\MAOMDL01.pcx"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          7000097,
+          0
+        ],
+        "end": 5076,
+        "asset": "cd:665:Art\\MH\\nonlang\\MAOMDM01.pcx"
+      },
+      {
+        "at": 5076,
+        "kind": "UberSprite",
+        "version": 2,
+        "id": 13,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          100,
+          100
+        ],
+        "children": [],
+        "resource": 6100,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "Picture",
+        "initial": "",
+        "entries": [
+          {
+            "at": 5140,
+            "image": 4000878,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "BearBlue",
+            "tags": [],
+            "extra": [],
+            "assets": {
+              "image": "cd:667:Art\\MH\\nonlang\\MAOMDO01.pcx"
+            }
+          },
+          {
+            "at": 5185,
+            "image": 4000921,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "BearBrown",
+            "tags": [],
+            "extra": [],
+            "assets": {
+              "image": "cd:669:Art\\MH\\nonlang\\MAOMDO03.pcx"
+            }
+          },
+          {
+            "at": 5231,
+            "image": 4000922,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "BearGold",
+            "tags": [],
+            "extra": [],
+            "assets": {
+              "image": "cd:670:Art\\MH\\nonlang\\MAOMDO04.pcx"
+            }
+          },
+          {
+            "at": 5276,
+            "image": 4000879,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "BearMaster",
+            "tags": [],
+            "extra": [],
+            "assets": {
+              "image": "cd:668:Art\\MH\\nonlang\\MAOMDO02.pcx"
+            }
+          },
+          {
+            "at": 5323,
+            "image": 4000882,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "CheeseBlue",
+            "tags": [],
+            "extra": [],
+            "assets": {
+              "image": "cd:681:Art\\MH\\nonlang\\MAOMDQ01.pcx"
+            }
+          },
+          {
+            "at": 5370,
+            "image": 4000925,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "CheeseBrown",
+            "tags": [],
+            "extra": [],
+            "assets": {
+              "image": "cd:683:Art\\MH\\nonlang\\MAOMDQ03.pcx"
+            }
+          },
+          {
+            "at": 5418,
+            "image": 4000926,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "CheeseGold",
+            "tags": [],
+            "extra": [],
+            "assets": {
+              "image": "cd:684:Art\\MH\\nonlang\\MAOMDQ04.pcx"
+            }
+          },
+          {
+            "at": 5465,
+            "image": 4000881,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "CheeseMaster",
+            "tags": [],
+            "extra": [],
+            "assets": {
+              "image": "cd:675:Art\\MH\\nonlang\\MAOMDP02.pcx"
+            }
+          },
+          {
+            "at": 5514,
+            "image": 4000880,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "TutterBlue",
+            "tags": [],
+            "extra": [],
+            "assets": {
+              "image": "cd:674:Art\\MH\\nonlang\\MAOMDP01.pcx"
+            }
+          },
+          {
+            "at": 5561,
+            "image": 4000923,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "TutterBrown",
+            "tags": [],
+            "extra": [],
+            "assets": {
+              "image": "cd:676:Art\\MH\\nonlang\\MAOMDP03.pcx"
+            }
+          },
+          {
+            "at": 5609,
+            "image": 4000924,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "TutterGold",
+            "tags": [],
+            "extra": [],
+            "assets": {
+              "image": "cd:677:Art\\MH\\nonlang\\MAOMDP04.pcx"
+            }
+          },
+          {
+            "at": 5656,
+            "image": 4000883,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "TutterMaster",
+            "tags": [],
+            "extra": [],
+            "assets": {
+              "image": "cd:682:Art\\MH\\nonlang\\MAOMDQ02.pcx"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "end": 5715,
+        "asset": "info:19:uberDefault.pcx"
+      },
+      {
+        "at": 5715,
+        "kind": "DesignPolygon",
+        "version": 1,
+        "id": 15,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          181,
+          -11,
+          275,
+          413
+        ],
+        "children": [
+          {
+            "at": 5747,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              243,
+              0,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 5804,
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 5804,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              241,
+              381,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 5863,
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 5863,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              1,
+              379,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 5921,
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 5921,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              0,
+              4,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 5977,
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 5977,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              123,
+              192,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6007,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 6035,
+            "asset": "info:20:uiCenterVertex.pcx"
+          }
+        ],
+        "resource": 0,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "polyheader": [
+          1,
+          43
+        ],
+        "magic": "YLOP",
+        "points": [
+          [
+            195,
+            7
+          ],
+          [
+            196,
+            382
+          ],
+          [
+            436,
+            384
+          ],
+          [
+            438,
+            3
+          ]
+        ],
+        "name": "WallPoly2",
+        "cursor": [
+          1,
+          0
+        ],
+        "end": 6116,
+        "asset": ""
+      },
+      {
+        "at": 6116,
+        "kind": "DesignPolygon",
+        "version": 1,
+        "id": 17,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          413,
+          -12,
+          242,
+          421
+        ],
+        "children": [
+          {
+            "at": 6148,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              210,
+              0,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 6205,
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 6205,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              206,
+              389,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 6264,
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 6264,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              0,
+              379,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 6321,
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 6321,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              1,
+              4,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 6378,
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 6378,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              107,
+              196,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6007,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 6436,
+            "asset": "info:20:uiCenterVertex.pcx"
+          }
+        ],
+        "resource": 0,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "polyheader": [
+          1,
+          43
+        ],
+        "magic": "YLOP",
+        "points": [
+          [
+            428,
+            6
+          ],
+          [
+            427,
+            381
+          ],
+          [
+            633,
+            391
+          ],
+          [
+            637,
+            2
+          ]
+        ],
+        "name": "WallPoly3",
+        "cursor": [
+          1,
+          0
+        ],
+        "end": 6517,
+        "asset": ""
+      },
+      {
+        "at": 6517,
+        "kind": "DesignPolygon",
+        "version": 1,
+        "id": 19,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          -3,
+          -11,
+          222,
+          410
+        ],
+        "children": [
+          {
+            "at": 6548,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              188,
+              0,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 6605,
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 6605,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              190,
+              377,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 6664,
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 6664,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              0,
+              378,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 6721,
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 6721,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              4,
+              1,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 6778,
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 6778,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              97,
+              191,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6007,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 6836,
+            "asset": "info:20:uiCenterVertex.pcx"
+          }
+        ],
+        "resource": 0,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "polyheader": [
+          1,
+          43
+        ],
+        "magic": "YLOP",
+        "points": [
+          [
+            15,
+            4
+          ],
+          [
+            11,
+            381
+          ],
+          [
+            201,
+            380
+          ],
+          [
+            199,
+            3
+          ]
+        ],
+        "name": "WallPoly1",
+        "cursor": [
+          1,
+          0
+        ],
+        "end": 6917,
+        "asset": ""
+      },
+      {
+        "at": 6917,
+        "kind": "UberSprite",
+        "version": 2,
+        "id": 20,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          46,
+          117
+        ],
+        "children": [],
+        "resource": 4000863,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "PaintBrushCursor",
+        "initial": "",
+        "entries": [],
+        "options": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "end": 7000,
+        "asset": "cd:658:Art\\MH\\nonlang\\MAIDIC01.pcx"
+      },
+      {
+        "at": 7000,
+        "kind": "DesignPolygon",
+        "version": 1,
+        "id": 22,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          -2,
+          88,
+          294,
+          107
+        ],
+        "children": [
+          {
+            "at": 7030,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              262,
+              0,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 7087,
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 7087,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              262,
+              75,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 7145,
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 7145,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              0,
+              75,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 7201,
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 7201,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              0,
+              0,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 7256,
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 7256,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              133,
+              39,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6007,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 7314,
+            "asset": "info:20:uiCenterVertex.pcx"
+          }
+        ],
+        "resource": 0,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "polyheader": [
+          1,
+          43
+        ],
+        "magic": "YLOP",
+        "points": [
+          [
+            12,
+            102
+          ],
+          [
+            12,
+            177
+          ],
+          [
+            274,
+            177
+          ],
+          [
+            274,
+            102
+          ]
+        ],
+        "name": "WallPicturePoly1",
+        "cursor": [
+          1,
+          0
+        ],
+        "end": 7402,
+        "asset": ""
+      },
+      {
+        "at": 7402,
+        "kind": "DesignPolygon",
+        "version": 1,
+        "id": 24,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          253,
+          87,
+          146,
+          108
+        ],
+        "children": [
+          {
+            "at": 7433,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              113,
+              1,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 7490,
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 7490,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              114,
+              76,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 7547,
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 7547,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              2,
+              76,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 7604,
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 7604,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              0,
+              0,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 7659,
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 7659,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              59,
+              40,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6007,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 7716,
+            "asset": "info:20:uiCenterVertex.pcx"
+          }
+        ],
+        "resource": 0,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "polyheader": [
+          1,
+          43
+        ],
+        "magic": "YLOP",
+        "points": [
+          [
+            267,
+            101
+          ],
+          [
+            269,
+            177
+          ],
+          [
+            381,
+            177
+          ],
+          [
+            380,
+            102
+          ]
+        ],
+        "name": "WallPicturePoly2",
+        "cursor": [
+          1,
+          0
+        ],
+        "end": 7804,
+        "asset": ""
+      },
+      {
+        "at": 7804,
+        "kind": "DesignPolygon",
+        "version": 1,
+        "id": 26,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          355,
+          90,
+          299,
+          104
+        ],
+        "children": [
+          {
+            "at": 7835,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              267,
+              1,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 7893,
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 7893,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              267,
+              72,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 7951,
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 7951,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              5,
+              72,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 8008,
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 8008,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              0,
+              0,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 8063,
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 8063,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              135,
+              38,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6007,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 8121,
+            "asset": "info:20:uiCenterVertex.pcx"
+          }
+        ],
+        "resource": 0,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "polyheader": [
+          1,
+          43
+        ],
+        "magic": "YLOP",
+        "points": [
+          [
+            369,
+            104
+          ],
+          [
+            374,
+            176
+          ],
+          [
+            636,
+            176
+          ],
+          [
+            636,
+            105
+          ]
+        ],
+        "name": "WallPicturePoly3",
+        "cursor": [
+          1,
+          0
+        ],
+        "end": 8209,
+        "asset": ""
+      },
+      {
+        "at": 8209,
+        "kind": "UberSprite",
+        "version": 2,
+        "id": 27,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          100,
+          100
+        ],
+        "children": [],
+        "resource": 6100,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "Tutter",
+        "initial": "",
+        "entries": [
+          {
+            "at": 8272,
+            "image": 0,
+            "sound": 3100353,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Chandelier",
+            "tags": [],
+            "extra": [],
+            "assets": {
+              "sound": "vo:417:MH\\MADETU04.wav"
+            }
+          },
+          {
+            "at": 8319,
+            "image": 0,
+            "sound": 3100354,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "CloseYourEyes",
+            "tags": [],
+            "extra": [],
+            "assets": {
+              "sound": "vo:418:MH\\MADETU05.wav"
+            }
+          },
+          {
+            "at": 8369,
+            "image": 0,
+            "sound": 3100353,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "DiscoBall",
+            "tags": [],
+            "extra": [],
+            "assets": {
+              "sound": "vo:417:MH\\MADETU04.wav"
+            }
+          },
+          {
+            "at": 8415,
+            "image": 0,
+            "sound": 3100347,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "HangPicture",
+            "tags": [],
+            "extra": [],
+            "assets": {
+              "sound": "vo:415:MH\\MADETU02.wav"
+            }
+          },
+          {
+            "at": 8463,
+            "image": 0,
+            "sound": 3100344,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Intro",
+            "tags": [],
+            "extra": [],
+            "assets": {
+              "sound": "vo:414:MH\\MADETU01.wav"
+            }
+          },
+          {
+            "at": 8505,
+            "image": 0,
+            "sound": 3100352,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "LavaLamp",
+            "tags": [],
+            "extra": [],
+            "assets": {
+              "sound": "vo:416:MH\\MADETU03.wav"
+            }
+          },
+          {
+            "at": 8550,
+            "image": 5000153,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "LookAtMyHouse",
+            "tags": [],
+            "extra": [],
+            "assets": {
+              "image": "cd:54:movies\\MH\\eng\\MATETU01.smk"
+            }
+          },
+          {
+            "at": 8600,
+            "image": 0,
+            "sound": 3100348,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "MovePicLeft",
+            "tags": [],
+            "extra": [],
+            "assets": {
+              "sound": "vo:419:MH\\MADHTU01.wav"
+            }
+          },
+          {
+            "at": 8648,
+            "image": 0,
+            "sound": 3100349,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "MovePicRight",
+            "tags": [],
+            "extra": [],
+            "assets": {
+              "sound": "vo:420:MH\\MADHTU02.wav"
+            }
+          },
+          {
+            "at": 8697,
+            "image": 0,
+            "sound": 3100346,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "PaintEveryInch",
+            "tags": [],
+            "extra": [],
+            "assets": {
+              "sound": "vo:409:MH\\MADBTU02.wav"
+            }
+          },
+          {
+            "at": 8748,
+            "image": 0,
+            "sound": 3100345,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "PaintWallFirst",
+            "tags": [],
+            "extra": [],
+            "assets": {
+              "sound": "vo:408:MH\\MADBTU01.wav"
+            }
+          },
+          {
+            "at": 8799,
+            "image": 0,
+            "sound": 3100351,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "PicturePerfect",
+            "tags": [],
+            "extra": [],
+            "assets": {
+              "sound": "vo:410:MH\\MADBTU03.wav"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "end": 8860,
+        "asset": "info:19:uberDefault.pcx"
+      },
+      {
+        "at": 8860,
+        "kind": "UberSprite",
+        "version": 2,
+        "id": 28,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          640,
+          480
+        ],
+        "children": [],
+        "resource": 4000862,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "Hook",
+        "initial": "",
+        "entries": [],
+        "options": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "end": 8933,
+        "asset": "cd:657:Art\\MH\\nonlang\\MAIDIB01.pcx"
+      },
+      {
+        "at": 8933,
+        "kind": "UberSprite",
+        "version": 2,
+        "id": 29,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          100,
+          100
+        ],
+        "children": [],
+        "resource": 6100,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "Light",
+        "initial": "",
+        "entries": [
+          {
+            "at": 8995,
+            "image": 4001185,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Chandelier",
+            "tags": [],
+            "extra": [],
+            "assets": {
+              "image": "cd:647:Art\\MH\\nonlang\\MAIDDI02.pcx"
+            }
+          },
+          {
+            "at": 9042,
+            "image": 4001186,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "DiscoBall",
+            "tags": [],
+            "extra": [],
+            "assets": {
+              "image": "cd:649:Art\\MH\\nonlang\\MAIDDJ02.pcx"
+            }
+          },
+          {
+            "at": 9088,
+            "image": 4001187,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "LavaLamp",
+            "tags": [],
+            "extra": [],
+            "assets": {
+              "image": "cd:660:Art\\MH\\nonlang\\MAIDIJ02.pcx"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "end": 9143,
+        "asset": "info:19:uberDefault.pcx"
+      },
+      {
+        "at": 9143,
+        "kind": "DesignPolygon",
+        "version": 1,
+        "id": 31,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          259,
+          8,
+          110,
+          95
+        ],
+        "children": [
+          {
+            "at": 9173,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              63,
+              0,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 9229,
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 9229,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              78,
+              62,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 9286,
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 9286,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              0,
+              63,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 9342,
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 9342,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              8,
+              1,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 9399,
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 9399,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              41,
+              33,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6007,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 9456,
+            "asset": "info:20:uiCenterVertex.pcx"
+          }
+        ],
+        "resource": 0,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "polyheader": [
+          1,
+          43
+        ],
+        "magic": "YLOP",
+        "points": [
+          [
+            281,
+            23
+          ],
+          [
+            273,
+            85
+          ],
+          [
+            351,
+            84
+          ],
+          [
+            336,
+            22
+          ]
+        ],
+        "name": "HookPoly",
+        "cursor": [
+          1,
+          0
+        ],
+        "end": 9536,
+        "asset": ""
+      },
+      {
+        "at": 9536,
+        "kind": "DesignPolygon",
+        "version": 1,
+        "id": 33,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          296,
+          306,
+          129,
+          81
+        ],
+        "children": [
+          {
+            "at": 9568,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              97,
+              0,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 9624,
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 9624,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              97,
+              49,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 9681,
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 9681,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              1,
+              49,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 9738,
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 9738,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              0,
+              0,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 9793,
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 9793,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              50,
+              26,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6007,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 9850,
+            "asset": "info:20:uiCenterVertex.pcx"
+          }
+        ],
+        "resource": 0,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "polyheader": [
+          1,
+          43
+        ],
+        "magic": "YLOP",
+        "points": [
+          [
+            310,
+            320
+          ],
+          [
+            311,
+            369
+          ],
+          [
+            407,
+            369
+          ],
+          [
+            407,
+            320
+          ]
+        ],
+        "name": "TablePoly",
+        "cursor": [
+          1,
+          0
+        ],
+        "end": 9931,
+        "asset": ""
+      },
+      {
+        "at": 9931,
+        "kind": "UberSprite",
+        "version": 2,
+        "id": 34,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          100,
+          100
+        ],
+        "children": [],
+        "resource": 6100,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "Sfx",
+        "initial": "",
+        "entries": [
+          {
+            "at": 9991,
+            "image": 0,
+            "sound": 1000231,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Paint",
+            "tags": [],
+            "extra": [],
+            "assets": {
+              "sound": "sfx:45:MH\\MAFXLJ08.wav"
+            }
+          },
+          {
+            "at": 10033,
+            "image": 0,
+            "sound": 1000168,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Pop",
+            "tags": [],
+            "extra": [],
+            "assets": {
+              "sound": "sfx:7:ZZ\\ZOFXLG01.wav"
+            }
+          },
+          {
+            "at": 10073,
+            "image": 0,
+            "sound": 1000170,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Right",
+            "tags": [],
+            "extra": [],
+            "assets": {
+              "sound": "sfx:9:ZZ\\ZOFXLG03.wav"
+            }
+          },
+          {
+            "at": 10115,
+            "image": 0,
+            "sound": 1000169,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Wrong",
+            "tags": [],
+            "extra": [],
+            "assets": {
+              "sound": "sfx:8:ZZ\\ZOFXLG02.wav"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "end": 10167,
+        "asset": "info:19:uberDefault.pcx"
+      },
+      {
+        "at": 10167,
+        "kind": "UberSprite",
+        "version": 2,
+        "id": 35,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          100,
+          100
+        ],
+        "children": [],
+        "resource": 6100,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "DEFAULT",
+        "initial": "",
+        "entries": [
+          {
+            "at": 10231,
+            "image": 0,
+            "sound": 1000222,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              1,
+              0,
+              0
+            ],
+            "label": "MUSIC",
+            "tags": [],
+            "extra": [],
+            "assets": {
+              "sound": "sfx:3:ZZ\\ZOFXKY01.wav"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "end": 10283,
+        "asset": "info:19:uberDefault.pcx"
+      }
+    ],
+    "background": 4000852,
+    "screenFields": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "names": [
+      [
+        "Background",
+        10
+      ],
+      [
+        "Bear",
+        11
+      ],
+      [
+        "DEFAULT",
+        35
+      ],
+      [
+        "Hook",
+        28
+      ],
+      [
+        "HookPoly",
+        31
+      ],
+      [
+        "Light",
+        29
+      ],
+      [
+        "LightFurniture",
+        7
+      ],
+      [
+        "LightOnStool",
+        9
+      ],
+      [
+        "PaintBrushCursor",
+        20
+      ],
+      [
+        "PaintBucket",
+        12
+      ],
+      [
+        "Picture",
+        13
+      ],
+      [
+        "PictureOnFloor",
+        6
+      ],
+      [
+        "Sfx",
+        34
+      ],
+      [
+        "Stool",
+        8
+      ],
+      [
+        "TablePoly",
+        33
+      ],
+      [
+        "Tutter",
+        27
+      ],
+      [
+        "WallPaint1",
+        3
+      ],
+      [
+        "WallPaint2",
+        4
+      ],
+      [
+        "WallPaint3",
+        5
+      ],
+      [
+        "WallPicturePoly1",
+        22
+      ],
+      [
+        "WallPicturePoly2",
+        24
+      ],
+      [
+        "WallPicturePoly3",
+        26
+      ],
+      [
+        "WallPoly1",
+        19
+      ],
+      [
+        "WallPoly2",
+        15
+      ],
+      [
+        "WallPoly3",
+        17
+      ]
+    ],
+    "end": 10745,
+    "asset": "hd:101:Art\\MH\\nonlang\\MABCXX01.pcx"
+  },
+  "remainingBytes": 140,
+  "tailSha256": "0570524b7aca79dcd9c5198aace7c7508409563a6815baa29c49d0287da92bb4"
+}

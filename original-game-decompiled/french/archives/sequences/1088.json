@@ -1,0 +1,91 @@
+{
+  "block": 1088,
+  "path": "art\\ki\\nonlang\\kbadhq02.bin",
+  "directives": [],
+  "bytes": 13458,
+  "parsed": 13458,
+  "tail": 0,
+  "tailSha256": null,
+  "frames": [
+    {
+      "offset": 8,
+      "frame": 1,
+      "draw": [
+        {
+          "offset": 16,
+          "channel": 1,
+          "cast": 1,
+          "xywh": [
+            0,
+            0,
+            640,
+            480
+          ]
+        }
+      ]
+    },
+    {
+      "offset": 25,
+      "frame": 2,
+      "draw": [
+        {
+          "offset": 33,
+          "channel": 1,
+          "cast": 2,
+          "xywh": [
+            0,
+            0,
+            640,
+            480
+          ]
+        }
+      ]
+    }
+  ],
+  "paths": [
+    {
+      "offset": 46,
+      "label": "Static",
+      "first": 1,
+      "last": 1
+    },
+    {
+      "offset": 64,
+      "label": "Active",
+      "first": 2,
+      "last": 2
+    }
+  ],
+  "width": 640,
+  "height": 480,
+  "assets": [
+    {
+      "offset": 98,
+      "cast": 1,
+      "width": 94,
+      "height": 82,
+      "a": 0,
+      "pixelStart": 122,
+      "pixelCount": 6196,
+      "runStart": 6318,
+      "runBytes": 460,
+      "extra": 0,
+      "indexSha256": "8503f7bfd7620b9431ff7882c607750ccc65fd524ceb219c8eae6a353a8e4596",
+      "coverageSha256": "27f481a9c2357db09b49a0b27a260c1ff2efbd38845640c21532140dc10d94fd"
+    },
+    {
+      "offset": 6778,
+      "cast": 2,
+      "width": 94,
+      "height": 82,
+      "a": 0,
+      "pixelStart": 6802,
+      "pixelCount": 6196,
+      "runStart": 12998,
+      "runBytes": 460,
+      "extra": 0,
+      "indexSha256": "3998898ed76821e44a92fa1ec5f2bdc4f566f04c24bbc14a521ac8be7a3d36ff",
+      "coverageSha256": "27f481a9c2357db09b49a0b27a260c1ff2efbd38845640c21532140dc10d94fd"
+    }
+  ]
+}

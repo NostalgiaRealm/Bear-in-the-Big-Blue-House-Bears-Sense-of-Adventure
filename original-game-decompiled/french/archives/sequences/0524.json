@@ -1,0 +1,415 @@
+{
+  "block": 524,
+  "path": "art\\th\\nonlang\\tvabky01.bin",
+  "directives": [
+    {
+      "id": 6039413,
+      "fps": 10,
+      "companion": 8039414,
+      "comment": "tvabky01 Clickables - Bathroom - Tub"
+    }
+  ],
+  "bytes": 155108,
+  "parsed": 155108,
+  "tail": 0,
+  "tailSha256": null,
+  "frames": [
+    {
+      "offset": 8,
+      "frame": 1,
+      "draw": [
+        {
+          "offset": 16,
+          "channel": 1,
+          "cast": 10,
+          "xywh": [
+            0,
+            0,
+            640,
+            480
+          ]
+        },
+        {
+          "offset": 25,
+          "channel": 2,
+          "cast": 1,
+          "xywh": [
+            249,
+            96,
+            187,
+            213
+          ]
+        }
+      ]
+    },
+    {
+      "offset": 37,
+      "frame": 2,
+      "draw": [
+        {
+          "offset": 45,
+          "channel": 1,
+          "cast": 10,
+          "xywh": [
+            0,
+            0,
+            640,
+            480
+          ]
+        },
+        {
+          "offset": 54,
+          "channel": 2,
+          "cast": 2,
+          "xywh": [
+            250,
+            97,
+            185,
+            211
+          ]
+        }
+      ]
+    },
+    {
+      "offset": 66,
+      "frame": 3,
+      "draw": [
+        {
+          "offset": 74,
+          "channel": 1,
+          "cast": 10,
+          "xywh": [
+            0,
+            0,
+            640,
+            480
+          ]
+        },
+        {
+          "offset": 83,
+          "channel": 2,
+          "cast": 3,
+          "xywh": [
+            252,
+            96,
+            183,
+            212
+          ]
+        }
+      ]
+    },
+    {
+      "offset": 95,
+      "frame": 4,
+      "draw": [
+        {
+          "offset": 103,
+          "channel": 1,
+          "cast": 10,
+          "xywh": [
+            0,
+            0,
+            640,
+            480
+          ]
+        },
+        {
+          "offset": 112,
+          "channel": 2,
+          "cast": 4,
+          "xywh": [
+            249,
+            96,
+            187,
+            213
+          ]
+        }
+      ]
+    },
+    {
+      "offset": 124,
+      "frame": 5,
+      "draw": [
+        {
+          "offset": 132,
+          "channel": 1,
+          "cast": 10,
+          "xywh": [
+            0,
+            0,
+            640,
+            480
+          ]
+        },
+        {
+          "offset": 141,
+          "channel": 2,
+          "cast": 5,
+          "xywh": [
+            250,
+            97,
+            185,
+            211
+          ]
+        }
+      ]
+    },
+    {
+      "offset": 153,
+      "frame": 6,
+      "draw": [
+        {
+          "offset": 161,
+          "channel": 1,
+          "cast": 10,
+          "xywh": [
+            0,
+            0,
+            640,
+            480
+          ]
+        },
+        {
+          "offset": 170,
+          "channel": 2,
+          "cast": 6,
+          "xywh": [
+            252,
+            96,
+            183,
+            212
+          ]
+        }
+      ]
+    },
+    {
+      "offset": 182,
+      "frame": 7,
+      "draw": [
+        {
+          "offset": 190,
+          "channel": 1,
+          "cast": 10,
+          "xywh": [
+            0,
+            0,
+            640,
+            480
+          ]
+        },
+        {
+          "offset": 199,
+          "channel": 2,
+          "cast": 7,
+          "xywh": [
+            249,
+            96,
+            187,
+            213
+          ]
+        }
+      ]
+    },
+    {
+      "offset": 211,
+      "frame": 8,
+      "draw": [
+        {
+          "offset": 219,
+          "channel": 1,
+          "cast": 10,
+          "xywh": [
+            0,
+            0,
+            640,
+            480
+          ]
+        },
+        {
+          "offset": 228,
+          "channel": 2,
+          "cast": 8,
+          "xywh": [
+            250,
+            97,
+            185,
+            211
+          ]
+        }
+      ]
+    },
+    {
+      "offset": 240,
+      "frame": 9,
+      "draw": [
+        {
+          "offset": 248,
+          "channel": 1,
+          "cast": 10,
+          "xywh": [
+            0,
+            0,
+            640,
+            480
+          ]
+        },
+        {
+          "offset": 257,
+          "channel": 2,
+          "cast": 9,
+          "xywh": [
+            252,
+            96,
+            183,
+            212
+          ]
+        }
+      ]
+    }
+  ],
+  "paths": [],
+  "width": 640,
+  "height": 480,
+  "assets": [
+    {
+      "offset": 289,
+      "cast": 1,
+      "width": 185,
+      "height": 211,
+      "a": 0,
+      "pixelStart": 313,
+      "pixelCount": 15146,
+      "runStart": 15459,
+      "runBytes": 1354,
+      "extra": 0,
+      "indexSha256": "fdbda9346570c646c58c935c9617367fe4bfaafa676a83cb5188a8e2b5abfb0c",
+      "coverageSha256": "e6a9a28886132a8cc21d2288a50dbeed376600133ffc802e3976f57f74d847eb"
+    },
+    {
+      "offset": 16813,
+      "cast": 2,
+      "width": 183,
+      "height": 209,
+      "a": 0,
+      "pixelStart": 16837,
+      "pixelCount": 15262,
+      "runStart": 32099,
+      "runBytes": 1336,
+      "extra": 0,
+      "indexSha256": "2a83f8fbe2cdf1264d89b25a227521b76d16d68653898fa07e67492b69d823ef",
+      "coverageSha256": "cc48780969f2334fc67d575f7751f1545362f41126ee8ce728e7173cf370a05c"
+    },
+    {
+      "offset": 33435,
+      "cast": 3,
+      "width": 181,
+      "height": 210,
+      "a": 0,
+      "pixelStart": 33459,
+      "pixelCount": 15117,
+      "runStart": 48576,
+      "runBytes": 1330,
+      "extra": 0,
+      "indexSha256": "b34f71400c18af3182e2a14ed7c827d655b26a2aa4990ce34000a5f9cb37e9c5",
+      "coverageSha256": "bdbace827eb0d0c1dbb7ddccce69b5c2a4b879de6138b36085f75e8bc50c55ca"
+    },
+    {
+      "offset": 49906,
+      "cast": 4,
+      "width": 185,
+      "height": 211,
+      "a": 0,
+      "pixelStart": 49930,
+      "pixelCount": 15547,
+      "runStart": 65477,
+      "runBytes": 1400,
+      "extra": 0,
+      "indexSha256": "60ae3ccd7689f78f84d1f0e89148784f43f810fd2002755aa3420605e65187d6",
+      "coverageSha256": "889bb59612bd77f488ead53e92689816ee8509a6b6d288eeb5c9d4cbea482cc1"
+    },
+    {
+      "offset": 66877,
+      "cast": 5,
+      "width": 183,
+      "height": 209,
+      "a": 0,
+      "pixelStart": 66901,
+      "pixelCount": 16488,
+      "runStart": 83389,
+      "runBytes": 1526,
+      "extra": 0,
+      "indexSha256": "c51f0b67b7ac42d87524e39f94350ec42a63db61282e591bcb025bb1f426efa2",
+      "coverageSha256": "bc1645d513c1bac118ab314511949c25c86a69e48f3d244a6a740d261ed5c623"
+    },
+    {
+      "offset": 84915,
+      "cast": 6,
+      "width": 181,
+      "height": 210,
+      "a": 0,
+      "pixelStart": 84939,
+      "pixelCount": 15977,
+      "runStart": 100916,
+      "runBytes": 1510,
+      "extra": 0,
+      "indexSha256": "f9b1b676b659b3b906594dc63ab14239d587a1a9d14e07c4672198002e5d0649",
+      "coverageSha256": "dc89dbd1ad7d22944900f22243c0842923eb3b4f37363b2c9c56a2331fd1847f"
+    },
+    {
+      "offset": 102426,
+      "cast": 7,
+      "width": 185,
+      "height": 211,
+      "a": 0,
+      "pixelStart": 102450,
+      "pixelCount": 15579,
+      "runStart": 118029,
+      "runBytes": 1464,
+      "extra": 0,
+      "indexSha256": "c61e3477d97e21810b9e7c80dd2f33616779130f8c75017cc0f034be2f75bf89",
+      "coverageSha256": "15860bb483075aeaca1588a2d3858881c83bd3140efe05251e0bb4049c0a5182"
+    },
+    {
+      "offset": 119493,
+      "cast": 8,
+      "width": 183,
+      "height": 209,
+      "a": 0,
+      "pixelStart": 119517,
+      "pixelCount": 16214,
+      "runStart": 135731,
+      "runBytes": 1436,
+      "extra": 0,
+      "indexSha256": "4583ea4c8c8776b358574a07860301c1a91a0cef41718ab2d3784b372dfae5c5",
+      "coverageSha256": "44486b3e4ac389b96c188402b6cfedc4ba3ac4bbaa342a3af915910d93f366cf"
+    },
+    {
+      "offset": 137167,
+      "cast": 9,
+      "width": 181,
+      "height": 210,
+      "a": 0,
+      "pixelStart": 137191,
+      "pixelCount": 16285,
+      "runStart": 153476,
+      "runBytes": 1608,
+      "extra": 0,
+      "indexSha256": "2cb162db983523599f8a79d57d2c0090cdeb2332ac1828c198a441667f94e9cf",
+      "coverageSha256": "deafd15183b84711c18fd8896f74a6a2b31597ba3e98e666166a482be0dbd74c"
+    },
+    {
+      "offset": 155084,
+      "cast": 10,
+      "width": 0,
+      "height": 0,
+      "a": 0,
+      "pixelStart": 155108,
+      "pixelCount": 0,
+      "runStart": 155108,
+      "runBytes": 0,
+      "extra": 0,
+      "indexSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "coverageSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ]
+}

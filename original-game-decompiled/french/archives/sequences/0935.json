@@ -1,0 +1,116 @@
+{
+  "block": 935,
+  "path": "art\\lr\\nonlang\\ljabdd01.bin",
+  "directives": [
+    {
+      "id": 6014757,
+      "fps": 8,
+      "companion": 8014758,
+      "comment": "ljabdd01 Touching Stories - Dog As Pet"
+    }
+  ],
+  "bytes": 69130,
+  "parsed": 69130,
+  "tail": 0,
+  "tailSha256": null,
+  "frames": [
+    {
+      "offset": 8,
+      "frame": 1,
+      "draw": [
+        {
+          "offset": 16,
+          "channel": 9,
+          "cast": 1,
+          "xywh": [
+            208,
+            250,
+            263,
+            175
+          ]
+        }
+      ]
+    },
+    {
+      "offset": 29,
+      "frame": 2,
+      "draw": [
+        {
+          "offset": 37,
+          "channel": 9,
+          "cast": 2,
+          "xywh": [
+            207,
+            250,
+            264,
+            174
+          ]
+        }
+      ]
+    },
+    {
+      "offset": 50,
+      "frame": 3,
+      "draw": [
+        {
+          "offset": 58,
+          "channel": 9,
+          "cast": 3,
+          "xywh": [
+            208,
+            250,
+            262,
+            174
+          ]
+        }
+      ]
+    }
+  ],
+  "paths": [],
+  "width": 264,
+  "height": 175,
+  "assets": [
+    {
+      "offset": 91,
+      "cast": 1,
+      "width": 263,
+      "height": 175,
+      "a": 0,
+      "pixelStart": 115,
+      "pixelCount": 21839,
+      "runStart": 21954,
+      "runBytes": 1298,
+      "extra": 0,
+      "indexSha256": "bee680292526c18dd7ce8aa3726625fcff5cfa031d923af5cc4f38d76b0556ea",
+      "coverageSha256": "bd72d9b3747123d12e541de73f924c0a294ad253b270f471a934f0a5b5f82f46"
+    },
+    {
+      "offset": 23252,
+      "cast": 2,
+      "width": 264,
+      "height": 174,
+      "a": 0,
+      "pixelStart": 23276,
+      "pixelCount": 21768,
+      "runStart": 45044,
+      "runBytes": 1272,
+      "extra": 0,
+      "indexSha256": "262025b5862976f59097973a4f6ebd0d69d7bdab6f5e5b56cbfb11534dafe460",
+      "coverageSha256": "0bf0f7093b24f6823c91f06ee415dd21d040f1569705145396b76e79b7813fd3"
+    },
+    {
+      "offset": 46316,
+      "cast": 3,
+      "width": 262,
+      "height": 174,
+      "a": 0,
+      "pixelStart": 46340,
+      "pixelCount": 21526,
+      "runStart": 67866,
+      "runBytes": 1264,
+      "extra": 0,
+      "indexSha256": "1e978134fe1b0aef1f5db5bc95d7d2851e0ff9295ced581d4e5c2bfc02495ea2",
+      "coverageSha256": "a7173e673e9d04cd5dff8983ae4dfaf801532d5845dc7ea10221da7b34af54f4"
+    }
+  ]
+}

@@ -1,11 +1,12 @@
 // The translated game keeps its own copy of the drive. A second window
 // may have changed a file since this copy was mounted. Compare by DOS name
 // before replacing or deleting it. Keep damaged entries intact for recovery.
-const prefix='bear.sense.1999.save.';
+import {namespace,t,french} from './locale.js';
 const mounted=new Map();
 const canonical=path=>path.toUpperCase();
 
 export function listFiles(){
+  const prefix=namespace()+'save.';
   try {
     return Object.keys(localStorage).filter(k=>k.startsWith(prefix))
       .map(k=>[k.slice(prefix.length),localStorage.getItem(k)]);
@@ -17,7 +18,10 @@ export function listFiles(){
 // Older, longer records can leave unused bytes beyond the last three words.
 export function completeGuest(bytes){
   const view=new DataView(bytes.buffer,bytes.byteOffset,bytes.byteLength);
-  let pos=0xd1e;
+  // The French executable omits CrossSellScreen from the serialized
+  // class registry. Its guest record begins 23 bytes earlier.
+  if(view.byteLength<8||view.getUint32(4,true)!==(french?157:158))return false;
+  let pos=french?0xd07:0xd1e;
   function word(){
     const n=view.getUint32(pos,true);
     pos+=4;
@@ -37,6 +41,7 @@ export function completeGuest(bytes){
 }
 
 export function loadGuests(warn){
+  mounted.clear();
   const valid=[];
   for(const [path,value] of listFiles()){
     try {
@@ -46,7 +51,8 @@ export function loadGuests(warn){
       mounted.set(canonical(path),value);
       valid.push([path,value]);
     } catch {
-      warn('A guest could not be read. The original file is still saved.',7000);
+      warn(t('A guest could not be read. The original file is still saved.',
+        'Impossible de lire un profil. Le fichier d’origine est conservé.'),7000);
     }
   }
   return valid;
@@ -58,10 +64,11 @@ export function persist(path,data,warn){
     const matches=listFiles().filter(([name])=>canonical(name)===id);
     const [spelling,current]=matches[0]||[path,undefined];
     if(matches.length>1||current!==mounted.get(id)){
-      warn('This guest changed or could not be read. Reload before saving or deleting it.',9000);
+      warn(t('This guest changed or could not be read. Reload before saving or deleting it.',
+        'Ce profil a changé ou est illisible. Recharge la page avant de l’enregistrer ou de le supprimer.'),9000);
       return false;
     }
-    const key=prefix+spelling;
+    const key=namespace()+'save.'+spelling;
     if(data===null){
       localStorage.removeItem(key);
       mounted.delete(id);
@@ -74,7 +81,8 @@ export function persist(path,data,warn){
     }
     return true;
   }catch{
-    warn('Could not save your guest. Allow site storage.',6000);
+    warn(t('Could not save your guest. Allow site storage.',
+      'Impossible d’enregistrer ton profil. Autorise ce site à stocker des données.'),6000);
     return false;
   }
 }

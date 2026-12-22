@@ -1,3 +1,4 @@
+import {address} from '../host/addresses.js';
 // Adapted from RedCat's single-owner cleanup model, 526ed5b0. This engine
 // offers its own movie stop and remaining-tag dispatch, so no accelerated
 // clock or synthetic scene advance is needed. See docs/recompiler.md.
@@ -6,16 +7,16 @@ export function installMedia(h,platform){
   let pending=0,movie=null,shown='',serial=0;
   m.onTrace=(a,sp,ax,cx,dx)=>{
     const arg=n=>read(sp+4*n);
-    if(a===0x474c80){h.scene=m.cstr(arg(1));platform.sceneChanged?.(h.scene);}
-    if(a===0x4690f0)pending=cx;
-    if(a===0x486710){
+    if(a===address(0x474c80)){h.scene=m.cstr(arg(1));platform.sceneChanged?.(h.scene);}
+    if(a===address(0x4690f0))pending=cx;
+    if(a===address(0x486710)){
       const owner=pending&&read(pending+0x40)===cx?pending:0;
       movie={owner,p:cx,id:++serial,loop:arg(1)&255};
       pending=0;
     }
-    if(movie && ((a===0x486810&&cx===movie.p)||(a===0x49234e&&read(movie.p+0x5c)===arg(1))))movie=null;
-    if(a===0x439200)h.maze=cx;
-    if(a===0x48cd19)h.lastAsset=m.cstr(arg(2));
+    if(movie && ((a===address(0x486810)&&cx===movie.p)||(a===address(0x49234e)&&read(movie.p+0x5c)===arg(1))))movie=null;
+    if(a===address(0x439200))h.maze=cx;
+    if(a===address(0x48cd19))h.lastAsset=m.cstr(arg(2));
     h.options.trace?.(a,sp,ax,cx,dx);
   };
   const playable=()=>{
@@ -60,15 +61,15 @@ export function installMedia(h,platform){
         const {owner,p}=movie;
         movie=null;
         m.withNativeContext(()=>{
-          if(owner&&read(read(owner)+0x110)===0x461de0&&read(read(owner)+0x180)===0x461750){
+          if(owner&&read(read(owner)+0x110)===address(0x461de0)&&read(read(owner)+0x180)===address(0x461750)){
             // Stop the actor and its attached sound, then dispatch only tags
             // beyond its cursor. 004632d0 owns the one-shot completion.
             const remaining=Math.max(0,read(owner+0xf4)-read(owner+0x100));
-            m.call(0x461de0,[],owner);
-            if(remaining)m.call(0x461750,[1],owner);
+            m.call(address(0x461de0),[],owner);
+            if(remaining)m.call(address(0x461750),[1],owner);
             h.options.onMovieStop?.({item,owner,remaining});
           }else{
-            m.call(0x486810,[],p);
+            m.call(address(0x486810),[],p);
             h.options.onMovieStop?.({item,resource:p});
           }
         });

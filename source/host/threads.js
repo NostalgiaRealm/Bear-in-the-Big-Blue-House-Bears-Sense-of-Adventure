@@ -1,3 +1,4 @@
+import {address} from '../host/addresses.js';
 // Storm has one file service loop. Yield at its empty queue wait and reenter
 // on signal or timeout, preserving the original request queue and callbacks.
 export function installThreads(m,h) {
@@ -14,10 +15,10 @@ export function installThreads(m,h) {
     finally{active=false;m.u32[tib]=saved;}
   };
   h.addAsyncSource({poll,nextDue:()=>due});
-  api('EnterCriticalSection',1,p=>{if(p===0x4d1d50)locked++;return 0;});
-  api('LeaveCriticalSection',1,p=>{if(p===0x4d1d50)locked--;return 0;});
+  api('EnterCriticalSection',1,p=>{if(p===address(0x4d1d50))locked++;return 0;});
+  api('LeaveCriticalSection',1,p=>{if(p===address(0x4d1d50))locked--;return 0;});
   api('CreateThread',6,(_,sz,entry,arg,flags,id)=>{
-    if(entry!==0x48b5f9||worker)throw Error('Unexpected thread '+entry.toString(16));
+    if(entry!==address(0x48b5f9)||worker)throw Error('Unexpected thread '+entry.toString(16));
     if(id)m.u32[id>>2]=2;
     worker={type:'thread',entry,arg};due=Infinity;return h.newHandle(worker);
   });
@@ -26,12 +27,12 @@ export function installThreads(m,h) {
   api('SetThreadPriority',2,()=>1);
   api('SetEvent',1,id=>{
     const e=h.handles.get(id);if(!e)return 0;e.ready=true;
-    if(id===m.u32[0x4d1db8>>2])due=0;
+    if(id===m.u32[address(0x4d1db8)>>2])due=0;
     return 1;
   });
   api('WaitForSingleObject',2,(id,ms)=>{
     const e=h.handles.get(id);if(!e)return -1;
-    if(active && id===m.u32[0x4d1db8>>2] && !e.ready){due=h.nowMs()+ms;throw wait;}
+    if(active && id===m.u32[address(0x4d1db8)>>2] && !e.ready){due=h.nowMs()+ms;throw wait;}
     if(!e.ready&&worker&&!active&&ms){due=0;poll();}
     if(!e.ready){if(ms===0xffffffff)throw Error('unsatisfied wait '+id);return 258;}
     if(!e.manual)e.ready=false;

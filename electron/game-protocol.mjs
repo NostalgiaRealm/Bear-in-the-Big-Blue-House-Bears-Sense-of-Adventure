@@ -54,7 +54,7 @@ export async function createGameProtocolHandler({ root }) {
     'Cross-Origin-Resource-Policy': 'same-origin', 'Cache-Control': 'no-cache',
   };
   const error = (status, text, extra = {}) => new Response(text, { status,
-    headers: { ...security, 'Content-Type': 'text/plain; charset=utf-8', ...extra } });
+    headers: { ...security, 'Cache-Control': 'no-store', 'Content-Type': 'text/plain; charset=utf-8', ...extra } });
   return async request => {
     if (!['GET', 'HEAD'].includes(request.method)) return error(405, 'Method not allowed', { Allow: 'GET, HEAD' });
     let url, decoded;
@@ -94,7 +94,7 @@ export async function createGameProtocolHandler({ root }) {
 
 export async function assertGameRuntime({ root }) {
   const required = [
-    'index.html', 'source/web/style.css', 'source/web/bearbg.bmp',
+    'index.html', 'source/web/style.css', 'game/menu.bin','game/fr/menu.bin','game/fr/worker.js','game/fr/bear.wasm','game/fr/files.json',
     'game/main.js', 'game/worker.js', 'game/bear.wasm', 'game/bear.meta.json',
     'game/bear.codemap.bin', 'game/files.json', 'game/startup.bin',
   ];

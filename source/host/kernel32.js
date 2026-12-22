@@ -1,3 +1,4 @@
+import {frenchBuild} from './addresses.js';
 // Win32 services used by the original BEAR executable and bundled runtimes.
 // Adapted from the Maisy host; exact reuse provenance is in docs/reference-provenance.json.
 import { GameExit } from './machine.js';
@@ -5,7 +6,7 @@ import { normalizePath } from './vfs.js';
 
 const INVALID_HANDLE = 0xFFFFFFFF;
 export const GAME_DIR = 'C:\\KA\\BEAR';
-export const GAME_EXE = GAME_DIR + '\\BEAR.EXE';
+export const GAME_EXE = frenchBuild ? GAME_DIR + '\\Tibere.exe' : GAME_DIR + '\\BEAR.EXE';
 
 /**
  * One address-ordered list of free [start, end) spans for the fixed Wasm arena.

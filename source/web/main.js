@@ -1,5 +1,7 @@
+import {Downloads,verified,checkedRange} from './downloads.js';
 // Adapted from Maisy's Playhouse 585ce02a. All scene state belongs to BEAR.
 import {listFiles,loadGuests,persist} from './guests.js';
+import {chooseLanguage,french,localizeCover,namespace,selected,t} from './locale.js';
 import {createSoundSink} from './sound.js';
 import {CutsceneSkipInput} from './skip-input.js';
 import {C,count,stride,width as W,height as H,move,down,up,keydown,keyup,cancel,command,skip} from './shared.js';
@@ -12,16 +14,68 @@ const src=document.createElement('canvas');
 src.width=W;src.height=H;
 const source=src.getContext('2d',{alpha:false}), image=source.createImageData(W,H);
 const rgba=new Uint32Array(image.data.buffer), palette=new Uint32Array(256);
-const state={running:false,ready:false,scene:'',cutscene:null,token:0,log:[],events:[],skips:[],heap:null,reads:null};
-const metrics={frames:0,inputs:0,dropped:0,presents:0,changed:0,colors:0,samples:[],recording:false};
+let state,metrics;
 const stage={x:0,y:0,w:W,h:H};
-const namespace='bear.sense.1999.';
+const languages=$('languages');
 let ctrl,ring,pixels,colors,worker,lastFrame=-1,lastPalette=-1,dirty=true;
 let touch=navigator.maxTouchPoints>0, muted=false, active=null, preview=null, hintTimer;
 let stagePx={},lastToken=0,nameFocus=false;
+const options=$('options'), showSkip=$('showSkip'), showFps=$('showFps');
+const viewKey='bear.sense.controls';
+let hidden=false, restoreTimer, marginPointer, fpsStart=0, frameBase=0;
+try{
+  const prefs=JSON.parse(localStorage.getItem(viewKey));
+  showSkip.checked=prefs?.showSkip!==false;
+  showFps.checked=prefs?.showFps===true;
+}catch{}
+function saveControls(){
+  try{localStorage.setItem(viewKey,JSON.stringify({showSkip:showSkip.checked,showFps:showFps.checked}));}
+  catch{hint(t('Unable to store settings.','Impossible d’enregistrer tes réglages.'));}
+  syncControls();
+}
+showSkip.onchange=showFps.onchange=saveControls;
+function toggleSettings(){
+  if(hidden||!state.running)return;
+  if(options.open)options.close();
+  else if(ready())overlay(options);
+}
+$('settings').onclick=toggleSettings;
+$('skip').onclick=()=>{
+  if(hidden||!ready()||!showSkip.checked)return;
+  skipKind=2;held.click(Atomics.load(ctrl,C.skip));
+  screen.focus({preventScroll:true});
+};
+function visibility(){
+  hidden=!hidden;
+  clearTimeout(restoreTimer);marginPointer=null;
+  if(hidden){
+    for(const panel of [options,$('guide')])if(panel.open)panel.close();
+    if(controls.contains(document.activeElement)||languages.contains(document.activeElement)||document.activeElement===retry)document.activeElement.blur();
+    if(state.running&&!document.querySelector('dialog[open]'))screen.focus({preventScroll:true});
+  }
+  document.documentElement.classList.toggle('overlays-off',hidden);
+  for(const el of [controls,languages,$('network')])el.inert=hidden;
+  syncControls();
+}
+function marginEnd(e){
+  if(e.pointerId===marginPointer){clearTimeout(restoreTimer);marginPointer=null;}
+}
+// The finger can still be over a newly restored control when it lifts.
+// Consume this margin gesture before the browser synthesizes a click.
+screen.addEventListener('touchstart',e=>{
+  if(hidden&&Array.from(e.changedTouches).some(p=>!locate(p.clientX,p.clientY).inside))e.preventDefault();
+},{passive:false});
+screen.addEventListener('pointerdown',e=>{
+  if(!hidden||e.pointerType!=='touch'||locate(e.clientX,e.clientY).inside)return;
+  e.preventDefault();marginPointer=e.pointerId;screen.setPointerCapture(marginPointer);
+  clearTimeout(restoreTimer);
+  restoreTimer=setTimeout(()=>{if(hidden&&marginPointer===e.pointerId)visibility();},700);
+});
+for(const event of ['pointerup','pointercancel','lostpointercapture'])screen.addEventListener(event,marginEnd);
+screen.addEventListener('pointermove',e=>{if(locate(e.clientX,e.clientY).inside)marginEnd(e);});
 function settings(){
   try{
-    const rows=JSON.parse(localStorage.getItem(namespace+'settings'));
+    const rows=JSON.parse(localStorage.getItem(namespace()+'settings'));
     return Array.isArray(rows)?rows.filter(row=>Array.isArray(row)&&row.length===2):[];
   }catch{return [];}
 }
@@ -37,8 +91,10 @@ function layout(){
   const p=getComputedStyle(root),l=parseFloat(p.paddingLeft),r=parseFloat(p.paddingRight),t=parseFloat(p.paddingTop),b=parseFloat(p.paddingBottom);
   const a=w-l-r,z=h-t-b;
   const vertical=a*3>=z*4;
-  const reserve=vertical ? a-z*4/3<104 : z-a*3/4<104;
-  const aw=a-((reserve&&vertical)?52:0),ah=z-((reserve&&!vertical)?52:0);
+  controls.style.flexDirection=vertical?'column':'row';
+  const strip=(vertical?controls.offsetWidth:controls.offsetHeight)+8;
+  const reserve=vertical ? a-z*4/3<2*strip : z-a*3/4<2*strip;
+  const aw=a-((reserve&&vertical)?strip:0),ah=z-((reserve&&!vertical)?strip:0);
   const scale=Math.min(aw/W,ah/H);
   Object.assign(stage,{x:l+(aw-W*scale)/2,y:t+(ah-H*scale)/2,w:W*scale,h:H*scale,dpr:devicePixelRatio,vertical});
   const bw=Math.max(1,Math.round(w*devicePixelRatio)),bh=Math.max(1,Math.round(h*devicePixelRatio));
@@ -48,12 +104,11 @@ function layout(){
   Object.assign(menu.style,{left:stage.x+'px',top:stage.y+'px',width:stage.w+'px',height:stage.h+'px'});
   // The dock goes in unused margins. At near-4:3 ratios reserve a strip
   // outside the stage instead of placing a button over artwork or a hotspot.
-  const extent=controls.querySelectorAll('button:not([hidden])').length*48-4;
+  const extent=vertical?controls.offsetHeight:controls.offsetWidth;
   const dockScale=Math.min(1,((vertical?z:a)-4)/extent);
   const gap=vertical ? l+a-stage.x-stage.w : t+z-stage.y-stage.h;
-  const indent=Math.min(44,Math.max(28,gap/2));
+  const indent=Math.min(strip-8,Math.max(strip/2+2,gap/2));
   Object.assign(controls.style,{
-    flexDirection:vertical?'column':'row',
     left:(vertical?l+a-indent:l+a/2)+'px',top:(vertical?t+z/2:t+z-indent)+'px',
     transform:'translate(-50%, -50%) scale('+dockScale+')',
   });
@@ -99,13 +154,24 @@ function draw(t){
 const rooms=new Set(['KitchenScreen','EntryHallScreen','OtterPondScreen','AtticScreen',
   'BedroomScreen','UpstairsHallScreen','LivingRoomScreen','BathroomScreen','BalconyScreen']);
 function syncControls(){
+  languages.hidden=state.running;
+  $('settings').hidden=!state.running;
+  $('skip').hidden=!(state.running&&state.token&&showSkip.checked);
+  const showing=state.running&&showFps.checked&&!hidden;
+  if(showing&&$('fps').hidden){
+    fpsStart=performance.now();frameBase=metrics.frames;
+    $('fps').textContent=t('– FPS','– i/s');
+  }
+  $('fps').hidden=!showing;
   $('keyboard').hidden=!(state.running&&touch&&/SignInScreen/i.test(state.scene));
   $('toolbar').hidden=!(state.running&&touch&&rooms.has(state.scene));
   $('tips').hidden=!state.running;
   $('volume').setAttribute('aria-pressed',String(muted));
-  $('volume').ariaLabel=muted?'Unmute':'Mute';
+  $('volume').title=t('Sound','Son');
+  $('volume').setAttribute('aria-label',muted?t('Unmute','Réactiver le son'):t('Mute','Couper le son'));
   $('fullscreen').setAttribute('aria-pressed',String(!!document.fullscreenElement));
-  $('fullscreen').ariaLabel=document.fullscreenElement?'Leave fullscreen':'Fullscreen';
+  $('fullscreen').title=document.fullscreenElement?t('Leave fullscreen','Quitter le plein écran'):t('Fullscreen','Plein écran');
+  $('fullscreen').setAttribute('aria-label',$('fullscreen').title);
   layout();
 }
 function push(type,a=0,b=0,c=0){
@@ -212,7 +278,13 @@ const charOf = (e) => {
   return { Enter: 13, Escape: 27, Backspace: 8, Tab: 9 }[e.key] || 0;
 };
 function key(e){
+  if(e.code==='F9'||e.code==='F2'){
+    e.stopPropagation();e.preventDefault();
+    if(e.type==='keydown'&&!e.repeat)(e.code==='F9'?visibility:toggleSettings)();
+    return;
+  }
   if(!ready())return;
+  if(e.code==='Tab')return;
   const pressed=e.type==='keydown';
   if(e.target===entry){
     if(pressed&&e.key==='Enter'){e.preventDefault();pulse(13,13);entry.blur();}
@@ -232,13 +304,40 @@ function key(e){
   push(pressed?keydown:keyup,vkOf(e),charOf(e));
 }
 addEventListener('keydown',key);addEventListener('keyup',key);
-function tick(t){
+let priorButtons=[];
+function gamepad(){
+  const pads=navigator.getGamepads?.();
+  const buttons=pads?Array.from(pads).find(g=>g?.buttons)?.buttons:null;
+  const now=buttons?Array.from(buttons,b=>!!b?.pressed):[];
+  const edge=n=>now[n]&&!priorButtons[n];
+  if(edge(10))visibility();
+  else if(!hidden&&edge(9))toggleSettings();
+  else if(options.open){
+    const choices=[showSkip,showFps,$('done')];
+    const index=Math.max(0,choices.indexOf(document.activeElement));
+    if(edge(1))options.close();
+    else if(edge(12)||edge(13))choices[(index+(edge(12)?2:1))%3].focus();
+    else if(edge(0))choices[index].click();
+  }else if(!hidden&&!state.running&&!languages.disabled&&!document.querySelector('dialog[open]')){
+    if(edge(14)||edge(15)||edge(12)||edge(13)){
+      const choice=$(edge(14)||edge(12)?'lang-en':'lang-fr');
+      choice.focus();choice.click();
+    }else if(edge(0))$('play').click();
+  }
+  if(ready())skipEdge('pad',3,!!now[2],!!priorButtons[2]);
+  priorButtons=now;
+}
+function tick(timestamp){
   if(stage.dpr!==devicePixelRatio)layout();
   requestAnimationFrame(tick);
+  gamepad();
   if(!state.running)return;
-  const button=navigator.getGamepads&&Array.from(navigator.getGamepads()).some(g=>g&&g.buttons[2]?.pressed);
-  if(ready())skipEdge('pad',3,!!button);
-  draw(t);
+  draw(timestamp);
+  if(!$('fps').hidden&&timestamp-fpsStart>=500){
+    const fps=Math.round(1000*(metrics.frames-frameBase)/(timestamp-fpsStart));
+    $('fps').textContent=fps+t(' FPS',' i/s');
+    fpsStart=timestamp;frameBase=metrics.frames;
+  }
 }
 function pause(value){
   if(!ctrl)return;
@@ -246,13 +345,13 @@ function pause(value){
   Atomics.store(ctrl,C.paused,+value);Atomics.notify(ctrl,C.paused);
   // Play unlocks Web Audio before the worker finishes loading.
   if(value)sound.pause();
-  else if(worker&&Atomics.load(ctrl,C.start))sound.resume();
+  else if((worker||booting)&&Atomics.load(ctrl,C.start))sound.resume();
 }
 function syncPause(){
-  pause(document.hidden||$('guide').open||$('preview').open);
+  pause(document.hidden||options.open||$('guide').open||$('preview').open);
 }
 function overlay(el){
-  if(el.open)return;
+  if(el.open||hidden&&el===$('guide'))return;
   pause(true);el.showModal();
   el.addEventListener('close',()=>{syncPause();screen.focus({preventScroll:true});},{once:true});
 }
@@ -263,7 +362,7 @@ $('volume').onclick=()=>{muted=!muted;sound.mute(muted);syncControls();};
 $('fullscreen').hidden=!document.fullscreenEnabled;
 $('fullscreen').onclick=async()=>{
   try{if(document.fullscreenElement)await document.exitFullscreen();else await document.documentElement.requestFullscreen();}
-  catch{hint('Fullscreen is unavailable in this browser.');}
+  catch{hint(t('Fullscreen is unavailable in this browser.','Le mode plein écran est indisponible dans ce navigateur.'));}
 };
 $('print').onclick=()=>window.print();
 document.addEventListener('visibilitychange',syncPause);
@@ -276,16 +375,17 @@ function watchDpr(){
 }
 watchDpr();
 const MB_BUTTONS = [[['OK', 1]], [['OK', 1], ['Cancel', 2]], [['Abort', 3], ['Retry', 4], ['Ignore', 5]], [['Yes', 6], ['No', 7], ['Cancel', 2]], [['Yes', 6], ['No', 7]], [['Retry', 4], ['Cancel', 2]]];
+const MB_FR = new Map(Object.entries({Yes:'Oui',No:'Non',Cancel:'Annuler',Abort:'Abandonner',Retry:'Réessayer',Ignore:'Ignorer'}));
 function modal(m){
   const el=$('modal'),spec=m.spec;
   if(m.close!==undefined){if(el.open)el.close();return;}
-  el.querySelector('h1').textContent=spec?.title||m.caption||'Bear';
+  el.querySelector('h1').textContent=spec?.title||m.caption||t('Bear','Tibère');
   el.querySelector('p').textContent=spec?.texts?.join('\n')||m.text||'';
   const actions=el.querySelector('footer'); actions.replaceChildren();
   const buttons=spec?.buttons||(MB_BUTTONS[m.type&15]||MB_BUTTONS[0]).map(([label,id])=>({label,id}));
   for(const {label,id,disabled} of buttons){
     const button=document.createElement('button');
-    button.disabled=!!disabled; button.textContent=label||'OK';
+    button.disabled=!!disabled; button.textContent=t(label,MB_FR.get(label)||label)||'OK';
     button.onclick=()=>{
       if(spec)push(command,spec.hwnd,id);
       else {Atomics.store(ctrl,C.answer,id);Atomics.notify(ctrl,C.answer);}
@@ -309,39 +409,77 @@ function note(m){
   state.events.push({...m,at:performance.now()});
   if(state.events.length>256)state.events.shift();
 }
+// One page and its current worker share deadlines even while Stucco
+// waits inside ReadFile. An old edition must never wake a new worker.
+const network=$('network'),retry=$('retry'),message=$('network-status');
+let gate,waitTimer,workerURL,abort,booting=false,coverURL,downloadClock;
+function showNetwork({file,reason,manual}){
+  if(!gate||manual!==gate.blocked)return;
+  clearTimeout(waitTimer);
+  network.hidden=false;retry.hidden=!manual;
+  retry.textContent=t('Retry','Réessayer');
+  if(manual){
+    message.textContent=t('Could not load ','Impossible de charger ')+file+' ('+reason+')'+
+      t('. Your game is still here.','. Ta partie est toujours ouverte.');
+    retry.focus({preventScroll:true});
+  }else{
+    message.textContent=t('Waiting for the server… ','En attente du serveur… ')+file+' ('+reason+')';
+    function refresh(){
+      if(!gate||gate.blocked)return;
+      const ms=gate.delay();
+      if(ms)waitTimer=setTimeout(refresh,ms);
+      else network.hidden=true;
+    }
+    refresh();
+  }
+}
+retry.onclick=()=>{
+  retry.hidden=true;network.hidden=true;
+  gate.resume();
+  if(gate.delay())showNetwork({file:t('Retrying','Nouvel essai'),reason:t('server wait','serveur occupé'),manual:false});
+  if(state.running)screen.focus({preventScroll:true});
+};
+function releaseWorkerURL(){
+  if(workerURL)URL.revokeObjectURL(workerURL);
+  workerURL=null;
+}
+function stopWorker(){
+  booting=false;clearTimeout(waitTimer);network.hidden=true;
+  if(gate){gate.closed=true;gate.resume();gate=null;}
+  abort?.abort();releaseWorkerURL();
+  if(!worker)return;
+  // Discard any queued messages before mounting the next edition's drive.
+  worker.onmessage=worker.onerror=null;
+  worker.terminate();worker=null;
+  onRead(0);sound.close();
+}
 function finish(m){
   state.running=false;
   state.ready=false;
-  onRead(0);sound.close();
-  worker?.terminate();worker=null;
+  stopWorker();
   menu.hidden=false;
+  languages.disabled=false;
   $('play').disabled=false;
-  $('play').onclick=()=>location.reload();
   if(m.t==='crash'){
     console.error(m.message,m.stack);
     window.__crash=m;
-    status(m.message+'\nChoose Play to reload.');
-  } else status('Thanks for playing!');
+    status(m.message+t('\nChoose Play to reload.','\nClique sur Jouer pour réessayer.'));
+  } else status(t('Thanks for playing!','Merci d’avoir joué !'));
   syncControls();
 }
-async function streamPack({url,buffer,progress,range}){
+async function streamPack({url,buffer,progress,offset,size,key}){
   const counter=new Int32Array(progress),out=new Uint8Array(buffer);
-  let at=0;
-  try {
-    const r=await fetch(url,range?{headers:{Range:range}}:{});
-    if(!r.ok||range&&r.status!==206)throw Error('prefetch '+r.status);
-    const reader=r.body.getReader();
-    for(;;){
-      const {value,done}=await reader.read();
-      if(done)break;
-      out.set(value,at);at+=value.length;
-      Atomics.store(counter,0,at);Atomics.notify(counter,0);
-    }
-    if(at!==out.length)throw Error('incomplete read-ahead');
-  }catch(e){
-    // Leave all original files mounted. The worker will request exact ranges.
-    Atomics.store(counter,0,-1);Atomics.notify(counter,0);
-  }
+  const range=offset==null?null:'bytes='+offset+'-'+(offset+out.length-1);
+  // Publish only verified bytes. A missed speculative pack falls back to
+  // the normal archive reader. A required movie interval retries in place.
+  const bytes=await gate.get(url,async r=>{
+    if(!range)return new Uint8Array(await verified(r,key));
+    return checkedRange(new Uint8Array(await r.arrayBuffer()),r.status,
+      r.headers.get('Content-Range'),offset,out.length,size);
+  },!range,range);
+  if(bytes?.length===out.length)out.set(bytes);
+  Atomics.store(counter,0,bytes?.length===out.length?out.length:-1);
+  Atomics.notify(counter,0);
 }
 let readTimer,reading=false;
 function onRead(grace){
@@ -359,6 +497,7 @@ function receive({data:m}) {
       state.running=true;menu.hidden=true;screen.focus({preventScroll:true});syncControls();note(m);break;
     case 'io': onRead(m.grace);break;
     case 'readAhead': streamPack(m);break;
+    case 'network': showNetwork(m);break;
     case 'audio': sound.receive(m);break;
     case 'motion': state.motion=m;if(metrics.recording)(metrics.motion??=[]).push({...m,received:performance.now()});break;
     case 'pulse': state.pulse=performance.now();break;
@@ -366,15 +505,22 @@ function receive({data:m}) {
     case 'stats': state.heap=m.heap;state.reads=m.reads;state.directSound=m.directSound;break;
     case 'scene':
       state.scene=m.scene;preview=null;nameFocus=false;note(m);syncControls();
-      if(touch&&isMaze())hint('Tap to see the arrow. Tap there again to walk.');
-      if(touch&&/^KitchenScreen$/i.test(m.scene))hint('Tap the toolbar button to see your map and basket.');
+      if(touch&&isMaze())hint(t('Tap to see the arrow. Tap there again to walk.',
+        'Touche l’écran pour voir la flèche. Touche le même endroit pour avancer.'));
+      if(touch&&/^KitchenScreen$/i.test(m.scene))hint(t('Tap the toolbar button to see your map and basket.',
+        'Touche le bouton de la barre d’outils pour voir ton plan et ton panier.'));
       break;
-    case 'cutscene': state.token=m.token;state.cutscene=m.scene;note(m);break;
+    case 'cutscene': {
+      const wasPlaying=!!state.token;
+      state.token=m.token;state.cutscene=m.scene;note(m);
+      if(wasPlaying!==!!m.token)syncControls();
+      break;
+    }
     case 'skipResult':note(m);break;
     case 'cursor': cursor(m);break;
     case 'settings':
-      try{localStorage.setItem(namespace+'settings',JSON.stringify(m.entries));}
-      catch{hint('Unable to store settings.');}break;
+      try{localStorage.setItem(namespace()+'settings',JSON.stringify(m.entries));}
+      catch{hint(t('Unable to store settings.','Impossible d’enregistrer tes réglages.'));}break;
     case 'persist':if(persist(m.path,m.data,hint))note({t:m.t,path:m.path,bytes:m.data?.byteLength||0});break;
     case 'log':
       state.log.push(String(m.s));if(state.log.length>256)state.log.shift();
@@ -392,13 +538,16 @@ function receive({data:m}) {
   }
 }
 // AUTORUN uses a magenta colour key on its six button bitmaps.
-async function menuArtwork(id,prefix) {
-  const button=$(id);
+async function menuArtwork(id,start,images) {
+  const button=$(id),edition=french;
+  button.classList.remove('painted');
+  for(let n=1;n<=3;n++)button.style.removeProperty('--image'+n);
   await Promise.all(['1','2','3'].map(async n=>{
     const bmp=new Image();
-    bmp.src=new URL('./source/web/'+prefix+'00'+n+'.BMP',document.baseURI);
+    bmp.src=URL.createObjectURL(images[start+Number(n)]);
     // Slow or unavailable launcher art must not hide an active control.
-    try{await bmp.decode();}catch{return;}
+    try{await bmp.decode();}catch{return;}finally{URL.revokeObjectURL(bmp.src);}
+    if(edition!==french)return;
     const c=document.createElement('canvas');
     c.width=bmp.width;c.height=bmp.height;
     const g=c.getContext('2d');
@@ -407,30 +556,131 @@ async function menuArtwork(id,prefix) {
     for(let i=0;i<p.length;i+=4) if(p[i]===255&&p[i+1]===0&&p[i+2]===255)p[i+3]=0;
     g.putImageData(im,0,0);
     button.style.setProperty('--image'+n,'url('+c.toDataURL()+')');
-    if(n==='1')button.classList.add('painted');
+    if(n==='1'){
+      button.classList.add('painted');
+      // Reuse the Play cloud silhouette, leaving the lettering to the radio labels.
+      if(id==='play'){
+        if(!edition){
+          // NDPLY001 on the English disc includes a rectangle of sky.
+          // Trace each row between the blue cloud edges, across the letters.
+          for(let y=0;y<c.height;y++){
+            const start=y*c.width*4,end=start+c.width*4;
+            let left=end,right=start-4;
+            for(let x=start;x<end;x+=4){
+              if(p[x+3]&&(p[x]===255&&p[x+1]===255&&p[x+2]===255||
+                  p[x]===0&&p[x+1]===143&&p[x+2]===240)){
+                left=Math.min(x,left);right=x;
+              }
+            }
+            for(let x=start;x<end;x+=4)p[x+3]=(x>=left&&x<=right)?255:0;
+          }
+          g.putImageData(im,0,0);
+        }
+        languages.style.setProperty('--cloud','url('+c.toDataURL()+')');
+      }
+    }
   }));
 }
-function init(){
-  menuArtwork('play','NDPLY');menuArtwork('help','NDHLP');
+async function artwork(current,game,art){
+  const images=await current.get(new URL('menu.bin',game),async response=>{
+    const gzip=await verified(response,art.menu);
+    const decoded=new Blob([gzip]).stream().pipeThrough(new DecompressionStream('gzip'));
+    const data=await new Response(decoded).arrayBuffer();
+    if(data.byteLength!==art.sizes.at(-1))throw Error('Incorrect cover size');
+    const files=art.sizes.slice(1).map((end,i)=>new Blob([new Uint8Array(data,art.sizes[i],end-art.sizes[i])],{type:'image/bmp'}));
+    return files;
+  });
+  if(gate!==current)return;
+  if(coverURL)URL.revokeObjectURL(coverURL);
+  coverURL=URL.createObjectURL(images[0]);
+  menu.style.backgroundImage='url('+coverURL+')';
+  menuArtwork('play',0,images);menuArtwork('help',3,images);
+}
+async function boot(current,game,art){
+  const script=new URL('worker.js',game);
+  const content=await current.get(script,r=>verified(r,art.worker));
+  if(gate!==current)return;
+  workerURL=URL.createObjectURL(new Blob([content],{type:'text/javascript'}));
+  worker=new Worker(workerURL,{type:'module'});
+  booting=false;
+  worker.addEventListener('message',releaseWorkerURL,{once:true});
+  worker.onmessage=receive;
+  worker.onerror=e=>finish({t:'crash',message:e.message||t('Unable to start the game worker','Impossible de démarrer le jeu.')});
+  worker.postMessage({base:new URL('.',location.href).href,game,network:current.state.buffer,
+    options:{measure:query.has('measure'),traceFiles:query.has('traceFiles')},
+    ctrl:ctrl.buffer,ring:ring.buffer,pixels:pixels.buffer,palette:colors.buffer,saved:loadGuests(hint),settings:settings()});
+}
+let startEdition;
+function prepare(){
+  stopWorker();
+  state={running:false,ready:false,scene:'',cutscene:null,token:0,log:[],events:[],skips:[],heap:null,reads:null};
+  metrics={frames:0,inputs:0,dropped:0,presents:0,changed:0,colors:0,samples:[],recording:false};
+  unfocus();
+  lastFrame=lastPalette=-1;lastToken=0;nameFocus=false;
+  cursors.clear();screen.style.cursor='';
+  delete window.__crash;
+  $('hint').hidden=true;status('');
   syncControls();
   if(!self.crossOriginIsolated||!self.SharedArrayBuffer){
-    $('play').disabled=true;status('Open this game through the local server with cross-origin isolation enabled.');return;
+    $('play').disabled=true;status(t('Open this game through the local server with cross-origin isolation enabled.',
+      'Ouvre le jeu via le serveur local en activant l’isolation entre les origines.'));return;
   }
   ctrl=new Int32Array(new SharedArrayBuffer(64*4));
   ring=new Int32Array(new SharedArrayBuffer(count*stride*4));
   pixels=new Uint8Array(new SharedArrayBuffer(W*H));
   colors=new Uint32Array(new SharedArrayBuffer(256*4));
-  worker=new Worker(new URL('./game/worker.js',document.baseURI),{type:'module'});
-  worker.onmessage=receive;
-  worker.onerror=e=>finish({t:'crash',message:e.message||'Unable to start the game worker'});
-  worker.postMessage({base:new URL('.',location.href).href,options:{measure:query.has('measure'),traceFiles:query.has('traceFiles')},
-    ctrl:ctrl.buffer,ring:ring.buffer,pixels:pixels.buffer,palette:colors.buffer,saved:loadGuests(hint),settings:settings()});
-  $('play').onclick=()=>{
-    sound.resume();status('Opening the Big Blue House…');
-    $('play').disabled=true;
-    Atomics.store(ctrl,C.start,1);Atomics.notify(ctrl,C.start);
+  abort=new AbortController();
+  // The host's Retry-After still applies if the player switches languages
+  // on the cover. Only the manual prompt belongs to the outgoing worker.
+  downloadClock??=new SharedArrayBuffer(16);
+  gate=new Downloads(downloadClock,showNetwork);
+  if(gate.delay())showNetwork({file:t('Loading','Chargement'),reason:t('server wait','serveur occupé'),manual:false});
+  gate.signal=abort.signal;
+  const game=new URL(french?'./game/fr/':'./game/',document.baseURI).href,art=__ART__[Number(french)];
+  const current=gate;
+  artwork(current,game,art);
+  // Before the first choice, fetch the shared cover only. A click on Play
+  // accepts the displayed language without an extra confirmation.
+  state.choosing=!selected;
+  startEdition=()=>{
+    if(current!==gate||worker||booting)return;
+    state.choosing=false;
+    booting=true;
+    boot(current,game,art).catch(error=>{
+      if(gate===current)finish({t:'crash',message:error.message,stack:error.stack});
+    });
   };
+  if(selected)startEdition();
   window.bear={state,metrics,stage,locate,files:listFiles,audio:sound.stats,controls:ctrl};
-  requestAnimationFrame(tick);
 }
+function init(){
+  languages.disabled=false;
+  $('play').disabled=false;
+  localizeCover();
+  menu.style.backgroundImage='';
+  for(const id of ['play','help']){
+    const button=$(id);
+    button.classList.remove('painted');
+    for(let n=1;n<=3;n++)button.style.removeProperty('--image'+n);
+  }
+  prepare();
+}
+languages.onclick=e=>{
+  if(languages.disabled||languages.hidden||!e.target.matches('input'))return;
+  const previous=french;
+  chooseLanguage(e.target.value);
+  if(french!==previous)init();
+  else if(state.choosing)startEdition();
+  else if(!worker&&!booting)prepare();
+};
+$('play').onclick=()=>{
+  chooseLanguage(french?'fr':'en');
+  if(state.choosing)startEdition();
+  else if(!worker&&!booting)prepare();
+  languages.disabled=true;
+  sound.resume();status(t('Opening the Big Blue House…','Ouverture de la Maison Bleue…'));
+  $('play').disabled=true;
+  Atomics.store(ctrl,C.start,1);Atomics.notify(ctrl,C.start);
+};
 init();
+requestAnimationFrame(tick);

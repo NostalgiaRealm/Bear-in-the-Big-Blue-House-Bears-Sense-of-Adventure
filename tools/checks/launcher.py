@@ -11,6 +11,7 @@ from http.client import HTTPConnection
 from pathlib import Path
 import re
 import subprocess
+import sys
 import tempfile
 import time
 from urllib.parse import urlsplit
@@ -43,7 +44,7 @@ def unpack_sample(folder):
         assert entry('notices/licenses/Go.LICENSE.txt').file_size > 0
         assert archive.read(entry('serve.py')) == (root / 'tools/serve-release.py').read_bytes()
         assert archive.read(entry('runtime.sha256')) == (stage / 'runtime.sha256').read_bytes()
-        for path in ('Play-Linux-x64', 'runtime.sha256', 'index.html', 'game/files.json'):
+        for path in ('Play-Linux-x64', 'serve.py', 'runtime.sha256', 'index.html', 'game/files.json', 'game/fr/files.json'):
             out = folder / path
             out.parent.mkdir(parents=True, exist_ok=True)
             out.write_bytes(archive.read(entry(path)))
@@ -52,7 +53,7 @@ def unpack_sample(folder):
         return exe
 
 
-def check_server(folder, url):
+def check_server(folder, url, python=False):
     connection = HTTPConnection(urlsplit(url).netloc, timeout=5)
 
     def request(path, status, method='GET', **headers):
@@ -60,6 +61,12 @@ def check_server(folder, url):
         response = connection.getresponse()
         data = response.read()
         assert response.status == status, (path, response.status)
+        if status in (404, 416):
+            assert response.headers.get_all('Cache-Control') == ['no-store']
+            assert 'Expires' not in response.headers and 'Content-Encoding' not in response.headers
+            assert response.getheader('Cross-Origin-Embedder-Policy') == 'require-corp'
+        if status in (200, 206):
+            assert response.headers.get_all('Cache-Control') == ['no-cache']
         return response, data
 
     try:
@@ -72,11 +79,21 @@ def check_server(folder, url):
         files = (folder / 'game/files.json').read_bytes()
         response, data = request('/game/files.json?v=test', 206, Range='bytes=8-23')
         assert data == files[8:24] and response.getheader('Content-Range') == f'bytes 8-23/{len(files)}'
-        request('/game/files.json', 416, Range=f'bytes={len(files)}-')
+        french = (folder / 'game/fr/files.json').read_bytes()
+        assert request('/game/fr/files.json', 200)[1] == french
+        assert request('/game/fr/files.json?range=1024-256', 206, Range='bytes=1024-1279')[1] == french[1024:1280]
+        for path, body in (('/game/files.json', files), ('/game/fr/files.json', french)):
+            for encoding in ('identity', 'gzip'):
+                headers = {'Accept-Encoding': encoding}
+                request(path.replace('files', 'missing'), 404, **headers)
+                error, _ = request(path, 416, Range=f'bytes={len(body)}-', **headers)
+                assert error.getheader('Content-Range') == f'bytes */{len(body)}'
+                assert request(path, 206, Range='bytes=8-23', **headers)[1] == body[8:24]
+                assert request(path, 200, **headers)[1] == body
         request('/runtime.sha256', 404)
         request('/Play-Linux-x64', 404)
         request('/', 403, Host='unexpected.invalid')
-        request('/', 405, 'POST')
+        request('/', 501 if python else 405, 'POST')
     finally:
         connection.close()
 
@@ -106,9 +123,18 @@ with tempfile.TemporaryDirectory(prefix='launcher-', dir=root / 'work') as tmp:
         finally:
             server.terminate()
             server.wait(timeout=5)
+    with subprocess.Popen([sys.executable, '-B', folder / 'serve.py', '--port', '0'], cwd=scratch,
+                          stdout=subprocess.PIPE, stderr=subprocess.DEVNULL, text=True) as server:
+        try:
+            url = server.stdout.readline().strip().split()[1]
+            assert re.fullmatch(r'http://127\.0\.0\.1:[0-9]+/', url), url
+            check_server(folder, url, python=True)
+        finally:
+            server.terminate()
+            server.wait(timeout=5)
     (folder / 'runtime.sha256').write_bytes(b'changed\n')
     mismatch = subprocess.run([exe, '--port', '0', '--no-browser'], cwd=scratch, env=environment,
                               capture_output=True, timeout=5, text=True)
     assert mismatch.returncode == 1 and 'does not match' in mismatch.stderr
 
-print(name, 'passed binary format checks on four launchers and Linux x64 HTTP and opener checks')
+print(name, 'passed binary format checks on four launchers and Linux x64 opener, Go and Python HTTP and error caching checks')

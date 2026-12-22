@@ -1,0 +1,94 @@
+/* Tibere.exe 0042c3f0 FUN_0042c3f0 | reconstructed */
+
+void __fastcall FUN_0042c3f0(int param_1)
+
+{
+  undefined4 uStack_24;
+  void *pvStack_c;
+  code *pcStack_8;
+  undefined4 uStack_4;
+  
+  uStack_4 = 0xffffffff;
+  pcStack_8 = FUN_004a6e18;
+  pvStack_c = ExceptionList;
+  uStack_24 = 0;
+  ExceptionList = &pvStack_c;
+  (**(code **)(**(int **)(param_1 + 0xe80) + 0x134))();
+  *(undefined1 *)(param_1 + 0x89) = 0;
+  *(undefined1 *)(param_1 + 0x88) = 0;
+  *(undefined1 *)(param_1 + 0x8f) = 1;
+  *(undefined4 *)(param_1 + 0xa8) = 0;
+  (**(code **)(**(int **)(param_1 + 0xe28) + 0xa0))();
+  (**(code **)(**(int **)(param_1 + 0xe2c) + 0xa0))();
+  (**(code **)(**(int **)(param_1 + 0xe30) + 0xa0))();
+  *(char **)(param_1 + 0xac) = s_LJABDC01_004c44b4;
+  *(char **)(param_1 + 0xb0) = s_LJABDC02_004c44a8;
+  *(char **)(param_1 + 0xb4) = s_LJABDC03_004c449c;
+  *(char **)(param_1 + 0xb8) = s_LJABDC04_004c4490;
+  *(char **)(param_1 + 0xbc) = s_LJABDC05_004c4484;
+  *(char **)(param_1 + 0xc0) = s_LJABDC10_004c4478;
+  *(char **)(param_1 + 0xc4) = s_LJABDC06_004c446c;
+  *(char **)(param_1 + 200) = s_LJABDC07_004c4460;
+  *(char **)(param_1 + 0xcc) = s_LJABDC08_004c4454;
+  *(char **)(param_1 + 0xd0) = s_LJABDC09_004c4448;
+  *(char **)(param_1 + 0xd4) = s_LJABDG01_004c443c;
+  *(char **)(param_1 + 0xd8) = s_LJABDG02_004c4430;
+  *(char **)(param_1 + 0xdc) = s_LJABDG06_004c4424;
+  *(char **)(param_1 + 0xe0) = s_LJABDG08_004c4418;
+  *(char **)(param_1 + 0xe4) = s_LJABDJ01_004c440c;
+  *(char **)(param_1 + 0xe8) = s_LJABDJ02_004c4400;
+  *(char **)(param_1 + 0xec) = s_LJABDJ05_004c43f4;
+  *(char **)(param_1 + 0xf0) = s_LJABDJ06_004c43e8;
+  *(char **)(param_1 + 0xf4) = s_LJABDJ09_004c43dc;
+  *(char **)(param_1 + 0xf8) = s_LJABDJ10_004c43d0;
+  *(char **)(param_1 + 0xfc) = s_LJABDG09_004c43c4;
+  *(char **)(param_1 + 0x100) = s_LJABDD01_004c43b8;
+  *(char **)(param_1 + 0x104) = s_LJABDD02_004c43ac;
+  *(char **)(param_1 + 0x108) = s_LJABDD03_004c43a0;
+  *(char **)(param_1 + 0x10c) = s_LJABDD04_004c4394;
+  *(char **)(param_1 + 0x110) = s_LJABDD05_004c4388;
+  *(char **)(param_1 + 0x114) = s_LJABDD10_004c437c;
+  *(char **)(param_1 + 0x118) = s_LJABDD06_004c4370;
+  *(char **)(param_1 + 0x11c) = s_LJABDD07_004c4364;
+  *(char **)(param_1 + 0x120) = s_LJABDD08_004c4358;
+  *(char **)(param_1 + 0x124) = s_LJABDD09_004c434c;
+  *(char **)(param_1 + 0x128) = s_LJABDH01_004c4340;
+  *(char **)(param_1 + 300) = s_LJABDH02_004c4334;
+  *(char **)(param_1 + 0x130) = s_LJABDH06_004c4328;
+  *(char **)(param_1 + 0x134) = s_LJABDH08_004c431c;
+  *(char **)(param_1 + 0x138) = s_LJABDK01_004c4310;
+  *(char **)(param_1 + 0x13c) = s_LJABDK02_004c4304;
+  *(char **)(param_1 + 0x140) = s_LJABDK05_004c42f8;
+  *(char **)(param_1 + 0x144) = s_LJABDK06_004c42ec;
+  *(char **)(param_1 + 0x148) = s_LJABDK09_004c42e0;
+  *(char **)(param_1 + 0x14c) = s_LJABDK10_004c42d4;
+  *(char **)(param_1 + 0x150) = s_LJABDH09_004c42c8;
+  *(char **)(param_1 + 0x154) = s_LJABDE01_004c42bc;
+  *(char **)(param_1 + 0x158) = s_LJABDE02_004c42b0;
+  *(char **)(param_1 + 0x15c) = s_LJABDE03_004c42a4;
+  *(char **)(param_1 + 0x160) = s_LJABDE04_004c4298;
+  *(char **)(param_1 + 0x164) = s_LJABDE05_004c428c;
+  *(char **)(param_1 + 0x168) = s_LJABDE10_004c4280;
+  *(char **)(param_1 + 0x16c) = s_LJABDE06_004c4274;
+  *(char **)(param_1 + 0x170) = s_LJABDE07_004c4268;
+  *(char **)(param_1 + 0x174) = s_LJABDE08_004c425c;
+  *(char **)(param_1 + 0x178) = s_LJABDE09_004c4250;
+  *(char **)(param_1 + 0x17c) = s_LJABDI01_004c4244;
+  *(char **)(param_1 + 0x180) = s_LJABDI02_004c4238;
+  *(char **)(param_1 + 0x184) = s_LJABDI06_004c422c;
+  *(char **)(param_1 + 0x188) = s_LJABDI08_004c4220;
+  *(char **)(param_1 + 0x18c) = s_LJABDL01_004c4214;
+  *(char **)(param_1 + 400) = s_LJABDL02_004c4208;
+  *(char **)(param_1 + 0x194) = s_LJABDL05_004c41fc;
+  *(char **)(param_1 + 0x198) = s_LJABDL06_004c41f0;
+  *(char **)(param_1 + 0x19c) = s_LJABDL09_004c41e4;
+  *(char **)(param_1 + 0x1a0) = s_LJABDL10_004c41d8;
+  *(char **)(param_1 + 0x1a4) = s_LJABDI09_004c41cc;
+  pcStack_8 = (code *)0x0;
+  (**(code **)(**(int **)(param_1 + 0xe28) + 0x78))(&stack0xffffffe4);
+  (**(code **)(**(int **)(param_1 + 0xe2c) + 0x78))(&stack0xffffffe0);
+  (**(code **)(**(int **)(param_1 + 0xe30) + 0x78))(&uStack_24);
+  ExceptionList = &PTR_FUN_004ab310;
+  return;
+}
+

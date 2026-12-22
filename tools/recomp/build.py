@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Adapted from the local Barbie multi-module pipeline. See docs/reuse.md.
-Builds public/game/bear.wasm and bear.meta.json from original BEAR.EXE and SMACKW32.DLL.
+Builds BEAR.EXE or Tibere.exe with their common SMACKW32.DLL.
 
-Usage: tools/recomp/build.py [--out public/game] [--no-names]
+Usage: tools/recomp/build.py [--fr] [--out directory] [--no-names]
 Needs capstone (the reverse-engineering Python environment has it).
 """
 import argparse
@@ -293,14 +293,46 @@ def ctx_math_pow2(ctx):
     return ctx.rt['pow2']
 
 
-MODULES = [(i,i,i.split('.')[0],i.endswith('.DLL')) for i in ('BEAR.EXE','SMACKW32.DLL')]
+FRENCH = Path(DEC) / 'french'
+FRENCH_EXE = 'Tibere.exe'
+FRENCH_SHA256 = '7d830a4b1652d5e904cdfc3b423873d7152cb2432878c686d55807717779a0fe'
+FRENCH_MAP = Path(HERE) / 'french.json'
+DEFAULT_TRACE = (0x439200, 0x439ef0, 0x43a6a0, 0x43a0e0, 0x43a6d0, 0x43ac80,
+                 0x4690f0, 0x474c80, 0x486710, 0x486810, 0x4919ca, 0x49234e,
+                 0x46efb0, 0x401ac0, 0x48cd19, 0x48c731)
+
+
+def french_inputs(audit):
+    """Check the localized executable, authored data and known correction sites."""
+    records = ('native/coverage.json', 'native/Tibere.exe/functions.tsv',
+               'archives/members.json', 'scenes/summary.json')
+    hashes = {p: hashlib.sha256((FRENCH / p).read_bytes()).hexdigest() for p in records}
+    coverage = json.loads((FRENCH / records[0]).read_bytes())[FRENCH_EXE]
+    if (coverage['sha256'] != FRENCH_SHA256 or coverage['failures'] or
+            coverage['decompiled'] != coverage['functions'] or coverage['functions'] != 5243):
+        raise SystemExit('Incomplete French decompilation or wrong Tibere.exe')
+    audit[FRENCH_EXE] = coverage
+    members = json.loads((FRENCH / 'archives/members.json').read_bytes())
+    paths = {(m['archive'], m['block']): m['path'].lower() for m in members}
+    sounds = {('sfx', 115): r'eh\ezfxcl02.wav', ('vo', 256): r'lr\ladbbe02.wav',
+              ('vo', 58): r'be\bhdebe22.wav'}
+    scenes = json.loads((FRENCH / 'scenes/summary.json').read_bytes())
+    unresolved = {'5000619': 1, '3100322': 1, '8100785': 1, '1000159': 2}
+    if (len(members) != 2464 or len(paths) != len(members) or
+            scenes['totals']['maps'] != 78 or scenes['identicalEnglishMaps'] != 78 or
+            not unresolved.items() <= scenes['unresolved'].items() or not sounds.items() <= paths.items()):
+        raise SystemExit('Unexpected French resources for native corrections')
+    addresses = {int(a, 16): int(b, 16) for a, b in json.loads(FRENCH_MAP.read_bytes()).items()}
+    if len(set(addresses.values())) != len(addresses):
+        raise SystemExit('Ambiguous French address mapping')
+    return addresses, hashes
 
 
 def load_inventory(img):
     """Ghidra's function lists of all modules, shifted to this build's addresses."""
     ghidra, noreturn = {}, set()
     for m in img.modules:
-        d = os.path.join(DEC, 'native', m['id'])
+        d = os.path.join(FRENCH if m['id'] == FRENCH_EXE else DEC, 'native', m['id'])
         with open(os.path.join(d, 'functions.tsv')) as f:
             for row in csv.DictReader(f, delimiter='\t'):
                 a = int(row['address'], 16) + m['delta']
@@ -346,7 +378,14 @@ def compile_build(args):
     manifest=json.load(open(os.path.join(DEC,'manifest.json')))
     assert manifest['counts']['maps']==78 and manifest['counts']['members']==2463
     t0 = time.time()
-    specs = [{'id': i, 'path': os.path.join(DEC, 'disc/SUPPORT/W32/BEAR', p), 'name': n, 'relocate': r} for i, p, n, r in MODULES]
+    disc = Path(DEC) / 'disc/SUPPORT/W32/BEAR'
+    exe = disc / 'BEAR.EXE'
+    addresses = None
+    if args.fr:
+        addresses, french_hashes = french_inputs(audit)
+        exe = Path(ROOT) / 'original-game/french' / FRENCH_EXE
+    specs = [{'id': p.name, 'path': str(p), 'name': p.stem.upper(), 'relocate': p.suffix == '.DLL'}
+             for p in (exe, disc / 'SMACKW32.DLL')]
     img = Image(specs, first_dll_base=R.DLL_BASE)
     for m in img.modules:
         assert m['sha256']==audit[m['id']]['sha256']
@@ -354,6 +393,10 @@ def compile_build(args):
     if img.end > CODE_MAP or CODE_MAP + (img.end - MAP_LO) * 2 > HEAP_BASE:
         raise SystemExit('layout: image end %08x does not fit' % img.end)
     ghidra, noreturn = load_inventory(img)
+    if args.fr:
+        actual = sum(row['module'] == 'TIBERE' for row in ghidra.values())
+        if actual != audit[FRENCH_EXE]['functions']:
+            raise SystemExit('Incomplete French function index')
     root_dispositions=[]
     sm=img.modules[1]
     delta=sm['delta']
@@ -370,14 +413,15 @@ def compile_build(args):
         joined.append((lo,hi))
     ghidra[owner]['ranges']=joined
     repl, eh_prolog, rep_report = RP.find_replacements(img, ghidra)
-    repl[0x48f1bd]={'hook':'blit','pop':32}
+    blit = addresses[0x48f1bd] if args.fr else 0x48f1bd
+    repl[blit] = {'hook': 'blit', 'pop': 32}
     for a, n in sorted(rep_report):
         print('  replacement %08x %s' % (a, n))
     # Ghidra's no-return analysis is used only to end basic blocks after a call. A wrong entry would
     # cut live code, so only functions without any ret instruction are trusted (checked below), and
     # C++ throw is added by signature.
     rec = Recompiler(img, ghidra, set(), (), repl, debug_ret=not args.no_ret_store,
-                     fpu_pc=args.fpu_pc)
+                     fpu_pc=args.fpu_pc, addresses=addresses)
     rec.eh_prolog = eh_prolog
     sm=next(m for m in img.modules if m['name']=='SMACKW32');delta=sm['delta']
     evidence=os.path.join(DEC,'native/SMACKW32.DLL')
@@ -462,7 +506,16 @@ def compile_build(args):
     mod = ctx.mod
     host_imp = mod.add_import('env', 'host', [I32, I32, I32, I32, I32], [I32])
     ctx.trace_imp = mod.add_import('env', 'trace', [I32, I32, I32, I32, I32], [])
-    rec.trace_set = set(int(x, 16) for x in args.trace.split(',')) if args.trace else set()
+    va = rec.corrections.va
+    rec.trace_set = ({va(pc) for pc in DEFAULT_TRACE} if args.trace is None else
+                     {int(x, 16) for x in args.trace.split(',') if x})
+    if args.fr:
+        # Worker, media, stream and thread callbacks must survive code discovery.
+        required = (*DEFAULT_TRACE, 0x461de0, 0x461750, 0x48c4b4, 0x48b5f9,
+                    0x428030, 0x416d20, 0x4166b0, 0x407d80, 0x4924e8, 0x48c256, 0x45f550)
+        missing = {va(pc) for pc in required} - rec.funcs.keys()
+        if missing:
+            raise SystemExit('Missing French native functions: ' + ', '.join(map(hex, sorted(missing))))
     rec.trace_insn_set = set(int(x,16) for x in args.trace_insns.split(',')) if args.trace_insns else set()
     for name, p, r in MATH_IMPORTS:
         ctx.rt[name] = mod.add_import('env', name, p, r)
@@ -678,7 +731,7 @@ def compile_build(args):
         f.write(wasm)
 
     meta = {
-        'source': 'BEAR.EXE + SMACKW32.DLL',
+        'source': exe.name + ' + SMACKW32.DLL',
         'modules': [{'name': m['name'], 'file': os.path.basename(m['path']), 'sha256': m['sha256'], 'base': m['base'],
                      'preferredBase': m['preferred'], 'size': m['size'], 'entry': m['entry'], 'isDll': m['is_dll'],
                      'exports': m['exports']} for m in img.modules],
@@ -700,6 +753,10 @@ def compile_build(args):
         'nativeIat': {str(k):v for k,v in img.native_iat.items()},
         'eh': {'stubs': {str(k): v for k, v in eh_stubs.items()}, 'guardBodies': {str(k): v for k, v in guard_bodies.items()}},
     }
+    if args.fr:
+        meta['compilerSourcesSha256'][FRENCH_MAP.name] = hashlib.sha256(FRENCH_MAP.read_bytes()).hexdigest()
+        meta['frenchAuditSha256'] = french_hashes
+        meta['decompilationCompletionSha256'] = hashlib.sha256(json.dumps(french_hashes, sort_keys=True).encode()).hexdigest()
     # The code map is large: it goes to its own binary file (u32 address, u32 table index pairs).
     with open(os.path.join(args.out, 'bear.codemap.bin'), 'wb') as f:
         f.write(b''.join(struct.pack('<II', a, i) for a, i in code_map))
@@ -723,7 +780,12 @@ def compile_build(args):
         'fpu_notes': sorted('%08x %s: %s' % (a, f.name, n) for a, f in rec.funcs.items() for n in f.notes),
         'indirect_float_calls': sum(len(f.icall_ret) for f in rec.funcs.values()),
     }
-    rep_dir = os.path.join(ROOT, 'tools', 'recomp', 'out')
+    rep_dir = os.path.join(HERE, 'out')
+    if args.fr:
+        rep_dir = os.path.join(rep_dir, 'fr')
+        report['correctionSites'] = sorted(map(hex, rec.corrections.emitted))
+        report['traceEntries'] = sorted(map(hex, rec.trace_set))
+        report['frenchAuditSha256'] = french_hashes
     os.makedirs(rep_dir, exist_ok=True)
     # Keep both the relocated call target and the address printed in the
     # decompiler, including jump-table continuations and host/CRT lowerings.
@@ -745,6 +807,7 @@ def compile_build(args):
     print('fpu return functions', report['fpu_return_functions'], 'indirect float calls', report['indirect_float_calls'])
     if failed or rec.problems.get('build'):
         raise SystemExit('INCOMPLETE DIAGNOSTIC BUILD: unsupported native functions remain; do not publish')
+    rec.corrections.verify()
     # Callers of functions that failed analysis, so hand-written helpers can be found.
     callers = Counter()
     for fn in rec.funcs.values():
@@ -760,7 +823,7 @@ def compile_build(args):
 
 def build(args):
     """Never publish trap placeholders or a binary that fails engine validation."""
-    requested=os.path.abspath(args.out)
+    requested = os.path.abspath(args.out or os.path.join(ROOT, 'public', 'game', 'fr' if args.fr else ''))
     staging_root=os.path.join(HERE,'out');os.makedirs(staging_root,exist_ok=True)
     with tempfile.TemporaryDirectory(prefix='build-',dir=staging_root) as stage:
         args.out=stage
@@ -774,10 +837,11 @@ def build(args):
 
 if __name__ == '__main__':
     ap = argparse.ArgumentParser()
-    ap.add_argument('--out', default=os.path.join(ROOT, 'public', 'game'))
+    ap.add_argument('--fr', action='store_true', help='recompile the French Tibere.exe with the shared Smacker DLL')
+    ap.add_argument('--out', help='output directory, default public/game or public/game/fr')
     ap.add_argument('--no-names', action='store_true')
     ap.add_argument('--no-ret-store', action='store_true')
     ap.add_argument('--fpu-pc', type=int, default=53, choices=(24, 53))
     ap.add_argument('--trace-insns',default='',help='native instruction addresses for exact register tracing')
-    ap.add_argument('--trace', default='439200,439ef0,43a6a0,43a0e0,43a6d0,43ac80,4690f0,474c80,486710,486810,4919ca,49234e,46efb0,401ac0,48cd19,48c731', help='comma-separated function addresses that call env.trace on entry')
+    ap.add_argument('--trace', help='comma-separated edition-specific function addresses that call env.trace on entry')
     build(ap.parse_args())

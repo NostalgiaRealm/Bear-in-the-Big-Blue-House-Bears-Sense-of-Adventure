@@ -28,6 +28,17 @@ readme = f"""Bear in the Big Blue House: Bear's Sense of Adventure (1999)
 Browser edition {version}
 
 Extract the entire folder, then open the launcher for your computer.
+Choose English or Français (Tibère découvre les 5 sens) before playing.
+Each edition remembers its own guest book on this computer and browser.
+Pour jouer en français, cliquez sur Français avant de commencer.
+Les deux éditions ont des listes de joueurs séparées.
+
+Use the cogwheel or F2 for the skip button and FPS counter. F9 hides or
+restores the extra controls. You can also press the left stick or hold a
+finger in the margin for one second to bring the controls back.
+La roue dentée ou F2 ouvre les réglages. F9 masque ou réaffiche les
+commandes. Pour les retrouver, appuie sur le stick gauche ou maintiens
+le doigt une seconde sur la marge.
 
 Windows 64-bit            Play-Windows-x64.exe
 Linux 64-bit              Play-Linux-x64
@@ -123,7 +134,8 @@ def add_runtime(archive, manifest):
         seen.add(path)
         add_file(archive, path, file, expected=digest)
     if not {'index.html', 'game/files.json', 'game/bear.wasm', 'game/cd.sar',
-            'game/main.js', 'game/worker.js'} <= seen:
+            'game/main.js', 'game/worker.js', 'game/menu.bin', 'game/fr/files.json',
+            'game/fr/bear.wasm', 'game/fr/worker.js', 'game/fr/menu.bin', 'game/fr/Tibere.exe.bin'} <= seen:
         raise ValueError('Incomplete runtime manifest')
     add_file(archive, 'runtime.sha256', manifest)
 

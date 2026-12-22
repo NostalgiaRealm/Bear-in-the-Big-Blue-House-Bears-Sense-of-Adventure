@@ -1,3 +1,4 @@
+import {address} from '../host/addresses.js';
 // DirectSound COM layout adapted from Barbie Paardrijclub, 99a40a79,
 // source/host/audio.js. Here Storm and the disc's own SMACKW32.DLL fill the
 // circular device buffers. The host tracks a byte cursor and forwards PCM.
@@ -6,13 +7,13 @@ export function installSound(host) {
   const {m}=host, {u8,u16,u32,i32}=m,objects=new Map(),tables=new Map();
   let nextOutput=0xc000;
   const INVALID=0x80070057,NOIFACE=0x80004002;
-  const stats={plays:0,resets:0,submits:0,pcmBytes:0,late:0,maxLateMs:0,lateFrames:0,peakBytes:0};
+  const stats={plays:0,resets:0,submits:0,pcmBytes:0,late:0,maxLateMs:0,lateFrames:0,starved:0,starvedMs:0,peakBytes:0};
   const emit=(type,b,data={})=>host.onAudioEvent?.({type,time:host.nowMs(),buffer:b.p,output:b.output,...b.cue,...data});
   const get=p=>u32[p>>>2];
   // STREAM list traversed by 0048c535 and 0048c4b4. The file name is the
   // original mixed-case argument copied into FILEREC by 0048cd19.
   function streamOf(p) {
-    for(let n=get(0x4d1d78), i=0;n>0 && n+64<u8.length && i++<256;n=get(n+4)){
+    for(let n=get(address(0x4d1d78)), i=0;n>0 && n+64<u8.length && i++<256;n=get(n+4)){
       if(get(n+0x30)!==p)continue;
       const file=get(n+8), path=m.cstr(file+8);
       const [archive,block,resource]=sounds[path.toLowerCase()]||[];
@@ -67,6 +68,18 @@ export function installSound(host) {
     rate:m.view.getUint32(p+4,true),align:m.view.getUint16(p+12,true),bits:m.view.getUint16(p+14,true)});
   const playFrame=(b,now=host.nowMs())=>{
     if(!b.playing||b.primary||b.waitingForHead)return b.frame;
+    // A long scheduling gap can drain the entire queue. A DirectSound
+    // cursor cannot have played bytes we never submitted. Keep the next
+    // sample and its ring position, even if Storm queries the cursor before
+    // the next pump. Leave the game clock and normal completion alone.
+    if(b.queued && b.sent<Math.min(b.limit,b.movieFrames) && now>b.queued+4){
+      const gap=now-b.queued;
+      stats.starved++;
+      stats.starvedMs+=gap;
+      stats.lastStarvation={resource:b.cue.resource,path:b.cue.path,ms:gap};
+      b.started+=gap;
+      b.queued=now;
+    }
     const frame=b.frame+Math.max(0,now-b.started)*b.frequency/1000;
     if(b.loop)return frame%b.frames;
     if(frame>=b.frames){b.playing=false;b.frame=0;emit('dsound-end',b);return 0;}
@@ -94,8 +107,8 @@ export function installSound(host) {
     // initial lead inside that block even on the few 44.1 kHz streams.
     b.lead=Math.min(280,16000*1000/(b.frequency*b.fmt.align));
     b.refill=b.lead*0.68;
-    b.pendingSoundLead=b.cue.stream && b.cue.archive==='sfx' &&
-      b.cue.dataBytes>=b.size && b.size>=65536 && b.frequency*b.fmt.align<=44100;
+    b.pendingSoundLead=b.cue.stream && (b.cue.archive==='sfx'||b.cue.archive==='vo') &&
+      b.size>=65536 && b.frequency*b.fmt.align<=44100;
     stats.plays++;
     emit('dsound-play',b,{size:b.size,format:b.fmt,loop:b.loop,volume:b.volume,pan:b.pan});
     pump(b);
@@ -106,13 +119,16 @@ export function installSound(host) {
     if(!b.playing||b.primary||b.waitingForHead||b.drained)return;
     const now=host.nowMs();
     playFrame(b,now);
-    // During fullscreen changes the worker can miss several polls. Only
-    // extend long SFX streams (including the nonlooping sign-in music)
-    // after Storm's initial reads have all completed.
+    // Opening the keyboard or rotating the phone can delay worker polls.
+    // Wait for Storm to fill the ring before extending the queue for WAVs,
+    // including short button effects and voices. b.limit caps the last
+    // non-repeating chunk at the actual end of its samples.
     // 0048c256 enters state 2 on Play. 0048c316 and 0048bef1 hold one
     // reference per outstanding request in addition to the owner's one.
-    if(b.pendingSoundLead && b.sent && get(b.cue.stream+0x18)===2 &&
-       get(b.cue.stream+0x3c)===1){
+    // A short final block already puts a non-looping clip in state 3
+    // (draining), even while its first submission is still playing.
+    if(b.pendingSoundLead && b.sent && get(b.cue.stream+0x3c)===1 &&
+       (get(b.cue.stream+0x18)===2 || (Number.isFinite(b.limit) && get(b.cue.stream+0x18)===3))){
       // 28,224 bytes at most. Keep more than two 16 KiB blocks available
       // for Storm to refill, without moving the native playback cursor.
       b.lead=640;
@@ -276,7 +292,7 @@ export function installSound(host) {
     if(stream){
       // Have the original Storm stream teardown release the device, file
       // reference and native pending state. 0047afa0 sees completion itself.
-      m.withNativeContext(()=>m.call(0x48c4b4,[stream.file]));
+      m.withNativeContext(()=>m.call(address(0x48c4b4),[stream.file]));
       if(objects.get(p)===b && b.playing)stop(b,'finish');
     }else stop(b);
     return true;

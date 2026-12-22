@@ -1,0 +1,116 @@
+{
+  "block": 608,
+  "path": "art\\mh\\nonlang\\maabik11.bin",
+  "directives": [
+    {
+      "id": 6020686,
+      "fps": 15,
+      "companion": 8020687,
+      "comment": "MAABIK11 Sight Mission - Redecorate - Orange Elegant section #2"
+    }
+  ],
+  "bytes": 198792,
+  "parsed": 190933,
+  "tail": 7859,
+  "tailSha256": "057950254eeec2889764a05b07bdc197ceae29cc830908e928aec9c13bb6adc3",
+  "frames": [
+    {
+      "offset": 8,
+      "frame": 1,
+      "draw": [
+        {
+          "offset": 16,
+          "channel": 12,
+          "cast": 1,
+          "xywh": [
+            205,
+            0,
+            238,
+            209
+          ]
+        }
+      ]
+    },
+    {
+      "offset": 27,
+      "frame": 2,
+      "draw": [
+        {
+          "offset": 35,
+          "channel": 12,
+          "cast": 2,
+          "xywh": [
+            203,
+            0,
+            240,
+            320
+          ]
+        }
+      ]
+    },
+    {
+      "offset": 46,
+      "frame": 3,
+      "draw": [
+        {
+          "offset": 54,
+          "channel": 12,
+          "cast": 3,
+          "xywh": [
+            202,
+            0,
+            245,
+            382
+          ]
+        }
+      ]
+    }
+  ],
+  "paths": [],
+  "width": 241,
+  "height": 209,
+  "assets": [
+    {
+      "offset": 85,
+      "cast": 1,
+      "width": 238,
+      "height": 209,
+      "a": 0,
+      "pixelStart": 109,
+      "pixelCount": 38094,
+      "runStart": 38203,
+      "runBytes": 1286,
+      "extra": 0,
+      "indexSha256": "560e982427a44aa5699f9242f77eadb6741e41a7be01432395ab5a56499d79a8",
+      "coverageSha256": "ab7f3ed17f3f05f80bdbd70a4880f049c2094d79668db1d04f41654e6a3a96f8"
+    },
+    {
+      "offset": 39489,
+      "cast": 2,
+      "width": 240,
+      "height": 320,
+      "a": 0,
+      "pixelStart": 39513,
+      "pixelCount": 61213,
+      "runStart": 100726,
+      "runBytes": 1920,
+      "extra": 0,
+      "indexSha256": "8b87ca893037308114a83b27e46789aa1482a40c4b3b478d511603c96c11be56",
+      "coverageSha256": "573cce23d78e1cbc05691cc8c64058df0eca3851d68be649bfd5c287332d76ad"
+    },
+    {
+      "offset": 102646,
+      "cast": 3,
+      "width": 245,
+      "height": 382,
+      "a": 0,
+      "pixelStart": 102670,
+      "pixelCount": 85973,
+      "runStart": 188643,
+      "runBytes": 2290,
+      "extra": 0,
+      "indexSha256": "c6e920738400d23bd5a758f92f18ce32ffffb0ff9c34158485f28c1bdb6b22e4",
+      "coverageSha256": "18c6152b5066baedebe264d8ea3ed62004296911a61d8a075e98dbd8a52eba21"
+    }
+  ]
+}

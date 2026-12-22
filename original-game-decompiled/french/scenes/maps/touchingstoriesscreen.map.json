@@ -1,0 +1,7800 @@
+{
+  "block": 97,
+  "version": 1,
+  "classes": [
+    [
+      "BasicObject",
+      0
+    ],
+    [
+      "ObjectNameEntry",
+      0
+    ],
+    [
+      "ScreenTransitEntry",
+      0
+    ],
+    [
+      "TransitHelper",
+      0
+    ],
+    [
+      "BasicScreen",
+      0
+    ],
+    [
+      "TransitDoor",
+      1
+    ],
+    [
+      "TransitSOB",
+      0
+    ],
+    [
+      "RsrcLabelEntry",
+      0
+    ],
+    [
+      "SpriteResourceEntry",
+      1
+    ],
+    [
+      "UberSprite",
+      3
+    ],
+    [
+      "SerialObject",
+      0
+    ],
+    [
+      "KeyedObject",
+      0
+    ],
+    [
+      "mString",
+      0
+    ],
+    [
+      "GOB",
+      0
+    ],
+    [
+      "SOB",
+      0
+    ],
+    [
+      "CSOB",
+      0
+    ],
+    [
+      "TiledSOB",
+      0
+    ],
+    [
+      "Button",
+      0
+    ],
+    [
+      "Draggable",
+      0
+    ],
+    [
+      "TimerEntry",
+      0
+    ],
+    [
+      "Timer",
+      0
+    ],
+    [
+      "Shield",
+      0
+    ],
+    [
+      "Fader",
+      0
+    ],
+    [
+      "mPoint",
+      0
+    ],
+    [
+      "mRect",
+      0
+    ],
+    [
+      "frameRect",
+      0
+    ],
+    [
+      "Handler",
+      0
+    ],
+    [
+      "Entry",
+      0
+    ],
+    [
+      "DDatabase",
+      0
+    ],
+    [
+      "DResourceSound",
+      0
+    ],
+    [
+      "mStream",
+      0
+    ],
+    [
+      "SARStream",
+      0
+    ],
+    [
+      "DResourceData",
+      0
+    ],
+    [
+      "DResource",
+      0
+    ],
+    [
+      "Event",
+      0
+    ],
+    [
+      "CollideEvent",
+      0
+    ],
+    [
+      "NetworkEvent",
+      0
+    ],
+    [
+      "InterruptEvent",
+      0
+    ],
+    [
+      "PointEvent",
+      0
+    ],
+    [
+      "ClickEvent",
+      0
+    ],
+    [
+      "CurseEvent",
+      0
+    ],
+    [
+      "KeyEvent",
+      0
+    ],
+    [
+      "RectEvent",
+      0
+    ],
+    [
+      "PaintEvent",
+      0
+    ],
+    [
+      "ScrollEvent",
+      0
+    ],
+    [
+      "UserEvent",
+      0
+    ],
+    [
+      "UserClick",
+      0
+    ],
+    [
+      "UserCurse",
+      0
+    ],
+    [
+      "UserStop",
+      0
+    ],
+    [
+      "UserSelect",
+      0
+    ],
+    [
+      "UserTimer",
+      0
+    ],
+    [
+      "UserFrameTag",
+      0
+    ],
+    [
+      "UserCursorChange",
+      0
+    ],
+    [
+      "Vertex",
+      0
+    ],
+    [
+      "DesignPolygon",
+      1
+    ],
+    [
+      "TextBox",
+      0
+    ],
+    [
+      "TextEntryBox",
+      0
+    ],
+    [
+      "SimpleDialog",
+      0
+    ],
+    [
+      "MultiDialog",
+      0
+    ],
+    [
+      "PopupMenu",
+      0
+    ],
+    [
+      "ListBox",
+      0
+    ],
+    [
+      "Curve",
+      0
+    ],
+    [
+      "DResourcePolygon",
+      0
+    ],
+    [
+      "DResourceSpriteMovie",
+      0
+    ],
+    [
+      "DResourceDirAnimation",
+      0
+    ],
+    [
+      "DResourceBitmap",
+      0
+    ],
+    [
+      "DResourceMovie",
+      0
+    ],
+    [
+      "Path",
+      0
+    ],
+    [
+      "CollisionType",
+      0
+    ],
+    [
+      "CollisionManager",
+      0
+    ],
+    [
+      "DResourceRedirect",
+      0
+    ],
+    [
+      "DResourceText",
+      0
+    ],
+    [
+      "DResourceAnimation",
+      0
+    ],
+    [
+      "DResourceNumber",
+      0
+    ],
+    [
+      "TransImage",
+      0
+    ]
+  ],
+  "root": {
+    "at": 1389,
+    "kind": "BasicScreen",
+    "version": 0,
+    "id": 2,
+    "base": [
+      0,
+      0,
+      0
+    ],
+    "rect": [
+      0,
+      0,
+      640,
+      480
+    ],
+    "children": [
+      {
+        "at": 1418,
+        "kind": "DesignPolygon",
+        "version": 1,
+        "id": 4,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          -12,
+          -14,
+          79,
+          81
+        ],
+        "children": [
+          {
+            "at": 1447,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              47,
+              2,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 1504,
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 1504,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              44,
+              49,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 1561,
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 1561,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              2,
+              45,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 1618,
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 1618,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              0,
+              0,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 1673,
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 1673,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              25,
+              26,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6007,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 1730,
+            "asset": "info:20:uiCenterVertex.pcx"
+          }
+        ],
+        "resource": 0,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "polyheader": [
+          1,
+          62
+        ],
+        "magic": "YLOP",
+        "points": [
+          [
+            2,
+            0
+          ],
+          [
+            4,
+            45
+          ],
+          [
+            46,
+            49
+          ],
+          [
+            49,
+            2
+          ]
+        ],
+        "name": "ExitPoly",
+        "cursor": [
+          1,
+          7001246
+        ],
+        "end": 1810,
+        "asset": ""
+      },
+      {
+        "at": 1810,
+        "kind": "DesignPolygon",
+        "version": 1,
+        "id": 6,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          209,
+          133,
+          208,
+          251
+        ],
+        "children": [
+          {
+            "at": 1843,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              31,
+              167,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              -196607,
+              131071,
+              0
+            ],
+            "end": 1901,
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 1901,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              44,
+              151,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              65536,
+              0
+            ],
+            "end": 1959,
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 1959,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              0,
+              91,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              131072,
+              0
+            ],
+            "end": 2015,
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 2015,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              9,
+              46,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              -131071,
+              196607,
+              0
+            ],
+            "end": 2072,
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 2072,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              90,
+              111,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6007,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              655361,
+              851968,
+              0
+            ],
+            "end": 2129,
+            "asset": "info:20:uiCenterVertex.pcx"
+          },
+          {
+            "at": 2129,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              41,
+              181,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              -262143,
+              65535,
+              0
+            ],
+            "end": 2187,
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 2187,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              78,
+              180,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              -65535,
+              131071,
+              0
+            ],
+            "end": 2245,
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 2245,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              79,
+              212,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              -196607,
+              -1,
+              65535
+            ],
+            "end": 2303,
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 2303,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              135,
+              219,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              -262143,
+              131071,
+              0
+            ],
+            "end": 2362,
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 2362,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              160,
+              194,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              -262143,
+              131071,
+              0
+            ],
+            "end": 2421,
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 2421,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              131,
+              170,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              -196607,
+              196607,
+              0
+            ],
+            "end": 2480,
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 2480,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              176,
+              114,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              -65535,
+              131071,
+              0
+            ],
+            "end": 2538,
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 2538,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              168,
+              46,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              -262143,
+              196607,
+              0
+            ],
+            "end": 2596,
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 2596,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              137,
+              17,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 2654,
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 2654,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              138,
+              6,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 2712,
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 2712,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              121,
+              0,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 2768,
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 2768,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              110,
+              20,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 2825,
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 2825,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              59,
+              16,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 2882,
+            "asset": "info:21:uiSmVertex.pcx"
+          }
+        ],
+        "resource": 0,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "polyheader": [
+          1,
+          62
+        ],
+        "magic": "YLOP",
+        "points": [
+          [
+            232,
+            193
+          ],
+          [
+            223,
+            238
+          ],
+          [
+            267,
+            298
+          ],
+          [
+            254,
+            314
+          ],
+          [
+            264,
+            328
+          ],
+          [
+            301,
+            327
+          ],
+          [
+            302,
+            359
+          ],
+          [
+            358,
+            366
+          ],
+          [
+            383,
+            341
+          ],
+          [
+            354,
+            317
+          ],
+          [
+            399,
+            261
+          ],
+          [
+            391,
+            193
+          ],
+          [
+            360,
+            164
+          ],
+          [
+            361,
+            153
+          ],
+          [
+            344,
+            147
+          ],
+          [
+            333,
+            167
+          ],
+          [
+            282,
+            163
+          ]
+        ],
+        "name": "GlobePoly",
+        "cursor": [
+          1,
+          7001246
+        ],
+        "end": 3067,
+        "asset": ""
+      },
+      {
+        "at": 3067,
+        "kind": "DesignPolygon",
+        "version": 1,
+        "id": 8,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          453,
+          14,
+          191,
+          218
+        ],
+        "children": [
+          {
+            "at": 3099,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              124,
+              0,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 3155,
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 3155,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              159,
+              94,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 3213,
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 3213,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              127,
+              186,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 3271,
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 3271,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              38,
+              186,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 3329,
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 3329,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              0,
+              88,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 3385,
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 3385,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              34,
+              0,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 3441,
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 3441,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              81,
+              95,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6007,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 3498,
+            "asset": "info:20:uiCenterVertex.pcx"
+          }
+        ],
+        "resource": 0,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "polyheader": [
+          1,
+          62
+        ],
+        "magic": "YLOP",
+        "points": [
+          [
+            501,
+            28
+          ],
+          [
+            467,
+            116
+          ],
+          [
+            505,
+            214
+          ],
+          [
+            594,
+            214
+          ],
+          [
+            626,
+            122
+          ],
+          [
+            591,
+            28
+          ]
+        ],
+        "name": "ScalePoly",
+        "cursor": [
+          1,
+          7001246
+        ],
+        "end": 3595,
+        "asset": ""
+      },
+      {
+        "at": 3595,
+        "kind": "DesignPolygon",
+        "version": 1,
+        "id": 10,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          228,
+          16,
+          184,
+          217
+        ],
+        "children": [
+          {
+            "at": 3627,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              116,
+              0,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 3683,
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 3683,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              152,
+              94,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 3741,
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 3741,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              116,
+              185,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 3799,
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 3799,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              31,
+              185,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 3857,
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 3857,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              0,
+              91,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 3913,
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 3913,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              34,
+              0,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 3969,
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 3969,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              78,
+              94,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6007,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 4026,
+            "asset": "info:20:uiCenterVertex.pcx"
+          }
+        ],
+        "resource": 0,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "polyheader": [
+          1,
+          62
+        ],
+        "magic": "YLOP",
+        "points": [
+          [
+            276,
+            30
+          ],
+          [
+            242,
+            121
+          ],
+          [
+            273,
+            215
+          ],
+          [
+            358,
+            215
+          ],
+          [
+            394,
+            124
+          ],
+          [
+            358,
+            30
+          ]
+        ],
+        "name": "FeatherPoly",
+        "cursor": [
+          1,
+          7001246
+        ],
+        "end": 4125,
+        "asset": ""
+      },
+      {
+        "at": 4125,
+        "kind": "DesignPolygon",
+        "version": 1,
+        "id": 12,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          14,
+          18,
+          191,
+          213
+        ],
+        "children": [
+          {
+            "at": 4156,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              121,
+              0,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 4212,
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 4212,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              159,
+              90,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 4270,
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 4270,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              121,
+              181,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 4328,
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 4328,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              33,
+              181,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 4386,
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 4386,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              0,
+              85,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 4442,
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 4442,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              39,
+              0,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 4498,
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 4498,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              81,
+              92,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6007,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 4555,
+            "asset": "info:20:uiCenterVertex.pcx"
+          }
+        ],
+        "resource": 0,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "polyheader": [
+          1,
+          62
+        ],
+        "magic": "YLOP",
+        "points": [
+          [
+            67,
+            32
+          ],
+          [
+            28,
+            117
+          ],
+          [
+            61,
+            213
+          ],
+          [
+            149,
+            213
+          ],
+          [
+            187,
+            122
+          ],
+          [
+            149,
+            32
+          ]
+        ],
+        "name": "FurPoly",
+        "cursor": [
+          1,
+          7001246
+        ],
+        "end": 4650,
+        "asset": ""
+      },
+      {
+        "at": 4650,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 13,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          100,
+          100
+        ],
+        "children": [],
+        "resource": 6100,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "ExtraStuff",
+        "initial": "",
+        "entries": [
+          {
+            "at": 4717,
+            "image": 6013170,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "SmallFirePlace",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:918:Art\\LR\\nonlang\\LJABCW02.bin"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 4780,
+        "asset": "info:19:uberDefault.pcx"
+      },
+      {
+        "at": 4780,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 14,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          100,
+          100
+        ],
+        "children": [],
+        "resource": 6100,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "Ojo",
+        "initial": "",
+        "entries": [
+          {
+            "at": 4840,
+            "image": 6012652,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "LJABAL01",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:910:Art\\LR\\nonlang\\LJABAL01.bin"
+            }
+          },
+          {
+            "at": 4886,
+            "image": 6025179,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "LJABDM02",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:777:Art\\LR\\nonlang\\LJABDM02.bin"
+            }
+          },
+          {
+            "at": 4932,
+            "image": 6025385,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "LJABDN02",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:779:Art\\LR\\nonlang\\LJABDN02.bin"
+            }
+          },
+          {
+            "at": 4978,
+            "image": 6025591,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "LJABDO02",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:781:Art\\LR\\nonlang\\LJABDO02.bin"
+            }
+          },
+          {
+            "at": 5024,
+            "image": 6033189,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "LJABDS02",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:972:Art\\LR\\nonlang\\LJABDS02.bin"
+            }
+          },
+          {
+            "at": 5070,
+            "image": 6033395,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "LJABDT02",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:974:Art\\LR\\nonlang\\LJABDT02.bin"
+            }
+          },
+          {
+            "at": 5116,
+            "image": 6033601,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "LJABDU02",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:976:Art\\LR\\nonlang\\LJABDU02.bin"
+            }
+          },
+          {
+            "at": 5162,
+            "image": 6033807,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "LJABDV02",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:978:Art\\LR\\nonlang\\LJABDV02.bin"
+            }
+          },
+          {
+            "at": 5208,
+            "image": 6034013,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "LJABDW02",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:980:Art\\LR\\nonlang\\LJABDW02.bin"
+            }
+          },
+          {
+            "at": 5254,
+            "image": 6034219,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "LJABDX02",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:982:Art\\LR\\nonlang\\LJABDX02.bin"
+            }
+          },
+          {
+            "at": 5300,
+            "image": 6037591,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "MiniGlobe",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:792:Art\\LR\\nonlang\\LJIDGH01.bin"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 5358,
+        "asset": "info:19:uberDefault.pcx"
+      },
+      {
+        "at": 5358,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 15,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          100,
+          100
+        ],
+        "children": [],
+        "resource": 6100,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "Cloud1b",
+        "initial": "",
+        "entries": [
+          {
+            "at": 5422,
+            "image": 6016479,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Basket",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:984:Art\\LR\\nonlang\\LJABTB01.bin"
+            }
+          },
+          {
+            "at": 5466,
+            "image": 6026621,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Cloud2",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:791:Art\\LR\\nonlang\\LJABJD02.bin"
+            }
+          },
+          {
+            "at": 5510,
+            "image": 6034526,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Waves",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:983:Art\\LR\\nonlang\\LJABKL01.bin"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 5564,
+        "asset": "info:19:uberDefault.pcx"
+      },
+      {
+        "at": 5564,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 16,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          100,
+          100
+        ],
+        "children": [],
+        "resource": 6100,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "Cloud1a",
+        "initial": "",
+        "entries": [
+          {
+            "at": 5628,
+            "image": 6012549,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Chair",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:909:Art\\LR\\nonlang\\LJABAK01.bin"
+            }
+          },
+          {
+            "at": 5671,
+            "image": 6026518,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Cloud1",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:790:Art\\LR\\nonlang\\LJABJD01.bin"
+            }
+          },
+          {
+            "at": 5715,
+            "image": 4001104,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Water",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:985:Art\\LR\\nonlang\\LJIBKK01.pcx"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 5769,
+        "asset": "info:19:uberDefault.pcx"
+      },
+      {
+        "at": 5769,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 17,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          640,
+          480
+        ],
+        "children": [],
+        "resource": 6031099,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "Scales",
+        "initial": "",
+        "entries": [
+          {
+            "at": 5834,
+            "image": 6012549,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "LJABAK01",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:909:Art\\LR\\nonlang\\LJABAK01.bin"
+            }
+          },
+          {
+            "at": 5880,
+            "image": 6031099,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "LJABCT01",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:916:Art\\LR\\nonlang\\LJABCV01.bin"
+            }
+          },
+          {
+            "at": 5926,
+            "image": 6013482,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "LJABCY01",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:921:Art\\LR\\nonlang\\LJABCY01.bin"
+            }
+          },
+          {
+            "at": 5972,
+            "image": 6013791,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "LJABDB01",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:925:Art\\LR\\nonlang\\LJABDB01.bin"
+            }
+          },
+          {
+            "at": 6018,
+            "image": 6025488,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "LJABDO01",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:780:Art\\LR\\nonlang\\LJABDO01.bin"
+            }
+          },
+          {
+            "at": 6064,
+            "image": 6026106,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "LJABDR01",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:786:Art\\LR\\nonlang\\LJABDR01.bin"
+            }
+          },
+          {
+            "at": 6110,
+            "image": 6026209,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "LJABDR02",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:787:Art\\LR\\nonlang\\LJABDR02.bin"
+            }
+          },
+          {
+            "at": 6156,
+            "image": 6033498,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "LJABDU01",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:975:Art\\LR\\nonlang\\LJABDU01.bin"
+            }
+          },
+          {
+            "at": 6202,
+            "image": 6034116,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "LJABDX01",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:981:Art\\LR\\nonlang\\LJABDX01.bin"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 6259,
+        "asset": "cd:916:Art\\LR\\nonlang\\LJABCV01.bin"
+      },
+      {
+        "at": 6259,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 18,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          640,
+          480
+        ],
+        "children": [],
+        "resource": 6030893,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "Feathers",
+        "initial": "",
+        "entries": [
+          {
+            "at": 6326,
+            "image": 6030893,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "LJABCV01",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:914:Art\\LR\\nonlang\\LJABCT01.bin"
+            }
+          },
+          {
+            "at": 6372,
+            "image": 6013276,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "LJABCX01",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:919:Art\\LR\\nonlang\\LJABCX01.bin"
+            }
+          },
+          {
+            "at": 6418,
+            "image": 6013379,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "LJABCX02",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:920:Art\\LR\\nonlang\\LJABCX02.bin"
+            }
+          },
+          {
+            "at": 6464,
+            "image": 6013688,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "LJABDA01",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:923:Art\\LR\\nonlang\\LJABDA01.bin"
+            }
+          },
+          {
+            "at": 6510,
+            "image": 6016892,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "LJABDA02",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:924:Art\\LR\\nonlang\\LJABDA02.bin"
+            }
+          },
+          {
+            "at": 6556,
+            "image": 6025282,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "LJABDN01",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:778:Art\\LR\\nonlang\\LJABDN01.bin"
+            }
+          },
+          {
+            "at": 6602,
+            "image": 6025900,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "LJABDQ01",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:784:Art\\LR\\nonlang\\LJABDQ01.bin"
+            }
+          },
+          {
+            "at": 6648,
+            "image": 6026003,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "LJABDQ02",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:785:Art\\LR\\nonlang\\LJABDQ02.bin"
+            }
+          },
+          {
+            "at": 6694,
+            "image": 6033292,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "LJABDT01",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:973:Art\\LR\\nonlang\\LJABDT01.bin"
+            }
+          },
+          {
+            "at": 6740,
+            "image": 6033910,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "LJABDW01",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:979:Art\\LR\\nonlang\\LJABDW01.bin"
+            }
+          },
+          {
+            "at": 6786,
+            "image": 6016479,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "LJABTB01",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:984:Art\\LR\\nonlang\\LJABTB01.bin"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 6843,
+        "asset": "cd:914:Art\\LR\\nonlang\\LJABCT01.bin"
+      },
+      {
+        "at": 6843,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 19,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          640,
+          480
+        ],
+        "children": [],
+        "resource": 6012758,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "Fish",
+        "initial": "",
+        "entries": [
+          {
+            "at": 6906,
+            "image": 6012758,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "LJABCQ01",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:911:Art\\LR\\nonlang\\LJABCQ01.bin"
+            }
+          },
+          {
+            "at": 6952,
+            "image": 6013894,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "LJABDC01",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:926:Art\\LR\\nonlang\\LJABDC01.bin"
+            }
+          },
+          {
+            "at": 6998,
+            "image": 6013997,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "LJABDC02",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:927:Art\\LR\\nonlang\\LJABDC02.bin"
+            }
+          },
+          {
+            "at": 7044,
+            "image": 6014103,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "LJABDC03",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:928:Art\\LR\\nonlang\\LJABDC03.bin"
+            }
+          },
+          {
+            "at": 7090,
+            "image": 6014209,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "LJABDC04",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:929:Art\\LR\\nonlang\\LJABDC04.bin"
+            }
+          },
+          {
+            "at": 7136,
+            "image": 6014315,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "LJABDC05",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:930:Art\\LR\\nonlang\\LJABDC05.bin"
+            }
+          },
+          {
+            "at": 7182,
+            "image": 6014436,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "LJABDC06",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:931:Art\\LR\\nonlang\\LJABDC06.bin"
+            }
+          },
+          {
+            "at": 7228,
+            "image": 6017004,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "LJABDC07",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:932:Art\\LR\\nonlang\\LJABDC07.bin"
+            }
+          },
+          {
+            "at": 7274,
+            "image": 6014549,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "LJABDC08",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:933:Art\\LR\\nonlang\\LJABDC08.bin"
+            }
+          },
+          {
+            "at": 7320,
+            "image": 6014654,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "LJABDC09",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:934:Art\\LR\\nonlang\\LJABDC09.bin"
+            }
+          },
+          {
+            "at": 7366,
+            "image": 6016582,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "LJABDC10",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:758:Art\\LR\\nonlang\\LJABDC10.bin"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 7423,
+        "asset": "cd:911:Art\\LR\\nonlang\\LJABCQ01.bin"
+      },
+      {
+        "at": 7423,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 20,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          170,
+          0,
+          100,
+          100
+        ],
+        "children": [],
+        "resource": 6100,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "OjoTalk",
+        "initial": "",
+        "entries": [
+          {
+            "at": 7489,
+            "image": 0,
+            "sound": 3100804,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech804",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:361:LR\\LJDEOJ01.wav"
+            }
+          },
+          {
+            "at": 7536,
+            "image": 0,
+            "sound": 3100806,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech806",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:362:LR\\LJDEOJ02.wav"
+            }
+          },
+          {
+            "at": 7583,
+            "image": 0,
+            "sound": 3100808,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech808",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:363:LR\\LJDEOJ03.wav"
+            }
+          },
+          {
+            "at": 7630,
+            "image": 0,
+            "sound": 3100810,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech810",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:365:LR\\LJDEOJ05.wav"
+            }
+          },
+          {
+            "at": 7677,
+            "image": 0,
+            "sound": 3100814,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech814",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:324:LR\\LJDBOJ01.wav"
+            }
+          },
+          {
+            "at": 7724,
+            "image": 0,
+            "sound": 3100815,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech815",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:325:LR\\LJDBOJ02.wav"
+            }
+          },
+          {
+            "at": 7771,
+            "image": 0,
+            "sound": 3100816,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech816",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:326:LR\\LJDBOJ03.wav"
+            }
+          },
+          {
+            "at": 7818,
+            "image": 0,
+            "sound": 3100817,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech817",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:364:LR\\LJDEOJ04.wav"
+            }
+          },
+          {
+            "at": 7865,
+            "image": 0,
+            "sound": 3100818,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech818",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:366:LR\\LJDEOJ06.wav"
+            }
+          },
+          {
+            "at": 7912,
+            "image": 0,
+            "sound": 3100822,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech822",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:327:LR\\LJDBOJ04.wav"
+            }
+          },
+          {
+            "at": 7959,
+            "image": 0,
+            "sound": 3100823,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech823",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:328:LR\\LJDBOJ05.wav"
+            }
+          },
+          {
+            "at": 8006,
+            "image": 0,
+            "sound": 3100824,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech824",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:329:LR\\LJDBOJ06.wav"
+            }
+          },
+          {
+            "at": 8053,
+            "image": 0,
+            "sound": 3100826,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech826",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:367:LR\\LJDEOJ07.wav"
+            }
+          },
+          {
+            "at": 8100,
+            "image": 0,
+            "sound": 3100838,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech838",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:403:LR\\LJDQOJ01.wav"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 8158,
+        "asset": "info:19:uberDefault.pcx"
+      },
+      {
+        "at": 8158,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 21,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          640,
+          480
+        ],
+        "children": [],
+        "resource": 6012861,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "Dog",
+        "initial": "",
+        "entries": [
+          {
+            "at": 8220,
+            "image": 6012861,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "LJABCR01",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:912:Art\\LR\\nonlang\\LJABCR01.bin"
+            }
+          },
+          {
+            "at": 8266,
+            "image": 6014757,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "LJABDD01",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:935:Art\\LR\\nonlang\\LJABDD01.bin"
+            }
+          },
+          {
+            "at": 8312,
+            "image": 6014860,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "LJABDD02",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:936:Art\\LR\\nonlang\\LJABDD02.bin"
+            }
+          },
+          {
+            "at": 8358,
+            "image": 6014966,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "LJABDD03",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:937:Art\\LR\\nonlang\\LJABDD03.bin"
+            }
+          },
+          {
+            "at": 8404,
+            "image": 6015072,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "LJABDD04",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:938:Art\\LR\\nonlang\\LJABDD04.bin"
+            }
+          },
+          {
+            "at": 8450,
+            "image": 6015178,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "LJABDD05",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:939:Art\\LR\\nonlang\\LJABDD05.bin"
+            }
+          },
+          {
+            "at": 8496,
+            "image": 6015297,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "LJABDD06",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:940:Art\\LR\\nonlang\\LJABDD06.bin"
+            }
+          },
+          {
+            "at": 8542,
+            "image": 6017110,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "LJABDD07",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:941:Art\\LR\\nonlang\\LJABDD07.bin"
+            }
+          },
+          {
+            "at": 8588,
+            "image": 6015409,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "LJABDD08",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:942:Art\\LR\\nonlang\\LJABDD08.bin"
+            }
+          },
+          {
+            "at": 8634,
+            "image": 6015515,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "LJABDD09",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:943:Art\\LR\\nonlang\\LJABDD09.bin"
+            }
+          },
+          {
+            "at": 8680,
+            "image": 6016685,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "LJABDD10",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:759:Art\\LR\\nonlang\\LJABDD10.bin"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 8737,
+        "asset": "cd:912:Art\\LR\\nonlang\\LJABCR01.bin"
+      },
+      {
+        "at": 8737,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 22,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          640,
+          480
+        ],
+        "children": [],
+        "resource": 6012964,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "Bird",
+        "initial": "",
+        "entries": [
+          {
+            "at": 8800,
+            "image": 6012964,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "LJABCS01",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:913:Art\\LR\\nonlang\\LJABCS01.bin"
+            }
+          },
+          {
+            "at": 8846,
+            "image": 6015618,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "LJABDE01",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:944:Art\\LR\\nonlang\\LJABDE01.bin"
+            }
+          },
+          {
+            "at": 8892,
+            "image": 6015721,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "LJABDE02",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:945:Art\\LR\\nonlang\\LJABDE02.bin"
+            }
+          },
+          {
+            "at": 8938,
+            "image": 6015827,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "LJABDE03",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:946:Art\\LR\\nonlang\\LJABDE03.bin"
+            }
+          },
+          {
+            "at": 8984,
+            "image": 6015933,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "LJABDE04",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:947:Art\\LR\\nonlang\\LJABDE04.bin"
+            }
+          },
+          {
+            "at": 9030,
+            "image": 6016039,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "LJABDE05",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:948:Art\\LR\\nonlang\\LJABDE05.bin"
+            }
+          },
+          {
+            "at": 9076,
+            "image": 6016158,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "LJABDE06",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:949:Art\\LR\\nonlang\\LJABDE06.bin"
+            }
+          },
+          {
+            "at": 9122,
+            "image": 6017216,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "LJABDE07",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:950:Art\\LR\\nonlang\\LJABDE07.bin"
+            }
+          },
+          {
+            "at": 9168,
+            "image": 6016270,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "LJABDE08",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:951:Art\\LR\\nonlang\\LJABDE08.bin"
+            }
+          },
+          {
+            "at": 9214,
+            "image": 6016376,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "LJABDE09",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:952:Art\\LR\\nonlang\\LJABDE09.bin"
+            }
+          },
+          {
+            "at": 9260,
+            "image": 6016789,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "LJABDE10",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:760:Art\\LR\\nonlang\\LJABDE10.bin"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 9317,
+        "asset": "cd:913:Art\\LR\\nonlang\\LJABCS01.bin"
+      },
+      {
+        "at": 9317,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 23,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          380,
+          0,
+          100,
+          100
+        ],
+        "children": [],
+        "resource": 6100,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "BearTalk",
+        "initial": "",
+        "entries": [
+          {
+            "at": 9384,
+            "image": 0,
+            "sound": 3100803,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech803",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:358:LR\\LJDEBE18.wav"
+            }
+          },
+          {
+            "at": 9431,
+            "image": 0,
+            "sound": 3100805,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech805",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:359:LR\\LJDEBE19.wav"
+            }
+          },
+          {
+            "at": 9478,
+            "image": 0,
+            "sound": 3100807,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech807",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:360:LR\\LJDEBE20.wav"
+            }
+          },
+          {
+            "at": 9525,
+            "image": 0,
+            "sound": 3100809,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech809",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:341:LR\\LJDEBE01.wav"
+            }
+          },
+          {
+            "at": 9572,
+            "image": 0,
+            "sound": 3100825,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech825",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:346:LR\\LJDEBE06.wav"
+            }
+          },
+          {
+            "at": 9619,
+            "image": 0,
+            "sound": 3100833,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech833",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:387:LR\\LJDHBE01.wav"
+            }
+          },
+          {
+            "at": 9666,
+            "image": 0,
+            "sound": 3100835,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech835",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:398:LR\\LJDQBE04.wav"
+            }
+          },
+          {
+            "at": 9713,
+            "image": 0,
+            "sound": 3100836,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech836",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:399:LR\\LJDQBE05.wav"
+            }
+          },
+          {
+            "at": 9760,
+            "image": 0,
+            "sound": 3100837,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech837",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:400:LR\\LJDQBE06.wav"
+            }
+          },
+          {
+            "at": 9807,
+            "image": 0,
+            "sound": 3100839,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech839",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:307:LR\\LJDBBE01.wav"
+            }
+          },
+          {
+            "at": 9854,
+            "image": 0,
+            "sound": 3100840,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech840",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:308:LR\\LJDBBE02.wav"
+            }
+          },
+          {
+            "at": 9901,
+            "image": 0,
+            "sound": 3100841,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech841",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:309:LR\\LJDBBE03.wav"
+            }
+          },
+          {
+            "at": 9948,
+            "image": 0,
+            "sound": 3100846,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech846",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:352:LR\\LJDEBE12.wav"
+            }
+          },
+          {
+            "at": 9995,
+            "image": 0,
+            "sound": 3100848,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech848",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:401:LR\\LJDQBE08.wav"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 10053,
+        "asset": "info:19:uberDefault.pcx"
+      },
+      {
+        "at": 10053,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 24,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          380,
+          0,
+          100,
+          100
+        ],
+        "children": [],
+        "resource": 6100,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "BearTalk2",
+        "initial": "",
+        "entries": [
+          {
+            "at": 10121,
+            "image": 0,
+            "sound": 3100811,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech811",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:342:LR\\LJDEBE02.wav"
+            }
+          },
+          {
+            "at": 10168,
+            "image": 0,
+            "sound": 3100812,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech812",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:343:LR\\LJDEBE03.wav"
+            }
+          },
+          {
+            "at": 10215,
+            "image": 0,
+            "sound": 3100813,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech813",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:395:LR\\LJDQBE01.wav"
+            }
+          },
+          {
+            "at": 10262,
+            "image": 0,
+            "sound": 3100819,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech819",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:344:LR\\LJDEBE04.wav"
+            }
+          },
+          {
+            "at": 10309,
+            "image": 0,
+            "sound": 3100820,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech820",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:345:LR\\LJDEBE05.wav"
+            }
+          },
+          {
+            "at": 10356,
+            "image": 0,
+            "sound": 3100821,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech821",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:396:LR\\LJDQBE02.wav"
+            }
+          },
+          {
+            "at": 10403,
+            "image": 0,
+            "sound": 3100827,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech827",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:347:LR\\LJDEBE07.wav"
+            }
+          },
+          {
+            "at": 10450,
+            "image": 0,
+            "sound": 3100828,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech828",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:348:LR\\LJDEBE08.wav"
+            }
+          },
+          {
+            "at": 10497,
+            "image": 0,
+            "sound": 3100829,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech829",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:397:LR\\LJDQBE03.wav"
+            }
+          },
+          {
+            "at": 10544,
+            "image": 0,
+            "sound": 3100849,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech849",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:389:LR\\LJDHBE03.wav"
+            }
+          },
+          {
+            "at": 10591,
+            "image": 0,
+            "sound": 3100850,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech850",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:311:LR\\LJDBBE05.wav"
+            }
+          },
+          {
+            "at": 10638,
+            "image": 0,
+            "sound": 3100851,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech851",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:312:LR\\LJDBBE06.wav"
+            }
+          },
+          {
+            "at": 10685,
+            "image": 0,
+            "sound": 3100852,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech852",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:313:LR\\LJDBBE07.wav"
+            }
+          },
+          {
+            "at": 10732,
+            "image": 0,
+            "sound": 3100854,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech854",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:353:LR\\LJDEBE13.wav"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 10790,
+        "asset": "info:19:uberDefault.pcx"
+      },
+      {
+        "at": 10790,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 25,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          380,
+          0,
+          100,
+          100
+        ],
+        "children": [],
+        "resource": 6100,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "BearTalk3",
+        "initial": "",
+        "entries": [
+          {
+            "at": 10858,
+            "image": 0,
+            "sound": 3100856,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech856",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:354:LR\\LJDEBE14.wav"
+            }
+          },
+          {
+            "at": 10905,
+            "image": 0,
+            "sound": 3100857,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech857",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:390:LR\\LJDHBE04.wav"
+            }
+          },
+          {
+            "at": 10952,
+            "image": 0,
+            "sound": 3100858,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech858",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:355:LR\\LJDEBE15.wav"
+            }
+          },
+          {
+            "at": 10999,
+            "image": 0,
+            "sound": 3100859,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech859",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:314:LR\\LJDBBE08.wav"
+            }
+          },
+          {
+            "at": 11046,
+            "image": 0,
+            "sound": 3100860,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech860",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:315:LR\\LJDBBE09.wav"
+            }
+          },
+          {
+            "at": 11093,
+            "image": 0,
+            "sound": 3100863,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech863",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:349:LR\\LJDEBE09.wav"
+            }
+          },
+          {
+            "at": 11140,
+            "image": 0,
+            "sound": 3100866,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech866",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:391:LR\\LJDHBE05.wav"
+            }
+          },
+          {
+            "at": 11187,
+            "image": 0,
+            "sound": 3100867,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech867",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:316:LR\\LJDBBE10.wav"
+            }
+          },
+          {
+            "at": 11234,
+            "image": 0,
+            "sound": 3100869,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech869",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:317:LR\\LJDBBE11.wav"
+            }
+          },
+          {
+            "at": 11281,
+            "image": 0,
+            "sound": 3100871,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech871",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:356:LR\\LJDEBE16.wav"
+            }
+          },
+          {
+            "at": 11328,
+            "image": 0,
+            "sound": 3100874,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech874",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:392:LR\\LJDHBE06.wav"
+            }
+          },
+          {
+            "at": 11375,
+            "image": 0,
+            "sound": 3100876,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech876",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:310:LR\\LJDBBE04.wav"
+            }
+          },
+          {
+            "at": 11422,
+            "image": 0,
+            "sound": 3100881,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech881",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:350:LR\\LJDEBE10.wav"
+            }
+          },
+          {
+            "at": 11469,
+            "image": 0,
+            "sound": 3100884,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech884",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:393:LR\\LJDHBE07.wav"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 11527,
+        "asset": "info:19:uberDefault.pcx"
+      },
+      {
+        "at": 11527,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 26,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          380,
+          0,
+          100,
+          100
+        ],
+        "children": [],
+        "resource": 6100,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "BearTalk4",
+        "initial": "",
+        "entries": [
+          {
+            "at": 11595,
+            "image": 0,
+            "sound": 3100886,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech886",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:318:LR\\LJDBBE12.wav"
+            }
+          },
+          {
+            "at": 11642,
+            "image": 0,
+            "sound": 3100887,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech887",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:319:LR\\LJDBBE13.wav"
+            }
+          },
+          {
+            "at": 11689,
+            "image": 0,
+            "sound": 3100889,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech889",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:320:LR\\LJDBBE14.wav"
+            }
+          },
+          {
+            "at": 11736,
+            "image": 0,
+            "sound": 3100891,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech891",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:357:LR\\LJDEBE17.wav"
+            }
+          },
+          {
+            "at": 11783,
+            "image": 0,
+            "sound": 3100893,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech893",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:402:LR\\LJDQBE11.wav"
+            }
+          },
+          {
+            "at": 11830,
+            "image": 0,
+            "sound": 3100894,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech894",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:394:LR\\LJDHBE08.wav"
+            }
+          },
+          {
+            "at": 11877,
+            "image": 0,
+            "sound": 3100895,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech895",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:321:LR\\LJDBBE15.wav"
+            }
+          },
+          {
+            "at": 11924,
+            "image": 0,
+            "sound": 3100896,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech896",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:322:LR\\LJDBBE16.wav"
+            }
+          },
+          {
+            "at": 11971,
+            "image": 0,
+            "sound": 3100897,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech897",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:323:LR\\LJDBBE17.wav"
+            }
+          },
+          {
+            "at": 12018,
+            "image": 0,
+            "sound": 3100899,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech899",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:351:LR\\LJDEBE11.wav"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 12076,
+        "asset": "info:19:uberDefault.pcx"
+      },
+      {
+        "at": 12076,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 27,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          170,
+          0,
+          100,
+          100
+        ],
+        "children": [],
+        "resource": 6100,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "OjoTalk2",
+        "initial": "",
+        "entries": [
+          {
+            "at": 12143,
+            "image": 0,
+            "sound": 3100830,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech830",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:330:LR\\LJDBOJ07.wav"
+            }
+          },
+          {
+            "at": 12190,
+            "image": 0,
+            "sound": 3100831,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech831",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:331:LR\\LJDBOJ08.wav"
+            }
+          },
+          {
+            "at": 12237,
+            "image": 0,
+            "sound": 3100832,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech832",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:332:LR\\LJDBOJ09.wav"
+            }
+          },
+          {
+            "at": 12284,
+            "image": 0,
+            "sound": 3100842,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech842",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:333:LR\\LJDBOJ10.wav"
+            }
+          },
+          {
+            "at": 12331,
+            "image": 0,
+            "sound": 3100843,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech843",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:334:LR\\LJDBOJ11.wav"
+            }
+          },
+          {
+            "at": 12378,
+            "image": 0,
+            "sound": 3100844,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech844",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:335:LR\\LJDBOJ12.wav"
+            }
+          },
+          {
+            "at": 12425,
+            "image": 0,
+            "sound": 3100845,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech845",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:369:LR\\LJDEOJ09.wav"
+            }
+          },
+          {
+            "at": 12472,
+            "image": 0,
+            "sound": 3100847,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech847",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:373:LR\\LJDEOJ13.wav"
+            }
+          },
+          {
+            "at": 12519,
+            "image": 0,
+            "sound": 3100853,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech853",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:374:LR\\LJDEOJ14.wav"
+            }
+          },
+          {
+            "at": 12566,
+            "image": 0,
+            "sound": 3100855,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech855",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:375:LR\\LJDEOJ15.wav"
+            }
+          },
+          {
+            "at": 12613,
+            "image": 0,
+            "sound": 3100861,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech861",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:376:LR\\LJDEOJ16.wav"
+            }
+          },
+          {
+            "at": 12660,
+            "image": 0,
+            "sound": 3100862,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech862",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:370:LR\\LJDEOJ10.wav"
+            }
+          },
+          {
+            "at": 12707,
+            "image": 0,
+            "sound": 3100864,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech864",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:371:LR\\LJDEOJ11.wav"
+            }
+          },
+          {
+            "at": 12754,
+            "image": 0,
+            "sound": 3100865,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech865",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:404:LR\\LJDQOJ07.wav"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 12812,
+        "asset": "info:19:uberDefault.pcx"
+      },
+      {
+        "at": 12812,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 28,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          170,
+          0,
+          100,
+          100
+        ],
+        "children": [],
+        "resource": 6100,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "OjoTalk3",
+        "initial": "",
+        "entries": [
+          {
+            "at": 12879,
+            "image": 0,
+            "sound": 3100868,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech868",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:339:LR\\LJDBOJ22.wav"
+            }
+          },
+          {
+            "at": 12926,
+            "image": 0,
+            "sound": 3100870,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech870",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:377:LR\\LJDEOJ17.wav"
+            }
+          },
+          {
+            "at": 12973,
+            "image": 0,
+            "sound": 3100872,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech872",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:378:LR\\LJDEOJ18.wav"
+            }
+          },
+          {
+            "at": 13020,
+            "image": 0,
+            "sound": 3100873,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech873",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:405:LR\\LJDQOJ09.wav"
+            }
+          },
+          {
+            "at": 13067,
+            "image": 0,
+            "sound": 3100875,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech875",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:336:LR\\LJDBOJ13.wav"
+            }
+          },
+          {
+            "at": 13114,
+            "image": 0,
+            "sound": 3100877,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech877",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:337:LR\\LJDBOJ14.wav"
+            }
+          },
+          {
+            "at": 13161,
+            "image": 0,
+            "sound": 3100878,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech878",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:338:LR\\LJDBOJ15.wav"
+            }
+          },
+          {
+            "at": 13208,
+            "image": 0,
+            "sound": 3100879,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech879",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:379:LR\\LJDEOJ19.wav"
+            }
+          },
+          {
+            "at": 13255,
+            "image": 0,
+            "sound": 3100880,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech880",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:380:LR\\LJDEOJ20.wav"
+            }
+          },
+          {
+            "at": 13302,
+            "image": 0,
+            "sound": 3100882,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech882",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:372:LR\\LJDEOJ12.wav"
+            }
+          },
+          {
+            "at": 13349,
+            "image": 0,
+            "sound": 3100883,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech883",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:406:LR\\LJDQOJ10.wav"
+            }
+          },
+          {
+            "at": 13396,
+            "image": 0,
+            "sound": 3100885,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech885",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:340:LR\\LJDBOJ24.wav"
+            }
+          },
+          {
+            "at": 13443,
+            "image": 0,
+            "sound": 3100888,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech888",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:381:LR\\LJDEOJ21.wav"
+            }
+          },
+          {
+            "at": 13490,
+            "image": 0,
+            "sound": 3100890,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech890",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:382:LR\\LJDEOJ22.wav"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 13548,
+        "asset": "info:19:uberDefault.pcx"
+      },
+      {
+        "at": 13548,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 29,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          170,
+          0,
+          100,
+          100
+        ],
+        "children": [],
+        "resource": 6100,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "OjoTalk4",
+        "initial": "",
+        "entries": [
+          {
+            "at": 13615,
+            "image": 0,
+            "sound": 3100892,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech892",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:383:LR\\LJDEOJ23.wav"
+            }
+          },
+          {
+            "at": 13662,
+            "image": 0,
+            "sound": 3100898,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech898",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:384:LR\\LJDEOJ24.wav"
+            }
+          },
+          {
+            "at": 13709,
+            "image": 0,
+            "sound": 3100901,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech901",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:385:LR\\LJDEOJ25.wav"
+            }
+          },
+          {
+            "at": 13756,
+            "image": 0,
+            "sound": 3100902,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech902",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:386:LR\\LJDEOJ26.wav"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 13814,
+        "asset": "info:19:uberDefault.pcx"
+      },
+      {
+        "at": 13814,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 30,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          1,
+          640,
+          480
+        ],
+        "children": [],
+        "resource": 6030996,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "Fur",
+        "initial": "",
+        "entries": [
+          {
+            "at": 13877,
+            "image": 6030996,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "LJABCU01",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:915:Art\\LR\\nonlang\\LJABCU01.bin"
+            }
+          },
+          {
+            "at": 13923,
+            "image": 6013067,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "LJABCW01",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:917:Art\\LR\\nonlang\\LJABCW01.bin"
+            }
+          },
+          {
+            "at": 13969,
+            "image": 6013170,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "LJABCW02",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:918:Art\\LR\\nonlang\\LJABCW02.bin"
+            }
+          },
+          {
+            "at": 14015,
+            "image": 6013585,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "LJABCZ01",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:922:Art\\LR\\nonlang\\LJABCZ01.bin"
+            }
+          },
+          {
+            "at": 14061,
+            "image": 6025076,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "LJABDM01",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:776:Art\\LR\\nonlang\\LJABDM01.bin"
+            }
+          },
+          {
+            "at": 14107,
+            "image": 6025694,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "LJABDP01",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:782:Art\\LR\\nonlang\\LJABDP01.bin"
+            }
+          },
+          {
+            "at": 14153,
+            "image": 6025797,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "LJABDP02",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:783:Art\\LR\\nonlang\\LJABDP02.bin"
+            }
+          },
+          {
+            "at": 14199,
+            "image": 6033086,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "LJABDS01",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:971:Art\\LR\\nonlang\\LJABDS01.bin"
+            }
+          },
+          {
+            "at": 14245,
+            "image": 6033704,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "LJABDV01",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:977:Art\\LR\\nonlang\\LJABDV01.bin"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 14302,
+        "asset": "cd:915:Art\\LR\\nonlang\\LJABCU01.bin"
+      },
+      {
+        "at": 14302,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 31,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          100,
+          100
+        ],
+        "children": [],
+        "resource": 6100,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "Dog2",
+        "initial": "",
+        "entries": [
+          {
+            "at": 14363,
+            "image": 6023998,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "LJABDH01",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:766:Art\\LR\\nonlang\\LJABDH01.bin"
+            }
+          },
+          {
+            "at": 14409,
+            "image": 6024106,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "LJABDH02",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:767:Art\\LR\\nonlang\\LJABDH02.bin"
+            }
+          },
+          {
+            "at": 14455,
+            "image": 6024220,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "LJABDH06",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:768:Art\\LR\\nonlang\\LJABDH06.bin"
+            }
+          },
+          {
+            "at": 14501,
+            "image": 6024329,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "LJABDH08",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:769:Art\\LR\\nonlang\\LJABDH08.bin"
+            }
+          },
+          {
+            "at": 14547,
+            "image": 6024432,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "LJABDH09",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:770:Art\\LR\\nonlang\\LJABDH09.bin"
+            }
+          },
+          {
+            "at": 14593,
+            "image": 6031864,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "LJABDK01",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:959:Art\\LR\\nonlang\\LJABDK01.bin"
+            }
+          },
+          {
+            "at": 14639,
+            "image": 6031981,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "LJABDK02",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:960:Art\\LR\\nonlang\\LJABDK02.bin"
+            }
+          },
+          {
+            "at": 14685,
+            "image": 6032102,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "LJABDK05",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:961:Art\\LR\\nonlang\\LJABDK05.bin"
+            }
+          },
+          {
+            "at": 14731,
+            "image": 6032208,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "LJABDK06",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:962:Art\\LR\\nonlang\\LJABDK06.bin"
+            }
+          },
+          {
+            "at": 14777,
+            "image": 6032314,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "LJABDK09",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:963:Art\\LR\\nonlang\\LJABDK09.bin"
+            }
+          },
+          {
+            "at": 14823,
+            "image": 6032424,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "LJABDK10",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:964:Art\\LR\\nonlang\\LJABDK10.bin"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 14880,
+        "asset": "info:19:uberDefault.pcx"
+      },
+      {
+        "at": 14880,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 32,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          100,
+          100
+        ],
+        "children": [],
+        "resource": 6100,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "Bird2",
+        "initial": "",
+        "entries": [
+          {
+            "at": 14942,
+            "image": 6024539,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "LJABDI01",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:771:Art\\LR\\nonlang\\LJABDI01.bin"
+            }
+          },
+          {
+            "at": 14988,
+            "image": 6024647,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "LJABDI02",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:772:Art\\LR\\nonlang\\LJABDI02.bin"
+            }
+          },
+          {
+            "at": 15034,
+            "image": 6024761,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "LJABDI06",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:773:Art\\LR\\nonlang\\LJABDI06.bin"
+            }
+          },
+          {
+            "at": 15080,
+            "image": 6024870,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "LJABDI08",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:774:Art\\LR\\nonlang\\LJABDI08.bin"
+            }
+          },
+          {
+            "at": 15126,
+            "image": 6024973,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "LJABDI09",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:775:Art\\LR\\nonlang\\LJABDI09.bin"
+            }
+          },
+          {
+            "at": 15172,
+            "image": 6032527,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "LJABDL01",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:965:Art\\LR\\nonlang\\LJABDL01.bin"
+            }
+          },
+          {
+            "at": 15218,
+            "image": 6032643,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "LJABDL02",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:966:Art\\LR\\nonlang\\LJABDL02.bin"
+            }
+          },
+          {
+            "at": 15264,
+            "image": 6032764,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "LJABDL05",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:967:Art\\LR\\nonlang\\LJABDL05.bin"
+            }
+          },
+          {
+            "at": 15310,
+            "image": 6032870,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "LJABDL06",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:968:Art\\LR\\nonlang\\LJABDL06.bin"
+            }
+          },
+          {
+            "at": 15356,
+            "image": 6032976,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "LJABDL09",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:969:Art\\LR\\nonlang\\LJABDL09.bin"
+            }
+          },
+          {
+            "at": 15402,
+            "image": 6034322,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "LJABDL10",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:970:Art\\LR\\nonlang\\LJABDL10.bin"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 15459,
+        "asset": "info:19:uberDefault.pcx"
+      },
+      {
+        "at": 15459,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 33,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          100,
+          100
+        ],
+        "children": [],
+        "resource": 6100,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "Fish2",
+        "initial": "",
+        "entries": [
+          {
+            "at": 15521,
+            "image": 6023457,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "LJABDG01",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:761:Art\\LR\\nonlang\\LJABDG01.bin"
+            }
+          },
+          {
+            "at": 15567,
+            "image": 6023565,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "LJABDG02",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:762:Art\\LR\\nonlang\\LJABDG02.bin"
+            }
+          },
+          {
+            "at": 15613,
+            "image": 6023679,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "LJABDG06",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:763:Art\\LR\\nonlang\\LJABDG06.bin"
+            }
+          },
+          {
+            "at": 15659,
+            "image": 6023788,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "LJABDG08",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:764:Art\\LR\\nonlang\\LJABDG08.bin"
+            }
+          },
+          {
+            "at": 15705,
+            "image": 6023891,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "LJABDG09",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:765:Art\\LR\\nonlang\\LJABDG09.bin"
+            }
+          },
+          {
+            "at": 15751,
+            "image": 6031202,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "LJABDJ01",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:953:Art\\LR\\nonlang\\LJABDJ01.bin"
+            }
+          },
+          {
+            "at": 15797,
+            "image": 6031318,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "LJABDJ02",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:954:Art\\LR\\nonlang\\LJABDJ02.bin"
+            }
+          },
+          {
+            "at": 15843,
+            "image": 6031439,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "LJABDJ05",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:955:Art\\LR\\nonlang\\LJABDJ05.bin"
+            }
+          },
+          {
+            "at": 15889,
+            "image": 6031545,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "LJABDJ06",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:956:Art\\LR\\nonlang\\LJABDJ06.bin"
+            }
+          },
+          {
+            "at": 15935,
+            "image": 6031651,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "LJABDJ09",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:957:Art\\LR\\nonlang\\LJABDJ09.bin"
+            }
+          },
+          {
+            "at": 15981,
+            "image": 6031761,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "LJABDJ10",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:958:Art\\LR\\nonlang\\LJABDJ10.bin"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 16038,
+        "asset": "info:19:uberDefault.pcx"
+      },
+      {
+        "at": 16038,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 34,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          100,
+          100
+        ],
+        "children": [],
+        "resource": 6100,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "Cloud2a",
+        "initial": "",
+        "entries": [
+          {
+            "at": 16102,
+            "image": 6026312,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Cloud3",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:788:Art\\LR\\nonlang\\LJABJB01.bin"
+            }
+          },
+          {
+            "at": 16146,
+            "image": 6013170,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "FirePlace",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:918:Art\\LR\\nonlang\\LJABCW02.bin"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 16204,
+        "asset": "info:19:uberDefault.pcx"
+      },
+      {
+        "at": 16204,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 35,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          100,
+          100
+        ],
+        "children": [],
+        "resource": 6100,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "Cloud2b",
+        "initial": "",
+        "entries": [
+          {
+            "at": 16268,
+            "image": 6026415,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Cloud4",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:789:Art\\LR\\nonlang\\LJABJB02.bin"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 16323,
+        "asset": "info:19:uberDefault.pcx"
+      },
+      {
+        "at": 16323,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 36,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          100,
+          100
+        ],
+        "children": [],
+        "resource": 6100,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "DEFAULT",
+        "initial": "",
+        "entries": [
+          {
+            "at": 16387,
+            "image": 0,
+            "sound": 1000146,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "MUSIC",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "sfx:64:LR\\LJFXXX01.wav"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 16441,
+        "asset": "info:19:uberDefault.pcx"
+      },
+      {
+        "at": 16441,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 37,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          100,
+          100
+        ],
+        "children": [],
+        "resource": 6100,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "SFX",
+        "initial": "",
+        "entries": [
+          {
+            "at": 16501,
+            "image": 0,
+            "sound": 1000212,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "SFX1",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "sfx:55:LR\\LJFSXX02.wav"
+            }
+          },
+          {
+            "at": 16543,
+            "image": 0,
+            "sound": 1000211,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "SFX2",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "sfx:63:LR\\LJFSXX01.wav"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 16596,
+        "asset": "info:19:uberDefault.pcx"
+      },
+      {
+        "at": 16596,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 38,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          -11,
+          -15,
+          640,
+          480
+        ],
+        "children": [],
+        "resource": 7001232,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "BackArrow",
+        "initial": "",
+        "entries": [
+          {
+            "at": 16666,
+            "image": 7001232,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Arrow",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "hd:17:Art\\ZZ\\nonlang\\ZOUUXX02.pcx"
+            }
+          }
+        ],
+        "options": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 16720,
+        "asset": "hd:17:Art\\ZZ\\nonlang\\ZOUUXX02.pcx"
+      }
+    ],
+    "background": 4000717,
+    "screenFields": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "names": [
+      [
+        "BackArrow",
+        38
+      ],
+      [
+        "BearTalk",
+        23
+      ],
+      [
+        "BearTalk2",
+        24
+      ],
+      [
+        "BearTalk3",
+        25
+      ],
+      [
+        "BearTalk4",
+        26
+      ],
+      [
+        "Bird",
+        22
+      ],
+      [
+        "Bird2",
+        32
+      ],
+      [
+        "Cloud1a",
+        16
+      ],
+      [
+        "Cloud1b",
+        15
+      ],
+      [
+        "Cloud2a",
+        34
+      ],
+      [
+        "Cloud2b",
+        35
+      ],
+      [
+        "DEFAULT",
+        36
+      ],
+      [
+        "Dog",
+        21
+      ],
+      [
+        "Dog2",
+        31
+      ],
+      [
+        "ExitArrow",
+        39
+      ],
+      [
+        "ExitPoly",
+        4
+      ],
+      [
+        "ExtraStuff",
+        13
+      ],
+      [
+        "FeatherPoly",
+        10
+      ],
+      [
+        "Feathers",
+        18
+      ],
+      [
+        "Fish",
+        19
+      ],
+      [
+        "Fish2",
+        33
+      ],
+      [
+        "Fur",
+        30
+      ],
+      [
+        "FurPoly",
+        12
+      ],
+      [
+        "GlobePoly",
+        6
+      ],
+      [
+        "HallDoor",
+        40
+      ],
+      [
+        "Ojo",
+        14
+      ],
+      [
+        "OjoTalk",
+        20
+      ],
+      [
+        "OjoTalk2",
+        27
+      ],
+      [
+        "OjoTalk3",
+        28
+      ],
+      [
+        "OjoTalk4",
+        29
+      ],
+      [
+        "SFX",
+        37
+      ],
+      [
+        "ScalePoly",
+        8
+      ],
+      [
+        "Scales",
+        17
+      ]
+    ],
+    "end": 17235,
+    "asset": "hd:126:Art\\LR\\nonlang\\LJBCXX01.pcx"
+  },
+  "remainingBytes": 0,
+  "tailSha256": null
+}

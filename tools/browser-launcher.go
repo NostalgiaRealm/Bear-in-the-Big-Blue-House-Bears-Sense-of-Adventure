@@ -47,7 +47,7 @@ func loadManifest(root *os.Root) (map[string]string, error) {
 		}
 		files[name] = digest
 	}
-	if files["index.html"] == "" || files["game/files.json"] == "" {
+	if files["index.html"] == "" || files["game/files.json"] == "" || files["game/fr/files.json"] == "" {
 		return nil, fmt.Errorf("incomplete runtime.sha256")
 	}
 	return files, nil
@@ -64,9 +64,22 @@ var types = map[string]string{
 	".txt":  "text/plain",
 }
 
+// ServeContent can clear cache headers before writing an error. Apply the
+// policy at WriteHeader so a bad range cannot poison the next request.
+type contentWriter struct{ http.ResponseWriter }
+
+func (w contentWriter) WriteHeader(code int) {
+	if code >= 400 {
+		w.Header().Set("Cache-Control", "no-store")
+		w.Header().Del("Expires")
+	}
+	w.ResponseWriter.WriteHeader(code)
+}
+
 func gameHandler(root *os.Root, address string, files map[string]string) http.HandlerFunc {
 	return func(w http.ResponseWriter, r *http.Request) {
 		h := w.Header()
+		h.Set("Cache-Control", "no-store")
 		h.Set("Cross-Origin-Opener-Policy", "same-origin")
 		h.Set("Cross-Origin-Embedder-Policy", "require-corp")
 		h.Set("Cross-Origin-Resource-Policy", "same-origin")
@@ -109,7 +122,7 @@ func gameHandler(root *os.Root, address string, files map[string]string) http.Ha
 		h.Set("Cache-Control", "no-cache")
 		h.Set("ETag", `"`+digest+`"`)
 		// The worker requires HTTP byte ranges when streaming the SAR archives.
-		http.ServeContent(w, r, name, info.ModTime(), file)
+		http.ServeContent(contentWriter{w}, r, name, info.ModTime(), file)
 	}
 }
 

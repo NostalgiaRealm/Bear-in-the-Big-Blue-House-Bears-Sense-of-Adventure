@@ -1,0 +1,116 @@
+{
+  "block": 760,
+  "path": "art\\lr\\nonlang\\ljabde10.bin",
+  "directives": [
+    {
+      "id": 6016789,
+      "fps": 8,
+      "companion": 8016790,
+      "comment": "LJABDE10 Touching Stories - Large Version of Bird Sweating"
+    }
+  ],
+  "bytes": 51511,
+  "parsed": 51511,
+  "tail": 0,
+  "tailSha256": null,
+  "frames": [
+    {
+      "offset": 8,
+      "frame": 1,
+      "draw": [
+        {
+          "offset": 16,
+          "channel": 13,
+          "cast": 1,
+          "xywh": [
+            189,
+            233,
+            240,
+            196
+          ]
+        }
+      ]
+    },
+    {
+      "offset": 29,
+      "frame": 2,
+      "draw": [
+        {
+          "offset": 37,
+          "channel": 13,
+          "cast": 2,
+          "xywh": [
+            191,
+            213,
+            263,
+            216
+          ]
+        }
+      ]
+    },
+    {
+      "offset": 50,
+      "frame": 3,
+      "draw": [
+        {
+          "offset": 58,
+          "channel": 13,
+          "cast": 3,
+          "xywh": [
+            190,
+            256,
+            236,
+            173
+          ]
+        }
+      ]
+    }
+  ],
+  "paths": [],
+  "width": 240,
+  "height": 216,
+  "assets": [
+    {
+      "offset": 91,
+      "cast": 1,
+      "width": 240,
+      "height": 196,
+      "a": 0,
+      "pixelStart": 115,
+      "pixelCount": 15692,
+      "runStart": 15807,
+      "runBytes": 1408,
+      "extra": 0,
+      "indexSha256": "2a7e9b8240b96ff649ed8371b91aea7c1a1735cd77c985dcfd4f4ae33614dd73",
+      "coverageSha256": "067a6e3f4e4b2edf4f63a49637a5114ca85b1d0a29e58f797262874db36fb889"
+    },
+    {
+      "offset": 17215,
+      "cast": 2,
+      "width": 263,
+      "height": 216,
+      "a": 0,
+      "pixelStart": 17239,
+      "pixelCount": 15889,
+      "runStart": 33128,
+      "runBytes": 1590,
+      "extra": 0,
+      "indexSha256": "25431fee0f92536fbd7b0083f7626d64e406f3dd06915cf080af9e2c0e54b787",
+      "coverageSha256": "83165a5066ce5c1b6035de1271a1dad36f98d81ff7fe4c75e50268ba25483a3b"
+    },
+    {
+      "offset": 34718,
+      "cast": 3,
+      "width": 236,
+      "height": 174,
+      "a": 0,
+      "pixelStart": 34742,
+      "pixelCount": 15527,
+      "runStart": 50269,
+      "runBytes": 1242,
+      "extra": 0,
+      "indexSha256": "c745c0b3be34ee124da2c9a10b04dcda3dce031f6210632131d0cfd7d3b93699",
+      "coverageSha256": "f5d2bcf4b5c01debd0b38042388233c3c9eb79b8ab635df1b9bf9376e9165f6f"
+    }
+  ]
+}

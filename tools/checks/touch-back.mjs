@@ -110,6 +110,7 @@ async function delayedMazeTaps(){
 }
 try{
  await page.goto(url.href);
+ if(await page.evaluate(()=>window.bear?.state.choosing)) await page.locator('#lang-en').click();
  await page.waitForFunction(()=>window.bear?.state.ready||window.__crash);
  await page.locator('#play').tap();await settle('SignInScreen');
  await page.locator('#keyboard').tap();await wait(350);await page.keyboard.insertText('Mobi');await wait(450);await page.keyboard.press('Enter');await wait(530);await settle('SignInScreen');await tap(93,348);await wait(480);await tap(425,343);await wait(400);await tap(582,240);await wait(850);

@@ -10,15 +10,15 @@
     "native:build": "node tools/native/build.mjs"
   },
   "devDependencies": {
-    "esbuild": "0.25.12",
-    "playwright": "1.58.2",
     "electron": "45.3.2",
-    "electron-builder": "26.18.0"
+    "electron-builder": "26.18.0",
+    "esbuild": "0.25.12",
+    "playwright": "1.65.0"
   },
-  "version": "1.0.3",
+  "version": "1.0.4",
   "author": "NostalgiaRealm",
   "license": "UNLICENSED",
   "main": "electron/main.mjs",
   "desktopName": "bearssenseofadventure.desktop",
-  "description": "Play the English 1999 edition of Bear\u2019s Sense of Adventure in a browser or on desktop."
+  "description": "Play Bear’s Sense of Adventure (1999) and Tibère découvre les 5 sens (2002) in a browser or on desktop."
 }

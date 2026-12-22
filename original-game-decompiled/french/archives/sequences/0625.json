@@ -1,0 +1,91 @@
+{
+  "block": 625,
+  "path": "art\\mh\\nonlang\\maadij01.bin",
+  "directives": [],
+  "bytes": 6644,
+  "parsed": 6644,
+  "tail": 0,
+  "tailSha256": null,
+  "frames": [
+    {
+      "offset": 8,
+      "frame": 1,
+      "draw": [
+        {
+          "offset": 16,
+          "channel": 1,
+          "cast": 1,
+          "xywh": [
+            0,
+            0,
+            640,
+            480
+          ]
+        }
+      ]
+    },
+    {
+      "offset": 25,
+      "frame": 2,
+      "draw": [
+        {
+          "offset": 33,
+          "channel": 1,
+          "cast": 2,
+          "xywh": [
+            0,
+            0,
+            640,
+            480
+          ]
+        }
+      ]
+    }
+  ],
+  "paths": [
+    {
+      "offset": 46,
+      "label": "static",
+      "first": 1,
+      "last": 1
+    },
+    {
+      "offset": 64,
+      "label": "animated",
+      "first": 2,
+      "last": 2
+    }
+  ],
+  "width": 640,
+  "height": 480,
+  "assets": [
+    {
+      "offset": 100,
+      "cast": 1,
+      "width": 60,
+      "height": 60,
+      "a": 0,
+      "pixelStart": 124,
+      "pixelCount": 2920,
+      "runStart": 3044,
+      "runBytes": 328,
+      "extra": 0,
+      "indexSha256": "634b904b6b0e629209ae3e42d9cd2fa8ef597ac79465ed043f09e0eff0870dd2",
+      "coverageSha256": "cd93ce8f18ea98d0fcc96bc479a8835c9f59f5733018dd60a81631dc7b44583c"
+    },
+    {
+      "offset": 3372,
+      "cast": 2,
+      "width": 60,
+      "height": 60,
+      "a": 0,
+      "pixelStart": 3396,
+      "pixelCount": 2920,
+      "runStart": 6316,
+      "runBytes": 328,
+      "extra": 0,
+      "indexSha256": "634b904b6b0e629209ae3e42d9cd2fa8ef597ac79465ed043f09e0eff0870dd2",
+      "coverageSha256": "cd93ce8f18ea98d0fcc96bc479a8835c9f59f5733018dd60a81631dc7b44583c"
+    }
+  ]
+}

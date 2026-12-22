@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="application-version" content="1.0.3">
+  <meta name="application-version" content="1.0.4">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
   <meta name="theme-color" content="#0d1930">
   <title>Bear’s Sense of Adventure</title>
@@ -13,11 +13,19 @@
 <main id="stage">
   <canvas id="screen" width="640" height="480" tabindex="0" aria-label="Bear’s Sense of Adventure"></canvas>
   <section id="start" aria-label="Bear’s Sense of Adventure">
+    <fieldset id="languages" aria-label="Game language">
+      <label lang="en"><input type="radio" name="language" id="lang-en" value="en" checked><span>English</span></label>
+      <label lang="fr"><input type="radio" name="language" id="lang-fr" value="fr"><span>Français</span></label>
+    </fieldset>
     <button id="play" aria-label="Play" title="Play"></button>
     <button id="help" aria-label="Help" title="How to play"></button>
     <output id="status" hidden></output>
   </section>
   <nav id="controls" aria-label="Player controls">
+    <button id="skip" hidden aria-label="Skip" title="Skip">
+      <svg viewBox="0 0 24 24"><path d="m5 5 10 7L5 19zM19 5v14"/></svg>
+    </button>
+    <output id="fps" hidden aria-live="off"></output>
     <button id="volume" title="Sound" aria-label="Mute" aria-pressed="false">
       <svg viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3Z"/><path class="on" d="M16 8q3 4 0 8 M19 5q6 7 0 14"/><path class="off" d="m16 9 6 6m-6 0 6-6"/></svg>
     </button>
@@ -30,25 +38,38 @@
     <button id="tips" title="How to play" aria-label="How to play" hidden>
       <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9 9a3 3 0 1 1 4 3c-1 .4-1 1-1 2M12 17h.1"/></svg>
     </button>
+    <button id="settings" title="Settings" aria-label="Settings" aria-haspopup="dialog" aria-controls="options" hidden>
+      <svg viewBox="0 0 24 24"><path d="m10 2-.7 2.8-2.2 1.3-2.8-.8-2 3.4 2.1 2v2.6l-2.1 2 2 3.4 2.8-.8 2.2 1.3L10 22h4l.7-2.8 2.2-1.3 2.8.8 2-3.4-2.1-2v-2.6l2.1-2-2-3.4-2.8.8-2.2-1.3L14 2z"/><circle cx="12" cy="12" r="3.3"/></svg>
+    </button>
     <button id="fullscreen" title="Fullscreen" aria-label="Fullscreen" aria-pressed="false">
       <svg viewBox="0 0 24 24"><path class="on" d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/><path class="off" d="M10 4v6H4m16 0h-6V4M4 14h6v6m4 0v-6h6"/></svg>
     </button>
   </nav>
   <input id="entry" autocomplete="off" autocorrect="off" autocapitalize="words" spellcheck="false" aria-label="Guest name" enterkeyhint="done" tabindex="-1">
+  <aside id="network" role="status" hidden><span id="network-status"></span><button id="retry" hidden>Retry</button></aside>
   <output id="hint" hidden></output>
 </main>
+<dialog id="options" aria-labelledby="options-title">
+  <h1 id="options-title" data-fr="Réglages">Settings</h1>
+  <label><input id="showSkip" type="checkbox" checked autofocus><span data-fr="Afficher le bouton Passer">Show skip button</span></label>
+  <label><input id="showFps" type="checkbox"><span data-fr="Afficher les images par seconde">Show FPS counter</span></label>
+  <p data-fr="F9 masque ou réaffiche les commandes. Pour les retrouver, appuie une seconde sur la marge ou appuie sur le stick gauche.">F9 hides or shows the controls. To bring them back, hold the margin for one second or press the left stick.</p>
+  <form method="dialog"><button id="done" data-fr="Reprendre">Resume</button></form>
+</dialog>
 <dialog id="guide">
-  <h1>How to play</h1>
-  <p>Type your name in the blue box, pick a birthday with the arrows and select the Bear sign. To delete a guest, select the name and press Ctrl + Delete.</p>
-  <p>Move to the bottom of a room for the basket, map and Luna. On touchscreens, tap the toolbar button or slide to the bottom and lift. Tap again to choose.</p>
-  <p>In Tutter’s maze, tap to see the direction. Tap there again to walk. The crossed circle marks a wall. Use the blue arrow to go back.</p>
-  <p>Press E, press Square (Xbox X) or tap the game to skip a movie or line of speech. Progress stays in this browser.</p>
-  <form method="dialog"><button>Back</button></form>
+  <h1 data-fr="Comment jouer">How to play</h1>
+  <p data-fr="Écris ton prénom dans la case bleue, choisis ta date d’anniversaire avec les flèches et clique sur le panneau de Tibère. Pour supprimer un joueur, sélectionne son nom et appuie sur Ctrl + Suppr.">Type your name in the blue box, pick a birthday with the arrows and select the Bear sign. To delete a guest, select the name and press Ctrl + Delete.</p>
+  <p data-fr="Dans une pièce, déplace la souris vers le bas de l’écran pour voir le panier, le plan et la lune. Sur un écran tactile, touche le bouton de la barre d’outils ou fais glisser ton doigt jusqu’en bas et lève-le. Touche ensuite ce qui t’intéresse.">Move to the bottom of a room for the basket, map and Luna. On touchscreens, tap the toolbar button or slide to the bottom and lift. Tap again to choose.</p>
+  <p data-fr="Dans le labyrinthe, touche l’écran pour faire apparaître la flèche. Touche le même endroit pour avancer. Un cercle barré indique un mur. Pour revenir en arrière, touche la flèche bleue.">In Tutter’s maze, tap to see the direction. Tap there again to walk. The crossed circle marks a wall. Use the blue arrow to go back.</p>
+  <p data-fr="Pour passer une vidéo ou une réplique, appuie sur E ou sur la touche Carré de la manette (X sur Xbox), ou touche l’écran de jeu.">Press E, press Square (Xbox X) or tap the game to skip a movie or line of speech.</p>
+  <p data-fr="Ouvre les réglages avec la roue dentée, F2 ou la touche Menu de la manette. F9 masque les commandes. Pour les retrouver, appuie sur F9 ou sur le stick gauche, ou maintiens le doigt sur la marge.">Use the cogwheel, F2 or the controller Menu button for settings. F9 hides the controls. Press F9 or the left stick, or hold the margin to bring them back.</p>
+  <p data-fr="Ce navigateur garde ta progression séparément pour chaque langue. Pour changer de langue, retourne à l’écran d’accueil.">This browser saves your progress separately for each language. Return to the cover to change languages.</p>
+  <form method="dialog"><button data-fr="Retour">Back</button></form>
 </dialog>
 <dialog id="modal"><h1></h1><p></p><footer></footer></dialog>
 <dialog id="preview">
   <canvas id="paper"></canvas>
-  <form method="dialog"><button>Back</button><button type="button" id="print">Print</button></form>
+  <form method="dialog"><button data-fr="Retour">Back</button><button type="button" id="print" data-fr="Imprimer">Print</button></form>
 </dialog>
 <script type="module" src="./game/main.js"></script>
 </body>

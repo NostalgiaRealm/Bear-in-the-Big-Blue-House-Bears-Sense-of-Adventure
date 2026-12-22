@@ -12,7 +12,13 @@ import { createGame } from '../../source/host/runtime.js';
 // The full independent archive extraction records these data chunk lengths
 // and whole-member SHA-256 values in original-game-decompiled/archives/members.json.
 // All three files have the same canonical PCM header except for the two sizes.
-const startup = process.argv.includes('--startup-stalls');
+// A 360 ms scheduling gap early in each birthday button sound. The
+// non-looping clip fits entirely inside the native ring.
+const short = process.argv.includes('--short-stalls');
+const birthday = new Map();
+// Simulate a suspended VM that cannot refill even the extended queue.
+const starved = process.argv.includes('--starved');
+const startup = starved || process.argv.includes('--startup-stalls');
 const references = new Map([
   ...(startup ? [[1000233, { block: 46, dataBytes: 485238, cycles: 1,
     sha256: '73e4eb0ab5945d88cd3eebeece0c34bad2f929928b00b57f346bccd0ef68c12d' }]] : []),
@@ -50,6 +56,14 @@ const files = JSON.parse(read('files.json')).map(({ path, size, url }) => {
 const result = { scenes: [], tracks: [], alerts: [], stalls: [] };
 const streams = new Map();
 function audio(e) {
+  if (short && e.resource===1000156 && e.archive==='sfx') {
+    if (e.type==='dsound-play') {
+      assert.equal(e.dataBytes,25856);
+      birthday.set(e.output,[]);
+      stalls.push([tick+80,360]);
+    }
+    if (e.type==='dsound-submit') birthday.get(e.output).push(Buffer.from(e.pcm));
+  }
   if (e.archive !== 'sfx' || !references.has(e.resource)) return;
   if (e.type === 'dsound-play') {
     assert.equal(e.repeat, e.resource !== 1000233);
@@ -111,7 +125,7 @@ function plan(name) {
       // Listen to the complete sign-in WAV before entering the name.
       // Delay polling while the guest is idle, with no keyboard events due.
       at += 12000;
-      stalls.push([tick + 1500, 375], [tick + 6000, 355]);
+      stalls.push([tick + 1500, starved ? 810 : 375], [tick + 6000, 355]);
     }
     for (const ch of 'Test\r') key(ch);
     at += 300;
@@ -174,9 +188,23 @@ try {
 }
 assert.deepEqual(result.alerts, []);
 assert.equal(scene, 'MouseMazeScreen');
-assert.equal(result.stalls.length, (delayed ? 3 : 0) + (startup ? 2 : 0));
+assert.equal(result.stalls.length, (delayed ? 3 : 0) + (startup ? 2 : 0) + (short ? 2 : 0));
+if (short) {
+  assert.equal(birthday.size,2);
+  for (const pcm of birthday.values()) {
+    const data=Buffer.concat(pcm);
+    assert.equal(data.length,25856);
+    assert.equal(createHash('sha256').update(wavHeader(data.length)).update(data).digest('hex'),
+      '491fd38720c15fee3ff9412fa3f5d1b1914eaf61ee59d23a7fee33163e9555ba');
+  }
+}
 assert.equal(result.end.directSound.lateFrames, 0);
 assert.equal(result.end.directSound.late, 0);
+assert.equal(result.end.directSound.starved,starved?1:0);
+if (starved) {
+  assert(result.end.directSound.starvedMs>150);
+  assert.equal(result.end.directSound.lastStarvation.resource,1000233);
+}
 assert.deepEqual(result.tracks.map(t => t.id), [...references.keys()]);
 for (const track of result.tracks) {
   const ref = references.get(track.id);

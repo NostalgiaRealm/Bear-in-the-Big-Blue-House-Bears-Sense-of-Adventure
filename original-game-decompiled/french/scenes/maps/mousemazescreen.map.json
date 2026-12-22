@@ -1,0 +1,2897 @@
+{
+  "block": 66,
+  "version": 1,
+  "classes": [
+    [
+      "BasicObject",
+      0
+    ],
+    [
+      "ObjectNameEntry",
+      0
+    ],
+    [
+      "ScreenTransitEntry",
+      0
+    ],
+    [
+      "TransitHelper",
+      0
+    ],
+    [
+      "BasicScreen",
+      0
+    ],
+    [
+      "TransitDoor",
+      1
+    ],
+    [
+      "TransitSOB",
+      0
+    ],
+    [
+      "RsrcLabelEntry",
+      0
+    ],
+    [
+      "SpriteResourceEntry",
+      1
+    ],
+    [
+      "UberSprite",
+      3
+    ],
+    [
+      "SerialObject",
+      0
+    ],
+    [
+      "KeyedObject",
+      0
+    ],
+    [
+      "mString",
+      0
+    ],
+    [
+      "GOB",
+      0
+    ],
+    [
+      "SOB",
+      0
+    ],
+    [
+      "CSOB",
+      0
+    ],
+    [
+      "TiledSOB",
+      0
+    ],
+    [
+      "Button",
+      0
+    ],
+    [
+      "Draggable",
+      0
+    ],
+    [
+      "TimerEntry",
+      0
+    ],
+    [
+      "Timer",
+      0
+    ],
+    [
+      "Shield",
+      0
+    ],
+    [
+      "Fader",
+      0
+    ],
+    [
+      "mPoint",
+      0
+    ],
+    [
+      "mRect",
+      0
+    ],
+    [
+      "frameRect",
+      0
+    ],
+    [
+      "Handler",
+      0
+    ],
+    [
+      "Entry",
+      0
+    ],
+    [
+      "DDatabase",
+      0
+    ],
+    [
+      "DResourceSound",
+      0
+    ],
+    [
+      "mStream",
+      0
+    ],
+    [
+      "SARStream",
+      0
+    ],
+    [
+      "DResourceData",
+      0
+    ],
+    [
+      "DResource",
+      0
+    ],
+    [
+      "Event",
+      0
+    ],
+    [
+      "CollideEvent",
+      0
+    ],
+    [
+      "NetworkEvent",
+      0
+    ],
+    [
+      "InterruptEvent",
+      0
+    ],
+    [
+      "PointEvent",
+      0
+    ],
+    [
+      "ClickEvent",
+      0
+    ],
+    [
+      "CurseEvent",
+      0
+    ],
+    [
+      "KeyEvent",
+      0
+    ],
+    [
+      "RectEvent",
+      0
+    ],
+    [
+      "PaintEvent",
+      0
+    ],
+    [
+      "ScrollEvent",
+      0
+    ],
+    [
+      "UserEvent",
+      0
+    ],
+    [
+      "UserClick",
+      0
+    ],
+    [
+      "UserCurse",
+      0
+    ],
+    [
+      "UserStop",
+      0
+    ],
+    [
+      "UserSelect",
+      0
+    ],
+    [
+      "UserTimer",
+      0
+    ],
+    [
+      "UserFrameTag",
+      0
+    ],
+    [
+      "UserCursorChange",
+      0
+    ],
+    [
+      "Vertex",
+      0
+    ],
+    [
+      "DesignPolygon",
+      1
+    ],
+    [
+      "TextBox",
+      0
+    ],
+    [
+      "TextEntryBox",
+      0
+    ],
+    [
+      "SimpleDialog",
+      0
+    ],
+    [
+      "MultiDialog",
+      0
+    ],
+    [
+      "PopupMenu",
+      0
+    ],
+    [
+      "ListBox",
+      0
+    ],
+    [
+      "Curve",
+      0
+    ],
+    [
+      "DResourcePolygon",
+      0
+    ],
+    [
+      "DResourceSpriteMovie",
+      0
+    ],
+    [
+      "DResourceDirAnimation",
+      0
+    ],
+    [
+      "DResourceBitmap",
+      0
+    ],
+    [
+      "DResourceMovie",
+      0
+    ],
+    [
+      "Path",
+      0
+    ],
+    [
+      "CollisionType",
+      0
+    ],
+    [
+      "CollisionManager",
+      0
+    ],
+    [
+      "DResourceRedirect",
+      0
+    ],
+    [
+      "DResourceText",
+      0
+    ],
+    [
+      "DResourceAnimation",
+      0
+    ],
+    [
+      "DResourceNumber",
+      0
+    ],
+    [
+      "TransImage",
+      0
+    ]
+  ],
+  "root": {
+    "at": 1389,
+    "kind": "BasicScreen",
+    "version": 0,
+    "id": 2,
+    "base": [
+      0,
+      0,
+      0
+    ],
+    "rect": [
+      0,
+      0,
+      640,
+      480
+    ],
+    "children": [
+      {
+        "at": 1418,
+        "kind": "DesignPolygon",
+        "version": 1,
+        "id": 4,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          -11,
+          -12,
+          88,
+          72
+        ],
+        "children": [
+          {
+            "at": 1447,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              18,
+              0,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 1503,
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 1503,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              56,
+              22,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 1560,
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 1560,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              41,
+              40,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 1617,
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 1617,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              17,
+              35,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 1674,
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 1674,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              0,
+              25,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 1730,
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 1730,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              0,
+              0,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6006,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 1785,
+            "asset": "info:21:uiSmVertex.pcx"
+          },
+          {
+            "at": 1785,
+            "kind": "Vertex",
+            "version": 0,
+            "id": 0,
+            "base": [
+              0,
+              0,
+              0
+            ],
+            "rect": [
+              30,
+              22,
+              32,
+              32
+            ],
+            "children": [],
+            "resource": 6007,
+            "fields": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "vertex": [
+              1,
+              0,
+              0
+            ],
+            "end": 1842,
+            "asset": "info:20:uiCenterVertex.pcx"
+          }
+        ],
+        "resource": 0,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "polyheader": [
+          1,
+          62
+        ],
+        "magic": "YLOP",
+        "points": [
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            27
+          ],
+          [
+            20,
+            37
+          ],
+          [
+            44,
+            42
+          ],
+          [
+            59,
+            24
+          ],
+          [
+            21,
+            2
+          ]
+        ],
+        "name": "exitPoly",
+        "cursor": [
+          1,
+          7001250
+        ],
+        "end": 1938,
+        "asset": ""
+      },
+      {
+        "at": 1938,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 5,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          100,
+          100
+        ],
+        "children": [],
+        "resource": 6100,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "Maze",
+        "initial": "",
+        "entries": [],
+        "options": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 2010,
+        "asset": "info:19:uberDefault.pcx"
+      },
+      {
+        "at": 2010,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 6,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          162,
+          100,
+          100
+        ],
+        "children": [],
+        "resource": 6100,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "Mask2",
+        "initial": "",
+        "entries": [
+          {
+            "at": 2074,
+            "image": 4000435,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Mask",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:628:Art\\MH\\nonlang\\MFBMTU04.pcx"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 2127,
+        "asset": "info:19:uberDefault.pcx"
+      },
+      {
+        "at": 2127,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 7,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          202,
+          0,
+          100,
+          100
+        ],
+        "children": [],
+        "resource": 6100,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "Mask3",
+        "initial": "",
+        "entries": [
+          {
+            "at": 2191,
+            "image": 4000436,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Mask",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:629:Art\\MH\\nonlang\\MFBMTU05.pcx"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 2244,
+        "asset": "info:19:uberDefault.pcx"
+      },
+      {
+        "at": 2244,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 8,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          100,
+          100
+        ],
+        "children": [],
+        "resource": 6100,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "Mask4",
+        "initial": "",
+        "entries": [
+          {
+            "at": 2306,
+            "image": 4000437,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Mask",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "?:?:?"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 2359,
+        "asset": "info:19:uberDefault.pcx"
+      },
+      {
+        "at": 2359,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 9,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          202,
+          162,
+          100,
+          100
+        ],
+        "children": [],
+        "resource": 6100,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "Mask1",
+        "initial": "",
+        "entries": [
+          {
+            "at": 2425,
+            "image": 4000434,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Mask",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:627:Art\\MH\\nonlang\\MFBMTU03.pcx"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 2478,
+        "asset": "info:19:uberDefault.pcx"
+      },
+      {
+        "at": 2478,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 10,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          533,
+          2,
+          100,
+          100
+        ],
+        "children": [],
+        "resource": 6100,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "TutterTalk",
+        "initial": "",
+        "entries": [
+          {
+            "at": 2548,
+            "image": 0,
+            "sound": 3100527,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "DeadEnd0",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:424:MH\\MFDBTU03.wav"
+            }
+          },
+          {
+            "at": 2594,
+            "image": 0,
+            "sound": 3100528,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "DeadEnd1",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:425:MH\\MFDBTU04.wav"
+            }
+          },
+          {
+            "at": 2640,
+            "image": 0,
+            "sound": 3100529,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "DeadEnd2",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:426:MH\\MFDBTU05.wav"
+            }
+          },
+          {
+            "at": 2686,
+            "image": 0,
+            "sound": 3100530,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "DeadEnd3",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:427:MH\\MFDBTU06.wav"
+            }
+          },
+          {
+            "at": 2732,
+            "image": 0,
+            "sound": 5000198,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Help0",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "cd:55:movies\\MH\\eng\\MFTETU01.smk"
+            }
+          },
+          {
+            "at": 2775,
+            "image": 0,
+            "sound": 3101102,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Help1",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:454:MH\\MFDHTU01.wav"
+            }
+          },
+          {
+            "at": 2818,
+            "image": 0,
+            "sound": 3101103,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Help2",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:455:MH\\MFDHTU02.wav"
+            }
+          },
+          {
+            "at": 2861,
+            "image": 0,
+            "sound": 3100525,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "HitWall0",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:422:MH\\MFDBTU01.wav"
+            }
+          },
+          {
+            "at": 2907,
+            "image": 0,
+            "sound": 3100526,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "HitWall1",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:423:MH\\MFDBTU02.wav"
+            }
+          },
+          {
+            "at": 2953,
+            "image": 0,
+            "sound": 3100522,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Light0",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:449:MH\\MFDETU17.wav"
+            }
+          },
+          {
+            "at": 2997,
+            "image": 0,
+            "sound": 3100523,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Light1",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:450:MH\\MFDETU18.wav"
+            }
+          },
+          {
+            "at": 3041,
+            "image": 0,
+            "sound": 3100524,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Light2",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:453:MH\\MFDETU21.wav"
+            }
+          },
+          {
+            "at": 3085,
+            "image": 0,
+            "sound": 5000198,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech518",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "cd:55:movies\\MH\\eng\\MFTETU01.smk"
+            }
+          },
+          {
+            "at": 3132,
+            "image": 0,
+            "sound": 3100520,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech520",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:433:MH\\MFDETU01.wav"
+            }
+          },
+          {
+            "at": 3179,
+            "image": 0,
+            "sound": 3100521,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Speech521",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:434:MH\\MFDETU02.wav"
+            }
+          },
+          {
+            "at": 3226,
+            "image": 0,
+            "sound": 3100531,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Walking0",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:435:MH\\MFDETU03.wav"
+            }
+          },
+          {
+            "at": 3272,
+            "image": 0,
+            "sound": 3100534,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Walking0",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:438:MH\\MFDETU06.wav"
+            }
+          },
+          {
+            "at": 3318,
+            "image": 0,
+            "sound": 3100532,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Walking1",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:436:MH\\MFDETU04.wav"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 3375,
+        "asset": "info:19:uberDefault.pcx"
+      },
+      {
+        "at": 3375,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 11,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          523,
+          9,
+          100,
+          100
+        ],
+        "children": [],
+        "resource": 6100,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "TutterTalk2",
+        "initial": "",
+        "entries": [
+          {
+            "at": 3446,
+            "image": 0,
+            "sound": 3101098,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "EatCheese1",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:428:MH\\MFDBTU07.wav"
+            }
+          },
+          {
+            "at": 3494,
+            "image": 0,
+            "sound": 3101099,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "EatCheese2",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:429:MH\\MFDBTU08.wav"
+            }
+          },
+          {
+            "at": 3542,
+            "image": 0,
+            "sound": 3101100,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "EatCheese3",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:430:MH\\MFDBTU09.wav"
+            }
+          },
+          {
+            "at": 3590,
+            "image": 0,
+            "sound": 3101101,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "EatCheese4",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:431:MH\\MFDBTU10.wav"
+            }
+          },
+          {
+            "at": 3638,
+            "image": 0,
+            "sound": 3100534,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "End0",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:438:MH\\MFDETU06.wav"
+            }
+          },
+          {
+            "at": 3680,
+            "image": 0,
+            "sound": 3100535,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "End1",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:439:MH\\MFDETU07.wav"
+            }
+          },
+          {
+            "at": 3722,
+            "image": 0,
+            "sound": 3100531,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Walking0",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:435:MH\\MFDETU03.wav"
+            }
+          },
+          {
+            "at": 3768,
+            "image": 0,
+            "sound": 3100532,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Walking1",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:436:MH\\MFDETU04.wav"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 3825,
+        "asset": "info:19:uberDefault.pcx"
+      },
+      {
+        "at": 3825,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 12,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          332,
+          321,
+          18,
+          18
+        ],
+        "children": [],
+        "resource": 4000468,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "Crumb1",
+        "initial": "",
+        "entries": [
+          {
+            "at": 3892,
+            "image": 4000468,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Cheese",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:644:Art\\MH\\nonlang\\MFIDFQ01.pcx"
+            }
+          }
+        ],
+        "options": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 3947,
+        "asset": "cd:644:Art\\MH\\nonlang\\MFIDFQ01.pcx"
+      },
+      {
+        "at": 3947,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 13,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          371,
+          295,
+          18,
+          18
+        ],
+        "children": [],
+        "resource": 4000468,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "Crumb1HI",
+        "initial": "",
+        "entries": [
+          {
+            "at": 4016,
+            "image": 4000468,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Cheese",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:644:Art\\MH\\nonlang\\MFIDFQ01.pcx"
+            }
+          }
+        ],
+        "options": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 4071,
+        "asset": "cd:644:Art\\MH\\nonlang\\MFIDFQ01.pcx"
+      },
+      {
+        "at": 4071,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 14,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          406,
+          311,
+          18,
+          18
+        ],
+        "children": [],
+        "resource": 4000468,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "Crumb2HI",
+        "initial": "",
+        "entries": [
+          {
+            "at": 4140,
+            "image": 4000468,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Cheese",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:644:Art\\MH\\nonlang\\MFIDFQ01.pcx"
+            }
+          }
+        ],
+        "options": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 4195,
+        "asset": "cd:644:Art\\MH\\nonlang\\MFIDFQ01.pcx"
+      },
+      {
+        "at": 4195,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 15,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          429,
+          303,
+          18,
+          18
+        ],
+        "children": [],
+        "resource": 4000468,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "Crumb2",
+        "initial": "",
+        "entries": [
+          {
+            "at": 4262,
+            "image": 4000468,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Cheese",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:644:Art\\MH\\nonlang\\MFIDFQ01.pcx"
+            }
+          }
+        ],
+        "options": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 4317,
+        "asset": "cd:644:Art\\MH\\nonlang\\MFIDFQ01.pcx"
+      },
+      {
+        "at": 4317,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 16,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          280,
+          212,
+          640,
+          480
+        ],
+        "children": [],
+        "resource": 7000431,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "Tutter",
+        "initial": "",
+        "entries": [
+          {
+            "at": 4386,
+            "image": 0,
+            "sound": 3100527,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "DeadEnd0",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:424:MH\\MFDBTU03.wav"
+            }
+          },
+          {
+            "at": 4432,
+            "image": 0,
+            "sound": 3100528,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "DeadEnd1",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:425:MH\\MFDBTU04.wav"
+            }
+          },
+          {
+            "at": 4478,
+            "image": 0,
+            "sound": 3100529,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "DeadEnd2",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:426:MH\\MFDBTU05.wav"
+            }
+          },
+          {
+            "at": 4524,
+            "image": 0,
+            "sound": 3100530,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "DeadEnd3",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:427:MH\\MFDBTU06.wav"
+            }
+          },
+          {
+            "at": 4570,
+            "image": 0,
+            "sound": 5000198,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Help0",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "cd:55:movies\\MH\\eng\\MFTETU01.smk"
+            }
+          },
+          {
+            "at": 4613,
+            "image": 0,
+            "sound": 3101102,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Help1",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:454:MH\\MFDHTU01.wav"
+            }
+          },
+          {
+            "at": 4656,
+            "image": 0,
+            "sound": 3101103,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Help2",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:455:MH\\MFDHTU02.wav"
+            }
+          },
+          {
+            "at": 4699,
+            "image": 7000428,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "WalkEast",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:640:Art\\MH\\nonlang\\MFADTU01.pcx"
+            }
+          },
+          {
+            "at": 4745,
+            "image": 7000431,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "WalkNorth",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:643:Art\\MH\\nonlang\\MFADTU04.pcx"
+            }
+          },
+          {
+            "at": 4792,
+            "image": 7000429,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "WalkSouth",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:641:Art\\MH\\nonlang\\MFADTU02.pcx"
+            }
+          },
+          {
+            "at": 4839,
+            "image": 7000430,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "WalkWest",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:642:Art\\MH\\nonlang\\MFADTU03.pcx"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 4896,
+        "asset": "cd:643:Art\\MH\\nonlang\\MFADTU04.pcx"
+      },
+      {
+        "at": 4896,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 17,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          468,
+          298,
+          28,
+          30
+        ],
+        "children": [],
+        "resource": 4000466,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "Switch7",
+        "initial": "",
+        "entries": [],
+        "options": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 4975,
+        "asset": "cd:742:Art\\MH\\nonlang\\MFICFR01.pcx"
+      },
+      {
+        "at": 4975,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 18,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          476,
+          337,
+          28,
+          30
+        ],
+        "children": [],
+        "resource": 4000466,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "Switch8",
+        "initial": "",
+        "entries": [],
+        "options": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 5054,
+        "asset": "cd:742:Art\\MH\\nonlang\\MFICFR01.pcx"
+      },
+      {
+        "at": 5054,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 19,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          428,
+          363,
+          28,
+          30
+        ],
+        "children": [],
+        "resource": 4000466,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "Switch9",
+        "initial": "",
+        "entries": [],
+        "options": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 5133,
+        "asset": "cd:742:Art\\MH\\nonlang\\MFICFR01.pcx"
+      },
+      {
+        "at": 5133,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 20,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          398,
+          357,
+          28,
+          30
+        ],
+        "children": [],
+        "resource": 4000466,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "Switch5",
+        "initial": "",
+        "entries": [],
+        "options": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 5212,
+        "asset": "cd:742:Art\\MH\\nonlang\\MFICFR01.pcx"
+      },
+      {
+        "at": 5212,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 21,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          341,
+          352,
+          28,
+          30
+        ],
+        "children": [],
+        "resource": 4000466,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "Switch10",
+        "initial": "",
+        "entries": [],
+        "options": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 5292,
+        "asset": "cd:742:Art\\MH\\nonlang\\MFICFR01.pcx"
+      },
+      {
+        "at": 5292,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 22,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          305,
+          345,
+          28,
+          30
+        ],
+        "children": [],
+        "resource": 4000466,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "Switch11",
+        "initial": "",
+        "entries": [],
+        "options": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 5372,
+        "asset": "cd:742:Art\\MH\\nonlang\\MFICFR01.pcx"
+      },
+      {
+        "at": 5372,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 23,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          308,
+          274,
+          28,
+          30
+        ],
+        "children": [],
+        "resource": 4000466,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "Switch12",
+        "initial": "",
+        "entries": [],
+        "options": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 5452,
+        "asset": "cd:742:Art\\MH\\nonlang\\MFICFR01.pcx"
+      },
+      {
+        "at": 5452,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 24,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          344,
+          261,
+          28,
+          30
+        ],
+        "children": [],
+        "resource": 4000466,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "Switch6",
+        "initial": "",
+        "entries": [],
+        "options": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 5531,
+        "asset": "cd:742:Art\\MH\\nonlang\\MFICFR01.pcx"
+      },
+      {
+        "at": 5531,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 25,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          384,
+          258,
+          28,
+          30
+        ],
+        "children": [],
+        "resource": 4000466,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "Switch1",
+        "initial": "",
+        "entries": [
+          {
+            "at": 5599,
+            "image": 4000467,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Switch",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:639:Art\\MH\\nonlang\\MFIDFP01.pcx"
+            }
+          }
+        ],
+        "options": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 5654,
+        "asset": "cd:742:Art\\MH\\nonlang\\MFICFR01.pcx"
+      },
+      {
+        "at": 5654,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 26,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          425,
+          229,
+          28,
+          30
+        ],
+        "children": [],
+        "resource": 4000466,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "Switch4",
+        "initial": "",
+        "entries": [
+          {
+            "at": 5722,
+            "image": 4000467,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Switch",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:639:Art\\MH\\nonlang\\MFIDFP01.pcx"
+            }
+          }
+        ],
+        "options": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 5777,
+        "asset": "cd:742:Art\\MH\\nonlang\\MFICFR01.pcx"
+      },
+      {
+        "at": 5777,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 27,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          482,
+          247,
+          28,
+          30
+        ],
+        "children": [],
+        "resource": 4000466,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "Switch3",
+        "initial": "",
+        "entries": [
+          {
+            "at": 5845,
+            "image": 4000467,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Switch",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:639:Art\\MH\\nonlang\\MFIDFP01.pcx"
+            }
+          }
+        ],
+        "options": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 5900,
+        "asset": "cd:742:Art\\MH\\nonlang\\MFICFR01.pcx"
+      },
+      {
+        "at": 5900,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 28,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          488,
+          194,
+          28,
+          30
+        ],
+        "children": [],
+        "resource": 4000466,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "Switch2",
+        "initial": "",
+        "entries": [
+          {
+            "at": 5968,
+            "image": 4000467,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Switch",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:639:Art\\MH\\nonlang\\MFIDFP01.pcx"
+            }
+          }
+        ],
+        "options": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 6023,
+        "asset": "cd:742:Art\\MH\\nonlang\\MFICFR01.pcx"
+      },
+      {
+        "at": 6023,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 29,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          -10,
+          -14,
+          640,
+          480
+        ],
+        "children": [],
+        "resource": 7001238,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "BackArrow",
+        "initial": "",
+        "entries": [
+          {
+            "at": 6093,
+            "image": 7001238,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Arrow",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "hd:20:Art\\ZZ\\nonlang\\ZOUUXX05.pcx"
+            }
+          }
+        ],
+        "options": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 6147,
+        "asset": "hd:20:Art\\ZZ\\nonlang\\ZOUUXX05.pcx"
+      },
+      {
+        "at": 6147,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 30,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          512,
+          13,
+          100,
+          100
+        ],
+        "children": [],
+        "resource": 6100,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "DEFAULT",
+        "initial": "",
+        "entries": [
+          {
+            "at": 6214,
+            "image": 0,
+            "sound": 1000147,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "MUSIC",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "sfx:48:MH\\MFFXXX01.wav"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 6268,
+        "asset": "info:19:uberDefault.pcx"
+      },
+      {
+        "at": 6268,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 31,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          501,
+          23,
+          100,
+          100
+        ],
+        "children": [],
+        "resource": 6100,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "SFX",
+        "initial": "",
+        "entries": [
+          {
+            "at": 6331,
+            "image": 0,
+            "sound": 1000214,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "SFX1",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "sfx:49:MH\\MFFXXX02.wav"
+            }
+          },
+          {
+            "at": 6373,
+            "image": 0,
+            "sound": 1000215,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "SFX2",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "sfx:47:MH\\MFFSXX02.wav"
+            }
+          },
+          {
+            "at": 6415,
+            "image": 0,
+            "sound": 1000011,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "SFX3",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "sfx:68:KI\\KDFFXX04.wav"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 6468,
+        "asset": "info:19:uberDefault.pcx"
+      }
+    ],
+    "background": 4000432,
+    "screenFields": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "names": [
+      [
+        "BackArrow",
+        29
+      ],
+      [
+        "Crumb1",
+        12
+      ],
+      [
+        "Crumb1HI",
+        13
+      ],
+      [
+        "Crumb2",
+        15
+      ],
+      [
+        "Crumb2HI",
+        14
+      ],
+      [
+        "DEFAULT",
+        30
+      ],
+      [
+        "HallDoor",
+        32
+      ],
+      [
+        "Mask1",
+        9
+      ],
+      [
+        "Mask2",
+        6
+      ],
+      [
+        "Mask3",
+        7
+      ],
+      [
+        "Mask4",
+        8
+      ],
+      [
+        "Maze",
+        5
+      ],
+      [
+        "SFX",
+        31
+      ],
+      [
+        "Switch1",
+        25
+      ],
+      [
+        "Switch10",
+        21
+      ],
+      [
+        "Switch11",
+        22
+      ],
+      [
+        "Switch12",
+        23
+      ],
+      [
+        "Switch2",
+        28
+      ],
+      [
+        "Switch3",
+        27
+      ],
+      [
+        "Switch4",
+        26
+      ],
+      [
+        "Switch5",
+        20
+      ],
+      [
+        "Switch6",
+        24
+      ],
+      [
+        "Switch7",
+        17
+      ],
+      [
+        "Switch8",
+        18
+      ],
+      [
+        "Switch9",
+        19
+      ],
+      [
+        "Tutter",
+        16
+      ],
+      [
+        "TutterTalk",
+        10
+      ],
+      [
+        "TutterTalk2",
+        11
+      ],
+      [
+        "backArrow",
+        33
+      ],
+      [
+        "exitPoly",
+        4
+      ]
+    ],
+    "end": 6940,
+    "asset": "hd:97:Art\\MH\\nonlang\\MFBMTU01.pcx"
+  },
+  "remainingBytes": 581,
+  "tailSha256": "2d2839034c077f4b990ee5e3943173166fb015eb642a01d0fef80b97efc65e6e"
+}

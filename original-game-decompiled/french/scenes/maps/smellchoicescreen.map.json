@@ -1,0 +1,1602 @@
+{
+  "block": 82,
+  "version": 1,
+  "classes": [
+    [
+      "BasicObject",
+      0
+    ],
+    [
+      "ObjectNameEntry",
+      0
+    ],
+    [
+      "ScreenTransitEntry",
+      0
+    ],
+    [
+      "TransitHelper",
+      0
+    ],
+    [
+      "BasicScreen",
+      0
+    ],
+    [
+      "TransitDoor",
+      1
+    ],
+    [
+      "TransitSOB",
+      0
+    ],
+    [
+      "RsrcLabelEntry",
+      0
+    ],
+    [
+      "SpriteResourceEntry",
+      1
+    ],
+    [
+      "UberSprite",
+      3
+    ],
+    [
+      "SerialObject",
+      0
+    ],
+    [
+      "KeyedObject",
+      0
+    ],
+    [
+      "mString",
+      0
+    ],
+    [
+      "GOB",
+      0
+    ],
+    [
+      "SOB",
+      0
+    ],
+    [
+      "CSOB",
+      0
+    ],
+    [
+      "TiledSOB",
+      0
+    ],
+    [
+      "Button",
+      0
+    ],
+    [
+      "Draggable",
+      0
+    ],
+    [
+      "TimerEntry",
+      0
+    ],
+    [
+      "Timer",
+      0
+    ],
+    [
+      "Shield",
+      0
+    ],
+    [
+      "Fader",
+      0
+    ],
+    [
+      "mPoint",
+      0
+    ],
+    [
+      "mRect",
+      0
+    ],
+    [
+      "frameRect",
+      0
+    ],
+    [
+      "Handler",
+      0
+    ],
+    [
+      "Entry",
+      0
+    ],
+    [
+      "DDatabase",
+      0
+    ],
+    [
+      "DResourceSound",
+      0
+    ],
+    [
+      "mStream",
+      0
+    ],
+    [
+      "SARStream",
+      0
+    ],
+    [
+      "DResourceData",
+      0
+    ],
+    [
+      "DResource",
+      0
+    ],
+    [
+      "Event",
+      0
+    ],
+    [
+      "CollideEvent",
+      0
+    ],
+    [
+      "NetworkEvent",
+      0
+    ],
+    [
+      "InterruptEvent",
+      0
+    ],
+    [
+      "PointEvent",
+      0
+    ],
+    [
+      "ClickEvent",
+      0
+    ],
+    [
+      "CurseEvent",
+      0
+    ],
+    [
+      "KeyEvent",
+      0
+    ],
+    [
+      "RectEvent",
+      0
+    ],
+    [
+      "PaintEvent",
+      0
+    ],
+    [
+      "ScrollEvent",
+      0
+    ],
+    [
+      "UserEvent",
+      0
+    ],
+    [
+      "UserClick",
+      0
+    ],
+    [
+      "UserCurse",
+      0
+    ],
+    [
+      "UserStop",
+      0
+    ],
+    [
+      "UserSelect",
+      0
+    ],
+    [
+      "UserTimer",
+      0
+    ],
+    [
+      "UserFrameTag",
+      0
+    ],
+    [
+      "UserCursorChange",
+      0
+    ],
+    [
+      "Vertex",
+      0
+    ],
+    [
+      "DesignPolygon",
+      1
+    ],
+    [
+      "TextBox",
+      0
+    ],
+    [
+      "TextEntryBox",
+      0
+    ],
+    [
+      "SimpleDialog",
+      0
+    ],
+    [
+      "MultiDialog",
+      0
+    ],
+    [
+      "PopupMenu",
+      0
+    ],
+    [
+      "ListBox",
+      0
+    ],
+    [
+      "Curve",
+      0
+    ],
+    [
+      "DResourcePolygon",
+      0
+    ],
+    [
+      "DResourceSpriteMovie",
+      0
+    ],
+    [
+      "DResourceDirAnimation",
+      0
+    ],
+    [
+      "DResourceBitmap",
+      0
+    ],
+    [
+      "DResourceMovie",
+      0
+    ],
+    [
+      "Path",
+      0
+    ],
+    [
+      "CollisionType",
+      0
+    ],
+    [
+      "CollisionManager",
+      0
+    ],
+    [
+      "DResourceRedirect",
+      0
+    ],
+    [
+      "DResourceText",
+      0
+    ],
+    [
+      "DResourceAnimation",
+      0
+    ],
+    [
+      "DResourceNumber",
+      0
+    ],
+    [
+      "TransImage",
+      0
+    ]
+  ],
+  "root": {
+    "at": 1389,
+    "kind": "BasicScreen",
+    "version": 0,
+    "id": 37,
+    "base": [
+      0,
+      0,
+      0
+    ],
+    "rect": [
+      0,
+      0,
+      640,
+      480
+    ],
+    "children": [
+      {
+        "at": 1418,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 38,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          16,
+          0,
+          640,
+          480
+        ],
+        "children": [],
+        "resource": 5000479,
+        "fields": [
+          125,
+          0,
+          0,
+          0
+        ],
+        "name": "Bear",
+        "initial": "",
+        "entries": [
+          {
+            "at": 1482,
+            "image": 5000349,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Choice1",
+            "tags": [
+              [
+                190,
+                "SayHoney"
+              ],
+              [
+                225,
+                "SayJam"
+              ],
+              [
+                260,
+                "SayApple"
+              ]
+            ],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:37:movies\\OP\\eng\\OBTOBE01.smk"
+            }
+          },
+          {
+            "at": 1573,
+            "image": 5000162,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Choice2",
+            "tags": [
+              [
+                55,
+                "SayCinnamon"
+              ],
+              [
+                75,
+                "SayNutmeg"
+              ],
+              [
+                90,
+                "SayCloves"
+              ]
+            ],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:33:movies\\OP\\eng\\OBTEBE04.smk"
+            }
+          },
+          {
+            "at": 1671,
+            "image": 5000163,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Choice3",
+            "tags": [
+              [
+                95,
+                "SayButter"
+              ],
+              [
+                125,
+                "SayChocolate"
+              ],
+              [
+                160,
+                "SayMarsh"
+              ]
+            ],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:34:movies\\OP\\eng\\OBTEBE05.smk"
+            }
+          },
+          {
+            "at": 1769,
+            "image": 5000160,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              4096,
+              0,
+              0
+            ],
+            "label": "Enter",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:32:movies\\OP\\eng\\OBTEBE01.smk"
+            }
+          },
+          {
+            "at": 1812,
+            "image": 7001163,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              1,
+              0,
+              0
+            ],
+            "label": "Idle",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "hd:87:Art\\OP\\nonlang\\OBAFBE01.pcx"
+            }
+          },
+          {
+            "at": 1854,
+            "image": 5000485,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "PieDone",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:49:movies\\OP\\eng\\OKMOBE01.smk"
+            }
+          },
+          {
+            "at": 1899,
+            "image": 5000479,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "PieDoneEnter",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:44:movies\\OP\\eng\\OKMEBE03.smk"
+            }
+          },
+          {
+            "at": 1949,
+            "image": 0,
+            "sound": 3100370,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "PiePlateVO",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:456:OP\\OBDEBE01.wav"
+            }
+          },
+          {
+            "at": 1997,
+            "image": 5000160,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              4096,
+              0,
+              0
+            ],
+            "label": "SmellMissionIntro",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:32:movies\\OP\\eng\\OBTEBE01.smk"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 2063,
+        "asset": "cd:44:movies\\OP\\eng\\OKMEBE03.smk"
+      },
+      {
+        "at": 2063,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 39,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          494,
+          40,
+          116,
+          107
+        ],
+        "children": [],
+        "resource": 7000090,
+        "fields": [
+          1,
+          0,
+          2,
+          256
+        ],
+        "name": "Bubble1",
+        "initial": "",
+        "entries": [
+          {
+            "at": 2130,
+            "image": 7000090,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              1,
+              0,
+              0
+            ],
+            "label": "Bubble",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:302:Art\\ZZ\\nonlang\\ZOABAR01.pcx"
+            }
+          },
+          {
+            "at": 2174,
+            "image": 7000090,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              1,
+              0,
+              0
+            ],
+            "label": "Ping1",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:302:Art\\ZZ\\nonlang\\ZOABAR01.pcx"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 2228,
+        "asset": "cd:302:Art\\ZZ\\nonlang\\ZOABAR01.pcx"
+      },
+      {
+        "at": 2228,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 40,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          490,
+          172,
+          112,
+          120
+        ],
+        "children": [],
+        "resource": 7000091,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "Bubble2",
+        "initial": "",
+        "entries": [
+          {
+            "at": 2296,
+            "image": 7000091,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              1,
+              0,
+              0
+            ],
+            "label": "Bubble",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:303:Art\\ZZ\\nonlang\\ZOABAR02.pcx"
+            }
+          },
+          {
+            "at": 2340,
+            "image": 0,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {}
+          },
+          {
+            "at": 2378,
+            "image": 7000091,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              1,
+              0,
+              0
+            ],
+            "label": "Ping2",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:303:Art\\ZZ\\nonlang\\ZOABAR02.pcx"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 2432,
+        "asset": "cd:303:Art\\ZZ\\nonlang\\ZOABAR02.pcx"
+      },
+      {
+        "at": 2432,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 41,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          496,
+          302,
+          118,
+          111
+        ],
+        "children": [],
+        "resource": 7000092,
+        "fields": [
+          2,
+          0,
+          2,
+          256
+        ],
+        "name": "Bubble3",
+        "initial": "",
+        "entries": [
+          {
+            "at": 2500,
+            "image": 7000092,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              1,
+              0,
+              0
+            ],
+            "label": "Bubble",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:304:Art\\ZZ\\nonlang\\ZOABAR03.pcx"
+            }
+          },
+          {
+            "at": 2544,
+            "image": 7000092,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              1,
+              0,
+              0
+            ],
+            "label": "Ping3",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:304:Art\\ZZ\\nonlang\\ZOABAR03.pcx"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 2598,
+        "asset": "cd:304:Art\\ZZ\\nonlang\\ZOABAR03.pcx"
+      },
+      {
+        "at": 2598,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 42,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          522,
+          57,
+          70,
+          70
+        ],
+        "children": [],
+        "resource": 4000693,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "Honey",
+        "initial": "Rollover",
+        "entries": [
+          {
+            "at": 2671,
+            "image": 4000693,
+            "sound": 0,
+            "overImage": 7000097,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Rollover",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:533:Art\\OP\\nonlang\\OBIDDU01.pcx",
+              "overImage": "hd:9:Art\\ZZ\\nonlang\\ZORGXX01.pcx"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 2728,
+        "asset": "cd:533:Art\\OP\\nonlang\\OBIDDU01.pcx"
+      },
+      {
+        "at": 2728,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 43,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          509,
+          193,
+          70,
+          70
+        ],
+        "children": [],
+        "resource": 4000698,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "StrawberryJam",
+        "initial": "Rollover",
+        "entries": [
+          {
+            "at": 2810,
+            "image": 4000698,
+            "sound": 0,
+            "overImage": 7000097,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Rollover",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:538:Art\\OP\\nonlang\\OBIDEY01.pcx",
+              "overImage": "hd:9:Art\\ZZ\\nonlang\\ZORGXX01.pcx"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 2867,
+        "asset": "cd:538:Art\\OP\\nonlang\\OBIDEY01.pcx"
+      },
+      {
+        "at": 2867,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 44,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          515,
+          320,
+          70,
+          70
+        ],
+        "children": [],
+        "resource": 4000694,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "Applesauce",
+        "initial": "Rollover",
+        "entries": [
+          {
+            "at": 2946,
+            "image": 4000694,
+            "sound": 0,
+            "overImage": 7000097,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Rollover",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:534:Art\\OP\\nonlang\\OBIDDW01.pcx",
+              "overImage": "hd:9:Art\\ZZ\\nonlang\\ZORGXX01.pcx"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 3003,
+        "asset": "cd:534:Art\\OP\\nonlang\\OBIDDW01.pcx"
+      },
+      {
+        "at": 3003,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 45,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          517,
+          55,
+          70,
+          70
+        ],
+        "children": [],
+        "resource": 4000695,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "Cinnamon",
+        "initial": "Rollover",
+        "entries": [
+          {
+            "at": 3079,
+            "image": 4000695,
+            "sound": 0,
+            "overImage": 7000097,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Rollover",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:535:Art\\OP\\nonlang\\OBIDDX01.pcx",
+              "overImage": "hd:9:Art\\ZZ\\nonlang\\ZORGXX01.pcx"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          33,
+          27344,
+          0
+        ],
+        "end": 3136,
+        "asset": "cd:535:Art\\OP\\nonlang\\OBIDDX01.pcx"
+      },
+      {
+        "at": 3136,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 46,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          515,
+          191,
+          70,
+          70
+        ],
+        "children": [],
+        "resource": 4000696,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "Nutmeg",
+        "initial": "Rollover",
+        "entries": [
+          {
+            "at": 3211,
+            "image": 4000696,
+            "sound": 0,
+            "overImage": 7000097,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Rollover",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:536:Art\\OP\\nonlang\\OBIDDY01.pcx",
+              "overImage": "hd:9:Art\\ZZ\\nonlang\\ZORGXX01.pcx"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 3268,
+        "asset": "cd:536:Art\\OP\\nonlang\\OBIDDY01.pcx"
+      },
+      {
+        "at": 3268,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 47,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          520,
+          320,
+          70,
+          70
+        ],
+        "children": [],
+        "resource": 4000697,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "Cloves",
+        "initial": "Rollover",
+        "entries": [
+          {
+            "at": 3343,
+            "image": 4000697,
+            "sound": 0,
+            "overImage": 7000097,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Rollover",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:537:Art\\OP\\nonlang\\OBIDDZ01.pcx",
+              "overImage": "hd:9:Art\\ZZ\\nonlang\\ZORGXX01.pcx"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 3400,
+        "asset": "cd:537:Art\\OP\\nonlang\\OBIDDZ01.pcx"
+      },
+      {
+        "at": 3400,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 48,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          516,
+          195,
+          70,
+          70
+        ],
+        "children": [],
+        "resource": 4000692,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "ChocolateSyrup",
+        "initial": "Rollover",
+        "entries": [
+          {
+            "at": 3483,
+            "image": 4000692,
+            "sound": 0,
+            "overImage": 7000097,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Rollover",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:532:Art\\OP\\nonlang\\OBIDDT01.pcx",
+              "overImage": "hd:9:Art\\ZZ\\nonlang\\ZORGXX01.pcx"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 3540,
+        "asset": "cd:532:Art\\OP\\nonlang\\OBIDDT01.pcx"
+      },
+      {
+        "at": 3540,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 49,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          522,
+          319,
+          70,
+          70
+        ],
+        "children": [],
+        "resource": 4000691,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "MarshmallowCream",
+        "initial": "Rollover",
+        "entries": [
+          {
+            "at": 3625,
+            "image": 4000691,
+            "sound": 0,
+            "overImage": 7000097,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Rollover",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:531:Art\\OP\\nonlang\\OBIDDS01.pcx",
+              "overImage": "hd:9:Art\\ZZ\\nonlang\\ZORGXX01.pcx"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 3682,
+        "asset": "cd:531:Art\\OP\\nonlang\\OBIDDS01.pcx"
+      },
+      {
+        "at": 3682,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 50,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          521,
+          58,
+          70,
+          70
+        ],
+        "children": [],
+        "resource": 4000690,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "Butterscotch",
+        "initial": "Rollover",
+        "entries": [
+          {
+            "at": 3762,
+            "image": 4000690,
+            "sound": 0,
+            "overImage": 7000097,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Rollover",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:530:Art\\OP\\nonlang\\OBIDDR01.pcx",
+              "overImage": "hd:9:Art\\ZZ\\nonlang\\ZORGXX01.pcx"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          33,
+          27344,
+          0
+        ],
+        "end": 3819,
+        "asset": "cd:530:Art\\OP\\nonlang\\OBIDDR01.pcx"
+      },
+      {
+        "at": 3819,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 51,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          9,
+          226,
+          0,
+          0
+        ],
+        "children": [],
+        "resource": 0,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "SfxObj",
+        "initial": "",
+        "entries": [
+          {
+            "at": 3883,
+            "image": 0,
+            "sound": 1000012,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "SfxTB",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "sfx:1:ZZ\\ZOFFXX05.wav"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 3937,
+        "asset": ""
+      },
+      {
+        "at": 3937,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 52,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          17,
+          0,
+          640,
+          480
+        ],
+        "children": [],
+        "resource": 4000704,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "PicnicBasket",
+        "initial": "First",
+        "entries": [
+          {
+            "at": 4014,
+            "image": 4000704,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Empty",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:540:Art\\OP\\nonlang\\OBOMHS03.pcx"
+            }
+          },
+          {
+            "at": 4057,
+            "image": 4000703,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "First",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:539:Art\\OP\\nonlang\\OBOMHS02.pcx"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 4111,
+        "asset": "cd:540:Art\\OP\\nonlang\\OBOMHS03.pcx"
+      }
+    ],
+    "background": 4000050,
+    "screenFields": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "names": [
+      [
+        "Applesauce",
+        44
+      ],
+      [
+        "Bear",
+        38
+      ],
+      [
+        "Bubble1",
+        39
+      ],
+      [
+        "Bubble2",
+        40
+      ],
+      [
+        "Bubble3",
+        41
+      ],
+      [
+        "Butterscotch",
+        50
+      ],
+      [
+        "ChocolateSyrup",
+        48
+      ],
+      [
+        "Cinnamon",
+        45
+      ],
+      [
+        "Cloves",
+        47
+      ],
+      [
+        "Honey",
+        42
+      ],
+      [
+        "MarshmallowCream",
+        49
+      ],
+      [
+        "Nutmeg",
+        46
+      ],
+      [
+        "PicnicBasket",
+        52
+      ],
+      [
+        "SfxObj",
+        51
+      ],
+      [
+        "StrawberryJam",
+        43
+      ]
+    ],
+    "end": 4386,
+    "asset": "hd:89:Art\\OP\\nonlang\\OBBTBE01.pcx"
+  },
+  "remainingBytes": 0,
+  "tailSha256": null
+}

@@ -1,0 +1,3599 @@
+{
+  "block": 47,
+  "version": 1,
+  "classes": [
+    [
+      "BasicObject",
+      0
+    ],
+    [
+      "ObjectNameEntry",
+      0
+    ],
+    [
+      "ScreenTransitEntry",
+      0
+    ],
+    [
+      "TransitHelper",
+      0
+    ],
+    [
+      "BasicScreen",
+      0
+    ],
+    [
+      "TransitDoor",
+      1
+    ],
+    [
+      "TransitSOB",
+      0
+    ],
+    [
+      "RsrcLabelEntry",
+      0
+    ],
+    [
+      "SpriteResourceEntry",
+      1
+    ],
+    [
+      "UberSprite",
+      3
+    ],
+    [
+      "SerialObject",
+      0
+    ],
+    [
+      "KeyedObject",
+      0
+    ],
+    [
+      "mString",
+      0
+    ],
+    [
+      "GOB",
+      0
+    ],
+    [
+      "SOB",
+      0
+    ],
+    [
+      "CSOB",
+      0
+    ],
+    [
+      "TiledSOB",
+      0
+    ],
+    [
+      "Button",
+      0
+    ],
+    [
+      "Draggable",
+      0
+    ],
+    [
+      "TimerEntry",
+      0
+    ],
+    [
+      "Timer",
+      0
+    ],
+    [
+      "Shield",
+      0
+    ],
+    [
+      "Fader",
+      0
+    ],
+    [
+      "mPoint",
+      0
+    ],
+    [
+      "mRect",
+      0
+    ],
+    [
+      "frameRect",
+      0
+    ],
+    [
+      "Handler",
+      0
+    ],
+    [
+      "Entry",
+      0
+    ],
+    [
+      "DDatabase",
+      0
+    ],
+    [
+      "DResourceSound",
+      0
+    ],
+    [
+      "mStream",
+      0
+    ],
+    [
+      "SARStream",
+      0
+    ],
+    [
+      "DResourceData",
+      0
+    ],
+    [
+      "DResource",
+      0
+    ],
+    [
+      "Event",
+      0
+    ],
+    [
+      "CollideEvent",
+      0
+    ],
+    [
+      "NetworkEvent",
+      0
+    ],
+    [
+      "InterruptEvent",
+      0
+    ],
+    [
+      "PointEvent",
+      0
+    ],
+    [
+      "ClickEvent",
+      0
+    ],
+    [
+      "CurseEvent",
+      0
+    ],
+    [
+      "KeyEvent",
+      0
+    ],
+    [
+      "RectEvent",
+      0
+    ],
+    [
+      "PaintEvent",
+      0
+    ],
+    [
+      "ScrollEvent",
+      0
+    ],
+    [
+      "UserEvent",
+      0
+    ],
+    [
+      "UserClick",
+      0
+    ],
+    [
+      "UserCurse",
+      0
+    ],
+    [
+      "UserStop",
+      0
+    ],
+    [
+      "UserSelect",
+      0
+    ],
+    [
+      "UserTimer",
+      0
+    ],
+    [
+      "UserFrameTag",
+      0
+    ],
+    [
+      "UserCursorChange",
+      0
+    ],
+    [
+      "Vertex",
+      0
+    ],
+    [
+      "DesignPolygon",
+      1
+    ],
+    [
+      "TextBox",
+      0
+    ],
+    [
+      "TextEntryBox",
+      0
+    ],
+    [
+      "SimpleDialog",
+      0
+    ],
+    [
+      "MultiDialog",
+      0
+    ],
+    [
+      "PopupMenu",
+      0
+    ],
+    [
+      "ListBox",
+      0
+    ],
+    [
+      "Curve",
+      0
+    ],
+    [
+      "DResourcePolygon",
+      0
+    ],
+    [
+      "DResourceSpriteMovie",
+      0
+    ],
+    [
+      "DResourceDirAnimation",
+      0
+    ],
+    [
+      "DResourceBitmap",
+      0
+    ],
+    [
+      "DResourceMovie",
+      0
+    ],
+    [
+      "Path",
+      0
+    ],
+    [
+      "CollisionType",
+      0
+    ],
+    [
+      "CollisionManager",
+      0
+    ],
+    [
+      "DResourceRedirect",
+      0
+    ],
+    [
+      "DResourceText",
+      0
+    ],
+    [
+      "DResourceAnimation",
+      0
+    ],
+    [
+      "DResourceNumber",
+      0
+    ],
+    [
+      "TransImage",
+      0
+    ]
+  ],
+  "root": {
+    "at": 1389,
+    "kind": "BasicScreen",
+    "version": 0,
+    "id": 2,
+    "base": [
+      0,
+      0,
+      0
+    ],
+    "rect": [
+      0,
+      0,
+      640,
+      480
+    ],
+    "children": [
+      {
+        "at": 1418,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 5,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          100,
+          100
+        ],
+        "children": [],
+        "resource": 6100,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "Area00",
+        "initial": "",
+        "entries": [
+          {
+            "at": 1481,
+            "image": 0,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "ViewA",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {}
+          },
+          {
+            "at": 1524,
+            "image": 0,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "ViewB",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {}
+          }
+        ],
+        "options": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 1578,
+        "asset": "info:19:uberDefault.pcx"
+      },
+      {
+        "at": 1578,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 6,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          100,
+          100
+        ],
+        "children": [],
+        "resource": 6100,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "Bear",
+        "initial": "",
+        "entries": [
+          {
+            "at": 1639,
+            "image": 0,
+            "sound": 3100603,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "BeginSpeech",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:543:OP\\OGDEBE01.wav"
+            }
+          },
+          {
+            "at": 1688,
+            "image": 0,
+            "sound": 3100607,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Closer01",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:527:OP\\OGDBBE52.wav"
+            }
+          },
+          {
+            "at": 1734,
+            "image": 0,
+            "sound": 3100608,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Closer02",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:528:OP\\OGDBBE53.wav"
+            }
+          },
+          {
+            "at": 1780,
+            "image": 0,
+            "sound": 3100609,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Closer03",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:529:OP\\OGDBBE54.wav"
+            }
+          },
+          {
+            "at": 1826,
+            "image": 0,
+            "sound": 3100610,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Further01",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:530:OP\\OGDBBE55.wav"
+            }
+          },
+          {
+            "at": 1873,
+            "image": 0,
+            "sound": 3100611,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Further02",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:531:OP\\OGDBBE56.wav"
+            }
+          },
+          {
+            "at": 1920,
+            "image": 0,
+            "sound": 3100612,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Further03",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:532:OP\\OGDBBE57.wav"
+            }
+          },
+          {
+            "at": 1967,
+            "image": 0,
+            "sound": 3101111,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "GoBack",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:542:OP\\OGDBBE67.wav"
+            }
+          },
+          {
+            "at": 2011,
+            "image": 0,
+            "sound": 3101109,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "GoForward",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:540:OP\\OGDBBE65.wav"
+            }
+          },
+          {
+            "at": 2058,
+            "image": 0,
+            "sound": 3101108,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "GoLeft",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:539:OP\\OGDBBE64.wav"
+            }
+          },
+          {
+            "at": 2102,
+            "image": 0,
+            "sound": 3101110,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "GoRight",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:541:OP\\OGDBBE66.wav"
+            }
+          },
+          {
+            "at": 2147,
+            "image": 0,
+            "sound": 3100604,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "IdleSpeech2",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:544:OP\\OGDEBE02.wav"
+            }
+          },
+          {
+            "at": 2196,
+            "image": 0,
+            "sound": 3100605,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "IdleSpeech3",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:545:OP\\OGDEBE03.wav"
+            }
+          },
+          {
+            "at": 2245,
+            "image": 0,
+            "sound": 3100606,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "IdleSpeech4",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:546:OP\\OGDEBE04.wav"
+            }
+          },
+          {
+            "at": 2294,
+            "image": 0,
+            "sound": 3101107,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "LetsGo",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:538:OP\\OGDBBE63.wav"
+            }
+          },
+          {
+            "at": 2338,
+            "image": 0,
+            "sound": 3100618,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "PlayAgain",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:547:OP\\OGDQBE01.wav"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 2396,
+        "asset": "info:19:uberDefault.pcx"
+      },
+      {
+        "at": 2396,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 7,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          100,
+          100
+        ],
+        "children": [],
+        "resource": 6100,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "Rose",
+        "initial": "",
+        "entries": [
+          {
+            "at": 2457,
+            "image": 0,
+            "sound": 3100554,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Found",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:478:OP\\OGDBBE03.wav"
+            }
+          },
+          {
+            "at": 2500,
+            "image": 4000404,
+            "sound": 0,
+            "overImage": 7001247,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Overlay",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:572:Art\\OP\\nonlang\\OGIDFS01.pcx",
+              "overImage": "hd:11:Art\\ZZ\\nonlang\\ZORGXX03.pcx"
+            }
+          },
+          {
+            "at": 2545,
+            "image": 4000404,
+            "sound": 3100552,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "SoundA",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:572:Art\\OP\\nonlang\\OGIDFS01.pcx",
+              "sound": "vo:476:OP\\OGDBBE01.wav"
+            }
+          },
+          {
+            "at": 2589,
+            "image": 4000404,
+            "sound": 3100553,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "SoundB",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:572:Art\\OP\\nonlang\\OGIDFS01.pcx",
+              "sound": "vo:477:OP\\OGDBBE02.wav"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 2644,
+        "asset": "info:19:uberDefault.pcx"
+      },
+      {
+        "at": 2644,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 8,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          100,
+          100
+        ],
+        "children": [],
+        "resource": 6100,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "Soap",
+        "initial": "",
+        "entries": [
+          {
+            "at": 2705,
+            "image": 0,
+            "sound": 3100557,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Found",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:481:OP\\OGDBBE06.wav"
+            }
+          },
+          {
+            "at": 2748,
+            "image": 4000400,
+            "sound": 0,
+            "overImage": 7001247,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Overlay",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:568:Art\\OP\\nonlang\\OGIDCR01.pcx",
+              "overImage": "hd:11:Art\\ZZ\\nonlang\\ZORGXX03.pcx"
+            }
+          },
+          {
+            "at": 2793,
+            "image": 4000400,
+            "sound": 3100555,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "SoundA",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:568:Art\\OP\\nonlang\\OGIDCR01.pcx",
+              "sound": "vo:479:OP\\OGDBBE04.wav"
+            }
+          },
+          {
+            "at": 2837,
+            "image": 4000400,
+            "sound": 3100556,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "SoundB",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:568:Art\\OP\\nonlang\\OGIDCR01.pcx",
+              "sound": "vo:480:OP\\OGDBBE05.wav"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 2892,
+        "asset": "info:19:uberDefault.pcx"
+      },
+      {
+        "at": 2892,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 9,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          100,
+          100
+        ],
+        "children": [],
+        "resource": 6100,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "Bread",
+        "initial": "",
+        "entries": [
+          {
+            "at": 2954,
+            "image": 0,
+            "sound": 3100560,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Found",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:484:OP\\OGDBBE09.wav"
+            }
+          },
+          {
+            "at": 2997,
+            "image": 4000405,
+            "sound": 0,
+            "overImage": 7001247,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Overlay",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:573:Art\\OP\\nonlang\\OGIDFT01.pcx",
+              "overImage": "hd:11:Art\\ZZ\\nonlang\\ZORGXX03.pcx"
+            }
+          },
+          {
+            "at": 3042,
+            "image": 4000405,
+            "sound": 3100558,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "SoundA",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:573:Art\\OP\\nonlang\\OGIDFT01.pcx",
+              "sound": "vo:482:OP\\OGDBBE07.wav"
+            }
+          },
+          {
+            "at": 3086,
+            "image": 4000405,
+            "sound": 3100559,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "SoundB",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:573:Art\\OP\\nonlang\\OGIDFT01.pcx",
+              "sound": "vo:483:OP\\OGDBBE08.wav"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 3141,
+        "asset": "info:19:uberDefault.pcx"
+      },
+      {
+        "at": 3141,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 10,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          100,
+          100
+        ],
+        "children": [],
+        "resource": 6100,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "Pizza",
+        "initial": "",
+        "entries": [
+          {
+            "at": 3203,
+            "image": 0,
+            "sound": 3100563,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Found",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:487:OP\\OGDBBE12.wav"
+            }
+          },
+          {
+            "at": 3246,
+            "image": 4000401,
+            "sound": 0,
+            "overImage": 7001247,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Overlay",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:569:Art\\OP\\nonlang\\OGIDEE01.pcx",
+              "overImage": "hd:11:Art\\ZZ\\nonlang\\ZORGXX03.pcx"
+            }
+          },
+          {
+            "at": 3291,
+            "image": 4000401,
+            "sound": 3100561,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "SoundA",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:569:Art\\OP\\nonlang\\OGIDEE01.pcx",
+              "sound": "vo:485:OP\\OGDBBE10.wav"
+            }
+          },
+          {
+            "at": 3335,
+            "image": 4000401,
+            "sound": 3100562,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "SoundB",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:569:Art\\OP\\nonlang\\OGIDEE01.pcx",
+              "sound": "vo:486:OP\\OGDBBE11.wav"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 3390,
+        "asset": "info:19:uberDefault.pcx"
+      },
+      {
+        "at": 3390,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 11,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          100,
+          100
+        ],
+        "children": [],
+        "resource": 6100,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "Soup",
+        "initial": "",
+        "entries": [
+          {
+            "at": 3451,
+            "image": 0,
+            "sound": 3100566,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Found",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:490:OP\\OGDBBE15.wav"
+            }
+          },
+          {
+            "at": 3494,
+            "image": 4000406,
+            "sound": 0,
+            "overImage": 7001247,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Overlay",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:574:Art\\OP\\nonlang\\OGIDFU01.pcx",
+              "overImage": "hd:11:Art\\ZZ\\nonlang\\ZORGXX03.pcx"
+            }
+          },
+          {
+            "at": 3539,
+            "image": 4000406,
+            "sound": 3100564,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "SoundA",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:574:Art\\OP\\nonlang\\OGIDFU01.pcx",
+              "sound": "vo:488:OP\\OGDBBE13.wav"
+            }
+          },
+          {
+            "at": 3583,
+            "image": 4000406,
+            "sound": 3100565,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "SoundB",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:574:Art\\OP\\nonlang\\OGIDFU01.pcx",
+              "sound": "vo:489:OP\\OGDBBE14.wav"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 3638,
+        "asset": "info:19:uberDefault.pcx"
+      },
+      {
+        "at": 3638,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 12,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          100,
+          100
+        ],
+        "children": [],
+        "resource": 6100,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "Mud",
+        "initial": "",
+        "entries": [
+          {
+            "at": 3698,
+            "image": 0,
+            "sound": 3100569,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Found",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:493:OP\\OGDBBE18.wav"
+            }
+          },
+          {
+            "at": 3741,
+            "image": 4000415,
+            "sound": 0,
+            "overImage": 7001247,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Overlay",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:583:Art\\OP\\nonlang\\OGIDGG01.pcx",
+              "overImage": "hd:11:Art\\ZZ\\nonlang\\ZORGXX03.pcx"
+            }
+          },
+          {
+            "at": 3786,
+            "image": 4000415,
+            "sound": 3100567,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "SoundA",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:583:Art\\OP\\nonlang\\OGIDGG01.pcx",
+              "sound": "vo:491:OP\\OGDBBE16.wav"
+            }
+          },
+          {
+            "at": 3830,
+            "image": 4000415,
+            "sound": 3100568,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "SoundB",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:583:Art\\OP\\nonlang\\OGIDGG01.pcx",
+              "sound": "vo:492:OP\\OGDBBE17.wav"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 3885,
+        "asset": "info:19:uberDefault.pcx"
+      },
+      {
+        "at": 3885,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 13,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          100,
+          100
+        ],
+        "children": [],
+        "resource": 6100,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "Perfume",
+        "initial": "",
+        "entries": [
+          {
+            "at": 3949,
+            "image": 0,
+            "sound": 3100572,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Found",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:496:OP\\OGDBBE21.wav"
+            }
+          },
+          {
+            "at": 3992,
+            "image": 4000407,
+            "sound": 0,
+            "overImage": 7001247,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Overlay",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:575:Art\\OP\\nonlang\\OGIDFV01.pcx",
+              "overImage": "hd:11:Art\\ZZ\\nonlang\\ZORGXX03.pcx"
+            }
+          },
+          {
+            "at": 4037,
+            "image": 4000407,
+            "sound": 3100570,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "SoundA",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:575:Art\\OP\\nonlang\\OGIDFV01.pcx",
+              "sound": "vo:494:OP\\OGDBBE19.wav"
+            }
+          },
+          {
+            "at": 4081,
+            "image": 4000407,
+            "sound": 3100571,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "SoundB",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:575:Art\\OP\\nonlang\\OGIDFV01.pcx",
+              "sound": "vo:495:OP\\OGDBBE20.wav"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 4136,
+        "asset": "info:19:uberDefault.pcx"
+      },
+      {
+        "at": 4136,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 14,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          100,
+          100
+        ],
+        "children": [],
+        "resource": 6100,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "Chips",
+        "initial": "",
+        "entries": [
+          {
+            "at": 4198,
+            "image": 0,
+            "sound": 3100575,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Found",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:499:OP\\OGDBBE24.wav"
+            }
+          },
+          {
+            "at": 4241,
+            "image": 4000399,
+            "sound": 0,
+            "overImage": 7001247,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Overlay",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:567:Art\\OP\\nonlang\\OGIDAG01.pcx",
+              "overImage": "hd:11:Art\\ZZ\\nonlang\\ZORGXX03.pcx"
+            }
+          },
+          {
+            "at": 4286,
+            "image": 4000399,
+            "sound": 3100573,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "SoundA",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:567:Art\\OP\\nonlang\\OGIDAG01.pcx",
+              "sound": "vo:497:OP\\OGDBBE22.wav"
+            }
+          },
+          {
+            "at": 4330,
+            "image": 4000399,
+            "sound": 3100574,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "SoundB",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:567:Art\\OP\\nonlang\\OGIDAG01.pcx",
+              "sound": "vo:498:OP\\OGDBBE23.wav"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 4385,
+        "asset": "info:19:uberDefault.pcx"
+      },
+      {
+        "at": 4385,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 15,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          100,
+          100
+        ],
+        "children": [],
+        "resource": 6100,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "Grass",
+        "initial": "",
+        "entries": [
+          {
+            "at": 4447,
+            "image": 0,
+            "sound": 3100578,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Found",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:502:OP\\OGDBBE27.wav"
+            }
+          },
+          {
+            "at": 4490,
+            "image": 4000408,
+            "sound": 0,
+            "overImage": 7001247,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Overlay",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:576:Art\\OP\\nonlang\\OGIDFW01.pcx",
+              "overImage": "hd:11:Art\\ZZ\\nonlang\\ZORGXX03.pcx"
+            }
+          },
+          {
+            "at": 4535,
+            "image": 4000408,
+            "sound": 3100576,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "SoundA",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:576:Art\\OP\\nonlang\\OGIDFW01.pcx",
+              "sound": "vo:500:OP\\OGDBBE25.wav"
+            }
+          },
+          {
+            "at": 4579,
+            "image": 4000408,
+            "sound": 3100577,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "SoundB",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:576:Art\\OP\\nonlang\\OGIDFW01.pcx",
+              "sound": "vo:501:OP\\OGDBBE26.wav"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 4634,
+        "asset": "info:19:uberDefault.pcx"
+      },
+      {
+        "at": 4634,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 16,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          100,
+          100
+        ],
+        "children": [],
+        "resource": 6100,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "Needles",
+        "initial": "",
+        "entries": [
+          {
+            "at": 4698,
+            "image": 0,
+            "sound": 3100581,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Found",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:505:OP\\OGDBBE30.wav"
+            }
+          },
+          {
+            "at": 4741,
+            "image": 4000409,
+            "sound": 0,
+            "overImage": 7001247,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Overlay",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:577:Art\\OP\\nonlang\\OGIDFX01.pcx",
+              "overImage": "hd:11:Art\\ZZ\\nonlang\\ZORGXX03.pcx"
+            }
+          },
+          {
+            "at": 4786,
+            "image": 4000409,
+            "sound": 3100579,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "SoundA",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:577:Art\\OP\\nonlang\\OGIDFX01.pcx",
+              "sound": "vo:503:OP\\OGDBBE28.wav"
+            }
+          },
+          {
+            "at": 4830,
+            "image": 4000409,
+            "sound": 3100580,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "SoundB",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:577:Art\\OP\\nonlang\\OGIDFX01.pcx",
+              "sound": "vo:504:OP\\OGDBBE29.wav"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 4885,
+        "asset": "info:19:uberDefault.pcx"
+      },
+      {
+        "at": 4885,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 17,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          100,
+          100
+        ],
+        "children": [],
+        "resource": 6100,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "Coffee",
+        "initial": "",
+        "entries": [
+          {
+            "at": 4948,
+            "image": 0,
+            "sound": 3100584,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Found",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:508:OP\\OGDBBE33.wav"
+            }
+          },
+          {
+            "at": 4991,
+            "image": 4000402,
+            "sound": 0,
+            "overImage": 7001247,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Overlay",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:570:Art\\OP\\nonlang\\OGIDET01.pcx",
+              "overImage": "hd:11:Art\\ZZ\\nonlang\\ZORGXX03.pcx"
+            }
+          },
+          {
+            "at": 5036,
+            "image": 4000402,
+            "sound": 3100582,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "SoundA",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:570:Art\\OP\\nonlang\\OGIDET01.pcx",
+              "sound": "vo:506:OP\\OGDBBE31.wav"
+            }
+          },
+          {
+            "at": 5080,
+            "image": 4000402,
+            "sound": 3100583,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "SoundB",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:570:Art\\OP\\nonlang\\OGIDET01.pcx",
+              "sound": "vo:507:OP\\OGDBBE32.wav"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 5135,
+        "asset": "info:19:uberDefault.pcx"
+      },
+      {
+        "at": 5135,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 18,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          100,
+          100
+        ],
+        "children": [],
+        "resource": 6100,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "Cocoa",
+        "initial": "",
+        "entries": [
+          {
+            "at": 5197,
+            "image": 0,
+            "sound": 3100587,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Found",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:511:OP\\OGDBBE36.wav"
+            }
+          },
+          {
+            "at": 5240,
+            "image": 4000410,
+            "sound": 0,
+            "overImage": 7001247,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Overlay",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:578:Art\\OP\\nonlang\\OGIDFY01.pcx",
+              "overImage": "hd:11:Art\\ZZ\\nonlang\\ZORGXX03.pcx"
+            }
+          },
+          {
+            "at": 5285,
+            "image": 4000410,
+            "sound": 3100585,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "SoundA",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:578:Art\\OP\\nonlang\\OGIDFY01.pcx",
+              "sound": "vo:509:OP\\OGDBBE34.wav"
+            }
+          },
+          {
+            "at": 5329,
+            "image": 4000410,
+            "sound": 3100586,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "SoundB",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:578:Art\\OP\\nonlang\\OGIDFY01.pcx",
+              "sound": "vo:510:OP\\OGDBBE35.wav"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 5384,
+        "asset": "info:19:uberDefault.pcx"
+      },
+      {
+        "at": 5384,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 19,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          100,
+          100
+        ],
+        "children": [],
+        "resource": 6100,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "Marker",
+        "initial": "",
+        "entries": [
+          {
+            "at": 5447,
+            "image": 0,
+            "sound": 3100590,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Found",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:514:OP\\OGDBBE39.wav"
+            }
+          },
+          {
+            "at": 5490,
+            "image": 4000411,
+            "sound": 0,
+            "overImage": 7001247,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Overlay",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:579:Art\\OP\\nonlang\\OGIDFZ01.pcx",
+              "overImage": "hd:11:Art\\ZZ\\nonlang\\ZORGXX03.pcx"
+            }
+          },
+          {
+            "at": 5535,
+            "image": 4000411,
+            "sound": 3100588,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "SoundA",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:579:Art\\OP\\nonlang\\OGIDFZ01.pcx",
+              "sound": "vo:512:OP\\OGDBBE37.wav"
+            }
+          },
+          {
+            "at": 5579,
+            "image": 4000411,
+            "sound": 3100589,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "SoundB",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:579:Art\\OP\\nonlang\\OGIDFZ01.pcx",
+              "sound": "vo:513:OP\\OGDBBE38.wav"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 5634,
+        "asset": "info:19:uberDefault.pcx"
+      },
+      {
+        "at": 5634,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 20,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          100,
+          100
+        ],
+        "children": [],
+        "resource": 6100,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "Coconut",
+        "initial": "",
+        "entries": [
+          {
+            "at": 5698,
+            "image": 0,
+            "sound": 3100593,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Found",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:517:OP\\OGDBBE42.wav"
+            }
+          },
+          {
+            "at": 5741,
+            "image": 4000403,
+            "sound": 0,
+            "overImage": 7001247,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Overlay",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:571:Art\\OP\\nonlang\\OGIDEU01.pcx",
+              "overImage": "hd:11:Art\\ZZ\\nonlang\\ZORGXX03.pcx"
+            }
+          },
+          {
+            "at": 5786,
+            "image": 4000403,
+            "sound": 3100591,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "SoundA",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:571:Art\\OP\\nonlang\\OGIDEU01.pcx",
+              "sound": "vo:515:OP\\OGDBBE40.wav"
+            }
+          },
+          {
+            "at": 5830,
+            "image": 4000403,
+            "sound": 3100592,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "SoundB",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:571:Art\\OP\\nonlang\\OGIDEU01.pcx",
+              "sound": "vo:516:OP\\OGDBBE41.wav"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 5885,
+        "asset": "info:19:uberDefault.pcx"
+      },
+      {
+        "at": 5885,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 21,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          100,
+          100
+        ],
+        "children": [],
+        "resource": 6100,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "AppleTree",
+        "initial": "",
+        "entries": [
+          {
+            "at": 5951,
+            "image": 0,
+            "sound": 3100596,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Found",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:520:OP\\OGDBBE45.wav"
+            }
+          },
+          {
+            "at": 5994,
+            "image": 4000412,
+            "sound": 0,
+            "overImage": 7001247,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Overlay",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:580:Art\\OP\\nonlang\\OGIDGA01.pcx",
+              "overImage": "hd:11:Art\\ZZ\\nonlang\\ZORGXX03.pcx"
+            }
+          },
+          {
+            "at": 6039,
+            "image": 4000412,
+            "sound": 3100594,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "SoundA",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:580:Art\\OP\\nonlang\\OGIDGA01.pcx",
+              "sound": "vo:518:OP\\OGDBBE43.wav"
+            }
+          },
+          {
+            "at": 6083,
+            "image": 4000412,
+            "sound": 3100595,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "SoundB",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:580:Art\\OP\\nonlang\\OGIDGA01.pcx",
+              "sound": "vo:519:OP\\OGDBBE44.wav"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 6138,
+        "asset": "info:19:uberDefault.pcx"
+      },
+      {
+        "at": 6138,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 22,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          100,
+          100
+        ],
+        "children": [],
+        "resource": 6100,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "Mint",
+        "initial": "",
+        "entries": [
+          {
+            "at": 6199,
+            "image": 0,
+            "sound": 3100599,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Found",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:523:OP\\OGDBBE48.wav"
+            }
+          },
+          {
+            "at": 6242,
+            "image": 4000414,
+            "sound": 0,
+            "overImage": 7001247,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Overlay",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:582:Art\\OP\\nonlang\\OGIDGC01.pcx",
+              "overImage": "hd:11:Art\\ZZ\\nonlang\\ZORGXX03.pcx"
+            }
+          },
+          {
+            "at": 6287,
+            "image": 4000414,
+            "sound": 3100597,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "SoundA",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:582:Art\\OP\\nonlang\\OGIDGC01.pcx",
+              "sound": "vo:521:OP\\OGDBBE46.wav"
+            }
+          },
+          {
+            "at": 6331,
+            "image": 4000414,
+            "sound": 3100598,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "SoundB",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:582:Art\\OP\\nonlang\\OGIDGC01.pcx",
+              "sound": "vo:522:OP\\OGDBBE47.wav"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 6386,
+        "asset": "info:19:uberDefault.pcx"
+      },
+      {
+        "at": 6386,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 23,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          100,
+          100
+        ],
+        "children": [],
+        "resource": 6100,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "MapleTree",
+        "initial": "",
+        "entries": [
+          {
+            "at": 6452,
+            "image": 0,
+            "sound": 3100602,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Found",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:526:OP\\OGDBBE51.wav"
+            }
+          },
+          {
+            "at": 6495,
+            "image": 4000413,
+            "sound": 0,
+            "overImage": 7001247,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Overlay",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:581:Art\\OP\\nonlang\\OGIDGB01.pcx",
+              "overImage": "hd:11:Art\\ZZ\\nonlang\\ZORGXX03.pcx"
+            }
+          },
+          {
+            "at": 6540,
+            "image": 4000413,
+            "sound": 3100600,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "SoundA",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:581:Art\\OP\\nonlang\\OGIDGB01.pcx",
+              "sound": "vo:524:OP\\OGDBBE49.wav"
+            }
+          },
+          {
+            "at": 6584,
+            "image": 4000413,
+            "sound": 3100601,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "SoundB",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:581:Art\\OP\\nonlang\\OGIDGB01.pcx",
+              "sound": "vo:525:OP\\OGDBBE50.wav"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 6639,
+        "asset": "info:19:uberDefault.pcx"
+      },
+      {
+        "at": 6639,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 24,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          100,
+          100
+        ],
+        "children": [],
+        "resource": 6100,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "BadSmelly",
+        "initial": "",
+        "entries": [
+          {
+            "at": 6705,
+            "image": 0,
+            "sound": 3100613,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "BadSmell1",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:533:OP\\OGDBBE58.wav"
+            }
+          },
+          {
+            "at": 6752,
+            "image": 0,
+            "sound": 3100614,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "BadSmell2",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:534:OP\\OGDBBE59.wav"
+            }
+          },
+          {
+            "at": 6799,
+            "image": 0,
+            "sound": 3100615,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "BadSmell3",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:535:OP\\OGDBBE60.wav"
+            }
+          },
+          {
+            "at": 6846,
+            "image": 0,
+            "sound": 3100616,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "BadSmell4",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:536:OP\\OGDBBE61.wav"
+            }
+          },
+          {
+            "at": 6893,
+            "image": 0,
+            "sound": 3100617,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "BadSmell5",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "vo:537:OP\\OGDBBE62.wav"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 6951,
+        "asset": "info:19:uberDefault.pcx"
+      },
+      {
+        "at": 6951,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 25,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          -90,
+          -30,
+          640,
+          480
+        ],
+        "children": [],
+        "resource": 7000350,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "StinkAni",
+        "initial": "",
+        "entries": [
+          {
+            "at": 7020,
+            "image": 7000350,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Stink",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:565:Art\\OP\\nonlang\\OGAABH01.pcx"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 7074,
+        "asset": "cd:565:Art\\OP\\nonlang\\OGAABH01.pcx"
+      },
+      {
+        "at": 7074,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 26,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          0,
+          640,
+          480
+        ],
+        "children": [],
+        "resource": 7001233,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "BackButton",
+        "initial": "4000423",
+        "entries": [
+          {
+            "at": 7150,
+            "image": 7001233,
+            "sound": 0,
+            "overImage": 7001247,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Arrow",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "hd:18:Art\\ZZ\\nonlang\\ZOUUXX03.pcx",
+              "overImage": "hd:11:Art\\ZZ\\nonlang\\ZORGXX03.pcx"
+            }
+          }
+        ],
+        "options": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 7204,
+        "asset": "hd:18:Art\\ZZ\\nonlang\\ZOUUXX03.pcx"
+      },
+      {
+        "at": 7204,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 27,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          533,
+          2,
+          100,
+          100
+        ],
+        "children": [],
+        "resource": 6100,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "DEFAULT",
+        "initial": "",
+        "entries": [
+          {
+            "at": 7271,
+            "image": 0,
+            "sound": 1000143,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "MUSIC",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "sfx:43:OP\\OGFXXX01.wav"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 7325,
+        "asset": "info:19:uberDefault.pcx"
+      },
+      {
+        "at": 7325,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 28,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          0,
+          30,
+          640,
+          480
+        ],
+        "children": [],
+        "resource": 6009247,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "BearNose",
+        "initial": "0",
+        "entries": [
+          {
+            "at": 7394,
+            "image": 8009452,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Forward",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "?:?:?"
+            }
+          },
+          {
+            "at": 7439,
+            "image": 8009248,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Left",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "?:?:?"
+            }
+          },
+          {
+            "at": 7481,
+            "image": 6009247,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Nose",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "cd:566:Art\\OP\\nonlang\\OGADBE01.bin"
+            }
+          },
+          {
+            "at": 7523,
+            "image": 8009656,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "NoseSniff",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "?:?:?"
+            }
+          },
+          {
+            "at": 7570,
+            "image": 8009350,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Right",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "?:?:?"
+            }
+          },
+          {
+            "at": 7613,
+            "image": 8009554,
+            "sound": 0,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "Talk",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "image": "?:?:?"
+            }
+          }
+        ],
+        "options": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 7666,
+        "asset": "cd:566:Art\\OP\\nonlang\\OGADBE01.bin"
+      },
+      {
+        "at": 7666,
+        "kind": "UberSprite",
+        "version": 3,
+        "id": 29,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "rect": [
+          510,
+          20,
+          100,
+          100
+        ],
+        "children": [],
+        "resource": 6100,
+        "fields": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "SFX",
+        "initial": "",
+        "entries": [
+          {
+            "at": 7729,
+            "image": 0,
+            "sound": 1000219,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "SFX1",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "sfx:41:OP\\OGFSXX01.wav"
+            }
+          },
+          {
+            "at": 7771,
+            "image": 0,
+            "sound": 1000218,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "SFX2",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "sfx:42:OP\\OGFSXX02.wav"
+            }
+          },
+          {
+            "at": 7813,
+            "image": 0,
+            "sound": 1000085,
+            "overImage": 0,
+            "overSound": 0,
+            "flags": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "label": "SFX3",
+            "tags": [],
+            "extra": [
+              0
+            ],
+            "assets": {
+              "sound": "sfx:36:OP\\ODFXST05.wav"
+            }
+          }
+        ],
+        "options": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 7866,
+        "asset": "info:19:uberDefault.pcx"
+      }
+    ],
+    "background": 4000416,
+    "screenFields": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "names": [
+      [
+        "AppleTree",
+        21
+      ],
+      [
+        "Area00",
+        5
+      ],
+      [
+        "BackButton",
+        26
+      ],
+      [
+        "BadSmelly",
+        24
+      ],
+      [
+        "Bear",
+        6
+      ],
+      [
+        "BearNose",
+        28
+      ],
+      [
+        "Bread",
+        9
+      ],
+      [
+        "Chips",
+        14
+      ],
+      [
+        "Cocoa",
+        18
+      ],
+      [
+        "Coconut",
+        20
+      ],
+      [
+        "Coffee",
+        17
+      ],
+      [
+        "DEFAULT",
+        27
+      ],
+      [
+        "Grass",
+        15
+      ],
+      [
+        "MapleTree",
+        23
+      ],
+      [
+        "Marker",
+        19
+      ],
+      [
+        "Mint",
+        22
+      ],
+      [
+        "Mud",
+        12
+      ],
+      [
+        "Needles",
+        16
+      ],
+      [
+        "Perfume",
+        13
+      ],
+      [
+        "Pizza",
+        10
+      ],
+      [
+        "Rose",
+        7
+      ],
+      [
+        "SFX",
+        29
+      ],
+      [
+        "Soap",
+        8
+      ],
+      [
+        "Soup",
+        11
+      ],
+      [
+        "StinkAni",
+        25
+      ]
+    ],
+    "end": 8238,
+    "asset": "hd:85:Art\\OP\\nonlang\\OGBMXX01.pcx"
+  },
+  "remainingBytes": 3951,
+  "tailSha256": "a94d9fa2a74d9a0717656371aa53ff4be758c77145a9b69da04928a9d6aadd07"
+}

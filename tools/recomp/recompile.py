@@ -36,7 +36,7 @@ from capstone.x86 import (
 )
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from corrections import correct_blocks
+from corrections import Corrections, correct_blocks
 from wasmgen import *  # noqa: E402,F403
 import wasmgen as W  # noqa: E402
 
@@ -492,8 +492,9 @@ class Unsupported(Exception):
 
 
 class Recompiler:
-    def __init__(self, img, ghidra, noreturn, skip_names, replacements, debug_ret=True, fpu_pc=24):
+    def __init__(self, img, ghidra, noreturn, skip_names, replacements, debug_ret=True, fpu_pc=24, addresses=None):
         self.img = img
+        self.corrections = Corrections(addresses)
         self.md = Cs(CS_ARCH_X86, CS_MODE_32)
         self.md.detail = True
         self.decoded = {}
@@ -777,7 +778,7 @@ class Recompiler:
             if nx not in insns:
                 # Falls into code we have not seen: cannot happen with a complete walk.
                 raise Unsupported('fallthrough gap at %08x in %08x' % (a, addr))
-        correct_blocks(fn, insns)
+        correct_blocks(fn, insns, self.corrections.va)
         for b in fn.blocks.values():
             for s in b.succs:
                 if s not in fn.blocks:

@@ -2,6 +2,14 @@
 
 Read the [build instructions](README.md#build-from-main) first. Use this project alone. Bear’s Imagine That! uses a different engine and has its own release. Keep all original disc files unchanged. Put temporary work in `work/` and run tests in disposable profiles.
 
+## Release scope since 1.0.4
+
+Use the [compiler and coverage guide](docs/recompiler.md), [reuse inventory](docs/reuse.md), [independent hosting guide](docs/hosting.md) and [1.0.4 release procedure](docs/releases/1.0.4.md). Keep [the previous release](docs/releases/1.0.3.md) and its evidence. Work in this checkout only. Inspect the latest Imagine That! implementation read-only for reusable solutions. Keep tests and results independent.
+
+The English 1999 BEAR.EXE and French 2002 Tibere.exe use two different Stucco links and the same SMACKW32.DLL. Consult the [French audit](original-game-decompiled/french/native/tools/README.md), [resource comparison](original-game-decompiled/french/archives/README.md) and [scene listings](original-game-decompiled/french/scenes/README.md). Never start a Windows executable or installer from an unverified disc. Preserve original media. Analyze input files as data. Recompile both images during every release build and verify both languages through real player input. Keep the 2D presentation, original game rules, corrections, launcher graphics and voice recordings. The French class table omits CrossSellScreen. Never import an English guest into French or vice versa. Keep the existing English names, French prefix `bear.sense.1999.fr.` and independent language preference `bear.sense.language`. Use the selector before starting and after exiting through Luna.
+
+Archive recovery tools for both editions under the English game’s Tools folder in the media library. Maintain README and manifest entries with SHA-256, preserve older distinct variants and verify a fresh scratch restore with the shared Port tools assembler. A normal build uses only tracked files and public dependencies.
+
 ## Public source builds and independent hosting
 
 For each release, verify a fresh clone of the public GitHub tag can build a playable browser export and personal Windows, Linux and macOS packages using its documented public inputs. Keep the GitLab mirror equivalent. Include the required runtime assets, dependency locks, packaging configuration and restoration steps. Check large inputs by hash. Document any missing public inputs or unverified platforms. Keep personal packaging independent of maintainer credentials, signing and upload steps.
@@ -11,6 +19,8 @@ Document how to serve the complete browser export on a separate website. Record 
 ## Scheduling and source collection
 
 Before starting or scheduling work, check for active or planned decompilation, porting and test runs on this host. Rick explicitly authorizes and directs you to coordinate scheduling with the other active game project chats, including each chat’s subagents. If runs overlap, agree who runs CPU-heavy work when, including parallel functional suites, builds and emulators. Reserve non-overlapping quiet benchmark windows with a date, start and end times and time zone. Wait for affected chats to confirm or reschedule before starting competing work. Protect uninterrupted live tests and continue lighter work while waiting. Leave other chats’ files and processes alone. Check actual resource contention before and during runs, release the slot promptly when finished and repeat measurements affected by overlap.
+
+Leave independently managed workloads alone. Omit Learning Land from scheduling contacts. Use the private root `./parity-job` in the research checkout for long local runs. Add each resumable case with `./parity-job add GROUP CASE 'command'`, run `./parity-job check GROUP`, then `./parity-job resume GROUP` and `./parity-job wait GROUP`. Review the final summary and failed cases. Use `status GROUP` or `pause GROUP` for an explicit progress or pause request. Respect pauses across all jobs and resume only when authorized. Preserve evidence and completed cases. Keep a current checklist and wait without frequent polling or reading whole logs.
 
 Check local copies, hashes and cached inventories before contacting a download site. Fetch only missing material. For automated acquisition, share one queue per provider across projects, agents, scripts and download hosts. Use a shared lock and persistent request history per provider in $XDG_STATE_HOME/game-ports/acquisition/ (default ~/.local/state/game-ports/acquisition/). Allow one request at a time, at least 10 seconds between request starts, at least 60 seconds between file requests and at most 10 file requests in any rolling hour. Count metadata requests, redirects and retries. Count file HEAD and Range requests as file requests. Respect stricter site rules. Use a provider’s documented bulk limits only on its designated bulk service. Never run unattended batches or scan archive ranges on My Abandonware.
 
@@ -45,20 +55,30 @@ Review mission progress, alternate items, minigames, guest management, rewards, 
 
 Keep website guests compatible with every earlier public build. Use the same HTTPS origin and game route, the localStorage prefix `bear.sense.1999.save.` followed by the original DOS path and the key `bear.sense.1999.settings`. Preserve the binary guest format and filename spelling. For each website release test the direct upgrade from the previous release; chains of older builds are optional. Create guests by playing the archived builds in disposable browser profiles. Reopen each profile with the new files, continue the mission, earn and save new progress, restart and verify the decoded guest. Never use personal profiles or copy a real player's data.
 
-Bear uses a 640 × 480 indexed DirectDraw surface, palette animation, sprites, Smacker movies and Canvas 2D. Keep its original 2D display and controls. Do not add a 3D settings menu or bind F9 here.
+Bear uses a 640 × 480 indexed DirectDraw surface, palette animation, sprites, Smacker movies and Canvas 2D. Keep its original 2D display and controls. Keep the settings cogwheel, Show skip button and Show FPS counter. Leave resolution and MSAA controls out of this 2D game. F9 toggles all port overlays once per press. Preserve original HUD, menus and choices, audio, guest and settings. Hidden controls must lose focus and stop intercepting input. Hold a margin for one second or press the left stick to restore without a keyboard.
 
-Only for real-time 3D gameplay, use one in-game cogwheel menu for all added gameplay and graphics settings. F9 toggles cogwheel visibility once per press. Activating the cogwheel opens settings. Keep touch and controller access, remove hidden hit areas, avoid conflicts and persist choices. Include Auto/native and preset resolution, a 20-stop scale slider from 0.25× through 5× in 0.25× steps including 0.75×, and independent MSAA Off, 2×, 4× and 8×. Scale both internal dimensions relative to 1× and downsample above native. Verify actual buffers, hardware limits, resizing, fullscreen, portrait rotation and HUD alignment without losing progress.
+Keep the English and French chooser on the original BEARBG cover. Match the silhouette of the NDPLY001 Play cloud. Before the first selection, fetch only the shared cover, page and its code and style. Pressing Play accepts the displayed edition. Test both direct choices and switching back in both orientations on a phone and desktop. Inspect the cloud outline, spelling, focus, edge taps, localization and restored saves. Check mouse, touch, arrow keys and the controller D-pad. Use the same screens in each desktop package. Check both editions on the independent host and the public site.
+
+Run the controls test in each language against a disposable profile. Use the cogwheel, F2 and controller Menu to reach settings. Default Show skip button on and Show FPS counter off. Test each choice across reloads. Check skippable speech and movies with E, Square, a single tap and the visible button. Hide by preference, F9 and both. Verify the hidden hit areas, autorepeat, transitions, touch and controller restore, changed FPS readings, user input, sound and original game controls. Repeat against shipped desktop content. Compare negotiated gzip and identity GET bodies including warm reads, exact nonzero archive ranges, MIME and Vary at each host. Preserve game media and keep already compressed covers and seekable assets in their existing representation.
+
+Only for real-time 3D gameplay, use one in-game cogwheel menu for all added gameplay and graphics settings. F9 toggles the visibility of all added overlays once per press. Activating the cogwheel opens settings. Keep touch and controller access, remove hidden hit areas, avoid conflicts and persist choices. Include Auto/native and preset resolution, a 20-stop scale slider from 0.25× through 5× in 0.25× steps including 0.75×, and independent MSAA Off, 2×, 4× and 8×. Scale both internal dimensions relative to 1× and downsample above native. Verify actual buffers, hardware limits, resizing, fullscreen, portrait rotation and HUD alignment without losing progress.
 
 ### Checking website upgrades
 
-Keep a separate extracted browser directory for each published tag. The [website test](tools/checks/website-upgrade.mjs) needs Git with the release tags, OpenSSL, Chrome and the installed Node dependencies. Supply the directories containing `index.html`, oldest first, and the staged candidate last. Stage the candidate in a clean build directory with `python3 tools/package-web.py`. That command replaces `work/release/runtime`, so preserve archived builds separately.
+Before publication and after each switch or rollback, run the signed-out [error and successful asset checks](docs/hosting.md#keep-errors-out-of-caches) on the staged and public HTTPS routes. Check each distinct policy in both editions. Preserve both inherited Nginx error handlers. Record 200, 206, 404 and 416 results, raw headers, exact intervals, validators, body lengths, hashes and decoding checks with identity and gzip accepted. Errors require one no-store and no Expires. Record public results separately. Never claim a live pass from staging.
+
+Keep the actual previous **website** runtime and sibling SHA-256 manifest. The 1.0.3 website catalog includes a release query absent from the offline ZIP. The [test](tools/checks/website-upgrade.mjs) validates both input trees. Set OLD and NEW to the directories containing index.html. Use Chrome, OpenSSL, Node and the installed Playwright dependency, with a new output directory under work for every run. The local modes use process-only HTTPS routing. They keep disposable persistent profiles, normal browser caching, regular input and the original worker in the open tab. Keep the detailed network logs private.
 
 ```bash
-node tools/checks/website-upgrade.mjs \
-  "$WEB_100" "$WEB_101" "$WEB_102" work/release/runtime
+NEW=work/release/runtime
+node tools/checks/website-upgrade.mjs reproduce "$OLD" "$NEW" work/checks/legacy
+node tools/checks/website-upgrade.mjs rotate "$OLD" "$NEW" work/checks/changed-validators
+node tools/checks/website-upgrade.mjs stable "$OLD" "$NEW" work/checks/rehearsal
 ```
 
-The test checks every input file against the tag's runtime manifest or the current `tools/native/runtime.sha256`. It serves files on a free loopback port and maps the website hostname to that port only inside its own Chrome processes. Chrome trusts a one-use certificate in those processes. The test never changes the system resolver, trust store or live site. It uses a fresh persistent profile per route under `work/parity/website-upgrade-*/`. See `summary.json` there for hashes, inputs, screenshots, saved state and errors. The test covers direct and chained upgrades, a second guest and an interrupted Sight reward. Set `UPGRADE_CASE` to a case such as `reward` to isolate a failure. Before a website release, pass only the previous release and the candidate.
+The reproduction mode targets the obsolete 1.0.3 worker. The rotation test uses the new worker on both sides. The stable scenario requires an actual old and new release. For the live site use `live` in place of `stable` and a fresh output directory. Wait for the ready file before switching. Follow [safe updates](docs/hosting.md#update-without-interrupting-play), preserve the previous target, verify the switch separately and create `switched` in that run directory. Review `summary.json` for the worker identity, unvisited camera interval, transfer bytes, settings, berry and photo, saves and restart. Preserve identical validators and force fresh validators for changed files, including changes with equal length.
+
+All runtime downloads after the bootstrap HTML, CSS and main script must share a page and worker deadline on 429 and 503. Retain coordinated Retry-After, bounded backoff, language-specific wait messages and manual Retry without losing the guest. Keep full-file responses safe, 206 validation strict and query keys specific to each interval. Exercise the [local refusal server](tools/native/check-request-limits.mjs) for both releases. Never provoke refusals on a live site. Use [the switch test](tools/checks/language-switch.mjs) with the independent HTTPS service to verify revalidation, transfer counts, remembered language and the shared wait after changing languages.
 
 ## Finish and publish each update
 
@@ -74,9 +94,11 @@ Run `node tools/package-decompilation.mjs` with Git, tar and gzip to package the
 
 ## Build inputs and private research
 
-On `main`, `npm run build` or `bash tools/build.sh` prepares missing local inputs automatically. The 15 CD files come from `original-game/disc/` and the 48 MiB parts of `cd.sar` in `large-files/`. The final part is shorter. Keep [the part checksums](large-files/SHA256SUMS) with them. No CD, Git LFS or 7-Zip is needed for this browser build.
+On `main`, `npm run build` or `bash tools/build.sh` prepares missing local inputs automatically. The 15 English CD files come from `original-game/disc/` and the 48 MiB parts of `cd.sar` in `large-files/`. The final part is shorter. Keep [the part checksums](large-files/SHA256SUMS) with them. No CD, Git LFS or 7-Zip is needed for this browser build.
 
 [Preparation](tools/prepare-source.py) assembles the working copy in `original-game-decompiled/disc/`, verifies the files and creates the installed layout and compact indexes. For manual preparation, run `python3 tools/prepare-source.py`. The [optional CD workflow](README.md#optional-manual-preparation) takes a positional path to an ISO or extracted directory.
+
+The French inputs are in `original-game/french/` and `large-files/fr/`. Keep the 15 unique parts, checksums and layout synchronized with the original archive comparison. Run `python3 tools/checks/sharing.py` after packaging to check both covers and compare full and shared storage. Do not run `tools/french.py --import` during ordinary builds. The importer is for regenerating source inputs in a disposable copy.
 
 The full local research tree can also build directly. If it is present, preserve it and consult `docs/research-local.md`, `docs/request.txt` and `original-game-decompiled/LLM_GUIDE.md` before further research. Those local documents describe the extended evidence and measurement procedures. Use Tutter’s Cheese Maze for performance benchmarks. Test the scope under [Testing scope](#testing-scope).
 
@@ -104,17 +126,21 @@ node tools/checks/directdraw.mjs
 node tools/checks/printer.mjs
 node tools/checks/sound-control.mjs
 node tools/parity/progression.mjs
+# Pass the directory printed above to node tools/parity/smoke.mjs
+node --test tools/native/check-downloads.mjs
 node tools/parity/guest-regress.mjs
 node tools/parity/activity-regress.mjs
 node tools/parity/movie-regress.mjs
 node tools/parity/wav-regress.mjs
-node tools/parity/wav-regress.mjs --stalls --startup-stalls
+node tools/parity/wav-regress.mjs --stalls --startup-stalls --short-stalls --starved
 ```
 
 After starting a local server, use its loopback URL and a local Chrome executable on Linux. Run these sequentially.
 
 ```bash
 export URL=http://127.0.0.1:18933/
+node tools/checks/overlays.mjs
+node tools/checks/overlays.mjs --fr
 node tools/checks/guest-storage.mjs
 node tools/checks/startup-audio.mjs
 node tools/checks/touch-back.mjs
@@ -124,7 +150,7 @@ The guest tests exercise interrupted rewards, legacy basket recovery, damaged gu
 
 The virtual-clock route writes `evidence/route.json`. It enters the cheese chamber and samples heap use on six returns to the hall. With the local server running, set `URL` to its actual address and use `node tools/checks/sound-web.mjs` to test natural playback and skipping. Set `CHROME` to the Chrome executable if necessary. To compare two complete builds on Linux run `bash tools/checks/repeat-build.sh`.
 
-See the [release guide](docs/releases/1.0.3.md) for publication destinations, commands and test scope. Preserve existing tags and published assets. Keep the decompilation and original inputs in both tagged source trees. Exclude local evidence, temporary profiles and private paths.
+See the [release guide](docs/releases/1.0.4.md) for publication destinations, commands and test scope. Preserve existing tags and published assets. Keep the decompilation and original inputs in both tagged source trees. Exclude local evidence, temporary profiles and private paths.
 
 For releases, compare the stage produced by `python3 tools/package-web.py` with `tools/native/runtime.sha256`. Review any changed hashes before updating that list. Check `node tools/native/verify-package.mjs --source`, build the packages as described in the README, and run `python3 tools/native/verify-archives.py`. For a packaged Linux test, run `node tools/native/check-linux.mjs /path/to/AppRun` on an isolated display. The harness uses a disposable profile, verifies range access and isolation, signs in, enters the maze and checks frame updates.
 

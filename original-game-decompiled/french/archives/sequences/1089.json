@@ -1,0 +1,98 @@
+{
+  "block": 1089,
+  "path": "art\\ki\\nonlang\\kbadhr01.bin",
+  "directives": [
+    {
+      "id": 6018341,
+      "fps": 15,
+      "companion": 8018342,
+      "comment": "KBADHR01 Pie Maker Activity -  Steam animation off of pie"
+    }
+  ],
+  "bytes": 13458,
+  "parsed": 13458,
+  "tail": 0,
+  "tailSha256": null,
+  "frames": [
+    {
+      "offset": 8,
+      "frame": 1,
+      "draw": [
+        {
+          "offset": 16,
+          "channel": 1,
+          "cast": 1,
+          "xywh": [
+            0,
+            0,
+            640,
+            480
+          ]
+        }
+      ]
+    },
+    {
+      "offset": 25,
+      "frame": 2,
+      "draw": [
+        {
+          "offset": 33,
+          "channel": 1,
+          "cast": 2,
+          "xywh": [
+            0,
+            0,
+            640,
+            480
+          ]
+        }
+      ]
+    }
+  ],
+  "paths": [
+    {
+      "offset": 46,
+      "label": "Static",
+      "first": 1,
+      "last": 1
+    },
+    {
+      "offset": 64,
+      "label": "Active",
+      "first": 2,
+      "last": 2
+    }
+  ],
+  "width": 640,
+  "height": 480,
+  "assets": [
+    {
+      "offset": 98,
+      "cast": 1,
+      "width": 94,
+      "height": 82,
+      "a": 0,
+      "pixelStart": 122,
+      "pixelCount": 6196,
+      "runStart": 6318,
+      "runBytes": 460,
+      "extra": 0,
+      "indexSha256": "3edfc569cc448a727d3c6e635b20ccbc0977ee7dd525dc33188194df59118549",
+      "coverageSha256": "27f481a9c2357db09b49a0b27a260c1ff2efbd38845640c21532140dc10d94fd"
+    },
+    {
+      "offset": 6778,
+      "cast": 2,
+      "width": 94,
+      "height": 82,
+      "a": 0,
+      "pixelStart": 6802,
+      "pixelCount": 6196,
+      "runStart": 12998,
+      "runBytes": 460,
+      "extra": 0,
+      "indexSha256": "4fc1f7eba8adb01e68e8b5e086ef0ad05fc48d42b6067716951a1aa798ff65e2",
+      "coverageSha256": "27f481a9c2357db09b49a0b27a260c1ff2efbd38845640c21532140dc10d94fd"
+    }
+  ]
+}

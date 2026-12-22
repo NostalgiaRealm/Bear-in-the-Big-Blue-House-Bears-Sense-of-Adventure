@@ -1,0 +1,270 @@
+{
+  "block": 1258,
+  "path": "art\\be\\nonlang\\bcadbi01.bin",
+  "directives": [
+    {
+      "id": 6011287,
+      "fps": 15,
+      "companion": 8011288,
+      "comment": "bcadbi01 Sound Mission, Guitar Sting Animation"
+    }
+  ],
+  "bytes": 473452,
+  "parsed": 473452,
+  "tail": 0,
+  "tailSha256": null,
+  "frames": [
+    {
+      "offset": 8,
+      "frame": 1,
+      "draw": [
+        {
+          "offset": 16,
+          "channel": 3,
+          "cast": 1,
+          "xywh": [
+            409,
+            70,
+            214,
+            310
+          ]
+        }
+      ]
+    },
+    {
+      "offset": 28,
+      "frame": 2,
+      "draw": [
+        {
+          "offset": 36,
+          "channel": 3,
+          "cast": 2,
+          "xywh": [
+            409,
+            70,
+            214,
+            310
+          ]
+        }
+      ]
+    },
+    {
+      "offset": 48,
+      "frame": 3,
+      "draw": [
+        {
+          "offset": 56,
+          "channel": 3,
+          "cast": 3,
+          "xywh": [
+            409,
+            70,
+            214,
+            310
+          ]
+        }
+      ]
+    },
+    {
+      "offset": 68,
+      "frame": 4,
+      "draw": [
+        {
+          "offset": 76,
+          "channel": 3,
+          "cast": 4,
+          "xywh": [
+            409,
+            70,
+            214,
+            310
+          ]
+        }
+      ]
+    },
+    {
+      "offset": 88,
+      "frame": 5,
+      "draw": [
+        {
+          "offset": 96,
+          "channel": 3,
+          "cast": 5,
+          "xywh": [
+            409,
+            70,
+            214,
+            310
+          ]
+        }
+      ]
+    },
+    {
+      "offset": 108,
+      "frame": 6,
+      "draw": [
+        {
+          "offset": 116,
+          "channel": 3,
+          "cast": 6,
+          "xywh": [
+            409,
+            70,
+            214,
+            310
+          ]
+        }
+      ]
+    },
+    {
+      "offset": 128,
+      "frame": 7,
+      "draw": [
+        {
+          "offset": 136,
+          "channel": 3,
+          "cast": 7,
+          "xywh": [
+            409,
+            70,
+            214,
+            310
+          ]
+        }
+      ]
+    },
+    {
+      "offset": 148,
+      "frame": 8,
+      "draw": [
+        {
+          "offset": 156,
+          "channel": 3,
+          "cast": 4,
+          "xywh": [
+            409,
+            70,
+            214,
+            310
+          ]
+        }
+      ]
+    }
+  ],
+  "paths": [
+    {
+      "offset": 172,
+      "label": "path_1",
+      "first": 1,
+      "last": 1
+    },
+    {
+      "offset": 190,
+      "label": "path_2",
+      "first": 2,
+      "last": 8
+    }
+  ],
+  "width": 214,
+  "height": 310,
+  "assets": [
+    {
+      "offset": 224,
+      "cast": 1,
+      "width": 214,
+      "height": 310,
+      "a": 0,
+      "pixelStart": 248,
+      "pixelCount": 66340,
+      "runStart": 66588,
+      "runBytes": 1240,
+      "extra": 0,
+      "indexSha256": "0872e96d0c6f6ef01bd7d47154b298213374db72c6da5071a2f91c8697e24e88",
+      "coverageSha256": "372b4aedc49d6f699c2de2137ecd1fe4301c1a7da680546a4a0d0a7e682fc5be"
+    },
+    {
+      "offset": 67828,
+      "cast": 2,
+      "width": 214,
+      "height": 310,
+      "a": 0,
+      "pixelStart": 67852,
+      "pixelCount": 66340,
+      "runStart": 134192,
+      "runBytes": 1240,
+      "extra": 0,
+      "indexSha256": "c1f9961cb302a08ad72a5b4d7e6c864b819279794c0e5cdfaa8b734fd68ae104",
+      "coverageSha256": "372b4aedc49d6f699c2de2137ecd1fe4301c1a7da680546a4a0d0a7e682fc5be"
+    },
+    {
+      "offset": 135432,
+      "cast": 3,
+      "width": 214,
+      "height": 310,
+      "a": 0,
+      "pixelStart": 135456,
+      "pixelCount": 66340,
+      "runStart": 201796,
+      "runBytes": 1240,
+      "extra": 0,
+      "indexSha256": "a0edc636ad3a23f752447f521bd705d3f071cffd5a81fb2718eb5fe2c7d7742c",
+      "coverageSha256": "372b4aedc49d6f699c2de2137ecd1fe4301c1a7da680546a4a0d0a7e682fc5be"
+    },
+    {
+      "offset": 203036,
+      "cast": 4,
+      "width": 214,
+      "height": 310,
+      "a": 0,
+      "pixelStart": 203060,
+      "pixelCount": 66340,
+      "runStart": 269400,
+      "runBytes": 1240,
+      "extra": 0,
+      "indexSha256": "d0b3bf9ea239e08c231d1396e92d174e6362e14fa92f5ecde5ea5f5b50e03e17",
+      "coverageSha256": "372b4aedc49d6f699c2de2137ecd1fe4301c1a7da680546a4a0d0a7e682fc5be"
+    },
+    {
+      "offset": 270640,
+      "cast": 5,
+      "width": 214,
+      "height": 310,
+      "a": 0,
+      "pixelStart": 270664,
+      "pixelCount": 66340,
+      "runStart": 337004,
+      "runBytes": 1240,
+      "extra": 0,
+      "indexSha256": "669c7218aced952831fc5778e7bf8205521050e4400319f8e7ee40d465ff7d6a",
+      "coverageSha256": "372b4aedc49d6f699c2de2137ecd1fe4301c1a7da680546a4a0d0a7e682fc5be"
+    },
+    {
+      "offset": 338244,
+      "cast": 6,
+      "width": 214,
+      "height": 310,
+      "a": 0,
+      "pixelStart": 338268,
+      "pixelCount": 66340,
+      "runStart": 404608,
+      "runBytes": 1240,
+      "extra": 0,
+      "indexSha256": "290897b4b55645b511f661d36438c02e47c3f868502bb876d436e118b715e250",
+      "coverageSha256": "372b4aedc49d6f699c2de2137ecd1fe4301c1a7da680546a4a0d0a7e682fc5be"
+    },
+    {
+      "offset": 405848,
+      "cast": 7,
+      "width": 214,
+      "height": 310,
+      "a": 0,
+      "pixelStart": 405872,
+      "pixelCount": 66340,
+      "runStart": 472212,
+      "runBytes": 1240,
+      "extra": 0,
+      "indexSha256": "b6d231e958f72a12c32b747fb1bc2036d711f64c0ce5cd9df18041b9ff95a5d1",
+      "coverageSha256": "372b4aedc49d6f699c2de2137ecd1fe4301c1a7da680546a4a0d0a7e682fc5be"
+    }
+  ]
+}

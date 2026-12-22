@@ -1,0 +1,116 @@
+{
+  "block": 792,
+  "path": "art\\lr\\nonlang\\ljidgh01.bin",
+  "directives": [
+    {
+      "id": 6037591,
+      "fps": 8,
+      "companion": 8037592,
+      "comment": "LJIDGH01 Touching Stories - Mini Globe Restart Button"
+    }
+  ],
+  "bytes": 72959,
+  "parsed": 72959,
+  "tail": 0,
+  "tailSha256": null,
+  "frames": [
+    {
+      "offset": 8,
+      "frame": 1,
+      "draw": [
+        {
+          "offset": 16,
+          "channel": 1,
+          "cast": 1,
+          "xywh": [
+            226,
+            144,
+            171,
+            215
+          ]
+        }
+      ]
+    },
+    {
+      "offset": 29,
+      "frame": 2,
+      "draw": [
+        {
+          "offset": 37,
+          "channel": 1,
+          "cast": 2,
+          "xywh": [
+            225,
+            142,
+            172,
+            216
+          ]
+        }
+      ]
+    },
+    {
+      "offset": 50,
+      "frame": 3,
+      "draw": [
+        {
+          "offset": 58,
+          "channel": 1,
+          "cast": 3,
+          "xywh": [
+            225,
+            144,
+            173,
+            215
+          ]
+        }
+      ]
+    }
+  ],
+  "paths": [],
+  "width": 172,
+  "height": 217,
+  "assets": [
+    {
+      "offset": 91,
+      "cast": 1,
+      "width": 171,
+      "height": 215,
+      "a": 0,
+      "pixelStart": 115,
+      "pixelCount": 22632,
+      "runStart": 22747,
+      "runBytes": 1562,
+      "extra": 0,
+      "indexSha256": "4d1e9185d8bee078f9772a1341a7f60aaeec793f61982aecb50be3959ef207f4",
+      "coverageSha256": "e3ee2f022ce1ce9765420d122b66fbaca4f5d03fa14ea481b92c8b649f78338a"
+    },
+    {
+      "offset": 24309,
+      "cast": 2,
+      "width": 172,
+      "height": 216,
+      "a": 0,
+      "pixelStart": 24333,
+      "pixelCount": 22656,
+      "runStart": 46989,
+      "runBytes": 1558,
+      "extra": 0,
+      "indexSha256": "ffc3a62f9491138dab100370de82f1a331e99f62c8e4b07a0211522b418d6c53",
+      "coverageSha256": "c97b8a9db51d35ca76cc8addb764d627773ba4109d764a2982272722e5e26159"
+    },
+    {
+      "offset": 48547,
+      "cast": 3,
+      "width": 173,
+      "height": 215,
+      "a": 0,
+      "pixelStart": 48571,
+      "pixelCount": 22820,
+      "runStart": 71391,
+      "runBytes": 1568,
+      "extra": 0,
+      "indexSha256": "ee371c6b224ba01fdc649d8d107e9818123ad2b96b14cc02e0c2186df6c33aa9",
+      "coverageSha256": "affeadd32d4a0583bbc7723247e6a539729285e728d3b943ce5d513fec8b6ce3"
+    }
+  ]
+}

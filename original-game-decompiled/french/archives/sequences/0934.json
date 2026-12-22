@@ -1,0 +1,116 @@
+{
+  "block": 934,
+  "path": "art\\lr\\nonlang\\ljabdc09.bin",
+  "directives": [
+    {
+      "id": 6014654,
+      "fps": 8,
+      "companion": 8014655,
+      "comment": "ljabdc09 Touching Stories - Fish Looking Satified"
+    }
+  ],
+  "bytes": 44495,
+  "parsed": 44495,
+  "tail": 0,
+  "tailSha256": null,
+  "frames": [
+    {
+      "offset": 8,
+      "frame": 1,
+      "draw": [
+        {
+          "offset": 16,
+          "channel": 19,
+          "cast": 1,
+          "xywh": [
+            217,
+            291,
+            232,
+            109
+          ]
+        }
+      ]
+    },
+    {
+      "offset": 28,
+      "frame": 2,
+      "draw": [
+        {
+          "offset": 36,
+          "channel": 19,
+          "cast": 2,
+          "xywh": [
+            216,
+            292,
+            234,
+            107
+          ]
+        }
+      ]
+    },
+    {
+      "offset": 48,
+      "frame": 3,
+      "draw": [
+        {
+          "offset": 56,
+          "channel": 19,
+          "cast": 3,
+          "xywh": [
+            217,
+            291,
+            233,
+            108
+          ]
+        }
+      ]
+    }
+  ],
+  "paths": [],
+  "width": 233,
+  "height": 109,
+  "assets": [
+    {
+      "offset": 88,
+      "cast": 1,
+      "width": 232,
+      "height": 109,
+      "a": 0,
+      "pixelStart": 112,
+      "pixelCount": 14116,
+      "runStart": 14228,
+      "runBytes": 744,
+      "extra": 0,
+      "indexSha256": "160d5ae44e71ff41e7e1fbac27cd5f510cce51a3c9b4d9e30889aa198e161feb",
+      "coverageSha256": "8ad58043b676e30bad1818c2c15544edd1dee1a7036855ed77403ba76a75f215"
+    },
+    {
+      "offset": 14972,
+      "cast": 2,
+      "width": 234,
+      "height": 107,
+      "a": 0,
+      "pixelStart": 14996,
+      "pixelCount": 14014,
+      "runStart": 29010,
+      "runBytes": 742,
+      "extra": 0,
+      "indexSha256": "b5ab9f53cb38dbd644de0857f34073ca2c660348306f40c00d0b03fd35664f91",
+      "coverageSha256": "e3bf628424cf24aa01434992dffe61704b8e06806301b95c0c08a373f40c86a2"
+    },
+    {
+      "offset": 29752,
+      "cast": 3,
+      "width": 233,
+      "height": 108,
+      "a": 0,
+      "pixelStart": 29776,
+      "pixelCount": 13973,
+      "runStart": 43749,
+      "runBytes": 746,
+      "extra": 0,
+      "indexSha256": "d00d9930dc8197f056f71ef3f8e9b15b042631ecea221ce117bd668e8bc10ef2",
+      "coverageSha256": "b5b590df18f8af1f46fb5efb2338270ac2ff6a90615b9fb2ef1e213ff717eef8"
+    }
+  ]
+}

@@ -28,12 +28,15 @@ try {
     if (!port) await wait(100);
   }
   assert.ok(port, 'Missing local debugging port');
+  // Wait for the Electron window before attaching to a newly published port.
+  await wait(3200);
   browser = await chromium.connectOverCDP('http://127.0.0.1:'+port);
   const context = browser.contexts()[0];
   const page = context.pages()[0] || await context.waitForEvent('page', {timeout:15000});
   const errors = [];
   page.on('pageerror', e => { errors.push(String(e)); console.error(e); });
   page.on('console', e => { if (e.type()==='error') console.error(e.text()); });
+  if(await page.evaluate(()=>window.bear?.state.choosing)) await page.locator('#lang-en').click();
   await page.waitForFunction(()=>window.bear?.state.ready||window.__crash,null,{timeout:30000});
   assert.equal(await page.evaluate(()=>crossOriginIsolated && !window.__crash), true);
   assert.equal(await page.evaluate(async () => {
