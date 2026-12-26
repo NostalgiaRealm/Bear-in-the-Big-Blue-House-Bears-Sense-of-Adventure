@@ -122,10 +122,12 @@ export function intervalURL(url, offset, length) {
 }
 export async function verified(response, expected) {
   const bytes=await response.arrayBuffer();
-  if(!response.headers.get('Content-Encoding') && bytes.byteLength<Number(response.headers.get('Content-Length')))
+  const announced=response.headers.get('Content-Encoding')?null:response.headers.get('Content-Length');
+  if(announced && bytes.byteLength<Number(announced))
     throw new CutShort('Incomplete download');
   const actual=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',bytes)),
     b=>b.toString(16).padStart(2,'0')).join('');
-  if(!actual.startsWith(expected))throw Error('Incorrect file contents');
+  // Without an announced length a body that ended early only shows here.
+  if(!actual.startsWith(expected))throw announced?Error('Incorrect file contents'):new CutShort('Incomplete download');
   return bytes;
 }
