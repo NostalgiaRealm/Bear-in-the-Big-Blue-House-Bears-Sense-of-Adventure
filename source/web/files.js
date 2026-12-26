@@ -1,4 +1,4 @@
-import {checkedRange,intervalURL,verified} from './downloads.js';
+import {askAgain,checkedRange,intervalURL,verified} from './downloads.js';
 import {RangeCache, RangeReader} from '../host/vfs.js';
 import {movies} from '../host/sound-index.js';
 import {packs} from './startup.js';
@@ -21,14 +21,13 @@ export function readAhead(name) {
 function realRead(source,pos,len){
   const url=intervalURL(source.url,pos,len);
   return stall(()=>{
-    for(let attempt=0;;){
+    for(let attempt=0,again=false;;again=true){
       downloads.readySync();
       const request=new XMLHttpRequest();
       try{
-        request.open('GET',url,false);
+        request.open('GET',again?askAgain(url):url,false);
         request.responseType='arraybuffer';
         request.setRequestHeader('Range','bytes='+pos+'-'+(pos+len-1));
-        if(attempt)request.setRequestHeader('Cache-Control','no-cache');
         reads.requests++;
         request.send();
         const data=new Uint8Array(request.response);
@@ -38,7 +37,7 @@ function realRead(source,pos,len){
       }catch(error){
         let after;
         try{after=request.getResponseHeader('Retry-After');}catch{}
-        attempt=downloads.refuse(url,request.status,after,attempt,error.message)?attempt+1:0;
+        attempt=downloads.refuse(url,request.status,after,attempt,error)?attempt+1:0;
       }
     }
   });

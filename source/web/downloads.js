@@ -9,15 +9,29 @@ export function retryDelay(header, attempt, now = Date.now()) {
     : Math.min(120000, Math.max(100, ms));
 }
 
+// A good answer that ends early. It waits and is asked again like a refusal.
+export class CutShort extends Error {}
+const lost = error => error instanceof CutShort || error instanceof TypeError || error?.name === 'NetworkError';
+
+/**
+ * The address for asking again after a short answer: a synchronous request cannot pass the cache in every browser
+ * (WebKit and Firefox may hand back the short body they kept), another address does. Servers ignore the addition.
+ */
+export const askAgain = (url) => `${url}${String(url).includes('?') ? '&' : '?'}retry=${Date.now().toString(36)}`;
+
 export function checkedRange(data, status, range, off, len, size, slice = false) {
   if (status === 206 && !slice) {
     const expected = 'bytes '+off+'-'+(off+len-1)+'/'+size;
+    if (range?.toLowerCase() === expected && data.byteLength < len)
+      throw new CutShort('Incomplete download');
     if (range?.toLowerCase() !== expected || data.byteLength !== len)
       throw Error('Unexpected Content-Range or length');
     return data;
   }
   // A sliced host may serve a single block as a whole resource.
   // Standard hosts can return the entire representation after If-Range.
+  if (status === 200 && data.byteLength < (slice ? len : size))
+    throw new CutShort('Incomplete download');
   if (status !== 200 || data.byteLength !== (slice ? len : size))
     throw Error('Unexpected file length');
   return slice ? data : data.subarray(off,off+len);
@@ -53,8 +67,9 @@ export class Downloads {
       Atomics.wait(this.state,DEADLINE,until,ms);
     }
   }
-  refuse(url, status, header, attempt, detail, background = false) {
-    const busy = status === 429 || status === 503;
+  refuse(url, status, header, attempt, error, background = false) {
+    const detail = error?.message ?? error;
+    const busy = status === 429 || status === 503 || lost(error);
     const retry = attempt < (busy ? BACKOFF.length : 1);
     // A speculative fetch must never strand a running scene behind a prompt.
     if (background && !busy) return false;
@@ -90,7 +105,7 @@ export class Downloads {
         return await read(r);
       } catch (error) {
         if(this.closed)return;
-        const retry = this.refuse(url,r?.status,r?.headers.get('Retry-After'),attempt,error.message,background);
+        const retry = this.refuse(url,r?.status,r?.headers.get('Retry-After'),attempt,error,background);
         if (background) return;
         attempt = retry ? attempt+1 : 0;
       }
@@ -107,6 +122,8 @@ export function intervalURL(url, offset, length) {
 }
 export async function verified(response, expected) {
   const bytes=await response.arrayBuffer();
+  if(!response.headers.get('Content-Encoding') && bytes.byteLength<Number(response.headers.get('Content-Length')))
+    throw new CutShort('Incomplete download');
   const actual=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',bytes)),
     b=>b.toString(16).padStart(2,'0')).join('');
   if(!actual.startsWith(expected))throw Error('Incorrect file contents');

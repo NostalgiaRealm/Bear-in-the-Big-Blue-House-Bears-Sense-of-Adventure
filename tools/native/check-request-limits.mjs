@@ -124,7 +124,8 @@ function serve(req, res) {
   const src = file(rel);
   assert(fs.realpathSync(src) === src && fs.statSync(src).isFile(), src);
   const size = fs.statSync(src).size;
-  const row = { id: wire.length, at: elapsed(), stage, file: rel, query: url.search, range: req.headers.range,
+  const row = { id: wire.length, at: elapsed(), stage, file: rel, range: req.headers.range,
+    query: url.search.replace(/[?&]retry=\w+$/, ''), // a synchronous retry has its own address
     key: url.searchParams.get('range'), asset: rel.startsWith('game/') && rel !== 'game/main.js',
     referrer: req.headers.referer?.slice(origin.length), size, bytes: 0 };
   wire.push(row);
