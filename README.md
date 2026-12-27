@@ -4,18 +4,18 @@ Explore the Big Blue House with Bear, Ojo, Tutter, Treelo, Pip and Pop. Follow f
 
 **Pour jouer en français**, choisis **Français** sur l’écran d’accueil, puis clique sur **Jouer**. La partie reprend dans la langue choisie. Chaque édition garde sa propre liste de joueurs.
 
-[Play online](https://games.nostalgiarealm.com/bearssenseofadventure/) · [GitHub downloads](https://github.com/NostalgiaRealm/Bear-in-the-Big-Blue-House-Bears-Sense-of-Adventure/releases/tag/v1.0.4) · [GitLab downloads](https://gitlab.com/Nostalgia_Realm/Bear-in-the-Big-Blue-House-Bears-Sense-of-Adventure/-/releases/v1.0.4)
+[Play online](https://games.nostalgiarealm.com/bearssenseofadventure/) · [GitHub downloads](https://github.com/NostalgiaRealm/Bear-in-the-Big-Blue-House-Bears-Sense-of-Adventure/releases/tag/v1.0.5) · [GitLab downloads](https://gitlab.com/Nostalgia_Realm/Bear-in-the-Big-Blue-House-Bears-Sense-of-Adventure/-/releases/v1.0.5)
 
-## Download version 1.0.4
+## Download version 1.0.5
 
-All seven downloads include both editions and work offline. Choose one package from either release page above. The website keeps existing English guests. The new download manager waits when a server is busy and offers **Retry** if service stays unavailable. See the [changes and test results](docs/releases/1.0.4.md).
+All seven downloads include both editions and work offline. Choose one package from either release page above. The website keeps existing English guests. The game waits when a server is busy or a download ends early, asks again by itself and offers **Retry** if service stays unavailable. See the [changes in 1.0.5](docs/releases/1.0.5.md) and the [full test results of 1.0.4](docs/releases/1.0.4.md).
 
 | Platform | Download and start |
 | --- | --- |
 | Windows 64-bit | Run the `win-x64.exe` installer, or extract the entire `win-x64.zip` and open `bearssenseofadventure.exe`. |
 | Linux 64-bit | Make the `linux-x86_64.AppImage` executable and run it. If FUSE is unavailable, extract `linux-x64.tar.gz` and run `./AppRun` in the extracted folder. |
 | macOS | Choose `mac-arm64.zip` for Apple silicon or `mac-x64.zip` for Intel. Extract the application and move it to Applications. |
-| Offline browser | Extract all of `Bears-Sense-of-Adventure-1.0.4-browser.zip` and open the `Play-` launcher for your platform. Keep it running while you play. It opens your browser at `http://127.0.0.1:19770/` and works offline. |
+| Offline browser | Extract all of `Bears-Sense-of-Adventure-1.0.5-browser.zip` and open the `Play-` launcher for your platform. Keep it running while you play. It opens your browser at `http://127.0.0.1:19770/` and works offline. |
 
 On Wine, the fix from 1.0.2 prevents a graphics crash that could turn the game window blue when setup opened over it.
 
@@ -47,18 +47,18 @@ To continue a website guest after an update, open [the game](https://games.nosta
 
 Browse the [decompilation guide](original-game-decompiled/README.markdown), [native code](original-game-decompiled/decompiled/) and [authored programs](original-game-decompiled/authored-content/). The listings cover the Stucco engine, Smacker decoder and launch utilities. The scene and archive indexes trace activities including Tutter’s Cheese Maze.
 
-See also the [French program](original-game-decompiled/french/native/tools/README.md), [archive comparison](original-game-decompiled/french/archives/README.md) and [French scenes](original-game-decompiled/french/scenes/README.md). The C listings are reconstructed pseudocode. The browser build translates the original machine code included on `main` to WebAssembly. The 1.0.4 source archives on both release pages include the reviewed listings, build tools and original game inputs.
+See also the [French program](original-game-decompiled/french/native/tools/README.md), [archive comparison](original-game-decompiled/french/archives/README.md) and [French scenes](original-game-decompiled/french/scenes/README.md). The C listings are reconstructed pseudocode. The browser build translates the original machine code included on `main` to WebAssembly. The 1.0.5 source archives on both release pages include the reviewed listings, build tools and original game inputs.
 
 The v1.0.0 downloads include `Bears-Sense-of-Adventure-1.0.0-original-game-decompiled.tar.gz`, a matching `.sha256` checksum and a per-file manifest. The manifest identifies the source commit added after the original release tag.
 
 ## Build from main
 
-**The release tag `v1.0.4` and `main` include the original build inputs for both editions.** For the exact release, start from an empty directory and clone one of the public copies. The v1.0.0 source tag predates these inputs. The browser build needs no CD, ISO, Git LFS or 7-Zip.
+**The release tag `v1.0.5` and `main` include the original build inputs for both editions.** For the exact release, start from an empty directory and clone one of the public copies. The v1.0.0 source tag predates these inputs. The browser build needs no CD, ISO, Git LFS or 7-Zip.
 
 Use Bash, Node.js 24, npm and Python 3.11 or later. Start at the repository root on Linux. The package managers install the build dependencies.
 
 ```bash
-git clone --branch v1.0.4 --depth 1 https://github.com/NostalgiaRealm/Bear-in-the-Big-Blue-House-Bears-Sense-of-Adventure.git bear
+git clone --branch v1.0.5 --depth 1 https://github.com/NostalgiaRealm/Bear-in-the-Big-Blue-House-Bears-Sense-of-Adventure.git bear
 # Alternatively use https://gitlab.com/Nostalgia_Realm/Bear-in-the-Big-Blue-House-Bears-Sense-of-Adventure.git
 cd bear
 python3 -m venv work/venv
@@ -115,7 +115,7 @@ Only the ISO option needs 7-Zip. Keep the original filenames and directory struc
 
 After the browser build, run `python3 tools/package-web.py` to stage the 38 runtime files. With Go 1.24 or newer installed, run `python3 tools/browser-zip.py` for the offline browser ZIP in `work/release/`.
 
-The desktop build uses Linux x86-64, 7-Zip, ImageMagick 7 and Wine. Run `npm run native:build` for all six desktop packages in `native-builds/1.0.4/`. To build one platform, use `npm run native:build -- --linux`, `--win` or `--mac`. The build verifies the [runtime hashes](tools/native/runtime.sha256), generates the application icons from the disc executable and checks the packaged files. The Mac build fetches a verified copy of rcodesign 0.29.0.
+The desktop build uses Linux x86-64, 7-Zip, ImageMagick 7 and Wine. Run `npm run native:build` for all six desktop packages in `native-builds/1.0.5/`. To build one platform, use `npm run native:build -- --linux`, `--win` or `--mac`. The build verifies the [runtime hashes](tools/native/runtime.sha256), generates the application icons from the disc executable and checks the packaged files. The Mac build fetches a verified copy of rcodesign 0.29.0.
 
 Use a full Go installation with its license and the normal Linux desktop libraries for Electron. On headless Linux install Xvfb and xauth. Run each build in sequence with access to the public package repositories. The tools use their own Wine prefix. No publishing token or developer signing certificate is needed.
 
