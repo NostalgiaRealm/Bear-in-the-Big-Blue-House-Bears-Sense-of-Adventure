@@ -4,7 +4,7 @@ import {address} from '../host/addresses.js';
 // in the native pump. Only the shared ring can accept input during game.run().
 import {createGame} from '../host/runtime.js';
 import {C,keys,width,height,stride,count} from './shared.js';
-import {mount,reads,readAhead} from './files.js';
+import {mount,reads,readAhead,fetchLater} from './files.js';
 
 const post=(message,transfer=[])=>self.postMessage(message,transfer);
 const log=s=>post({t:'log',s});
@@ -30,6 +30,7 @@ function poll() {
     post({t:'pulse',time:pulseTime});
   }
   checkPause();
+  fetchLater();
   let r=Atomics.load(ctrl,C.read);
   const w=Atomics.load(ctrl,C.write);
   if(r===w)return null;
@@ -223,7 +224,8 @@ async function start(init) {
     get('wasm',bytes=>WebAssembly.compile(bytes)),
     get('meta.json',bytes=>JSON.parse(new TextDecoder().decode(bytes))),
     get('codemap.bin',bytes=>new Uint8Array(bytes)),
-    mount(init.base,init.saved,ms=>pausedTotal+=ms,downloads,init.game),
+    mount(init.base,init.saved,{memory:init.loads,gate:downloads,game:init.game,
+      send:job=>post({t:'load',job}),turn(){checkPause();game?.host.whileLoading();}}),
   ]);
   game=await createGame({wasm,meta,codeMap,platform,files,options:init.options});
   self.game=game;

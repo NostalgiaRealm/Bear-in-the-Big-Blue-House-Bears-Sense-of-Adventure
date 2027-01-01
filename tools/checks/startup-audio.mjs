@@ -87,7 +87,6 @@ try{
   assert.ok(resumed.audio.time-stopped.audio.time>0.1);
   assert.equal(resumed.audio.paused,false);
   assert.equal(resumed.audio.stateErrors,0);
-  assert.equal(resumed.audio.held,0);
   for(const scene of ['KAMovieScreen','HIMovieScreen']){
     await page.waitForFunction(s=>bear.state.scene===s&&bear.state.token!==0,scene);
     await page.keyboard.press('e');

@@ -21,10 +21,10 @@ function worker() {
   const nap = (ms) => Atomics.wait(new Int32Array(new SharedArrayBuffer(4)), 0, 0, ms);
   const D = { BS: 'source/web/' };
   const load = (k, x = '') => import(p(D[k] + x));
-  const bear = async (k, x, fn) => { const m = await load(k, 'downloads.js'); const d = new m.Downloads(new SharedArrayBuffer(16), (r) => { if (r.manual) manual(); }); const src = await (await fetch(`/fn/${fn}?f=${encodeURIComponent(D[k] + x)}`)).text(); return [m, d, src]; };
+  const bear = async (k) => { const m = await load(k, 'downloads.js'); return new m.Downloads(new SharedArrayBuffer(16), (r) => { if (r.manual) manual(); }); };
   const W = [0, size], R = [A, A + N];
   const T = {
-    "Bear's Sense of Adventure|sync range": [R, async () => { const [m, d, src] = await bear('BS', 'files.js', 'realRead'); return new Function('askAgain', 'downloads', 'checkedRange', 'intervalURL', 'stall', 'reads', `${src};return realRead`)(m.askAgain, d, m.checkedRange, m.intervalURL, (f) => f(), { requests: 0, bytes: 0 })({ url: dataUrl(), size }, A, N); }],
+    "Bear's Sense of Adventure|range": [R, async () => (await bear('BS')).range({ url: dataUrl(), off: A, len: N, size })],
   };
   if (name === 'list') postMessage({ list: Object.keys(T) });
   else (async () => {

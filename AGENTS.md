@@ -128,6 +128,8 @@ node tools/checks/sound-control.mjs
 node tools/parity/progression.mjs
 # Pass the directory printed above to node tools/parity/smoke.mjs
 node --test tools/native/check-downloads.mjs
+node tools/checks/slow.mjs --line 4g
+node tools/checks/slow.mjs --line 3g
 node tools/parity/guest-regress.mjs
 node tools/parity/activity-regress.mjs
 node tools/parity/movie-regress.mjs

@@ -2,29 +2,28 @@
 // Each DirectSound secondary buffer has its own queue and may stop independently.
 export function createSoundSink() {
   let context, master, muted = false, gain = 1;
-  let paused = false, holds = 0, pending;
+  let paused = false, pending;
   const devices = new Map();
-  const totals = { holds: 0, stateErrors: 0, submits: 0, seconds: 0, resets: 0, underruns: 0, maxUnderrunMs: 0, peakSources: 0, peakBytes: 0, samplePeak: 0 };
+  const totals = { stateErrors: 0, submits: 0, seconds: 0, resets: 0, underruns: 0, maxUnderrunMs: 0, peakSources: 0, peakBytes: 0, samplePeak: 0 };
   let active = 0, bytes = 0;
 
   function setGain() {
     if (master) master.gain.value = muted ? 0 : gain;
   }
-  // A blocking archive read can finish after the tab loses focus. Keep
-  // loading holds independent of the UI pause and serialize device changes.
+  // Serialize device changes.
   // If several requests arrive while a change is pending, apply only the
   // latest requested state when that change completes.
   function sync() {
     const device = context;
     if (!device || device.state === 'closed') return;
     if (pending) return pending;
-    const run = !paused && !holds;
+    const run = !paused;
     if (device.state === (run ? 'running' : 'suspended')) return;
     function settled(error) {
       if (device !== context || pending !== change) return;
       pending = undefined;
       if (error) totals.stateErrors++;
-      if (run !== (!paused && !holds)) return sync();
+      if (run === paused) return sync();
     }
     const change = (run ? device.resume() : device.suspend()).then(() => settled(), settled);
     pending = change;
@@ -37,7 +36,7 @@ export function createSoundSink() {
       if (!Context) return;
       context = new Context({ latencyHint: 'interactive' });
       context.onstatechange = () => {
-        if ((paused || holds) && context?.state === 'running') sync();
+        if (paused && context?.state === 'running') sync();
       };
       master = context.createGain();
       master.connect(context.destination);
@@ -59,11 +58,7 @@ export function createSoundSink() {
   }
   function receive({ op, h, fmt, pcm, delayMs = 0, l, r }) {
     const d = devices.get(h);
-    if (op === 'hold' || op === 'unhold') {
-      if (op === 'hold') { holds++; totals.holds++; }
-      else if (holds) holds--;
-      return sync();
-    } else if (op === 'volume') {
+    if (op === 'volume') {
       gain = (l + r) / 2;
       setGain();
     } else if (op === 'open') {
@@ -127,11 +122,10 @@ export function createSoundSink() {
       devices.clear();
       if (context) context.onstatechange = null;
       pending = undefined;
-      holds = 0;
       const p = context?.close();
       context = master = null;
       return p;
     },
-    stats: () => ({ ...totals, active, bytes, held: holds, paused, devices: devices.size, muted, context: context?.state || 'none', time: context?.currentTime || 0 }),
+    stats: () => ({ ...totals, active, bytes, paused, devices: devices.size, muted, context: context?.state || 'none', time: context?.currentTime || 0 }),
   };
 }

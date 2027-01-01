@@ -48,6 +48,7 @@
 /tools/checks/*
 !/tools/checks/directdraw.mjs
 !/tools/checks/maze.mjs
+!/tools/checks/slow.mjs
 !/tools/checks/printer.mjs
 !/tools/checks/sound-control.mjs
 !/tools/checks/sound-web.mjs
@@ -129,6 +130,7 @@
 !/docs/hosting.md
 !/docs/releases/1.0.4.md
 !/docs/releases/1.0.5.md
+!/docs/releases/1.0.6.md
 !/original-game-decompiled/french/
 !/original-game/french/
 !/original-game/french/**

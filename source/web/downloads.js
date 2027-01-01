@@ -1,5 +1,5 @@
-// The main thread can fetch hints while the Stucco worker is blocked in a
-// synchronous CD read. Both observe the same deadline and manual retry flag.
+// The page downloads for the Stucco worker too. Every worker of this page
+// observes the same deadline and manual retry flag.
 const DEADLINE = 0, BLOCKED = 1;
 const BACKOFF = [1, 2, 4, 8, 16, 30];
 export function retryDelay(header, attempt, now = Date.now()) {
@@ -12,12 +12,6 @@ export function retryDelay(header, attempt, now = Date.now()) {
 // A good answer that ends early. It waits and is asked again like a refusal.
 export class CutShort extends Error {}
 const lost = error => error instanceof CutShort || error instanceof TypeError || error?.name === 'NetworkError';
-
-/**
- * The address for asking again after a short answer: a synchronous request cannot pass the cache in every browser
- * (WebKit and Firefox may hand back the short body they kept), another address does. Servers ignore the addition.
- */
-export const askAgain = (url) => `${url}${String(url).includes('?') ? '&' : '?'}retry=${Date.now().toString(36)}`;
 
 export function checkedRange(data, status, range, off, len, size, slice = false) {
   if (status === 206 && !slice) {
@@ -46,25 +40,12 @@ export class Downloads {
   delay() { return Math.max(0,Number(Atomics.load(this.state,DEADLINE))-Date.now()) }
   resume() {
     Atomics.store(this.state, BLOCKED, 0n);
-    Atomics.notify(this.state, BLOCKED);
   }
   async ready() {
     for (;;) {
       const ms = this.blocked ? 100 : this.delay();
       if (!ms) return;
       await new Promise(resolve=>setTimeout(resolve,ms));
-    }
-  }
-  readySync() {
-    for (;;) {
-      if (this.blocked) {
-        Atomics.wait(this.state,BLOCKED,1n);
-        continue;
-      }
-      const until = Atomics.load(this.state,DEADLINE);
-      const ms = Number(until)-Date.now();
-      if (ms<=0) return;
-      Atomics.wait(this.state,DEADLINE,until,ms);
     }
   }
   refuse(url, status, header, attempt, error, background = false) {
@@ -89,13 +70,19 @@ export class Downloads {
       this.report({file,reason,manual:true});
     return retry;
   }
+  /** One byte interval of a stored file. */
+  range({url, off, len, size, background}) {
+    return this.get(url,async r=>checkedRange(new Uint8Array(await r.arrayBuffer()),r.status,
+      r.headers.get('Content-Range'),off,len,size),background,'bytes='+off+'-'+(off+len-1));
+  }
   async get(url, read, background = false, range = null) {
-    for (let attempt=0;;) {
+    // Also after the player's own retry: a browser may have kept the short answer.
+    for (let attempt=0,again=false;;again=true) {
       await this.ready();
       let r;
       try {
         if(this.closed)return;
-        r = await fetch(url,{cache:attempt?'reload':'default',signal:this.signal,
+        r = await fetch(url,{cache:again?'reload':'default',signal:this.signal,
           headers:range?{Range:range}:{}});
         if(this.closed)return;
         if (r.status !== 200 && !(range && r.status===206)) {

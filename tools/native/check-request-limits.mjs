@@ -14,6 +14,7 @@ import http from 'node:http';
 import path from 'node:path';
 import { chromium } from 'playwright';
 import { decode } from '../parity/decode-guest.mjs';
+import { movies } from '../../source/host/sound-index.js';
 
 const boot = {
   worker: 'game/worker.js', seconds: 'game/bear.wasm', metadata: 'game/bear.meta.json',
@@ -40,7 +41,7 @@ if (input === 'summary') {
   const old = load(scenario, true), current = load(out, false);
   const describe = row => ({
     version: row.version, outcome: row.outcome, cold: row.marks.playable,
-    hallToKitchen: row.transition, total: row.marks.saved, sync: row.sync?.length, refused: row.refusals,
+    hallToKitchen: row.transition, total: row.marks.saved, sync: row.marks.saved?.sync, refused: row.refusals,
     retry: row.retry, compared: row.compared, timeMs: row.elapsed
   });
   const result = { simulated: true, cases: {} };
@@ -49,17 +50,12 @@ if (input === 'summary') {
     assert.equal(current[name].version, current.control.version);
     assert.equal(old[name].version, old.control.version);
   }
-  // Request attempts include retries. Compare successful synchronous loads
-  // separately, on the same input route with no refusals. Group archive reads
-  // by resource to make any nondeterministic differences visible.
-  const key = r => [r.file, r.offset, r.length].join(':');
-  const previous = old.control.sync.map(key), next = current.control.sync.map(key);
-  result.additional = next.filter(r => !previous.includes(r));
-  result.removed = previous.filter(r => !next.includes(r));
+  // Request attempts include retries. Compare the reads that the game waited
+  // for separately, on the same input route with no refusals.
   result.requestDelta = current.control.marks.playable.requests - old.control.marks.playable.requests;
-  result.syncDelta = next.length - previous.length;
+  result.syncDelta = current.control.marks.saved.sync - old.control.marks.saved.sync;
   if (!process.stdout.write(json(result))) await once(process.stdout, 'drain');
-  assert(result.syncDelta <= 0, 'More synchronous loads, inspect the interval lists');
+  assert(result.syncDelta <= 0, 'The game waits for more reads');
   assert(result.requestDelta <= 0, 'More cold requests, investigate the increase');
   process.exit(0);
 }
@@ -125,7 +121,7 @@ function serve(req, res) {
   assert(fs.realpathSync(src) === src && fs.statSync(src).isFile(), src);
   const size = fs.statSync(src).size;
   const row = { id: wire.length, at: elapsed(), stage, file: rel, range: req.headers.range,
-    query: url.search.replace(/[?&]retry=\w+$/, ''), // a synchronous retry has its own address
+    query: url.search,
     key: url.searchParams.get('range'), asset: rel.startsWith('game/') && rel !== 'game/main.js',
     referrer: req.headers.referer?.slice(origin.length), size, bytes: 0 };
   wire.push(row);
@@ -133,15 +129,15 @@ function serve(req, res) {
   res.setHeader('Cross-Origin-Embedder-Policy', 'require-corp');
   res.setHeader('X-Test-Id', row.id);
   if (row.range) {
-    assert.equal(assets.get(rel)?.size, size);
+    // The packs are no files of the CD, so files.json does not list them.
+    assert(assets.get(rel)?.size === size || /^game\/(fr\/)?(hall|kitchen|maze)\.bin$/.test(rel), rel);
     const [, a, b] = /^bytes=(\d+)-(\d+)$/.exec(row.range);
     row.offset = +a;
     row.length = +b - row.offset + 1;
     assert(row.length > 0 && row.offset + row.length <= size);
     if (!baseline) assert.equal(row.key, row.offset + '-' + row.length, 'Incorrect cache key ' + req.url);
-    // CD RangeReader uses 64 KiB-aligned pages. Movie streams start at
-    // member offsets. Confirm independently with Chrome fetch vs XHR.
-    row.movie = rel === 'game/cd.sar' && (row.offset % 65536 !== 0 || row.length > 262144);
+    row.movie = rel === 'game/cd.sar' &&
+      movies.some(([a, b]) => row.offset < b && row.offset + row.length > a);
   } else assert(!assets.has(rel), 'Unexpected whole archive request ' + rel);
   const forced = fault(row);
   if (forced) {
@@ -205,8 +201,6 @@ class OldFailure extends Error {}
 // website-upgrade driver. No direct writes to the guest or game state.
 const guestKey = 'bear.sense.1999.save.C:\\KA\\BEAR\\Andy.sav';
 const guest = page => page.evaluate(k => localStorage.getItem(k), guestKey);
-const synchronous = row => row.range && row.type === 'xhr' && row.status < 400 &&
-  !(row.injected && ['short-range','bad-range'].includes(scenario) && !baseline);
 const state = page => page.evaluate(() => ({
   scene: window.bear?.state.scene, token: window.bear?.state.token, ready: window.bear?.state.ready,
   crash: window.__crash?.message, reads: window.bear?.state.reads,
@@ -349,11 +343,9 @@ function inspect() {
   const injected = measured.filter(r => r.injected);
   if (scenario === 'control') assert.equal(injected.length, 0);
   else assert(injected.length, 'Server never injected the expected response');
-  // URL and byte counts describe server transfers. Chrome reports the
-  // synchronous worker reads as XHR, streamed movie parts as fetch.
-  report.sync = measured.filter(synchronous).map(({id,file,offset,length}) => ({id,file,offset,length}));
-  for (const mark of Object.values(report.marks))
-    mark.sync = report.sync.filter(r => r.id < mark.requests).length;
+  // URL and byte counts describe server transfers. The worker counts the reads
+  // it had to wait for, called sync since the time of its synchronous requests.
+  for (const mark of Object.values(report.marks)) mark.sync = mark.reads?.waits;
   if (report.marks.kitchen) {
     report.transition = {};
     for (const key of ['requests','bytes','sync','at'])
@@ -373,7 +365,7 @@ function inspect() {
     return;
   }
   assert.deepEqual(errors, []);
-  assert(report.saved && report.marks.saved && report.sync.length, 'Incomplete route');
+  assert(report.saved && report.marks.saved?.sync, 'Incomplete route');
   const unchecked = measured.filter(r => r.asset && r.status < 400 && !r.comparisons);
   assert(!unchecked.length, 'Missing Chrome body comparisons: ' + unchecked.map(r => r.id + ' ' + r.file));
   for (const name of Object.values(boot))
@@ -392,7 +384,7 @@ function inspect() {
     assert(report.blobWorker, 'Expected worker loaded from verified blob');
   }
   if (scenario === 'control') {
-    assert(measured.some(r => r.range && r.type === 'fetch'), 'Missing movie streaming');
+    assert(measured.some(r => r.movie), 'Missing movie streaming');
     report.outcome = 'no refusals';
     return;
   }
@@ -404,18 +396,18 @@ function inspect() {
     return;
   }
   if (scenario === 'permanent') {
-    assert.equal(bad.type,'xhr');
-    assert.equal(refusals.filter(r => r.file === bad.file && r.range === bad.range).length,7,
-      'Expected one request and six automatic retries');
+    const tries = refusals.map(a => refusals.filter(b => a.file === b.file && a.range === b.range).length);
+    // A speculative request stops after four. The game then asks for itself.
+    assert(Math.max(...tries) === 7 || Math.max(...tries) === 11, 'Expected one request and six automatic retries: ' + tries);
     assert(report.manual, 'Missing manual retry');
   }
   if (scenario === 'background') {
     assert(report.backgroundInput && report.backgroundInput.at < bad.denied + 2000, 'No input during background wait');
-    assert(measured.some(r => r.id > bad.id && r.range && r.type === 'xhr' && r.status === 206) || again(bad),
+    assert(measured.some(r => r.id > bad.id && r.range && r.status === 206) || again(bad),
       'Failed prefetch was never needed');
   }
-  if (scenario === 'movie') assert.equal(bad.type,'fetch','No streaming movie refusal');
-  if (['date','bad-range','short-range'].includes(scenario)) assert.equal(bad.type,'xhr','No synchronous read refusal');
+  if (scenario === 'movie')
+    assert(measured.some(r => r.id > bad.id && r.movie && r.status === 206), 'No film loaded after the refusal');
   assert(observations.length, 'No visible server-wait message');
   for (const row of injected) {
     const next = again(row);
@@ -426,10 +418,10 @@ function inspect() {
       ? Number(row.after) * 1000 : Date.parse(row.after) - start - denied;
     const ms = next ? next.at - denied : null;
     report.retry.push({ id: row.id, next: next?.id, ms, required });
-    // Background prefetch is optional. The worker can serve the same
+    // What is fetched ahead, such as films, is optional. The worker can serve the same
     // scene by falling back to original archive reads after the deadline.
     if (next) assert(ms >= required - 35, 'Premature retry ' + JSON.stringify(report.retry.at(-1)));
-    else assert.equal(scenario,'background','Failed file was not requested again: ' + row.file);
+    else assert(['background','permanent','movie'].includes(scenario),'Failed file was not requested again: ' + row.file);
     const early = wire.filter(r => r.asset && r.at > denied + 120 && r.at < denied + required - 35);
     assert(!early.length,'Other downloads ignored the shared delay: ' + early.map(r => r.file));
   }

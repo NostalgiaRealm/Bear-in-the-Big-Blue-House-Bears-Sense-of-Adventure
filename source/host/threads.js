@@ -15,6 +15,10 @@ export function installThreads(m,h) {
     finally{active=false;m.u32[tib]=saved;}
   };
   h.addAsyncSource({poll,nextDue:()=>due});
+  // While the game waits for a download, Storm's own thread would go on filling
+  // the sound rings and the device would go on playing. Storm holds its lock
+  // during direct archive reads, and then this thread waits as well.
+  h.whileLoading=()=>{poll();h.directSound.poll();};
   api('EnterCriticalSection',1,p=>{if(p===address(0x4d1d50))locked++;return 0;});
   api('LeaveCriticalSection',1,p=>{if(p===address(0x4d1d50))locked--;return 0;});
   api('CreateThread',6,(_,sz,entry,arg,flags,id)=>{

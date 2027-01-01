@@ -86,7 +86,9 @@ export function observe(context, step, build, live, previous) {
     visible.push(row);
     pending.push((async () => {
       assert(info, 'Unexpected game file '+file);
-      const data = info.query!==undefined;
+      // Since 1.0.6 the worker also reads the files of a room in pieces. Their address holds the start of their hash.
+      const query = info.query ?? (new URL(url,site).searchParams.has('range') ? '?v='+info.sha256.slice(0,16) : undefined);
+      const data = query!==undefined;
       const cr = row['content-range'];
       if (data) {
         assert([206,304].includes(row.status), 'Worker response '+url+' '+row.status);
@@ -95,7 +97,7 @@ export function observe(context, step, build, live, previous) {
         const [start,last,length] = interval(requested);
         if (row.status===206) assert.equal(cr,'bytes '+start+'-'+last+'/'+info.size);
         row.expectedBytes=length;
-        const u = new URL(url,site), target = new URL(file+info.query,site);
+        const u = new URL(url,site), target = new URL(file+query,site);
         if (build.version!=='1.0.3') target.searchParams.set('range',start+'-'+length);
         assert.equal(u.href,target.href,'Worker archive URL');
         row.expected=expectedDigest(build.root+'/'+file,start,length);

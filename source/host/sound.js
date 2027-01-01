@@ -98,6 +98,11 @@ export function installSound(host) {
     if(b.playing)return;
     b.cue=streamOf(b.p)||b.cue||{};
     b.playing=true;b.started=host.nowMs();b.queued=b.sent=0;
+    // Storm writes a stream's ring in play order, except for the last block,
+    // which comes first. Count how far it is filled, so that a late block gives
+    // a pause and not old sound. Assumes nothing about a ring that is reused.
+    if(!b.cue.stream||b.frame||b.played)b.filled=Infinity;
+    b.played=true;
     // Storm starts its ring after the high-offset request completes. The
     // low-offset request can follow later during that very worker cycle.
     b.waitingForHead=!!b.cue.stream&&!b.headWritten;
@@ -112,6 +117,13 @@ export function installSound(host) {
     stats.plays++;
     emit('dsound-play',b,{size:b.size,format:b.fmt,loop:b.loop,volume:b.volume,pan:b.pan});
     pump(b);
+  }
+  function fill(b,at,n){
+    if(b.filled===Infinity)return;
+    if(!b.filled&&at){b.tail=[at,at+n];return;}
+    b.filled+=(at-b.filled%b.frames+b.frames)%b.frames+n;
+    if(b.tail?.[0]===b.filled)b.filled=b.tail[1];
+    b.tail=null;
   }
   // Queue native-rate chunks, using integer frame counts for contiguous
   // boundaries. Keep the cursor at real time, independent of the queue lead.
@@ -146,7 +158,7 @@ export function installSound(host) {
     const first=Math.max(elapsed,b.sent||0);
     // SMACKW32.DLL fills its ring in play order. Near the end of a
     // movie, a short write can leave less than a full queue available.
-    const last=Math.min(b.limit,b.movieFrames,elapsed+Math.floor(b.lead*b.frequency/1000),
+    const last=Math.min(b.limit,b.movieFrames,b.filled,elapsed+Math.floor(b.lead*b.frequency/1000),
       b.loop?Infinity:b.frames-Math.floor(b.frame));
     if(last<=first)return;
     if(b.queued && now-b.queued>4){
@@ -200,6 +212,7 @@ export function installSound(host) {
 
     if(flags&0x10000)b.cue=movieCue();
     b.movieFrames=b.cue?.archive==='cd'?0:Infinity;
+    b.filled=0;
     const methods=[
       ['QueryInterface',3,query],['AddRef',1,p=>++objects.get(p).refs],['Release',1,release],
       ['GetCaps',2,(p,out)=>{if(u32[out>>>2]<20)return INVALID;u32[(out+4)>>>2]=b.flags;u32[(out+8)>>>2]=b.size;u32[(out+12)>>>2]=0;u32[(out+16)>>>2]=0;return 0;}],
@@ -244,6 +257,8 @@ export function installSound(host) {
           b.movieFrames+=(n+k)/b.fmt.align;
           if(b.playing)pump(b);
         }
+        for(const [p,bytes] of [[a,n],[c,k]])if(bytes)fill(b,(p-b.storage.ptr)/b.fmt.align,bytes/b.fmt.align);
+        if(b.playing&&b.cue?.stream)pump(b);
         if(a===b.storage.ptr&&n>0){
           b.headWritten=true;
           if(b.waitingForHead){b.waitingForHead=false;b.started=host.nowMs();pump(b);}
@@ -281,7 +296,7 @@ export function installSound(host) {
   function poll(){for(const b of objects.values())if(b.type==='buffer')pump(b);}
   function nextDue(){
     let due=Infinity;
-    for(const b of objects.values())if(b.playing&&!b.primary&&!b.drained&&!b.waitingForHead&&b.sent<b.movieFrames)
+    for(const b of objects.values())if(b.playing&&!b.primary&&!b.drained&&!b.waitingForHead&&b.sent<Math.min(b.movieFrames,b.filled))
       due=Math.min(due,b.sent>=b.limit?b.queued:b.queued-b.refill);
     return due;
   }

@@ -24,29 +24,19 @@ class MockContext {
 }
 globalThis.AudioContext=MockContext;
 const sink=createSoundSink();
-const hold=()=>sink.receive({op:'hold'}),unhold=()=>sink.receive({op:'unhold'});
 await sink.resume();
-hold();await unhold();
+sink.pause();await sink.resume();
 assert.equal(sink.stats().context,'running');
-hold();hold();await unhold();
+// Only the last of several requests counts while the device is changing.
+sink.pause();sink.resume();await sink.pause();
 assert.equal(sink.stats().context,'suspended');
-await sink.pause();
-await unhold();
 assert.equal(sink.stats().paused,true);
-assert.equal(sink.stats().context,'suspended');
-sink.resume();
-hold();
-await sink.pause();
-assert.equal(sink.stats().context,'suspended');
 await sink.resume();
-assert.equal(sink.stats().context,'suspended');
-await unhold();
 assert.equal(sink.stats().context,'running');
-assert.deepEqual(calls,['suspended','running','suspended','running','suspended','running']);
-assert.equal(sink.stats().held,0);
+assert.deepEqual(calls,['suspended','running','suspended','running']);
 assert.equal(sink.stats().stateErrors,0);
-const closing=hold();
+const closing=sink.pause();
 await sink.close();
 await closing;
 assert.equal(sink.stats().context,'none');
-console.log('Audio loading holds, overlap, UI pauses and close passed');
+console.log('Audio pauses, overlap and close passed');

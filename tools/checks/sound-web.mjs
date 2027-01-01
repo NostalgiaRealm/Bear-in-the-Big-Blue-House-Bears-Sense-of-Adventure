@@ -85,7 +85,6 @@ try{
     assert.deepEqual(results.map(x=>x.result.item.replace(/^speech[0-9]+$/,'speech')),['movie1','movie2','speech'].slice(0,k));
     assert.ok(completionMs.every(x=>x>=0&&x<300));
     assert.equal(final.audio.context,'running');
-    assert.equal(final.audio.held,0);
     assert.equal(final.audio.paused,false);
     assert.equal(final.audio.stateErrors,0);
     assert.ok(final.audio.samplePeak>0);

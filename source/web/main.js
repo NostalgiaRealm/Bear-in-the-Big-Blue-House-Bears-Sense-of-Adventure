@@ -1,4 +1,5 @@
-import {Downloads,verified,checkedRange} from './downloads.js';
+import {Downloads,verified} from './downloads.js';
+import {fill,loadMemory} from './loader.js';
 // Adapted from Maisy's Playhouse 585ce02a. All scene state belongs to BEAR.
 import {listFiles,loadGuests,persist} from './guests.js';
 import {chooseLanguage,french,localizeCover,namespace,selected,t} from './locale.js';
@@ -451,7 +452,7 @@ function stopWorker(){
   // Discard any queued messages before mounting the next edition's drive.
   worker.onmessage=worker.onerror=null;
   worker.terminate();worker=null;
-  onRead(0);sound.close();
+  sound.close();
 }
 function finish(m){
   state.running=false;
@@ -467,36 +468,11 @@ function finish(m){
   } else status(t('Thanks for playing!','Merci d’avoir joué !'));
   syncControls();
 }
-async function streamPack({url,buffer,progress,offset,size,key}){
-  const counter=new Int32Array(progress),out=new Uint8Array(buffer);
-  const range=offset==null?null:'bytes='+offset+'-'+(offset+out.length-1);
-  // Publish only verified bytes. A missed speculative pack falls back to
-  // the normal archive reader. A required movie interval retries in place.
-  const bytes=await gate.get(url,async r=>{
-    if(!range)return new Uint8Array(await verified(r,key));
-    return checkedRange(new Uint8Array(await r.arrayBuffer()),r.status,
-      r.headers.get('Content-Range'),offset,out.length,size);
-  },!range,range);
-  if(bytes?.length===out.length)out.set(bytes);
-  Atomics.store(counter,0,bytes?.length===out.length?out.length:-1);
-  Atomics.notify(counter,0);
-}
-let readTimer,reading=false;
-function onRead(grace){
-  clearTimeout(readTimer);
-  if(grace){
-    readTimer=setTimeout(()=>{reading=true;sound.receive({op:'hold'});},grace);
-  }else if(reading){
-    reading=false;sound.receive({op:'unhold'});
-  }
-}
 function receive({data:m}) {
   switch(m.t){
     case 'ready': state.ready=true;if(!Atomics.load(ctrl,C.start))status('');note(m); break;
     case 'running':
       state.running=true;menu.hidden=true;screen.focus({preventScroll:true});syncControls();note(m);break;
-    case 'io': onRead(m.grace);break;
-    case 'readAhead': streamPack(m);break;
     case 'network': showNetwork(m);break;
     case 'audio': sound.receive(m);break;
     case 'motion': state.motion=m;if(metrics.recording)(metrics.motion??=[]).push({...m,received:performance.now()});break;
@@ -604,9 +580,10 @@ async function boot(current,game,art){
   worker=new Worker(workerURL,{type:'module'});
   booting=false;
   worker.addEventListener('message',releaseWorkerURL,{once:true});
-  worker.onmessage=receive;
   worker.onerror=e=>finish({t:'crash',message:e.message||t('Unable to start the game worker','Impossible de démarrer le jeu.')});
-  worker.postMessage({base:new URL('.',location.href).href,game,network:current.state.buffer,
+  const loads=loadMemory();
+  worker.onmessage=m=>m.data.t==='load'?fill(loads,m.data.job,current):receive(m);
+  worker.postMessage({base:new URL('.',location.href).href,game,network:current.state.buffer,loads,
     options:{measure:query.has('measure'),traceFiles:query.has('traceFiles')},
     ctrl:ctrl.buffer,ring:ring.buffer,pixels:pixels.buffer,palette:colors.buffer,saved:loadGuests(hint),settings:settings()});
 }

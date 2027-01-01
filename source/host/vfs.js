@@ -192,7 +192,9 @@ export class RangeCache {
       const oldest = this.groups.values().next().value;
       this.groups.delete(oldest);
       this.bytes -= oldest.data.byteLength;
-      for (let j = 0; j < oldest.count; j++) oldest.blocks.delete(oldest.first + j);
+      // Nested reads can store a block twice. Keep the newer copy.
+      for (let k = oldest.first; k < oldest.first + oldest.count; k++)
+        if (oldest.blocks.get(k) === oldest) oldest.blocks.delete(k);
     }
   }
 }
@@ -229,12 +231,16 @@ export class RangeReader {
     if (data.byteLength !== len) throw new Error(`expected ${len} range bytes, received ${data.byteLength}`);
     // A view into an HTTP 200 response could otherwise pin the entire file.
     if (data.buffer.byteLength !== len) data = new Uint8Array(data);
-    this.bytesFetched += len;
-    this.requests++;
-    const group = { blocks: this.blocks, first: k, count: run, data };
-    for (let j = 0; j < run; j++) this.blocks.set(k + j, group);
-    this.cache.add(group);
+    this.store(k, run, data);
     return data.subarray(0, this.blockSize);
+  }
+
+  store(first, count, data) {
+    this.bytesFetched += data.byteLength;
+    this.requests++;
+    const group = { blocks: this.blocks, first, count, data };
+    for (let j = 0; j < count; j++) this.blocks.set(first + j, group);
+    this.cache.add(group);
   }
 
   read(pos, n, dst, dstOff) {
